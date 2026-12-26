@@ -1,0 +1,209 @@
+{
+  "slug": "water-ice-on-the-moon",
+  "category": "space",
+  "color": "sky",
+  "icon": "🧊",
+  "title": {
+    "en": "Is there ice on the Moon?",
+    "vi": "Trên Mặt Trăng có băng không?"
+  },
+  "hook": {
+    "en": "Some holes on the Moon have been dark for as long as two billion years.",
+    "vi": "Có những cái hố trên Mặt Trăng đã tối om suốt tới hai tỉ năm."
+  },
+  "search": {
+    "en": [
+      "water",
+      "frozen",
+      "south pole",
+      "crater",
+      "cold",
+      "frost"
+    ],
+    "vi": [
+      "nước",
+      "đóng băng",
+      "cực nam",
+      "hố va chạm",
+      "lạnh",
+      "sương giá"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The Moon's south pole from above, put together from many spacecraft pictures. Dark shadows fill the craters in the middle.",
+      "vi": "Cực nam Mặt Trăng nhìn từ trên cao, ghép từ nhiều ảnh do tàu vũ trụ chụp. Bóng tối phủ các hố ở giữa."
+    },
+    "credit": "NASA/JPL/USGS",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA00001"
+  },
+  "guess": {
+    "question": {
+      "en": "How did NASA look for water in a dark Moon crater in 2009?",
+      "vi": "Năm 2009, NASA tìm nước trong một hố tối trên Mặt Trăng bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "It lowered a camera on a long rope",
+        "vi": "Thả máy ảnh xuống bằng sợi dây dài"
+      },
+      {
+        "en": "It crashed a rocket part into it",
+        "vi": "Cho một phần tên lửa đâm vào đó"
+      },
+      {
+        "en": "It sent a dog to sniff",
+        "vi": "Cho một chú chó đi đánh hơi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The crash threw up a cloud. A spacecraft flew through it and found signs of water.",
+      "vi": "Cú đâm làm bụi bay lên. Một tàu vũ trụ bay xuyên qua đám bụi và thấy dấu hiệu của nước."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In the sunshine, the ground on the Moon can get hotter than boiling water. No ice could last there!\n\nBut near the bottom of the Moon, at its south pole, there are deep, dark holes. The Sun never shines into them. They are far colder than a freezer. In some of these holes there is ice!\n\nWhy is that exciting? People can drink water. They can also split it to make air to breathe. So astronauts would love to find a lot of it.",
+      "explorer": "The Moon hardly leans at all as it spins. Near its poles, the Sun only creeps along the horizon, and it never climbs high enough to light the floors of some deep craters. Scientists call these places permanently shadowed. In 1961, researchers suggested that ice could survive there.\n\nRocks brought home by the Apollo astronauts seemed completely dry, so most people forgot the idea. Then spacecraft found hints from orbit. In 2009, NASA let an empty rocket stage smash into a dark crater called Cabeus. A second craft flew through the cloud and measured water.\n\nIn 2018, scientists studied data from India's Chandrayaan-1 spacecraft and confirmed ice in several shadowed places near the poles.\n\nHow much ice is there, and is it in solid blocks or thin frost between the grains? Nobody has dug there yet, so nobody knows.",
+      "adult": "For centuries people thought the dark patches on the Moon were seas. Then, for about a hundred years, science held the opposite view: the Moon was bone dry. The truth lies in between.\n\nThere are two kinds of Moon water. The first is ice at the poles, in craters that sunlight never reaches. The second is thinly spread. In 2020, a NASA telescope on an airplane detected water molecules in sunlit soil in the crater Clavius. It is very little: about as much as a small bottle holds, spread through a cubic meter of soil. The Sahara has a hundred times more.\n\nWhere did it come from? Comets and icy bits of rock may have delivered it. Particles streaming from the Sun can also make water when they meet oxygen in the soil. Some may be left from the Moon's own volcanoes.\n\nFor space agencies the ice is more than a curiosity. Carrying water from Earth is extremely expensive. If the ice is plentiful and easy to dig, crews could drink it, breathe the oxygen in it and even turn it into rocket fuel. Those are two big conditions. NASA's rover VIPER, built to search for ice and once cancelled, is planned to fly in 2027. China's Chang'e 7, with a small hopping probe, was due to leave in August 2026 but has been put off until 2027.",
+      "deep_dive": "A cold trap works like a sticky floor. On sunlit ground, free water is soon broken apart by sunlight, and the pieces escape to space. In a permanently shadowed crater it can be as cold as minus 233 degrees Celsius, so frost stays put. The trap exists because the Moon's axis is tilted by only about 1.5 degrees. Yet even there nothing is safe forever. NASA scientists calculated in 2019 that small impacts and particles from the Sun keep stirring the very top layer, so the frost seen there may be only about 2,000 years old. Older ice, if there is any, would lie deeper.\n\nEvery method for detecting the ice has a weak spot. Counting neutrons from orbit shows hydrogen, but hydrogen is not always water. Radar echoes that look like ice can also come from rough, rocky ground. Infrared light gives the clearest fingerprint, and that is how the 2018 result was reached, but it sees only the very surface. The crash of 2009 sampled just one crater.\n\nThese doubts matter for the numbers. One radar study from 2010 estimated 600 million metric tons near the north pole, yet its own method could not separate ice from rubble with certainty. Other data argue against thick sheets of clean ice close to the surface, though small lumps mixed with soil remain possible.\n\nThere is a third store as well. Soil returned by China's Chang'e 5 contains tiny beads of glass made by impacts, and in 2023 a team reported that such beads soak up water made with the help of particles from the Sun. That could add up to a large total, but spread over the whole surface.\n\nThe past two years show how hard the search is. In 2025, a NASA drill reached the south polar region, but its lander came down badly and the ice experiment could not be finished. A small NASA orbiter meant to map water, launched on the same rocket, was lost as well. So the best evidence still comes from far away."
+    },
+    "vi": {
+      "kids": "Ở chỗ có nắng, mặt đất trên Mặt Trăng có thể nóng hơn cả nước sôi. Băng không thể nào còn ở đó!\n\nNhưng ở gần cực nam, phía dưới cùng của Mặt Trăng, có những cái hố sâu và tối. Mặt Trời không bao giờ rọi vào trong. Ở đó lạnh hơn tủ đông rất nhiều. Và trong một số hố như vậy có băng!\n\nVì sao mọi người lại thích thú? Nước thì uống được. Người ta còn có thể tách nước ra để lấy khí thở. Vì thế các phi hành gia rất mong tìm được thật nhiều.",
+      "explorer": "Khi tự quay, Mặt Trăng hầu như không nghiêng. Ở gần hai cực, Mặt Trời chỉ đi là là sát đường chân trời, không bao giờ lên đủ cao để chiếu tới đáy một số hố sâu. Các nhà khoa học gọi đó là vùng tối vĩnh viễn. Năm 1961, có những nhà nghiên cứu nêu ý kiến rằng băng có thể tồn tại ở đó.\n\nĐá do phi hành gia Apollo mang về có vẻ khô hoàn toàn, nên hầu hết mọi người quên ý tưởng ấy đi. Rồi các tàu bay quanh Mặt Trăng tìm thấy những dấu hiệu đầu tiên. Năm 2009, NASA cho một tầng tên lửa rỗng đâm vào một hố tối tên là Cabeus. Con tàu thứ hai bay xuyên qua đám bụi và đo được nước.\n\nNăm 2018, các nhà khoa học phân tích số liệu từ tàu Chandrayaan-1 của Ấn Độ và xác nhận có băng ở nhiều nơi tối gần hai cực.\n\nCó bao nhiêu băng, và nó là từng khối hay chỉ là lớp sương mỏng xen giữa các hạt đất? Chưa ai đào ở đó, nên chưa ai biết.",
+      "adult": "Suốt nhiều thế kỷ, người ta nghĩ những mảng tối trên Mặt Trăng là biển. Rồi trong khoảng một trăm năm, khoa học lại tin điều ngược lại: Mặt Trăng khô khốc. Sự thật nằm ở giữa.\n\nTrên Mặt Trăng có hai loại nước. Loại thứ nhất là băng ở hai cực, trong những hố mà nắng không bao giờ chạm tới. Loại thứ hai thì rải rất mỏng. Năm 2020, một kính viễn vọng của NASA đặt trên máy bay phát hiện phân tử nước trong đất có nắng ở hố Clavius. Lượng ấy rất ít: chỉ cỡ một chai nước nhỏ, trải ra trong một mét khối đất. Sa mạc Sahara còn nhiều nước gấp trăm lần.\n\nNước ấy từ đâu tới? Có thể sao chổi và những mảnh đá có băng đã mang đến. Các hạt bay ra từ Mặt Trời cũng có thể tạo ra nước khi gặp oxy trong đất. Một phần có thể còn lại từ thời Mặt Trăng có núi lửa.\n\nVới các cơ quan vũ trụ, băng không chỉ là chuyện lạ. Chở nước từ Trái Đất lên vô cùng tốn kém. Nếu băng có nhiều và dễ đào, phi hành đoàn có thể uống nó, thở bằng oxy lấy từ nó, thậm chí biến nó thành nhiên liệu tên lửa. Đó là hai chữ \"nếu\" rất lớn. Xe tự hành VIPER của NASA, được chế tạo để tìm băng và từng bị hủy bỏ, dự kiến lên đường năm 2027. Tàu Hằng Nga 7 của Trung Quốc, mang theo một thiết bị nhỏ biết nhảy, đáng lẽ đi tháng 8 năm 2026 nhưng đã hoãn sang năm 2027.",
+      "deep_dive": "Bẫy lạnh hoạt động như một sàn nhà dính. Ở chỗ có nắng, nước tự do sớm bị ánh nắng phá vỡ, và các mảnh của nó thoát vào vũ trụ. Trong hố tối vĩnh viễn, nhiệt độ có thể xuống tới âm 233 độ C, nên sương giá nằm yên tại chỗ. Có cái bẫy ấy là vì trục quay của Mặt Trăng chỉ nghiêng khoảng 1,5 độ. Nhưng ngay ở đó cũng chẳng có gì yên mãi. Năm 2019, các nhà khoa học NASA tính rằng những va chạm nhỏ và các hạt từ Mặt Trời luôn xới lớp trên cùng, nên lớp sương thấy được ở đó có thể chỉ khoảng 2.000 năm tuổi. Băng cổ hơn, nếu có, hẳn nằm sâu bên dưới.\n\nCách nào để tìm băng cũng có điểm yếu. Đếm neutron từ quỹ đạo cho biết có hydro, nhưng hydro không phải lúc nào cũng là nước. Tiếng vọng radar trông giống băng cũng có thể do mặt đất gồ ghề nhiều đá. Ánh sáng hồng ngoại cho \"dấu vân tay\" rõ nhất, và kết quả năm 2018 có được nhờ cách này, nhưng nó chỉ thấy lớp trên cùng. Cú đâm năm 2009 thì chỉ lấy mẫu ở một hố.\n\nNhững nghi ngờ ấy ảnh hưởng đến các con số. Một nghiên cứu radar năm 2010 ước tính có 600 triệu tấn gần cực bắc, nhưng chính phương pháp đó không phân biệt chắc chắn được băng với đá vụn. Những số liệu khác cho thấy khó có những tảng băng dày, sạch ở gần bề mặt, dù vẫn có thể có những cục nhỏ lẫn trong đất.\n\nCòn một kho thứ ba. Đất do tàu Hằng Nga 5 của Trung Quốc mang về có những hạt thủy tinh tí hon sinh ra từ va chạm. Năm 2023, một nhóm nghiên cứu cho biết các hạt ấy giữ nước được tạo ra nhờ những hạt bay từ Mặt Trời tới. Cộng lại, lượng nước này có thể rất lớn, nhưng nó rải khắp bề mặt.\n\nHai năm vừa qua cho thấy cuộc tìm kiếm khó đến đâu. Năm 2025, một mũi khoan của NASA đã đến vùng cực nam, nhưng tàu đổ bộ đáp không tốt nên thí nghiệm tìm băng không hoàn thành được. Một tàu nhỏ của NASA dùng để lập bản đồ nước, phóng cùng tên lửa ấy, cũng bị mất. Vì thế, bằng chứng tốt nhất đến nay vẫn là nhìn từ xa."
+    }
+  },
+  "didYouKnow": {
+    "en": "Even sunny soil on the Moon holds a little water. But the Sahara Desert has about a hundred times more!",
+    "vi": "Ngay cả đất có nắng trên Mặt Trăng cũng chứa một chút nước. Nhưng sa mạc Sahara còn nhiều nước gấp khoảng một trăm lần!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pole",
+        "vi": "cực"
+      },
+      "meaning": {
+        "en": "The top or bottom end of a spinning ball such as a planet or moon.",
+        "vi": "Đầu trên cùng hoặc dưới cùng của một quả cầu đang quay, như hành tinh hay mặt trăng."
+      }
+    },
+    {
+      "term": {
+        "en": "crater",
+        "vi": "hố va chạm"
+      },
+      "meaning": {
+        "en": "A round hole made when a rock from space hits the ground.",
+        "vi": "Hố tròn hình thành khi đá từ vũ trụ đâm xuống mặt đất."
+      }
+    },
+    {
+      "term": {
+        "en": "shadow",
+        "vi": "bóng tối"
+      },
+      "meaning": {
+        "en": "A dark place where the light cannot reach.",
+        "vi": "Chỗ tối mà ánh sáng không chiếu tới được."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where on the Moon can ice last?",
+        "vi": "Băng có thể tồn tại ở đâu trên Mặt Trăng?"
+      },
+      "choices": [
+        {
+          "en": "In deep, dark holes",
+          "vi": "Trong những hố sâu và tối"
+        },
+        {
+          "en": "On sunny plains",
+          "vi": "Trên đồng bằng đầy nắng"
+        },
+        {
+          "en": "On top of a warm rock",
+          "vi": "Trên đỉnh một tảng đá ấm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The Sun never shines into some holes near the poles, so they stay very cold.",
+        "vi": "Mặt Trời không bao giờ rọi vào một số hố gần hai cực, nên ở đó luôn rất lạnh."
+      }
+    },
+    {
+      "question": {
+        "en": "What could astronauts use the ice for?",
+        "vi": "Phi hành gia có thể dùng băng để làm gì?"
+      },
+      "choices": [
+        {
+          "en": "To go ice skating with their friends",
+          "vi": "Để trượt băng cùng bạn bè"
+        },
+        {
+          "en": "To make snowmen",
+          "vi": "Để đắp người tuyết"
+        },
+        {
+          "en": "Water and air",
+          "vi": "Lấy nước và khí thở"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Water can be drunk, or split to get oxygen for breathing.",
+        "vi": "Nước uống được, hoặc có thể tách ra để lấy oxy mà thở."
+      }
+    }
+  ],
+  "related": [
+    "why-the-moon-has-craters",
+    "why-mercury-has-no-air",
+    "moon-dust-is-sharp",
+    "could-we-live-on-mars"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Moon water and ices",
+      "url": "https://science.nasa.gov/moon/moon-water-and-ices/"
+    },
+    {
+      "title": "NASA: Moon facts",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "title": "NASA Scientific Visualization Studio: Permanently shadowed regions",
+      "url": "https://svs.gsfc.nasa.gov/11230"
+    },
+    {
+      "title": "NASA: Water in dark craters not as invincible as expected",
+      "url": "https://www.nasa.gov/general/inside-dark-polar-moon-craters-water-not-as-invincible-as-expected-scientists-argue/"
+    },
+    {
+      "title": "Ars Technica: China delays Chang'e 7 to 2027 (2026)",
+      "url": "https://arstechnica.com/space/2026/08/due-to-need-for-absolute-success-china-delays-critical-moon-launch-to-2027/"
+    },
+    {
+      "title": "Wikipedia: Lunar water",
+      "url": "https://en.wikipedia.org/wiki/Lunar_water"
+    },
+    {
+      "title": "Wikipedia: LCROSS",
+      "url": "https://en.wikipedia.org/wiki/LCROSS"
+    },
+    {
+      "title": "Wikipedia: VIPER",
+      "url": "https://en.wikipedia.org/wiki/VIPER_(rover)"
+    }
+  ]
+}

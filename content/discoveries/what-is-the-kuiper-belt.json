@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "In 2019 a spacecraft flew past Arrokoth, a tiny world beyond Pluto. What does it look like?",
-      "vi": "Năm 2019, một tàu vũ trụ bay ngang Arrokoth, thiên thể nhỏ xíu ở xa hơn Sao Diêm Vương. Nó trông giống gì?"
+      "en": "Arrokoth, the red snowman, is made of two pieces that met long ago. How fast did they come together?",
+      "vi": "Người tuyết đỏ Arrokoth gồm hai khối từng gặp nhau từ rất lâu. Chúng tiến vào nhau nhanh cỡ nào?"
     },
     "choices": [
       {
-        "en": "A smooth round ball",
-        "vi": "Một quả cầu tròn nhẵn"
+        "en": "Faster than a rocket",
+        "vi": "Nhanh hơn tên lửa"
       },
       {
-        "en": "A red snowman",
-        "vi": "Một người tuyết màu đỏ"
+        "en": "Slower than you can run",
+        "vi": "Chậm hơn bạn chạy"
       },
       {
-        "en": "A ring with a hole",
-        "vi": "Một chiếc nhẫn có lỗ"
+        "en": "As fast as a racing car",
+        "vi": "Nhanh như xe đua"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "Two round pieces met very slowly and stuck. Its color may come from chemicals that turn red in space.",
-      "vi": "Hai khối tròn gặp nhau rất chậm rồi dính lại. Màu đỏ của nó có lẽ do những chất hóa học đổi màu ngoài vũ trụ."
+      "en": "They met so gently that they did not break. They just stuck together!",
+      "vi": "Chúng chạm nhau nhẹ đến mức không vỡ, mà dính luôn vào nhau!"
     }
   },
   "body": {
@@ -142,27 +142,27 @@
     },
     {
       "question": {
-        "en": "How did Arrokoth get its snowman shape?",
-        "vi": "Vì sao Arrokoth có hình người tuyết?"
+        "en": "How long does one year last on Arrokoth?",
+        "vi": "Một năm trên Arrokoth dài bao lâu?"
       },
       "choices": [
         {
-          "en": "Someone built it",
-          "vi": "Có người đắp nên"
+          "en": "About one of our weeks",
+          "vi": "Khoảng một tuần của chúng ta"
         },
         {
-          "en": "A big crash nearly broke it into two halves",
-          "vi": "Một cú va cực mạnh làm nó suýt vỡ làm đôi"
+          "en": "Exactly one of our years",
+          "vi": "Đúng một năm của chúng ta"
         },
         {
-          "en": "Two round pieces met slowly and stuck",
-          "vi": "Hai khối tròn chạm nhẹ rồi dính lại"
+          "en": "About 293 of our years",
+          "vi": "Khoảng 293 năm của chúng ta"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "The pieces met so gently that neither one broke.",
-        "vi": "Hai khối gặp nhau nhẹ đến mức không khối nào bị vỡ."
+        "en": "One trip around the Sun takes that long out there. Nobody could ever have a first birthday!",
+        "vi": "Ở nơi xa như thế, đi hết một vòng quanh Mặt Trời phải mất chừng ấy năm. Chẳng ai kịp mừng sinh nhật một tuổi!"
       }
     }
   ],

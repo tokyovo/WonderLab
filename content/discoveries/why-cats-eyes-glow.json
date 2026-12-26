@@ -39,27 +39,27 @@
   },
   "guess": {
     "question": {
-      "en": "Where does the light in a cat's shining eyes come from?",
-      "vi": "Ánh sáng trong mắt mèo từ đâu mà có?"
+      "en": "Reindeer have a mirror at the back of their eyes, just as cats do. What happens to it in the dark winter?",
+      "vi": "Đáy mắt tuần lộc cũng có một tấm gương như mắt mèo. Mùa đông tối tăm, tấm gương ấy ra sao?"
     },
     "choices": [
       {
-        "en": "From a small fire that burns in the eye",
-        "vi": "Từ một ngọn lửa nhỏ cháy ở trong mắt"
+        "en": "It goes dull and stops working",
+        "vi": "Mờ đi và không dùng được nữa"
       },
       {
-        "en": "From milk the cat drank",
-        "vi": "Từ sữa mèo đã uống"
+        "en": "It turns from gold to blue",
+        "vi": "Đổi từ vàng sang xanh lam"
       },
       {
-        "en": "From outside, and it bounces back",
-        "vi": "Từ bên ngoài, rồi dội ngược lại"
+        "en": "It grows to twice its size",
+        "vi": "To lên gấp đôi"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "There is a kind of mirror at the back of the eye.",
-      "vi": "Ở đáy mắt có một thứ giống như tấm gương."
+      "en": "In summer the mirror is gold, and in the dark winter it is blue. A mirror like this throws light back, and that is why a cat's eyes shine.",
+      "vi": "Mùa hè tấm gương màu vàng óng, mùa đông màu xanh lam. Tấm gương như thế hắt ánh sáng trở lại, nên mắt mèo mới sáng lên."
     }
   },
   "body": {
@@ -140,27 +140,27 @@
     },
     {
       "question": {
-        "en": "What does a reindeer's eye mirror do in winter?",
-        "vi": "Mùa đông, tấm gương trong mắt tuần lộc thế nào?"
+        "en": "How does the mirror in its eyes help a cat?",
+        "vi": "Tấm gương trong mắt giúp gì cho mèo?"
       },
       "choices": [
         {
-          "en": "It falls out",
-          "vi": "Rụng mất"
+          "en": "It can look at itself",
+          "vi": "Giúp mèo soi được mặt mình"
         },
         {
-          "en": "It turns blue",
-          "vi": "Chuyển màu xanh lam"
+          "en": "It keeps the eyes warm",
+          "vi": "Giữ ấm cho đôi mắt"
         },
         {
-          "en": "It freezes hard",
-          "vi": "Đóng băng cứng ngắc"
+          "en": "It can use the light twice",
+          "vi": "Dùng ánh sáng được hai lần"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "why": {
-        "en": "Blue helps it to use the weak winter light.",
-        "vi": "Màu xanh giúp nó tận dụng ánh sáng yếu của mùa đông."
+        "en": "Light goes in, hits the mirror and comes back. So a cat sees well when we only see black shapes.",
+        "vi": "Ánh sáng đi vào, gặp gương rồi dội lại. Vì vậy mèo nhìn rõ trong khi ta chỉ thấy những bóng đen."
       }
     }
   ],

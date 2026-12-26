@@ -14,7 +14,7 @@
   "search": {
     "en": [
       "time",
-      "second",
+      "exact time",
       "watch",
       "GPS",
       "satellite",
@@ -22,7 +22,7 @@
     ],
     "vi": [
       "thời gian",
-      "giây",
+      "giờ chính xác",
       "đo thời gian",
       "GPS",
       "vệ tinh",
@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "In 1971, a passenger called \"Mr. Clock\" flew around the world. Who was it?",
-      "vi": "Năm 1971, một hành khách tên \"Ngài Đồng Hồ\" bay vòng quanh thế giới. Đó là ai?"
+      "en": "Imagine that the best atomic clock runs for a million years. How far off might it be?",
+      "vi": "Giả sử chiếc đồng hồ nguyên tử tốt nhất chạy suốt một triệu năm. Nó có thể sai bao nhiêu?"
     },
     "choices": [
       {
-        "en": "Some very exact clocks",
-        "vi": "Mấy chiếc đồng hồ cực kì chính xác"
+        "en": "Less than a second",
+        "vi": "Chưa đến một giây"
       },
       {
-        "en": "A watchmaker with a long beard",
-        "vi": "Một thợ đồng hồ có bộ râu thật dài"
+        "en": "Nearly half an hour",
+        "vi": "Gần nửa tiếng đồng hồ"
       },
       {
-        "en": "A clever parrot",
-        "vi": "Một con vẹt thông minh"
+        "en": "About a whole year",
+        "vi": "Khoảng một năm"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "Two scientists took atomic clocks on planes, in seats of their own. They wanted to test an idea of Einstein's.",
-      "vi": "Hai nhà khoa học mang đồng hồ nguyên tử lên máy bay, có hẳn ghế riêng. Họ muốn kiểm tra một ý tưởng của Einstein."
+      "en": "The clock keeps tuning itself to its atoms, and they never change their beat.",
+      "vi": "Đồng hồ luôn tự chỉnh theo các nguyên tử, mà nhịp của chúng thì không bao giờ đổi."
     }
   },
   "body": {

@@ -1,0 +1,213 @@
+{
+  "slug": "how-astronauts-train",
+  "category": "space",
+  "color": "ocean",
+  "icon": "🤿",
+  "title": {
+    "en": "How do astronauts train?",
+    "vi": "Phi hành gia tập luyện thế nào?"
+  },
+  "hook": {
+    "en": "To practice walking in space, astronauts go to the bottom of a pool.",
+    "vi": "Muốn tập đi bộ ngoài vũ trụ, phi hành gia xuống tận đáy hồ bơi."
+  },
+  "search": {
+    "en": [
+      "astronaut school",
+      "swimming pool",
+      "underwater",
+      "spacewalk",
+      "floating",
+      "NASA",
+      "vomit comet",
+      "Iceland"
+    ],
+    "vi": [
+      "phi công vũ trụ",
+      "hồ bơi",
+      "dưới nước",
+      "lơ lửng",
+      "không trọng lượng",
+      "NASA",
+      "say máy bay",
+      "Iceland"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An astronaut in a white spacesuit practices underwater in a deep blue pool, with a diver close by.",
+      "vi": "Một phi hành gia mặc đồ vũ trụ trắng luyện tập dưới nước trong bể sâu xanh ngắt, bên cạnh là một thợ lặn."
+    },
+    "credit": "NASA/Mark Sowa",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/jsc2007e026261"
+  },
+  "guess": {
+    "question": {
+      "en": "Where do some astronauts live for days to practice being a team?",
+      "vi": "Một số phi hành gia sống nhiều ngày ở đâu để tập làm việc nhóm?"
+    },
+    "choices": [
+      {
+        "en": "In a dark cave",
+        "vi": "Trong hang tối"
+      },
+      {
+        "en": "On top of a tall tower",
+        "vi": "Trên đỉnh tháp cao"
+      },
+      {
+        "en": "In a zoo",
+        "vi": "Trong sở thú"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "A cave is dark, cramped and far from help, a little like space.",
+      "vi": "Hang động tối, chật và xa nơi trợ giúp, hơi giống vũ trụ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "How do you practice for space when you are still on Earth? You go underwater!\n\nNASA has a giant pool in Houston. It is as deep as a four-story house is tall. Parts of a space station stand on the bottom. Astronauts put on big suits and work down there for hours. The suits are balanced so that they do not sink or float up. It feels a bit like floating in space.\n\nAstronauts also ride in planes that swoop up and down. For about 25 seconds, everyone floats!",
+      "explorer": "Becoming an astronaut takes patience. NASA's new recruits spend about two years learning the basics: how a spacecraft works, how to steer a robot arm, how to fly a jet, and how to survive if they come down in the wrong place.\n\nThe pool in Houston is called the Neutral Buoyancy Laboratory. It is about 62 meters long, 31 meters wide and 12 meters deep, with life-size copies of space station rooms. An old NASA rule of thumb was ten hours underwater for each hour of a real spacewalk.\n\nWater is not space, though. It slows your hands when you move, and inside the suit you still feel your own weight.\n\nFor true floating there is the plane. It flies over the top of a curve like a thrown ball, and everything inside falls together. Many passengers feel sick, so it got the nickname \"vomit comet.\"",
+      "adult": "Much of an astronaut's training is not about rockets at all. It is about other people.\n\nSince 2011, the European Space Agency has sent international crews into caves. For days they live underground in total darkness, with little privacy, few supplies and no way to tell the time by daylight. They map passages, collect samples and report to a support team outside. It is a rehearsal for the things that make long missions hard: tiredness, narrow spaces, and depending on one another when something goes wrong.\n\nAstronauts bound for the Moon also learn to read rocks. In the summer of 2024 the crew of Artemis II hiked through Iceland with hammers, scoops and chisels. Its dark volcanic rock resembles that of the Moon, and Apollo crews had practiced there too. In April 2026 the four flew around the Moon.\n\nWho gets in? In the United States you need a master's degree in science, engineering or a similar field, or equivalent training as a doctor or test pilot, and three years of experience. You must also pass a medical exam. In September 2025, NASA presented its newest group of ten people, among them a geologist and a doctor. By then it had chosen 370 candidates since 1959.",
+      "deep_dive": "No place on Earth copies space completely, so training is a patchwork. Each method gets one thing right and others wrong.\n\nThe pool gets the slowness right. Neutral buoyancy means that an object neither rises nor sinks. In a suit balanced this way, an astronaut can turn upside down beside a full-size module and rehearse each movement: where to put a foot, which bolt comes first. But water drags on the arms, stops a drifting tool, and hides the fact that in orbit nothing slows down by itself. And gravity still acts inside the suit, so astronauts never truly float inside it.\n\nThe plane gets the falling right. On an arc called a parabola, plane and passengers fall together, and true weightlessness lasts about 25 seconds. The pull-up that follows presses everyone down with roughly twice their weight. A training flight may repeat this 40 to 60 times. Each time is long enough to try one movement, too short to repair a machine.\n\nVirtual reality fills other gaps. With a headset, crews practice what to do if they drift away from the station, something no pool can show. Simulators copy the cockpit, and instructors feed in failures. Rooms can be built to scale, but fear cannot, so teachers rely on repetition: a drill done often enough can still be carried out under stress.\n\nOne thing cannot be rehearsed well at all, which is the body's own reaction. By one estimate, 60 to 80 percent of astronauts feel space sickness in their first days."
+    },
+    "vi": {
+      "kids": "Làm sao tập cho chuyến bay vũ trụ khi vẫn còn ở Trái Đất? Xuống nước!\n\nNASA có một hồ bơi khổng lồ ở Houston, nước Mỹ. Hồ sâu bằng chiều cao ngôi nhà bốn tầng. Dưới đáy có các phần của một trạm vũ trụ. Phi hành gia mặc bộ đồ to đùng và làm việc dưới đó hàng giờ. Bộ đồ được chỉnh sao cho không chìm cũng không nổi. Cảm giác hơi giống lơ lửng ngoài vũ trụ.\n\nPhi hành gia còn đi những chiếc máy bay lao lên rồi lượn xuống. Trong khoảng 25 giây, ai cũng bay lơ lửng!",
+      "explorer": "Muốn thành phi hành gia phải kiên nhẫn. Người mới được NASA chọn mất khoảng hai năm học những điều cơ bản: tàu vũ trụ hoạt động ra sao, điều khiển cánh tay robot thế nào, lái máy bay phản lực, và cách sống sót nếu đáp xuống nhầm chỗ.\n\nHồ bơi ở Houston có tên là Phòng thí nghiệm Lực nổi Trung tính. Hồ dài khoảng 62 mét, rộng 31 mét, sâu 12 mét, bên trong có bản sao cỡ thật của các khoang trạm vũ trụ. NASA từng tính rằng cứ một giờ đi bộ ngoài không gian thì cần khoảng mười giờ tập dưới nước.\n\nNhưng nước không phải là vũ trụ. Nước cản tay bạn mỗi khi cử động, và trong bộ đồ bạn vẫn cảm thấy sức nặng của mình.\n\nMuốn lơ lửng thật thì có máy bay. Nó bay qua đỉnh một đường cong giống như quả bóng được ném lên, và mọi thứ bên trong cùng rơi với nhau. Nhiều người bị say, nên nó có biệt danh \"sao chổi nôn mửa\".",
+      "adult": "Nhiều bài tập của phi hành gia chẳng liên quan gì đến tên lửa. Chúng liên quan đến con người.\n\nTừ năm 2011, Cơ quan Vũ trụ châu Âu đưa các nhóm quốc tế vào hang động. Nhiều ngày liền, họ sống dưới lòng đất trong bóng tối hoàn toàn, ít riêng tư, ít đồ dùng, không có ánh sáng ngày để biết giờ giấc. Họ vẽ bản đồ các ngách hang, lấy mẫu và báo cáo cho nhóm hỗ trợ bên ngoài. Đó là buổi diễn tập cho những điều khiến các chuyến bay dài trở nên khó khăn: mệt mỏi, chật chội, và phải dựa vào nhau khi có sự cố.\n\nPhi hành gia sắp lên Mặt Trăng còn học cách \"đọc\" đá. Mùa hè 2024, phi hành đoàn Artemis II đi bộ khắp vùng hoang vu ở Iceland với búa, xẻng xúc và đục. Đá núi lửa sẫm màu ở đó giống đá trên Mặt Trăng, và các phi hành đoàn Apollo cũng từng tập tại đây. Tháng 4 năm 2026, bốn người ấy đã bay vòng quanh Mặt Trăng.\n\nAi được chọn? Ở Mỹ, cần có bằng thạc sĩ về khoa học, kỹ thuật hay ngành tương tự, hoặc được đào tạo tương đương như bác sĩ, phi công thử nghiệm, cùng ba năm kinh nghiệm. Còn phải qua được kỳ kiểm tra sức khỏe. Tháng 9 năm 2025, NASA giới thiệu nhóm mới nhất gồm mười người, trong đó có một nhà địa chất và một bác sĩ. Tính đến lúc đó, cơ quan này đã chọn 370 ứng viên kể từ năm 1959.",
+      "deep_dive": "Không nơi nào trên Trái Đất giống hệt vũ trụ, nên việc tập luyện phải chắp ghép. Mỗi cách đúng được một điều và sai những điều khác.\n\nHồ bơi đúng ở sự chậm rãi. Lực nổi trung tính nghĩa là vật không nổi lên cũng không chìm xuống. Trong bộ đồ được cân chỉnh như vậy, phi hành gia có thể lộn ngược bên một khoang tàu cỡ thật và tập từng động tác: đặt chân vào đâu, tháo bu lông nào trước. Nhưng nước cản cánh tay, giữ lại món dụng cụ đang trôi, và che mất một sự thật: trên quỹ đạo, chẳng thứ gì tự chậm lại cả. Trọng lực vẫn tác động bên trong bộ đồ, nên người bên trong không hề lơ lửng thật.\n\nMáy bay đúng ở sự rơi. Trên một đường cong gọi là parabol, máy bay và hành khách cùng rơi, và trạng thái không trọng lượng thật sự kéo dài khoảng 25 giây. Lúc máy bay vọt lên sau đó, ai cũng bị ép xuống như nặng gấp đôi. Một chuyến tập có thể lặp lại như vậy 40 đến 60 lần. Mỗi lần chỉ đủ để thử một động tác, quá ngắn để sửa một cỗ máy.\n\nThực tế ảo lấp những chỗ trống khác. Đeo kính vào, phi hành gia tập cách xử lý khi bị trôi khỏi trạm, điều mà không hồ bơi nào cho thấy được. Buồng mô phỏng sao chép khoang lái, còn người hướng dẫn thì cài vào đủ loại trục trặc. Căn phòng có thể dựng đúng kích thước, nhưng nỗi sợ thì không, nên người dạy dựa vào sự lặp lại: động tác tập đủ nhiều thì lúc căng thẳng vẫn làm được.\n\nCó một điều gần như không tập trước được, đó là phản ứng của chính cơ thể. Theo một ước tính, 60 đến 80 phần trăm phi hành gia bị say vũ trụ trong những ngày đầu."
+    }
+  },
+  "didYouKnow": {
+    "en": "The training plane makes many people feel sick. That is why it is nicknamed the \"vomit comet.\"",
+    "vi": "Chiếc máy bay tập luyện khiến nhiều người buồn nôn. Vì thế nó có biệt danh \"sao chổi nôn mửa\"."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "spacewalk",
+        "vi": "đi bộ ngoài không gian"
+      },
+      "meaning": {
+        "en": "Work that an astronaut does outside the spacecraft in a suit.",
+        "vi": "Việc phi hành gia mặc đồ bảo hộ ra làm bên ngoài tàu."
+      }
+    },
+    {
+      "term": {
+        "en": "weightless",
+        "vi": "không trọng lượng"
+      },
+      "meaning": {
+        "en": "Floating, with no feeling of weight.",
+        "vi": "Lơ lửng, không cảm thấy mình nặng."
+      }
+    },
+    {
+      "term": {
+        "en": "simulator",
+        "vi": "buồng mô phỏng"
+      },
+      "meaning": {
+        "en": "A machine that copies the real thing so that people can practice.",
+        "vi": "Thiết bị bắt chước vật thật để người ta tập."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is on the bottom of NASA's giant pool?",
+        "vi": "Dưới đáy hồ bơi khổng lồ của NASA có gì?"
+      },
+      "choices": [
+        {
+          "en": "A sunken pirate ship with gold",
+          "vi": "Con tàu cướp biển chở vàng"
+        },
+        {
+          "en": "Real Moon rocks",
+          "vi": "Đá Mặt Trăng thật"
+        },
+        {
+          "en": "Parts of a space station",
+          "vi": "Các phần của trạm vũ trụ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Astronauts practice their work on life-size copies.",
+        "vi": "Phi hành gia tập làm việc trên các bản sao cỡ thật."
+      }
+    },
+    {
+      "question": {
+        "en": "How long does everyone float on the training plane each time?",
+        "vi": "Mỗi lần trên máy bay tập, mọi người lơ lửng bao lâu?"
+      },
+      "choices": [
+        {
+          "en": "About 25 seconds",
+          "vi": "Khoảng 25 giây"
+        },
+        {
+          "en": "A whole day",
+          "vi": "Cả một ngày"
+        },
+        {
+          "en": "About two long hours",
+          "vi": "Khoảng hai tiếng đồng hồ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Then the plane pulls up and does it again.",
+        "vi": "Rồi máy bay vọt lên và làm lại lần nữa."
+      }
+    }
+  ],
+  "related": [
+    "how-spacesuits-work",
+    "what-space-does-to-the-body",
+    "living-on-the-space-station",
+    "how-apollo-landed-on-the-moon"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Neutral Buoyancy Laboratory",
+      "url": "https://www.nasa.gov/johnson/neutral-buoyancy-laboratory/"
+    },
+    {
+      "title": "NASA: Become an astronaut",
+      "url": "https://www.nasa.gov/humans-in-space/astronauts/astronaut-selection-program/"
+    },
+    {
+      "title": "NASA: Artemis II crew trains in Iceland",
+      "url": "https://science.nasa.gov/missions/artemis/nasas-artemis-ii-crew-uses-iceland-terrain-for-lunar-training/"
+    },
+    {
+      "title": "NASA: Training for space (fact sheet)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2015/10/160410main_space_training_fact_sheet.pdf"
+    },
+    {
+      "title": "Canadian Space Agency: CAVES underground expedition",
+      "url": "https://www.asc-csa.gc.ca/eng/astronauts/about-the-job/space-mission-simulations/caves.asp"
+    },
+    {
+      "title": "Wikipedia: Astronaut training",
+      "url": "https://en.wikipedia.org/wiki/Astronaut_training"
+    },
+    {
+      "title": "Wikipedia: Reduced-gravity aircraft",
+      "url": "https://en.wikipedia.org/wiki/Reduced-gravity_aircraft"
+    },
+    {
+      "title": "Wikipedia: Neutral buoyancy simulation",
+      "url": "https://en.wikipedia.org/wiki/Neutral_buoyancy_simulation_as_a_training_aid"
+    }
+  ]
+}

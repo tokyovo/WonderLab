@@ -1,0 +1,204 @@
+{
+  "slug": "the-loch-ness-story",
+  "category": "strange",
+  "color": "ocean",
+  "icon": "🦕",
+  "title": {
+    "en": "The Loch Ness story",
+    "vi": "Chuyện hồ Loch Ness"
+  },
+  "hook": {
+    "en": "The most famous photo of the monster showed a toy submarine with a head stuck on!",
+    "vi": "Tấm ảnh quái vật nổi tiếng nhất hóa ra là tàu ngầm đồ chơi gắn thêm cái đầu!"
+  },
+  "search": {
+    "en": [
+      "Nessie",
+      "monster",
+      "lake",
+      "Scotland",
+      "toy submarine",
+      "fake photo"
+    ],
+    "vi": [
+      "Nessie",
+      "quái vật",
+      "thủy quái",
+      "Scotland",
+      "tàu ngầm",
+      "ảnh giả"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The dark water of Loch Ness under a cloudy sky, with mountains behind it and a small castle ruin on the shore",
+      "vi": "Mặt hồ Loch Ness sẫm màu dưới trời mây, phía sau là núi, trên bờ có tàn tích một lâu đài nhỏ"
+    },
+    "credit": "Eusebius",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Loch_Ness_and_Urquhart_castle.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Scientists looked for traces of animals in the water of Loch Ness. What did they find a lot of?",
+      "vi": "Các nhà khoa học tìm dấu vết động vật trong nước hồ Loch Ness. Họ thấy nhiều dấu vết của con gì?"
+    },
+    "choices": [
+      {
+        "en": "Eels",
+        "vi": "Lươn"
+      },
+      {
+        "en": "Dinosaurs",
+        "vi": "Khủng long"
+      },
+      {
+        "en": "Sharks",
+        "vi": "Cá mập"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Traces of eels turned up almost everywhere. There was no trace of any big reptile.",
+      "vi": "Hầu như chỗ nào cũng có dấu vết của lươn. Không có dấu vết nào của loài bò sát lớn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In Scotland there is a long, deep, dark lake called Loch Ness. People tell a story about it: a big animal with a long neck is said to live there. They call her Nessie.\n\nA famous photo showed her head above the water. But it was a trick! Somebody had put a small head on a toy submarine.\n\nScientists have searched the lake. They found fish and eels, but no Nessie. Often people had seen a wave, a bird or a log.\n\nSo Nessie lives in stories. She is very much at home there!",
+      "explorer": "In 1933, a local newspaper wrote about a huge animal in Loch Ness. Soon letters arrived from everywhere, and more and more people came to look.\n\nA year later, a photo appeared: a thin neck rising out of the water. For 60 years, it was the best-known picture of the monster. Then Christian Spurling, an old man of 93, told how he had built the model from a toy submarine.\n\nPeople have also searched properly. In 2003, a team swept the lake with 600 beams of sound and found no large animal. In 2018, researchers collected more than 200 bottles of water. Every living thing loses tiny bits of skin or slime. In them is DNA, a kind of name tag. The team found traces of about 3,000 species, but not of a single reptile.\n\nWhat do people see, then? Often waves, birds, swimming deer or driftwood.",
+      "adult": "Why do sensible people see a monster? Mostly not because they are lying. On a calm lake, there is nothing to compare with. Is that dark thing over there a duck close by or something huge far away? Without waves, the eye can hardly tell. Adrian Shine, who has studied the lake for decades, collects such mix-ups: the wake of a boat that has long gone, or a log that drifts against the wind.\n\nIn 2025, he and Charles Paxton looked at a clever question. In pictures, Nessie often has humps like arches, with air beneath them. No real animal could swim like that. If people only saw what they knew from postcards, they would report arches. But they rarely do. So most of them probably really did see something, the two researchers think, just not an unknown animal.\n\nThe lake itself helps the story along. It is about 37 kilometers long and up to 230 meters deep, and the water is brown from peat. Nobody can see far into it.\n\nYou can play with this on your next walk by the water. Point at something far away and let everyone guess: what is it, and how big? Then walk closer. Being wrong is no shame. It shows how hard our brain works to turn a few dark spots into a whole animal.",
+      "deep_dive": "How do you prove that something is not there? Strictly speaking, you cannot. But you can ask what would have to be true if it were, and then check.\n\nIf a group of large animals lived there, they would need a lot of food. They would have to come up to breathe, if they were reptiles. They would leave bones and traces of DNA. And they could not have been there since the time of the dinosaurs, because until about 10,000 years ago Loch Ness was filled with ice.\n\nThe DNA survey led by Neil Gemmell looked for such traces. It found people, dogs, sheep, deer and many fish, and eels at nearly every spot. About a fifth of the DNA could not be assigned, which is normal in such studies. It also missed otters and seals, which do visit the lake now and then. So the method does not catch everything. But nothing pointed to a reptile.\n\nCould it be a giant eel, as many newspapers wrote afterward? In 2023, a researcher calculated with catch data that an eel one meter long is possible, about one in 50,000. For one of six meters, the chance is practically zero.\n\nAnd the old legend? A story about the monk Columba tells of a water beast in the sixth century. But it takes place at the river, was written down about a hundred years later, and such beasts appear in many tales about saints. In Scotland, people also told of water horses in many lakes.\n\nEven the confession about the photo has its doubters. Some toy experts wonder whether a toy submarine of that time could have carried the head. And Alastair Boyd, who helped to uncover the trick, went on believing in Nessie because of something he had seen himself. You can expose a false picture and still love the mystery."
+    },
+    "vi": {
+      "kids": "Ở Scotland có một chiếc hồ dài, sâu và tối tên là Loch Ness. Người ta kể rằng trong hồ có một con vật to, cổ dài. Họ gọi nó là Nessie.\n\nCó một tấm ảnh nổi tiếng chụp cái đầu nó nhô lên khỏi mặt nước. Nhưng đó là một trò lừa! Có người đã gắn cái đầu nhỏ lên một chiếc tàu ngầm đồ chơi.\n\nCác nhà khoa học đã tìm trong hồ. Họ thấy cá và lươn, nhưng không thấy Nessie. Nhiều khi thứ người ta nhìn thấy là một con sóng, một con chim hay một khúc gỗ.\n\nVậy là Nessie sống trong những câu chuyện. Ở đó, nó thật sự có nhà!",
+      "explorer": "Năm 1933, một tờ báo địa phương viết về một con vật khổng lồ ở hồ Loch Ness. Chẳng bao lâu, thư từ khắp nơi gửi về, và ngày càng nhiều người đến xem.\n\nMột năm sau, một tấm ảnh xuất hiện: chiếc cổ mảnh nhô lên khỏi mặt nước. Suốt 60 năm, đó là hình ảnh quen thuộc nhất về con quái vật. Rồi ông Christian Spurling, lúc ấy 93 tuổi, kể rằng mình đã làm mô hình ấy từ một chiếc tàu ngầm đồ chơi.\n\nNgười ta cũng đã tìm kiếm rất kỹ. Năm 2003, một nhóm quét hồ bằng 600 chùm sóng âm và không thấy con vật lớn nào. Năm 2018, các nhà nghiên cứu lấy hơn 200 chai nước hồ. Sinh vật nào cũng để rơi những mẩu da hay chất nhờn li ti. Trong đó có ADN, giống như tấm bảng tên. Nhóm tìm thấy dấu vết của khoảng 3.000 loài, nhưng không có một loài bò sát nào.\n\nVậy người ta đã nhìn thấy gì? Thường là sóng, chim, hươu đang bơi hay gỗ trôi.",
+      "adult": "Vì sao những người tỉnh táo lại thấy quái vật? Phần lớn không phải vì họ nói dối. Trên mặt hồ phẳng lặng, ta chẳng có gì để so sánh. Cái bóng sẫm kia là con vịt ở gần hay vật khổng lồ ở xa? Không có sóng, mắt ta khó mà biết được. Ông Adrian Shine, người đã nghiên cứu hồ này hàng chục năm, chuyên sưu tầm những lần nhìn nhầm như thế: vệt sóng của con thuyền đã đi khuất từ lâu, hay khúc gỗ trôi ngược chiều gió.\n\nNăm 2025, ông và Charles Paxton xem xét một câu hỏi thú vị. Trong tranh, Nessie hay có những cái bướu cong như vòm cầu, bên dưới là khoảng không. Chẳng con vật thật nào bơi được như thế. Nếu người ta chỉ thấy điều đã quen trên bưu thiếp, họ sẽ kể về những vòm cong ấy. Nhưng họ hiếm khi kể vậy. Vì thế, theo hai nhà nghiên cứu, có lẽ phần lớn họ đã thấy một thứ gì đó thật, chỉ là không phải một loài vật chưa ai biết.\n\nChính chiếc hồ cũng góp phần nuôi câu chuyện. Hồ dài khoảng 37 kilômét, chỗ sâu nhất chừng 230 mét, nước nâu sẫm vì than bùn. Chẳng ai nhìn được xa trong làn nước ấy.\n\nLần tới đi dạo bên hồ hay bên sông, cả nhà có thể chơi thử. Chỉ vào một vật ở xa và cùng đoán: đó là gì, to chừng nào? Rồi đi lại gần xem. Đoán sai không có gì đáng xấu hổ. Nó cho thấy não ta chăm chỉ thế nào khi biến vài đốm sẫm thành cả một con vật.",
+      "deep_dive": "Làm sao chứng minh rằng một thứ không tồn tại? Nói cho chặt chẽ thì không thể. Nhưng ta có thể hỏi: nếu nó có thật thì những điều gì phải đúng, rồi đi kiểm tra.\n\nNếu có cả một đàn thú lớn sống ở đó, chúng cần rất nhiều thức ăn. Nếu là bò sát, chúng phải ngoi lên để thở. Chúng sẽ để lại xương và dấu vết ADN. Và chúng không thể ở đó từ thời khủng long, vì cho đến khoảng 10.000 năm trước, Loch Ness vẫn đầy băng.\n\nCuộc khảo sát ADN do Neil Gemmell dẫn đầu đã đi tìm những dấu vết như thế. Nhóm tìm thấy người, chó, cừu, hươu, nhiều loài cá, và lươn ở gần như mọi điểm. Khoảng một phần năm số ADN không xác định được là của loài nào, điều bình thường trong loại nghiên cứu này. Họ cũng không bắt được dấu vết rái cá và hải cẩu, dù chúng thỉnh thoảng vẫn ghé hồ. Vậy là phương pháp này không phát hiện được hết mọi thứ. Nhưng chẳng có gì gợi đến một loài bò sát.\n\nLiệu có phải là một con lươn khổng lồ, như nhiều tờ báo viết sau đó? Năm 2023, một nhà nghiên cứu dựa vào số liệu đánh bắt và tính ra: một con lươn dài một mét là có thể, chừng 1 trên 50.000 con. Còn một con dài sáu mét thì khả năng gần như bằng không.\n\nThế còn truyền thuyết xưa? Có chuyện kể rằng ở thế kỷ thứ sáu, tu sĩ Columba đã gặp một con thú dưới nước. Nhưng chuyện ấy xảy ra ở dòng sông, được chép lại khoảng một trăm năm sau, và những con thú như vậy có mặt trong rất nhiều chuyện về các vị thánh. Người Scotland còn kể về những con ngựa nước ở nhiều hồ khác.\n\nNgay cả lời thú nhận về tấm ảnh cũng có người nghi ngờ. Vài người am hiểu đồ chơi tự hỏi tàu ngầm đồ chơi thời đó có chở nổi cái đầu ấy không. Còn Alastair Boyd, người góp công vạch ra trò lừa, vẫn tin có Nessie vì một điều chính ông từng nhìn thấy. Ta có thể vạch trần một tấm ảnh giả mà vẫn yêu điều bí ẩn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Loch Ness holds more water than all the lakes of England and Wales together.",
+    "vi": "Hồ Loch Ness chứa nhiều nước hơn tất cả các hồ của xứ Anh và xứ Wales cộng lại."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "loch",
+        "vi": "loch (hồ)"
+      },
+      "meaning": {
+        "en": "The Scottish word for a lake.",
+        "vi": "Từ người Scotland dùng để gọi hồ."
+      }
+    },
+    {
+      "term": {
+        "en": "eel",
+        "vi": "con lươn"
+      },
+      "meaning": {
+        "en": "A long, thin fish that looks a little like a snake.",
+        "vi": "Loài cá dài, mảnh, trông hơi giống con rắn."
+      }
+    },
+    {
+      "term": {
+        "en": "trick",
+        "vi": "trò lừa"
+      },
+      "meaning": {
+        "en": "Something done to make people believe what is not true.",
+        "vi": "Việc làm cho người khác tin điều không có thật."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What was in the famous photo?",
+        "vi": "Trong tấm ảnh nổi tiếng thật ra có gì?"
+      },
+      "choices": [
+        {
+          "en": "A very long swan",
+          "vi": "Một con thiên nga rất dài"
+        },
+        {
+          "en": "A toy submarine",
+          "vi": "Một chiếc tàu ngầm đồ chơi"
+        },
+        {
+          "en": "A dinosaur on holiday",
+          "vi": "Một con khủng long đi nghỉ mát"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "One of the people who made it told the secret when he was very old.",
+        "vi": "Một trong những người làm ra nó đã kể bí mật khi rất già."
+      }
+    },
+    {
+      "question": {
+        "en": "What do people often really see on the lake?",
+        "vi": "Nhiều khi người ta thật ra nhìn thấy gì trên hồ?"
+      },
+      "choices": [
+        {
+          "en": "A pirate ship made of chocolate",
+          "vi": "Một con tàu cướp biển bằng sô cô la"
+        },
+        {
+          "en": "The top of a hidden castle",
+          "vi": "Nóc một lâu đài chìm dưới nước"
+        },
+        {
+          "en": "A wave, a bird or a log",
+          "vi": "Một con sóng, con chim hay khúc gỗ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "On calm water it is hard to tell how big something is.",
+        "vi": "Trên mặt nước lặng, khó biết một vật to chừng nào."
+      }
+    }
+  ],
+  "related": [
+    "the-bigfoot-story",
+    "why-people-see-faces-in-things",
+    "what-made-the-bloop"
+  ],
+  "sources": [
+    {
+      "title": "NOVA: The legend of Loch Ness, the famous photo",
+      "url": "https://www.pbs.org/wgbh/nova/lochness/legend3.html"
+    },
+    {
+      "title": "The Conversation: DNA in Loch Ness",
+      "url": "https://theconversation.com/have-scientists-finally-killed-off-the-loch-ness-monster-123075"
+    },
+    {
+      "title": "Countryfile on Paxton and Shine 2025: Hoops, loops and eyewitness reliability",
+      "url": "https://www.countryfile.com/antiques/antiques-news/culture/loch-ness-monster-humps-research"
+    },
+    {
+      "title": "JMIR Publications 2023: The Loch Ness Monster and the eel",
+      "url": "https://www.eurekalert.org/news-releases/996475"
+    },
+    {
+      "title": "Loch Ness Centre: Adrian Shine on mistaken monsters",
+      "url": "https://lochness.com/news/methods-in-madness-with-adrian-shine-mistaken-monsters-part-4/"
+    },
+    {
+      "title": "Wikipedia: Loch Ness Monster",
+      "url": "https://en.wikipedia.org/wiki/Loch_Ness_Monster"
+    },
+    {
+      "title": "Wikipedia: Loch Ness",
+      "url": "https://en.wikipedia.org/wiki/Loch_Ness"
+    }
+  ]
+}

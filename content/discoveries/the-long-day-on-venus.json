@@ -39,27 +39,27 @@
   },
   "guess": {
     "question": {
-      "en": "Which takes longer for Venus?",
-      "vi": "Với Sao Kim, việc nào mất nhiều thời gian hơn?"
+      "en": "Where would the Sun come up on Venus?",
+      "vi": "Trên Sao Kim, Mặt Trời mọc ở đâu?"
     },
     "choices": [
       {
-        "en": "Spinning around once",
-        "vi": "Tự quay hết một vòng"
+        "en": "In the east",
+        "vi": "Ở phía đông"
       },
       {
-        "en": "Going around the Sun once",
-        "vi": "Đi hết một vòng quanh Mặt Trời"
+        "en": "In the west",
+        "vi": "Ở phía tây"
       },
       {
-        "en": "Both take the same time",
-        "vi": "Hai việc lâu như nhau"
+        "en": "It would never come up",
+        "vi": "Nó không bao giờ mọc"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "why": {
-      "en": "One spin takes 243 Earth days. A trip around the Sun takes only 225. Venus finishes its year before it finishes its spin!",
-      "vi": "Tự quay một vòng mất 243 ngày Trái Đất. Đi quanh Mặt Trời chỉ mất 225 ngày. Sao Kim hết một năm trước khi quay xong một vòng!"
+      "en": "Venus spins the opposite way from Earth, so sunrise and sunset swap sides.",
+      "vi": "Sao Kim quay ngược chiều với Trái Đất, nên chỗ mọc và chỗ lặn đổi cho nhau."
     }
   },
   "body": {
@@ -115,27 +115,27 @@
   "quiz": [
     {
       "question": {
-        "en": "Where would the Sun come up on Venus?",
-        "vi": "Trên Sao Kim, Mặt Trời mọc ở đâu?"
+        "en": "Which takes longer for Venus?",
+        "vi": "Với Sao Kim, việc nào mất nhiều thời gian hơn?"
       },
       "choices": [
         {
-          "en": "In the east",
-          "vi": "Ở phía đông"
+          "en": "Spinning around once",
+          "vi": "Tự quay hết một vòng"
         },
         {
-          "en": "In the west",
-          "vi": "Ở phía tây"
+          "en": "Going around the Sun once",
+          "vi": "Đi hết một vòng quanh Mặt Trời"
         },
         {
-          "en": "It would never come up",
-          "vi": "Nó không bao giờ mọc"
+          "en": "Both take the same time",
+          "vi": "Hai việc lâu như nhau"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "why": {
-        "en": "Venus spins the opposite way from Earth, so sunrise and sunset swap sides.",
-        "vi": "Sao Kim quay ngược chiều với Trái Đất, nên chỗ mọc và chỗ lặn đổi cho nhau."
+        "en": "One spin takes 243 Earth days. A trip around the Sun takes only 225. Venus finishes its year before it finishes its spin!",
+        "vi": "Tự quay một vòng mất 243 ngày Trái Đất. Đi quanh Mặt Trời chỉ mất 225 ngày. Sao Kim hết một năm trước khi quay xong một vòng!"
       }
     },
     {

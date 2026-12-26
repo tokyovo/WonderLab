@@ -18,14 +18,14 @@
       "winter",
       "North Pole",
       "salty",
-      "bacteria"
+      "ice crystal"
     ],
     "vi": [
       "Bắc Cực",
       "mùa đông",
       "cánh hoa",
       "muối",
-      "vi khuẩn"
+      "tinh thể băng"
     ]
   },
   "picture": {
@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "What are the petals of a sea frost flower made of?",
-      "vi": "Cánh hoa băng trên biển làm bằng gì?"
+      "en": "What is hidden inside a frost flower on the sea?",
+      "vi": "Bên trong một bông hoa băng trên biển có giấu gì?"
     },
     "choices": [
       {
-        "en": "Ice crystals",
-        "vi": "Tinh thể băng"
+        "en": "A frozen drop of fresh water",
+        "vi": "Một giọt nước ngọt đông cứng"
       },
       {
-        "en": "Frozen seaweed",
-        "vi": "Rong biển đông cứng"
+        "en": "A seed that waits for summer",
+        "vi": "Một hạt giống chờ mùa hè"
       },
       {
-        "en": "Tiny white shells",
-        "vi": "Vỏ sò trắng tí hon"
+        "en": "A million living things",
+        "vi": "Một triệu sinh vật tí hon"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "They are not plants at all. Water vapour from the ice freezes into feathery crystals.",
-      "vi": "Đó chẳng phải cây cỏ gì cả. Hơi nước từ mặt băng đông lại thành những tinh thể như lông vũ."
+      "en": "One team found about a million bacteria in each flower. They are far too small to see.",
+      "vi": "Một nhóm nghiên cứu tìm thấy khoảng một triệu vi khuẩn trong mỗi bông. Chúng nhỏ đến mức mắt không thấy được."
     }
   },
   "body": {
@@ -113,27 +113,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What lives inside frost flowers?",
-        "vi": "Thứ gì sống trong hoa băng?"
+        "en": "What are the petals of a sea frost flower made of?",
+        "vi": "Cánh hoa băng trên biển làm bằng gì?"
       },
       "choices": [
         {
-          "en": "Very small baby fish",
-          "vi": "Đàn cá con rất nhỏ"
+          "en": "Ice crystals",
+          "vi": "Tinh thể băng"
         },
         {
-          "en": "Sleeping honey bees",
-          "vi": "Ong mật đang ngủ"
+          "en": "Frozen seaweed",
+          "vi": "Rong biển đông cứng"
         },
         {
-          "en": "Tiny living things",
-          "vi": "Sinh vật tí hon"
+          "en": "Tiny white shells",
+          "vi": "Vỏ sò trắng tí hon"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "why": {
-        "en": "One team found about a million bacteria in each flower.",
-        "vi": "Một nhóm nghiên cứu tìm thấy khoảng một triệu vi khuẩn trong mỗi bông."
+        "en": "They are not plants at all. Water vapour from the ice freezes into feathery crystals.",
+        "vi": "Đó chẳng phải cây cỏ gì cả. Hơi nước từ mặt băng đông lại thành những tinh thể như lông vũ."
       }
     },
     {

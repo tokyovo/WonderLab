@@ -43,27 +43,27 @@
   },
   "guess": {
     "question": {
-      "en": "Around 1350, a terrible sickness spread through Europe. What caused it?",
-      "vi": "Khoảng năm 1350, một căn bệnh khủng khiếp lan khắp châu Âu. Nguyên nhân là gì?"
+      "en": "Long after the Black Death, some doctors wore masks with a bird's beak. What did they put in the beak?",
+      "vi": "Rất lâu sau Cái Chết Đen, có những bác sĩ đeo mặt nạ mỏ chim. Họ nhồi gì vào chiếc mỏ?"
     },
     "choices": [
       {
-        "en": "Smelly air from swamps",
-        "vi": "Khí hôi bốc lên từ đầm lầy"
+        "en": "Cold water",
+        "vi": "Nước lạnh"
       },
       {
-        "en": "Planets in a bad place",
-        "vi": "Các hành tinh đứng sai chỗ"
+        "en": "Gold coins",
+        "vi": "Đồng tiền vàng"
       },
       {
-        "en": "A germ carried by fleas",
-        "vi": "Vi khuẩn do bọ chét mang"
+        "en": "Herbs",
+        "vi": "Thảo mộc"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "People at the time blamed the air and the planets. The real cause, a germ, was found only in 1894.",
-      "vi": "Người thời đó đổ lỗi cho không khí và các hành tinh. Mãi đến năm 1894, người ta mới tìm ra thủ phạm thật là một loại vi khuẩn."
+      "en": "They feared bad smells, just as people did in the time of the Black Death. The masks came about 300 years later.",
+      "vi": "Họ sợ mùi hôi, giống như người thời Cái Chết Đen. Loại mặt nạ này xuất hiện khoảng 300 năm sau đó."
     }
   },
   "body": {

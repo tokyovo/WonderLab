@@ -40,35 +40,35 @@
   },
   "guess": {
     "question": {
-      "en": "What made the Bloop?",
-      "vi": "Thứ gì đã tạo ra tiếng Bloop?"
+      "en": "Several underwater microphones caught the same Bloop. How far apart were they?",
+      "vi": "Nhiều chiếc micro dưới biển cùng thu được tiếng Bloop. Chúng cách nhau bao xa?"
     },
     "choices": [
       {
-        "en": "A giant squid",
-        "vi": "Mực khổng lồ"
+        "en": "About as far as two streets",
+        "vi": "Khoảng hai con phố"
       },
       {
-        "en": "Breaking ice",
-        "vi": "Băng nứt vỡ"
+        "en": "Thousands of kilometers",
+        "vi": "Hàng nghìn kilômét"
       },
       {
-        "en": "A sunken ship",
-        "vi": "Con tàu đắm"
+        "en": "From one end of a pool to the other",
+        "vi": "Từ đầu này sang đầu kia bể bơi"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "Scientists later heard the same kind of sound when big icebergs cracked.",
-      "vi": "Về sau các nhà khoa học nghe thấy âm thanh cùng kiểu khi những tảng băng trôi lớn nứt vỡ."
+      "en": "Sound travels very far in water, and the Bloop was mighty loud. It was heard over more than 3,000 kilometers!",
+      "vi": "Trong nước, âm thanh truyền đi rất xa, mà tiếng Bloop lại cực to. Các micro cách nhau hơn 3.000 kilômét đều ghi được!"
     }
   },
   "body": {
     "en": {
-      "kids": "BLOOP! In 1997 scientists were listening to the sea with underwater microphones. Suddenly they heard a very strange, very loud sound. Microphones thousands of kilometres apart picked it up!\n\nWhat could it be? Some people dreamed of a sea monster, bigger than any whale.\n\nThe scientists kept on listening. Years later, near icy Antarctica, they found out. It was ice! When a huge iceberg cracks, it makes a mighty noise under the water.\n\nSo the monster was a cracking ice cube, only as big as a mountain.",
-      "explorer": "The ocean is a wonderful place for listening, because sound travels very far in water. In 1997 American scientists had microphones in the Pacific to catch rumbles from undersea volcanoes. Instead they caught a mystery. It was so loud that microphones over 3,000 kilometres apart recorded it, and it rose in pitch for about a minute. They named it the Bloop.\n\nReally, it was a very deep rumble. The famous \"bloop\" that you can hear online is sped up 16 times.\n\nOne scientist thought it sounded a little like an animal. But no known animal is that loud, so stories about a giant monster began to spread.\n\nThe team moved their microphones closer and closer to Antarctica. There they recorded many icequakes, the sounds of huge pieces of ice cracking. Their patterns looked very much like the Bloop. In 2008 they even followed one breaking iceberg just by its noise.\n\nThe mystery was solved, and the answer was ice.",
-      "adult": "For some years the Bloop was the ocean's most famous unsolved noise. It also shows how a mystery grows, and how it ends.\n\nIn 1997 underwater microphones run by NOAA, the United States ocean agency, recorded a powerful, very low sound in the South Pacific. They were there to listen for volcanoes on the sea floor. Stations more than 3,000 kilometres apart picked it up, and the source seemed to lie somewhere west of the tip of South America.\n\nChristopher Fox, who worked on it at NOAA, told reporters in 2001 that he suspected ice breaking off Antarctica. A year later a magazine article mentioned that the shape of the sound was a bit like that of a living creature, although it was far louder than any animal on Earth. Readers remembered the creature and forgot the ice.\n\nThe agency went on moving its instruments towards Antarctica. There it recorded one icequake after another: sharp, broad bursts made when large icebergs crack or break off. Their sound pictures closely resembled the Bloop. In early 2008 researchers followed an iceberg called A53a by ear while it broke up near South Georgia, and such noises could be heard more than 5,000 kilometres away.\n\nNOAA now says that the Bloop is consistent with an icequake, most likely from an iceberg somewhere off Antarctica. No one saw that particular piece of ice break. But nothing about the sound needs a monster.",
-      "deep_dive": "To understand the Bloop, it helps to know what the scientists really had: not a voice, but a picture. A spectrogram shows how the energy of a sound is spread over low and high tones as time passes. The Bloop appeared as a broad smear that climbed for about a minute.\n\nA picture like that does not name its maker. Rising tones occur in whale songs, and that is why one of the researchers could say, in 2002, that its shape recalled an animal. But loudness was the stronger clue. Several stations up to about 5,000 kilometres away had recorded it, which meant that it was more powerful than any known animal call. A journalist asked whether an unknown creature might be better at making noise. It was asked as a question, but it travelled round the world as an answer.\n\nWhat solved the case was comparison. NOAA set out more instruments, among other places in the Scotia Sea, between South America and Antarctica, and collected the voices of ice. There are several. A breaking iceberg gives short, wide bursts. An iceberg scraping along the sea floor hums with evenly spaced overtones. One that grinds to a halt sinks slowly in pitch for several minutes. The icequakes in this collection had spectrograms very similar to that of 1997, and they were loud enough to cross an ocean.\n\nFrom the direction of the sound, NOAA concluded that the ice was most likely off Antarctica, somewhere on the long stretch from the Bransfield Strait to the Ross Sea. Cape Adare is another candidate. That is a lot of coast, so the answer has an honest gap in it. We know what kind of thing made the noise. We do not know which piece of ice it was.\n\nThe word \"bloop\" itself is partly a trick of the tape. Played at its true speed, the sound is a low rumble. Only when it is played 16 times faster does it make the comical noise that gave it its name."
+      "kids": "BLOOP! In 1997 scientists were listening to the sea with underwater microphones. Suddenly they heard a very strange, very loud sound. Microphones thousands of kilometers apart picked it up!\n\nWhat could it be? Some people dreamed of a sea monster, bigger than any whale.\n\nThe scientists kept on listening. Years later, near icy Antarctica, they found out. It was ice! When a huge iceberg cracks, it makes a mighty noise under the water.\n\nSo the monster was a cracking ice cube, only as big as a mountain.",
+      "explorer": "The ocean is a wonderful place for listening, because sound travels very far in water. In 1997 American scientists had microphones in the Pacific to catch rumbles from undersea volcanoes. Instead they caught a mystery. It was so loud that microphones over 3,000 kilometers apart recorded it, and it rose in pitch for about a minute. They named it the Bloop.\n\nReally, it was a very deep rumble. The famous \"bloop\" that you can hear online is sped up 16 times.\n\nOne scientist thought it sounded a little like an animal. But no known animal is that loud, so stories about a giant monster began to spread.\n\nThe team moved their microphones closer and closer to Antarctica. There they recorded many icequakes, the sounds of huge pieces of ice cracking. Their patterns looked very much like the Bloop. In 2008 they even followed one breaking iceberg just by its noise.\n\nThe mystery was solved, and the answer was ice.",
+      "adult": "For some years the Bloop was the ocean's most famous unsolved noise. It also shows how a mystery grows, and how it ends.\n\nIn 1997 underwater microphones run by NOAA, the United States ocean agency, recorded a powerful, very low sound in the South Pacific. They were there to listen for volcanoes on the sea floor. Stations more than 3,000 kilometers apart picked it up, and the source seemed to lie somewhere west of the tip of South America.\n\nChristopher Fox, who worked on it at NOAA, told reporters in 2001 that he suspected ice breaking off Antarctica. A year later a magazine article mentioned that the shape of the sound was a bit like that of a living creature, although it was far louder than any animal on Earth. Readers remembered the creature and forgot the ice.\n\nThe agency went on moving its instruments towards Antarctica. There it recorded one icequake after another: sharp, broad bursts made when large icebergs crack or break off. Their sound pictures closely resembled the Bloop. In early 2008 researchers followed an iceberg called A53a by ear while it broke up near South Georgia, and such noises could be heard more than 5,000 kilometers away.\n\nNOAA now says that the Bloop is consistent with an icequake, most likely from an iceberg somewhere off Antarctica. No one saw that particular piece of ice break. But nothing about the sound needs a monster.",
+      "deep_dive": "To understand the Bloop, it helps to know what the scientists really had: not a voice, but a picture. A spectrogram shows how the energy of a sound is spread over low and high tones as time passes. The Bloop appeared as a broad smear that climbed for about a minute.\n\nA picture like that does not name its maker. Rising tones occur in whale songs, and that is why one of the researchers could say, in 2002, that its shape recalled an animal. But loudness was the stronger clue. Several stations up to about 5,000 kilometers away had recorded it, which meant that it was more powerful than any known animal call. A journalist asked whether an unknown creature might be better at making noise. It was asked as a question, but it travelled round the world as an answer.\n\nWhat solved the case was comparison. NOAA set out more instruments, among other places in the Scotia Sea, between South America and Antarctica, and collected the voices of ice. There are several. A breaking iceberg gives short, wide bursts. An iceberg scraping along the sea floor hums with evenly spaced overtones. One that grinds to a halt sinks slowly in pitch for several minutes. The icequakes in this collection had spectrograms very similar to that of 1997, and they were loud enough to cross an ocean.\n\nFrom the direction of the sound, NOAA concluded that the ice was most likely off Antarctica, somewhere on the long stretch from the Bransfield Strait to the Ross Sea. Cape Adare is another candidate. That is a lot of coast, so the answer has an honest gap in it. We know what kind of thing made the noise. We do not know which piece of ice it was.\n\nThe word \"bloop\" itself is partly a trick of the tape. Played at its true speed, the sound is a low rumble. Only when it is played 16 times faster does it make the comical noise that gave it its name."
     },
     "vi": {
       "kids": "BLOOP! Năm 1997, các nhà khoa học đang lắng nghe biển bằng micro đặt dưới nước. Bỗng họ nghe thấy một âm thanh rất lạ và rất to. Những chiếc micro cách nhau hàng nghìn kilômét đều thu được!\n\nĐó là gì nhỉ? Có người mơ tới một con quái vật biển, to hơn mọi loài cá voi.\n\nCác nhà khoa học vẫn tiếp tục nghe. Nhiều năm sau, gần Nam Cực băng giá, họ tìm ra câu trả lời. Đó là băng! Khi một tảng băng khổng lồ nứt ra, dưới nước vang lên tiếng động rất dữ.\n\nVậy con quái vật chỉ là cục nước đá bị nứt, có điều to bằng cả quả núi.",
@@ -116,27 +116,27 @@
   "quiz": [
     {
       "question": {
-        "en": "How did scientists hear the Bloop?",
-        "vi": "Các nhà khoa học nghe được Bloop bằng cách nào?"
+        "en": "What made the Bloop?",
+        "vi": "Thứ gì đã tạo ra tiếng Bloop?"
       },
       "choices": [
         {
-          "en": "With underwater microphones",
-          "vi": "Nhờ micro đặt dưới nước"
+          "en": "A giant squid",
+          "vi": "Mực khổng lồ"
         },
         {
-          "en": "With a radio on the Moon",
-          "vi": "Nhờ đài radio trên Mặt Trăng"
+          "en": "Breaking ice",
+          "vi": "Băng nứt vỡ"
         },
         {
-          "en": "With a shell held to the ear",
-          "vi": "Nhờ áp vỏ ốc vào tai"
+          "en": "A sunken ship",
+          "vi": "Con tàu đắm"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "why": {
-        "en": "They were listening for volcanoes under the sea.",
-        "vi": "Họ đang nghe tiếng núi lửa dưới biển."
+        "en": "Scientists later heard the same kind of sound when big icebergs cracked.",
+        "vi": "Về sau các nhà khoa học nghe thấy âm thanh cùng kiểu khi những tảng băng trôi lớn nứt vỡ."
       }
     },
     {

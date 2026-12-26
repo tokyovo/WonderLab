@@ -1,0 +1,203 @@
+{
+  "slug": "why-we-see-the-moon-by-day",
+  "category": "space",
+  "color": "sky",
+  "icon": "🌤️",
+  "title": {
+    "en": "Why can we see the Moon by day?",
+    "vi": "Vì sao ban ngày vẫn thấy trăng?"
+  },
+  "hook": {
+    "en": "Storybooks give the night to the Moon. The real Moon never read them.",
+    "vi": "Truyện tranh vẽ trăng vào ban đêm. Nhưng Mặt Trăng thật có đọc truyện tranh đâu!"
+  },
+  "search": {
+    "en": [
+      "daytime",
+      "daylight",
+      "morning",
+      "blue sky",
+      "half moon",
+      "stars",
+      "moonrise"
+    ],
+    "vi": [
+      "mặt trăng",
+      "trời sáng",
+      "buổi sáng",
+      "bầu trời xanh",
+      "bán nguyệt",
+      "ngôi sao",
+      "trăng mọc"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A small pale Moon in a clear blue daytime sky above green trees.",
+      "vi": "Mặt Trăng nhỏ và nhạt trên bầu trời xanh trong ban ngày, phía dưới là hàng cây xanh."
+    },
+    "credit": "NPS",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_pale_moon_shines_in_the_blue_daylight_sky._(c6b14bdd-1dd8-b71b-0bfe-eeb8c0f35e37).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "On about how many days each month can the Moon be seen in daylight?",
+      "vi": "Mỗi tháng có khoảng bao nhiêu ngày thấy được trăng lúc trời sáng?"
+    },
+    "choices": [
+      {
+        "en": "About 25",
+        "vi": "Khoảng 25 ngày"
+      },
+      {
+        "en": "About 5",
+        "vi": "Khoảng 5 ngày"
+      },
+      {
+        "en": "Only 1, at full Moon",
+        "vi": "Chỉ 1 ngày, lúc trăng tròn"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Only near new Moon and full Moon is there little chance.",
+      "vi": "Chỉ quanh lúc trăng non và trăng tròn là khó thấy."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Did you ever see a pale white Moon in the blue sky? The Moon is up in the day almost as often as at night!\n\nThe Moon has no lamp. It shines because the Sun shines on it. That light is strong enough to show through the bright blue sky.\n\nAre the stars there too? Yes! But they look so faint to us that the bright sky hides them.\n\nWhen can you look? About a week after the thin new Moon, try the afternoon. About a week after full Moon, try the morning.",
+      "explorer": "Earth turns once a day, so the Moon rises and sets just as the Sun does. It stays above the horizon for about 12 hours. But the Moon is also traveling around Earth, so it comes up about 50 minutes later each day. Its hours slowly slide through day and night.\n\nAt full Moon it stands opposite the Sun. It rises as the Sun goes down, and it is a true night Moon. At new Moon it is near the Sun in the sky, and its sunlit side faces away from us, so we cannot find it at all.\n\nIn between, it shares the sky with the Sun. The half Moon of the first week is up in the afternoon. The half Moon of the third week is still up in the morning.\n\nOne warning: when you look for the day Moon, never look at the Sun. Stand in the shadow of a building and search the other parts of the sky.",
+      "adult": "Picture books put the Sun in the day and the Moon in the night, so a Moon at lunchtime feels like a mistake. It is not. Averaged over a month, the Moon spends about half its time above the horizon in daylight. Astronomer Edward Guinan estimates that it can be seen by day on about 25 days of each month.\n\nWhy does it show at all? The sky is bright because air scatters sunlight, and above all its blue part. To be visible, an object must stand out against that glow. The Moon does, because it is close to us and in full sunshine: patch for patch, it is brighter than the sky around it. Stars are suns themselves, but so distant that each one sends us only a pinprick of light, and it drowns.\n\nThe contrast is still low. That is why the day Moon looks like a thin white cloud with none of its night-time drama. Haze or thin cloud is enough to hide it.\n\nThere are good moments to look. Around the first quarter, search the eastern half of the sky in the afternoon. Around the last quarter, look west in the morning. At these times Moon and Sun can share the sky for five or six hours. Anyone who follows the lunar calendar has an advantage: count about seven or eight days into the lunar month for the afternoon, and about twenty-two for the morning.",
+      "deep_dive": "Whether we see something depends less on how much light it sends than on how that light compares with its background. Astronomers use the idea of surface brightness: light per patch of sky. For an extended object such as the Moon, surface brightness does not depend on distance. If the Moon were twice as far away it would send a quarter of the light, but it would also cover a quarter of the area, so each patch would shine as before.\n\nA star is different. It is so far off that even a telescope of ordinary size shows it as a point. To our eyes its light is smeared over the smallest spot we can see, and added to the glow of the daytime sky. The sky wins, with rare exceptions such as Venus, which sharp-eyed people can find by day if they know exactly where to look. Never search for it near the Sun.\n\nThe geometry can be followed like a clock. The Moon moves about 12 degrees eastward each day compared with the Sun. After seven days it trails the Sun by a quarter of the sky, so it rises around noon and sets around midnight. A week after full Moon it leads by a quarter, rising around midnight and setting around noon. These are averages. Your latitude and the season shift them, and in winter, when days are short, there is less daylight in which to catch it.\n\nJust after new Moon, a thin crescent may show another surprise: the dark part glows faintly. That is earthshine, sunlight that bounced off Earth, reached the Moon and came back. You see it best three or four days after new Moon, in the dusk rather than in full daylight. On that evening you are looking at light that has touched your own planet once before."
+    },
+    "vi": {
+      "kids": "Bạn đã bao giờ thấy Mặt Trăng trắng nhạt giữa trời xanh chưa? Không phải bạn mơ đâu! Ban ngày Mặt Trăng cũng có mặt trên trời gần nhiều như ban đêm.\n\nMặt Trăng không có đèn. Nó sáng vì Mặt Trời chiếu vào nó. Ánh sáng ấy đủ mạnh để hiện ra trên nền trời xanh sáng.\n\nCác ngôi sao có ở đó không? Có chứ! Nhưng với mắt ta, chúng mờ đến mức bị bầu trời sáng che mất.\n\nKhi nào thì tìm? Khoảng một tuần sau đầu tháng âm lịch, hãy nhìn lên vào buổi chiều. Khoảng một tuần sau rằm, hãy nhìn vào buổi sáng.",
+      "explorer": "Trái Đất tự quay mỗi ngày một vòng, nên Mặt Trăng cũng mọc và lặn như Mặt Trời. Nó ở trên đường chân trời khoảng 12 tiếng. Nhưng Mặt Trăng còn đi vòng quanh Trái Đất, nên mỗi ngày nó mọc trễ hơn chừng 50 phút. Giờ của nó cứ trượt dần qua cả ngày lẫn đêm.\n\nVào ngày rằm, nó đứng đối diện Mặt Trời. Mặt Trời lặn thì nó mọc, đúng là trăng của ban đêm. Vào đầu tháng âm lịch, nó ở gần Mặt Trời trên bầu trời, còn nửa được chiếu sáng thì quay đi chỗ khác, nên ta chẳng thể nào tìm ra.\n\nỞ giữa hai lúc ấy, nó chia nhau bầu trời với Mặt Trời. Trăng bán nguyệt đầu tháng có mặt vào buổi chiều. Trăng bán nguyệt cuối tháng thì buổi sáng vẫn còn trên trời.\n\nMột điều cần nhớ: khi tìm trăng ban ngày, đừng bao giờ nhìn vào Mặt Trời. Hãy đứng trong bóng râm của một tòa nhà và tìm ở những phần khác của bầu trời.",
+      "adult": "Sách tranh thường vẽ Mặt Trời cho ban ngày, Mặt Trăng cho ban đêm, nên thấy trăng lúc giữa trưa cứ như có gì sai sai. Không sai đâu. Tính trung bình cả tháng, trong thời gian Mặt Trăng ở trên đường chân trời thì khoảng một nửa là lúc trời sáng. Nhà thiên văn Edward Guinan ước tính mỗi tháng có khoảng 25 ngày thấy được trăng ban ngày.\n\nVì sao nó hiện ra được? Bầu trời sáng vì không khí tán xạ ánh nắng, nhất là phần màu xanh. Muốn thấy được, một vật phải nổi lên trên nền sáng ấy. Mặt Trăng làm được, vì nó ở gần ta và đang tắm trong nắng: xét từng mảng cùng cỡ, nó sáng hơn bầu trời xung quanh. Các ngôi sao cũng là những mặt trời, nhưng ở xa đến mức mỗi ngôi chỉ gửi đến ta một chấm sáng bằng mũi kim, và nó chìm nghỉm.\n\nDù vậy, độ tương phản vẫn thấp. Vì thế trăng ban ngày trông như một đám mây trắng mỏng, chẳng còn vẻ lộng lẫy của ban đêm. Chỉ cần sương mù hay mây mỏng là nó biến mất.\n\nCó những lúc rất dễ tìm. Quanh ngày thượng huyền, hãy nhìn nửa trời phía đông vào buổi chiều. Quanh ngày hạ huyền, hãy nhìn về phía tây vào buổi sáng. Những ngày ấy, trăng và Mặt Trời có thể cùng ở trên trời năm đến sáu tiếng. Ai quen dùng âm lịch thì có lợi thế: tìm trăng chiều vào khoảng mùng bảy, mùng tám, và trăng sáng sớm vào khoảng ngày hai mươi hai.",
+      "deep_dive": "Ta có thấy một vật hay không ít phụ thuộc vào việc nó gửi tới bao nhiêu ánh sáng, mà tùy vào ánh sáng ấy so với nền xung quanh ra sao. Các nhà thiên văn dùng khái niệm độ sáng bề mặt: lượng ánh sáng trên mỗi mảng trời. Với một vật có bề rộng như Mặt Trăng, độ sáng bề mặt không phụ thuộc vào khoảng cách. Nếu Mặt Trăng ở xa gấp đôi, nó chỉ gửi tới một phần tư ánh sáng, nhưng cũng chỉ chiếm một phần tư diện tích, nên mỗi mảng vẫn sáng như cũ.\n\nNgôi sao thì khác. Nó ở xa đến mức kính viễn vọng cỡ thường cũng chỉ cho thấy một điểm. Với mắt ta, ánh sáng của nó trải trên đốm nhỏ nhất mà mắt phân biệt được, rồi cộng vào ánh sáng của nền trời ban ngày. Nền trời thắng, trừ vài ngoại lệ hiếm hoi như Sao Kim, mà người tinh mắt có thể tìm thấy ban ngày nếu biết chính xác phải nhìn vào đâu. Đừng bao giờ tìm nó ở gần Mặt Trời.\n\nCó thể theo dõi hình học này như xem đồng hồ. So với Mặt Trời, mỗi ngày Mặt Trăng dịch về phía đông khoảng 12 độ. Sau bảy ngày, nó đi sau Mặt Trời một phần tư bầu trời, nên mọc vào khoảng trưa và lặn vào khoảng nửa đêm. Một tuần sau rằm, nó đi trước một phần tư, mọc khoảng nửa đêm và lặn khoảng trưa. Đó là những con số trung bình. Vĩ độ và mùa làm chúng xê dịch, và vào mùa đông, khi ngày ngắn, ta có ít thời gian trời sáng hơn để bắt gặp nó.\n\nNgay sau trăng non, vầng trăng lưỡi liềm mỏng có thể cho thấy một bất ngờ khác: phần tối cũng sáng mờ mờ. Đó là ánh đất, tức ánh nắng dội từ Trái Đất lên Mặt Trăng rồi quay về. Thấy rõ nhất là ba, bốn ngày sau trăng non, lúc chạng vạng chứ không phải giữa ban ngày. Buổi tối ấy, bạn đang nhìn thứ ánh sáng đã từng chạm vào chính hành tinh của mình."
+    }
+  },
+  "didYouKnow": {
+    "en": "Stars are in the sky all day long, too. They look so faint from here that the bright blue sky hides them.",
+    "vi": "Ban ngày các ngôi sao cũng ở trên trời suốt. Từ đây nhìn lên chúng mờ đến mức bị nền trời xanh sáng che mất."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "reflect",
+        "vi": "phản xạ"
+      },
+      "meaning": {
+        "en": "To send light back, as a mirror does.",
+        "vi": "Hắt ánh sáng trở lại, như tấm gương."
+      }
+    },
+    {
+      "term": {
+        "en": "horizon",
+        "vi": "chân trời"
+      },
+      "meaning": {
+        "en": "The line where the sky seems to touch the land or sea.",
+        "vi": "Đường mà bầu trời như chạm vào đất hoặc biển."
+      }
+    },
+    {
+      "term": {
+        "en": "half Moon",
+        "vi": "trăng bán nguyệt"
+      },
+      "meaning": {
+        "en": "The Moon when we see half of its face lit.",
+        "vi": "Mặt Trăng lúc ta thấy sáng một nửa."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does the Moon shine?",
+        "vi": "Vì sao Mặt Trăng sáng?"
+      },
+      "choices": [
+        {
+          "en": "It has a fire burning inside",
+          "vi": "Bên trong nó có lửa cháy"
+        },
+        {
+          "en": "It is hot",
+          "vi": "Vì nó nóng"
+        },
+        {
+          "en": "The Sun shines on it",
+          "vi": "Mặt Trời chiếu vào nó"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The Moon makes no light. It only sends sunlight back to us.",
+        "vi": "Mặt Trăng không tự phát sáng. Nó chỉ hắt ánh nắng về phía ta."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do we not see stars in the daytime?",
+        "vi": "Vì sao ban ngày ta không thấy sao?"
+      },
+      "choices": [
+        {
+          "en": "They go to sleep",
+          "vi": "Chúng đi ngủ"
+        },
+        {
+          "en": "The bright sky hides their faint light",
+          "vi": "Trời sáng quá nên che mất chúng"
+        },
+        {
+          "en": "They fly to the other side of Earth",
+          "vi": "Chúng bay sang bên kia Trái Đất"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The stars are still there, but the sky outshines them.",
+        "vi": "Các ngôi sao vẫn ở đó, nhưng bầu trời sáng hơn chúng."
+      }
+    }
+  ],
+  "related": [
+    "the-moon-keeps-one-face",
+    "why-the-sky-is-blue",
+    "mid-autumn-moon-tides",
+    "what-is-a-supermoon"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Why can you see the Moon during the day?",
+      "url": "https://www.nasa.gov/feature/why-can-you-see-the-moon-during-the-day-we-asked-a-nasa-scientist-episode-19/"
+    },
+    {
+      "title": "NC State University: Why you can see the Moon during daylight hours",
+      "url": "https://news.ncsu.edu/2013/08/wms-day-moon/"
+    },
+    {
+      "title": "Washington State University: Ask Dr. Universe on the day Moon (2025)",
+      "url": "https://askdruniverse.wsu.edu/2025/09/25/can-sometimes-see-moon-day/"
+    },
+    {
+      "title": "Live Science: Daytime Moon",
+      "url": "https://www.livescience.com/why-moon-visible-daytime"
+    },
+    {
+      "title": "Wikipedia: Surface brightness",
+      "url": "https://en.wikipedia.org/wiki/Surface_brightness"
+    },
+    {
+      "title": "California Academy of Sciences: Can you see Venus in the daytime?",
+      "url": "https://calacademy.org/explore-science/can-you-see-venus-in-the-daytime"
+    }
+  ]
+}

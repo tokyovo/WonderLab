@@ -8,12 +8,12 @@
     "vi": "Kính hiển vi điện tử nhìn thế nào?"
   },
   "hook": {
-    "en": "To photograph a tiny insect, scientists may dress it in gold!",
-    "vi": "Để chụp ảnh một con côn trùng bé xíu, có khi người ta mạ vàng cho nó!"
+    "en": "Under this microscope, crystals too small to see look like mountains!",
+    "vi": "Dưới kính hiển vi này, những tinh thể bé đến mức mắt không thấy trông như ngọn núi!"
   },
   "search": {
     "en": [
-      "gold",
+      "electron beam",
       "insect",
       "tiny things",
       "magnify",
@@ -21,7 +21,7 @@
       "atom"
     ],
     "vi": [
-      "mạ vàng",
+      "chùm electron",
       "côn trùng",
       "phóng to",
       "vật tí hon",
@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "What color are the pictures that come out of an electron microscope?",
-      "vi": "Hình từ kính hiển vi điện tử hiện ra có màu gì?"
+      "en": "What do tiny things often get before an electron microscope takes their picture?",
+      "vi": "Trước khi được kính hiển vi điện tử chụp hình, vật tí hon thường được làm gì?"
     },
     "choices": [
       {
-        "en": "Only gray",
-        "vi": "Chỉ có màu xám"
+        "en": "A wash with warm soapy water",
+        "vi": "Tắm bằng nước xà phòng ấm"
       },
       {
-        "en": "All the colors of the rainbow",
-        "vi": "Đủ các màu cầu vồng"
+        "en": "A very thin coat of gold",
+        "vi": "Phủ một lớp vàng rất mỏng"
       },
       {
-        "en": "Pink",
-        "vi": "Màu hồng"
+        "en": "A drop of bright red ink",
+        "vi": "Nhỏ một giọt mực đỏ tươi"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "why": {
-      "en": "The microscope does not use light, so it sees no colors. People often add them later on a computer.",
-      "vi": "Kính này không dùng ánh sáng nên không thấy màu. Người ta thường tô màu sau trên máy tính."
+      "en": "The coat of gold is very thin and helps to make a good picture.",
+      "vi": "Lớp vàng rất mỏng và giúp hình chụp được rõ."
     }
   },
   "body": {
@@ -142,27 +142,27 @@
     },
     {
       "question": {
-        "en": "What do things often get before their picture is taken?",
-        "vi": "Trước khi chụp hình, vật thường được phủ gì?"
+        "en": "What color are the pictures that come out of an electron microscope?",
+        "vi": "Hình từ kính hiển vi điện tử hiện ra có màu gì?"
       },
       "choices": [
         {
-          "en": "A thick layer of chocolate",
-          "vi": "Một lớp sô cô la thật dày"
+          "en": "Only gray",
+          "vi": "Chỉ có màu xám"
         },
         {
-          "en": "A thin coat of gold",
-          "vi": "Một lớp vàng mỏng"
+          "en": "All the colors of the rainbow",
+          "vi": "Đủ các màu cầu vồng"
         },
         {
-          "en": "A wool coat",
-          "vi": "Một lớp len"
+          "en": "Pink",
+          "vi": "Màu hồng"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "why": {
-        "en": "The coat of gold is very thin and helps to make a good picture.",
-        "vi": "Lớp vàng rất mỏng và giúp hình chụp được rõ."
+        "en": "The microscope does not use light, so it sees no colors. People often add them later on a computer.",
+        "vi": "Kính này không dùng ánh sáng nên không thấy màu. Người ta thường tô màu sau trên máy tính."
       }
     }
   ],

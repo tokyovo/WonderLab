@@ -39,27 +39,27 @@
   },
   "guess": {
     "question": {
-      "en": "What was on top of many Roman roads in Britain?",
-      "vi": "Mặt trên của nhiều con đường La Mã ở Anh được phủ bằng gì?"
+      "en": "Builders made the middle of a Roman road higher than its sides, like a turtle's back. Why?",
+      "vi": "Thợ La Mã đắp giữa đường cao hơn hai bên, như cái mai rùa. Để làm gì?"
     },
     "choices": [
       {
-        "en": "Small stones and gravel",
-        "vi": "Đá nhỏ và sỏi"
+        "en": "So that carts went faster",
+        "vi": "Để xe kéo chạy nhanh hơn"
       },
       {
-        "en": "Smooth white marble",
-        "vi": "Đá cẩm thạch trắng nhẵn"
+        "en": "So that soldiers saw farther",
+        "vi": "Để lính nhìn được xa hơn"
       },
       {
-        "en": "Thick wooden planks",
-        "vi": "Những tấm ván gỗ dày"
+        "en": "So that rain could run off",
+        "vi": "Để nước mưa chảy đi"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "The big flat stones in photos are real, but they were not everywhere. Many roads had a hard top of packed gravel.",
-      "vi": "Những phiến đá phẳng to trong ảnh là có thật, nhưng không phải ở đâu cũng có. Nhiều con đường chỉ có mặt sỏi nén chặt."
+      "en": "Rain turns a dirt path into mud. On a curved road, the water runs into the ditches.",
+      "vi": "Mưa xuống là đường đất hóa thành bùn. Mặt đường cong đưa nước mưa xuống mương."
     }
   },
   "body": {
@@ -115,27 +115,27 @@
   "quiz": [
     {
       "question": {
-        "en": "Why was the middle of the road higher than its sides?",
-        "vi": "Vì sao giữa đường được đắp cao hơn hai bên?"
+        "en": "What was on top of many Roman roads in Britain?",
+        "vi": "Mặt trên của nhiều con đường La Mã ở Anh được phủ bằng gì?"
       },
       "choices": [
         {
-          "en": "So soldiers could see far away",
-          "vi": "Để lính nhìn được thật xa"
+          "en": "Small stones and gravel",
+          "vi": "Đá nhỏ và sỏi"
         },
         {
-          "en": "So carts could go faster",
-          "vi": "Để xe kéo chạy nhanh hơn"
+          "en": "Smooth white marble",
+          "vi": "Đá cẩm thạch trắng nhẵn"
         },
         {
-          "en": "So rain could run off",
-          "vi": "Để nước mưa chảy đi"
+          "en": "Thick wooden planks",
+          "vi": "Những tấm ván gỗ dày"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "why": {
-        "en": "Water turns the ground into mud. A curved road sends the rain into the ditches.",
-        "vi": "Nước biến đất thành bùn. Mặt đường cong đưa nước mưa xuống mương."
+        "en": "The big flat stones in photos are real, but they were not everywhere. Many roads had a hard top of packed gravel.",
+        "vi": "Những phiến đá phẳng to trong ảnh là có thật, nhưng không phải ở đâu cũng có. Nhiều con đường chỉ có mặt sỏi nén chặt."
       }
     },
     {

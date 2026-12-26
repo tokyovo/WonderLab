@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "A newborn baby cries out loud. What is often missing?",
-      "vi": "Em bé mới sinh khóc thật to. Thường thì còn thiếu thứ gì?"
+      "en": "When do your eyes make tears?",
+      "vi": "Khi nào mắt bạn tạo ra nước mắt?"
     },
     "choices": [
       {
-        "en": "The noise",
-        "vi": "Tiếng khóc"
+        "en": "All the time",
+        "vi": "Lúc nào cũng có"
       },
       {
-        "en": "The tears",
-        "vi": "Nước mắt"
+        "en": "Only when you are sad",
+        "vi": "Chỉ khi bạn buồn"
       },
       {
-        "en": "The open mouth",
-        "vi": "Cái miệng há to"
+        "en": "Only when something stings",
+        "vi": "Chỉ khi có gì làm cay mắt"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "why": {
-      "en": "The parts that make tears are not quite ready yet. The baby calls for help with its voice.",
-      "vi": "Những bộ phận làm ra nước mắt vẫn chưa sẵn sàng. Em bé dùng giọng của mình để gọi giúp đỡ."
+      "en": "Even when you are happy, a thin wet film covers your eyes and keeps them clean. When you are sad, extra tears come.",
+      "vi": "Ngay cả khi bạn vui, một lớp nước mỏng vẫn phủ trên mắt và giữ cho mắt sạch. Khi bạn buồn, nước mắt chảy nhiều hơn."
     }
   },
   "body": {
@@ -138,27 +138,27 @@
     },
     {
       "question": {
-        "en": "When do your eyes make tears?",
-        "vi": "Khi nào mắt bạn tạo ra nước mắt?"
+        "en": "A newborn baby cries out loud. What is often missing?",
+        "vi": "Em bé mới sinh khóc thật to. Thường thì còn thiếu thứ gì?"
       },
       "choices": [
         {
-          "en": "All the time",
-          "vi": "Lúc nào cũng có"
+          "en": "The noise",
+          "vi": "Tiếng khóc"
         },
         {
-          "en": "Only at night",
-          "vi": "Chỉ vào ban đêm"
+          "en": "The tears",
+          "vi": "Nước mắt"
         },
         {
-          "en": "Only on birthdays",
-          "vi": "Chỉ vào ngày sinh nhật"
+          "en": "The open mouth",
+          "vi": "Cái miệng há to"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "why": {
-        "en": "A thin film of tears always covers your eyes and keeps them clean.",
-        "vi": "Một lớp nước mắt mỏng luôn phủ trên mắt và giữ cho mắt sạch."
+        "en": "The parts that make tears are not quite ready yet. The baby calls for help with its voice.",
+        "vi": "Những bộ phận làm ra nước mắt vẫn chưa sẵn sàng. Em bé dùng giọng của mình để gọi giúp đỡ."
       }
     }
   ],

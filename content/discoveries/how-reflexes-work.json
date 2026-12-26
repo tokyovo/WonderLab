@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "Your finger touches a sharp cactus. What tells your arm to pull back?",
-      "vi": "Ngón tay bạn chạm phải gai xương rồng. Cái gì ra lệnh cho cánh tay rụt lại?"
+      "en": "Newborn babies have reflexes too. What does a baby do if you touch its palm?",
+      "vi": "Em bé sơ sinh cũng có phản xạ. Bé làm gì khi bạn chạm vào lòng bàn tay bé?"
     },
     "choices": [
       {
-        "en": "Your spinal cord",
-        "vi": "Tủy sống của bạn"
+        "en": "It pulls its hand away",
+        "vi": "Rụt tay lại ngay"
       },
       {
-        "en": "Your brain, after it thinks",
-        "vi": "Não, sau khi suy nghĩ xong"
+        "en": "It starts to kick its legs",
+        "vi": "Đạp chân liên tục"
       },
       {
-        "en": "Your finger, all by itself",
-        "vi": "Ngón tay tự làm một mình"
+        "en": "It holds on to your finger",
+        "vi": "Nắm lấy ngón tay bạn"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "The message only goes as far as your spinal cord, inside your back. An order comes straight back, while the news is still on its way to your brain.",
-      "vi": "Tin chỉ cần chạy tới tủy sống, nằm bên trong lưng bạn. Lệnh quay lại ngay, trong lúc tin báo vẫn còn đang trên đường lên não."
+      "en": "Babies have this reflex even before they are born. It usually fades by about six months of age.",
+      "vi": "Các bé có phản xạ này từ trước khi chào đời. Nó thường mất đi khi bé khoảng sáu tháng."
     }
   },
   "body": {
@@ -114,52 +114,52 @@
   "quiz": [
     {
       "question": {
-        "en": "When does your brain find out about the cactus?",
-        "vi": "Khi nào não biết chuyện cây xương rồng?"
+        "en": "Your finger touches a sharp cactus. What tells your arm to pull back?",
+        "vi": "Ngón tay bạn chạm phải gai xương rồng. Cái gì ra lệnh cho cánh tay rụt lại?"
       },
       "choices": [
         {
-          "en": "Before your hand moves",
-          "vi": "Trước khi tay cử động"
+          "en": "Your spinal cord",
+          "vi": "Tủy sống của bạn"
         },
         {
-          "en": "Never",
-          "vi": "Không bao giờ"
+          "en": "Your brain, after it thinks",
+          "vi": "Não, sau khi suy nghĩ xong"
         },
         {
-          "en": "A moment later",
-          "vi": "Sau đó một thoáng"
+          "en": "Your finger, all by itself",
+          "vi": "Ngón tay tự làm một mình"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "why": {
-        "en": "The spinal cord gives the order first. The news reaches your brain a little later.",
-        "vi": "Tủy sống ra lệnh trước. Lát sau tin mới tới não."
+        "en": "The message only goes as far as your spinal cord, inside your back. An order comes straight back, while the news is still on its way to your brain.",
+        "vi": "Tin chỉ cần chạy tới tủy sống, nằm bên trong lưng bạn. Lệnh quay lại ngay, trong lúc tin báo vẫn còn đang trên đường lên não."
       }
     },
     {
       "question": {
-        "en": "What does a newborn do if you touch its palm?",
-        "vi": "Em bé sơ sinh làm gì khi bạn chạm vào lòng bàn tay bé?"
+        "en": "A doctor taps just below your knee. What does your leg do?",
+        "vi": "Bác sĩ gõ nhẹ ngay dưới đầu gối bạn. Chân bạn làm gì?"
       },
       "choices": [
         {
-          "en": "It waves at you",
-          "vi": "Vẫy tay chào bạn"
+          "en": "It goes to sleep",
+          "vi": "Bị tê đi"
         },
         {
-          "en": "It holds on to your finger",
-          "vi": "Nắm lấy ngón tay bạn"
+          "en": "It swings out",
+          "vi": "Bật ra"
         },
         {
-          "en": "It pulls its hand away",
-          "vi": "Rụt tay lại"
+          "en": "It folds up tight",
+          "vi": "Co chặt lại"
         }
       ],
       "correct": 1,
       "why": {
-        "en": "This is a reflex too. Babies have it even before they are born.",
-        "vi": "Đó cũng là một phản xạ. Các bé có nó từ trước khi chào đời."
+        "en": "This is the most famous reflex. The message takes a very short path.",
+        "vi": "Đó là phản xạ nổi tiếng nhất. Tin báo chỉ đi một đường rất ngắn."
       }
     }
   ],

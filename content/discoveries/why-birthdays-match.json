@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "How many people do you need before a shared birthday is more likely than not?",
-      "vi": "Cần bao nhiêu người thì khả năng có hai người trùng sinh nhật cao hơn khả năng không trùng?"
+      "en": "23 children are at a party. How many different pairs can you make from them?",
+      "vi": "Bữa tiệc có 23 bạn nhỏ. Có thể ghép được bao nhiêu cặp khác nhau?"
     },
     "choices": [
       {
-        "en": "183",
-        "vi": "183 người"
+        "en": "23 pairs",
+        "vi": "23 cặp"
       },
       {
-        "en": "100",
-        "vi": "100 người"
+        "en": "46 pairs",
+        "vi": "46 cặp"
       },
       {
-        "en": "23",
-        "vi": "23 người"
+        "en": "253 pairs",
+        "vi": "253 cặp"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "Do not count people, count pairs. Among 23 people there are 253 pairs that could match.",
-      "vi": "Đừng đếm người, hãy đếm cặp. Trong 23 người có đến 253 cặp có thể trùng nhau."
+      "en": "The first child can pair up with 22 others, the next with 21 more, and so on. Every pair is a new chance for a matching birthday!",
+      "vi": "Bạn thứ nhất ghép được với 22 bạn, bạn tiếp theo thêm 21 bạn nữa, cứ thế mãi. Mỗi cặp là thêm một cơ hội trùng sinh nhật!"
     }
   },
   "body": {
