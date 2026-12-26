@@ -1,0 +1,203 @@
+{
+  "slug": "how-cholera-was-mapped",
+  "category": "history",
+  "color": "ember",
+  "icon": "🗺️",
+  "title": {
+    "en": "How Did a Map Explain Cholera?",
+    "vi": "Tấm bản đồ nào vạch mặt bệnh tả?"
+  },
+  "hook": {
+    "en": "A doctor drew one black bar for every death. The bars crowded around a single spot.",
+    "vi": "Một bác sĩ vẽ mỗi người chết thành một vạch đen. Các vạch dồn quanh đúng một chỗ."
+  },
+  "search": {
+    "en": [
+      "disease",
+      "water",
+      "London",
+      "John Snow",
+      "epidemic",
+      "doctor",
+      "pump"
+    ],
+    "vi": [
+      "dịch bệnh",
+      "nước bẩn",
+      "cống nước",
+      "máy bơm nước",
+      "bác sĩ",
+      "London",
+      "John Snow"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Part of an old street map of London. Small black bars stand for people who died. Most of them are close to a dot marked pump",
+      "vi": "Một phần bản đồ đường phố London thời xưa. Các vạch đen nhỏ là những người đã chết. Phần lớn nằm gần một chấm ghi chữ pump, nghĩa là máy bơm nước"
+    },
+    "credit": "John Snow",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In 1854 many people in one part of London fell ill. What was in the middle of the doctor's map?",
+      "vi": "Năm 1854, nhiều người ở một khu phố London đổ bệnh. Cái gì nằm ngay giữa bản đồ của bác sĩ?"
+    },
+    "choices": [
+      {
+        "en": "A smelly fish market",
+        "vi": "Một chợ cá bốc mùi"
+      },
+      {
+        "en": "A water pump",
+        "vi": "Một máy bơm nước"
+      },
+      {
+        "en": "A cave full of bats",
+        "vi": "Một cái hang đầy dơi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Most of the ill people had drunk water from the pump in Broad Street. The water was dirty.",
+      "vi": "Phần lớn người bệnh đã uống nước từ máy bơm ở phố Broad. Nước ở đó bị bẩn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, many people in London became very ill. The illness is called cholera. Most people thought that bad smells were to blame.\n\nDoctor John Snow had another idea. He went from door to door and asked questions. Then he put black marks on a map, one for each person who had died. The marks crowded around a water pump in Broad Street!\n\nSo it was the water. He asked for the handle of the pump to be taken off. Now nobody could drink from it.",
+      "explorer": "In the late summer of 1854, cholera broke out in Soho, a crowded part of London. Within days, hundreds of people died. Doctors believed that the stinking air made them ill.\n\nJohn Snow did not believe it. If the air was guilty, he thought, why did the illness start in the belly and not in the lungs? He suspected the drinking water. So he asked the families where they got theirs. Almost all of them used the pump in Broad Street.\n\nThere were odd cases too. The workers of a brewery close to the pump stayed healthy. They did not drink its water. And a woman far away had died, though she lived nowhere near. She liked the water of that pump so much that she had it brought to her!\n\nOn September 8 the handle of the pump was removed. Later it turned out that a dirty old pit next to the well had been leaking into the water.",
+      "adult": "The story is often told like this: a doctor draws a map, sees the pump, has the handle removed, and the epidemic stops. Each part is nearly true, but the order is wrong.\n\nJohn Snow had written as early as 1849 that cholera is swallowed with dirty water. Hardly anybody listened. When the illness struck Soho in 1854, he used the lists of the dead and his own legs. He went from house to house and asked about water. This convinced the local officials, who had the handle taken off on September 8. The printed map came afterwards, to explain his case to others.\n\nSnow himself was careful about the result. Many people had fled, he wrote, and the attacks had already become much rarer. Nobody could say whether the pump was still dangerous when it was closed.\n\nThe most telling evidence was in the exceptions. A brewery beside the pump had healthy workers, because they were given beer and did not touch the well. An old lady in another district died because she had Broad Street water delivered to her home.\n\nAnd the first case? A local priest, Henry Whitehead, who had set out to prove Snow wrong, found it. A sick baby's washing water had been poured into a pit right beside the well.",
+      "deep_dive": "Snow's map is famous today, yet at the time it did not win the argument. Officials accepted his figures and rejected his explanation. Bad air, called miasma, seemed so obvious. The poorest streets smelled the worst, and the most people died there. Once the outbreak was over, the pump got its handle back.\n\nSnow had another proof, which researchers admire even more. Two companies delivered water to the same parts of London, sometimes to houses next door to each other. One took its water from the Thames where sewage flowed in, the other from cleaner water upstream. The people were alike, the air was the same, only the water differed. In the homes with dirty water the death rate was many times higher. Nobody had planned this experiment. Snow noticed that it was already going on.\n\nHe died in 1858, before he was proved right. In that hot summer the river stank so terribly that Parliament could hardly work. The city then built a huge network of sewers, planned by the engineer Joseph Bazalgette. The aim was to remove the smell. The effect was that London's drinking water became cleaner. When cholera came back in 1866, it hit almost only those eastern districts that were not yet connected. William Farr, the leading expert on statistics, who had doubted Snow, now changed his mind.\n\nIn the very year of the Soho outbreak, the Italian Filippo Pacini had seen the cholera germ under his microscope. Hardly anyone took notice. Thirty years later Robert Koch described it again, and this time the world listened.\n\nCholera has not gone away. In 2025 dozens of countries reported it to the World Health Organization, most often after war, floods or flight. The best protection is still what Snow recommended: clean water. Most of the sick can be saved by drinking a simple solution of water, sugar and salts, if they get help quickly."
+    },
+    "vi": {
+      "kids": "Ngày xưa, có lần rất nhiều người ở London bị bệnh nặng. Đó là bệnh tả. Hầu như ai cũng nghĩ rằng mùi hôi thối gây ra bệnh.\n\nBác sĩ John Snow thì nghĩ khác. Ông gõ cửa từng nhà để hỏi chuyện. Rồi ông đánh những dấu đen lên bản đồ, mỗi dấu là một người đã mất. Các dấu ấy dồn lại quanh một máy bơm nước ở phố Broad!\n\nVậy thủ phạm là nước. Ông đề nghị tháo tay cầm của máy bơm ra. Thế là không ai uống nước ở đó được nữa.",
+      "explorer": "Cuối mùa hè năm 1854, bệnh tả bùng lên ở Soho, một khu đông đúc của London. Chỉ trong ít ngày, hàng trăm người đã chết. Các bác sĩ tin rằng không khí hôi thối làm người ta mắc bệnh.\n\nJohn Snow không tin. Ông nghĩ: nếu lỗi do không khí, sao bệnh lại bắt đầu từ bụng chứ không phải từ phổi? Ông nghi ngờ nước uống. Thế là ông hỏi từng gia đình lấy nước ở đâu. Gần như nhà nào cũng dùng máy bơm ở phố Broad.\n\nCũng có những trường hợp lạ. Công nhân một xưởng bia ngay gần máy bơm thì vẫn khỏe. Họ không uống nước ở đó. Còn một bà cụ sống ở tận nơi khác lại chết vì bệnh. Hóa ra bà thích nước của máy bơm này đến mức cho người mang về tận nhà!\n\nNgày 8 tháng 9, tay cầm của máy bơm được tháo đi. Về sau người ta phát hiện một hầm chứa chất thải cũ nằm sát giếng đã rò rỉ vào nước.",
+      "adult": "Chuyện thường được kể thế này: một bác sĩ vẽ bản đồ, nhìn thấy máy bơm, cho tháo tay cầm, và dịch bệnh dừng lại. Phần nào cũng gần đúng, nhưng thứ tự thì sai.\n\nNgay từ năm 1849, John Snow đã viết rằng người ta mắc bệnh tả vì nuốt phải nước bẩn. Hầu như không ai nghe. Khi bệnh ập đến Soho năm 1854, ông dùng danh sách người chết và đôi chân của chính mình. Ông đi từng nhà hỏi về nước uống. Nhờ vậy ông thuyết phục được các viên chức địa phương, và ngày 8 tháng 9 họ cho tháo tay cầm máy bơm. Tấm bản đồ in thì có sau, để giải thích lập luận của ông cho người khác.\n\nBản thân Snow rất thận trọng về kết quả. Ông viết rằng nhiều người đã bỏ đi nơi khác, và số ca bệnh đã giảm nhiều từ trước. Không ai biết chắc khi bị khóa lại, máy bơm có còn nguy hiểm hay không.\n\nBằng chứng mạnh nhất nằm ở những trường hợp ngoại lệ. Xưởng bia cạnh máy bơm có công nhân khỏe mạnh, vì họ được phát bia và không đụng đến nước giếng. Một bà cụ ở khu khác thì chết vì cho người mang nước phố Broad về nhà.\n\nCòn ca bệnh đầu tiên? Người tìm ra là mục sư Henry Whitehead, vốn định chứng minh Snow sai. Nước giặt đồ của một em bé bị bệnh đã được đổ xuống cái hầm nằm sát bên giếng.",
+      "deep_dive": "Tấm bản đồ của Snow ngày nay rất nổi tiếng, nhưng thời ấy nó không giúp ông thắng cuộc tranh luận. Các quan chức chấp nhận số liệu của ông mà bác bỏ lời giải thích. Chuyện khí độc gây bệnh nghe quá hiển nhiên. Phố nghèo nhất thì hôi nhất, và ở đó cũng nhiều người chết nhất. Khi đợt dịch qua đi, máy bơm lại được lắp tay cầm.\n\nSnow còn có một bằng chứng khác, được giới nghiên cứu khâm phục hơn nữa. Có hai công ty cùng cấp nước cho những khu phố giống nhau ở London, đôi khi cho hai nhà ngay sát vách. Một công ty lấy nước sông Thames ở chỗ nước thải đổ vào, công ty kia lấy nước sạch hơn ở thượng nguồn. Người dân như nhau, không khí như nhau, chỉ có nước là khác. Ở những nhà dùng nước bẩn, tỉ lệ người chết cao gấp nhiều lần. Không ai sắp đặt thí nghiệm này cả. Snow chỉ nhận ra rằng nó đang diễn ra.\n\nÔng mất năm 1858, trước khi mọi người công nhận ông đúng. Mùa hè nóng nực năm ấy, con sông bốc mùi khủng khiếp đến mức Quốc hội Anh gần như không làm việc nổi. Thành phố bèn xây một mạng lưới cống khổng lồ do kỹ sư Joseph Bazalgette thiết kế. Mục đích là khử mùi. Kết quả là nước uống của London sạch hơn. Khi bệnh tả quay lại năm 1866, nó gần như chỉ hoành hành ở những khu phía đông chưa được nối vào cống mới. William Farr, chuyên gia thống kê hàng đầu từng nghi ngờ Snow, lúc này đã đổi ý.\n\nĐúng vào năm xảy ra đợt dịch ở Soho, nhà khoa học Ý Filippo Pacini đã nhìn thấy vi khuẩn tả dưới kính hiển vi. Hầu như chẳng ai để ý. Ba mươi năm sau, Robert Koch mô tả lại nó, và lần này cả thế giới lắng nghe.\n\nBệnh tả chưa biến mất. Năm 2025, hàng chục nước còn báo cáo ca bệnh cho Tổ chức Y tế Thế giới, thường là sau chiến tranh, lũ lụt hay khi người dân phải chạy nạn. Cách phòng bệnh tốt nhất vẫn là điều Snow từng khuyên: nước sạch, đun sôi trước khi uống. Phần lớn người bệnh có thể được cứu nhờ uống dung dịch bù nước, gồm nước, đường và muối, nếu được giúp kịp thời."
+    }
+  },
+  "didYouKnow": {
+    "en": "John Snow was also an expert at putting patients to sleep before an operation. Queen Victoria asked for him when two of her children were born.",
+    "vi": "John Snow còn rất giỏi gây mê cho người bệnh. Nữ hoàng Victoria đã mời ông đến khi bà sinh hai người con của mình."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cholera",
+        "vi": "bệnh tả"
+      },
+      "meaning": {
+        "en": "An illness caused by a germ in dirty water. It takes water out of the body.",
+        "vi": "Bệnh do vi khuẩn trong nước bẩn gây ra, làm cơ thể mất nhiều nước."
+      }
+    },
+    {
+      "term": {
+        "en": "epidemic",
+        "vi": "dịch bệnh"
+      },
+      "meaning": {
+        "en": "When very many people in one place catch the same illness.",
+        "vi": "Khi rất nhiều người ở một nơi cùng mắc một bệnh."
+      }
+    },
+    {
+      "term": {
+        "en": "pump",
+        "vi": "máy bơm nước"
+      },
+      "meaning": {
+        "en": "A machine that lifts water out of the ground.",
+        "vi": "Máy hút nước từ dưới đất lên."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How did Dr. Snow find out where people got their water?",
+        "vi": "Bác sĩ Snow làm cách nào để biết mọi người lấy nước ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "He followed them with a dog",
+          "vi": "Ông dắt chó đi theo họ"
+        },
+        {
+          "en": "He read it in the stars",
+          "vi": "Ông xem các vì sao"
+        },
+        {
+          "en": "He went to the houses and asked",
+          "vi": "Ông đến từng nhà để hỏi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "He walked from door to door and talked with the families.",
+        "vi": "Ông đi gõ cửa từng nhà và nói chuyện với các gia đình."
+      }
+    },
+    {
+      "question": {
+        "en": "What was taken off the pump?",
+        "vi": "Người ta đã tháo bộ phận nào của máy bơm?"
+      },
+      "choices": [
+        {
+          "en": "Its handle",
+          "vi": "Tay cầm"
+        },
+        {
+          "en": "Its roof",
+          "vi": "Mái che"
+        },
+        {
+          "en": "Its bell",
+          "vi": "Cái chuông"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Without a handle, nobody could pump up the dirty water.",
+        "vi": "Không có tay cầm thì không ai bơm được nước bẩn lên nữa."
+      }
+    }
+  ],
+  "related": [
+    "how-germs-spread",
+    "who-was-florence-nightingale",
+    "who-was-louis-pasteur",
+    "how-anesthesia-began"
+  ],
+  "sources": [
+    {
+      "title": "Science Museum, London: Cholera in Victorian London",
+      "url": "https://www.sciencemuseum.org.uk/objects-and-stories/medicine/cholera-victorian-london"
+    },
+    {
+      "title": "Science History Institute, Distillations: John Snow Hunts the Blue Death",
+      "url": "https://www.sciencehistory.org/stories/magazine/john-snow-hunts-the-blue-death/"
+    },
+    {
+      "title": "World Health Organization: Cholera",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+    },
+    {
+      "title": "Memorial University of Newfoundland: Cholera outbreak 1854",
+      "url": "https://mun.ca/biology/scarr/4270_Cholera_outbreak_1854.html"
+    },
+    {
+      "title": "Wikipedia: 1854 Broad Street cholera outbreak",
+      "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+    },
+    {
+      "title": "Wikipedia: John Snow",
+      "url": "https://en.wikipedia.org/wiki/John_Snow"
+    }
+  ]
+}
