@@ -1,0 +1,195 @@
+{
+  "slug": "how-traffic-jams-appear",
+  "category": "science",
+  "color": "sky",
+  "icon": "🚗",
+  "title": {
+    "en": "Traffic Jams That Come From Nothing",
+    "vi": "Kẹt xe mà chẳng vì đâu"
+  },
+  "hook": {
+    "en": "No accident, no roadworks, no red light. So why is everybody standing still?",
+    "vi": "Không tai nạn, không sửa đường, không đèn đỏ. Vậy sao ai cũng đứng yên?"
+  },
+  "search": {
+    "en": [
+      "congestion",
+      "highway",
+      "rush hour",
+      "braking",
+      "car",
+      "stop and go",
+      "driver"
+    ],
+    "vi": [
+      "tắc đường",
+      "ùn tắc",
+      "xe hơi",
+      "giờ cao điểm",
+      "đường cao tốc",
+      "phanh xe",
+      "tài xế"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: 22 cars drive around a ring road. At the top they are packed close together with red brake lights, elsewhere there is space",
+      "vi": "Hình vẽ: 22 chiếc xe chạy trên đường vòng tròn. Phía trên, xe dồn sát nhau và sáng đèn phanh đỏ, những chỗ khác thì thoáng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Cars in a jam creep slowly forward. But where does the jam itself go?",
+      "vi": "Trong đám kẹt, xe nhích dần về phía trước. Vậy còn chính đám kẹt thì đi đâu?"
+    },
+    "choices": [
+      {
+        "en": "It moves forward with the cars",
+        "vi": "Nó tiến lên cùng với xe"
+      },
+      {
+        "en": "It stays in exactly one place",
+        "vi": "Nó nằm yên đúng một chỗ"
+      },
+      {
+        "en": "It moves backward along the road",
+        "vi": "Nó lùi về phía sau"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Cars leave the jam at the front while new ones join at the back. So the jam creeps backward, like a wave.",
+      "vi": "Phía trước, xe thoát ra. Phía sau, xe mới lại dồn vào. Vì thế đám kẹt lùi dần, giống như một con sóng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Many cars are driving along. Then one driver brakes a little. The next driver sees the red lights and brakes too, a bit harder. The one behind brakes harder still. Far back, a car has to stop! So the jam creeps backward, from car to car.\n\nNow there is a traffic jam. But at the front there is nothing to see. No broken car, no fallen tree. The jam came from nothing!\n\nYou can try it with friends. Walk in a circle, close together. If one of you slows down, what happens to the others?",
+      "explorer": "In Japan, scientists drew a ring road 230 meters around. They put 22 cars on it and gave the drivers a simple task: keep going at a steady 30 kilometers per hour. There was no traffic light and nothing in the way.\n\nAt first it went well. Then small differences crept in. One driver came a little too close and touched the brake. The next one needed a moment to react and had to brake harder. Soon some cars were standing still, although nobody had done anything really wrong.\n\nSuch a jam is called a phantom jam. It behaves like a wave. The cars at the front drive off, and others arrive at the back. So the cars go forward, but the jam wanders backward.\n\nIt only happens when the road is full enough. With plenty of space between the cars, a small tap on the brake is soon forgotten.",
+      "adult": "You crawl along for ten minutes, then the road is suddenly clear. No accident, no roadworks. Researchers call this a phantom jam.\n\nIn 2008, a Japanese team showed how it is born. They let 22 cars drive around a ring of 230 meters and asked for a steady 30 kilometers per hour. That left about ten meters of road for each car, including the car itself. At first the traffic flowed. Then tiny differences in speed began to grow, until some cars had to stop for a moment.\n\nThe reason is our reaction time. We notice late that the car in front is slowing, so we brake a little harder than it did. The driver behind us does the same. From car to car the small tap on the brake gets stronger. Below a certain number of cars per kilometer, such disturbances die away. Above it, they grow.\n\nThe jam then rolls backward through the traffic like a wave, while each car passes through it and drives on.\n\nWhat helps? Leave a gap and drive smoothly. In a later ring experiment with more than 20 vehicles, a single car with well-chosen speed was enough to calm the waves. And on a highway near Nashville, researchers sent 100 specially controlled cars into the morning rush. Around them the traffic seems to have used 15 to 20 percent less energy. The team itself says that exact measurement is difficult.",
+      "deep_dive": "Traffic can be described a bit like a flowing liquid. As long as few cars are on the road, each new one adds to the flow. Beyond a critical density, the opposite happens. Every further car slows the others, and fewer get through per hour than before. In this state steady traffic is unstable, like a pencil standing on its tip. The smallest push is enough.\n\nThe first mathematical models of such waves appeared in the 1950s and borrowed their equations from the physics of fluids. Mathematicians at MIT later compared phantom jams with the waves of an explosion and gave them a playful name: jamitons.\n\nWould more roads help? Not always. Imagine 4,000 drivers and two equally good routes. Each has a narrow part, where the time in minutes is the number of cars divided by 100, and a wide part that always takes 45 minutes. Half of the drivers choose each route, so everyone needs 20 plus 45, which is 65 minutes.\n\nNow a very fast link is built between the two narrow parts. Each driver sees an advantage and uses both narrow parts. But then all 4,000 are there, and each part takes 40 minutes. The trip now lasts 80 minutes. Nobody can escape alone, because anyone who returns to an old route needs 85.\n\nThis is Braess's paradox: a new road can make the journey longer for all. The reverse has been reported from real cities. In Seoul, traffic sped up after an urban highway was removed. In New York, closing 42nd Street for a day in 1990 reduced congestion instead of causing chaos. Such cases are often explained with the paradox, but in a real city many things change at once."
+    },
+    "vi": {
+      "kids": "Nhiều chiếc xe đang chạy trên đường. Bỗng một bác tài phanh nhẹ. Người phía sau thấy đèn đỏ, cũng phanh, mạnh hơn một chút. Người sau nữa lại phanh mạnh hơn. Và tít phía sau, có chiếc xe phải dừng hẳn! Thế là đám kẹt cứ lùi dần, từ xe này sang xe khác.\n\nThế là kẹt xe. Nhưng ở phía trước chẳng có gì cả. Không xe hỏng, không cây đổ. Kẹt xe mà chẳng vì đâu!\n\nBạn có thể thử với bạn bè. Hãy đi thành vòng tròn, sát nhau. Nếu một người đi chậm lại, những người khác sẽ thế nào?",
+      "explorer": "Ở Nhật Bản, các nhà khoa học vạch một con đường vòng tròn dài 230 mét. Họ cho 22 chiếc xe chạy trên đó và giao cho các tài xế một việc đơn giản: cứ chạy đều 30 kilômét một giờ. Không có đèn giao thông, cũng chẳng có gì cản đường.\n\nLúc đầu mọi thứ êm xuôi. Rồi những khác biệt nhỏ dần xuất hiện. Một người tới hơi gần xe trước và chạm phanh. Người kế tiếp cần một chút thời gian để phản ứng, nên phải phanh mạnh hơn. Chẳng mấy chốc có xe phải đứng yên, dù không ai làm gì sai cả.\n\nKiểu kẹt xe như vậy gọi là kẹt xe ma. Nó giống như một con sóng. Xe ở đầu thì chạy đi, xe khác lại dồn tới ở cuối. Thế nên xe tiến lên, còn đám kẹt thì lùi lại.\n\nChuyện này chỉ xảy ra khi đường đủ đông. Nếu giữa các xe còn nhiều khoảng trống, một cú phanh nhẹ sẽ nhanh chóng tan biến.",
+      "adult": "Bạn nhích từng chút suốt mười phút, rồi đường bỗng thông thoáng. Không tai nạn, cũng chẳng sửa đường. Giới nghiên cứu gọi đó là kẹt xe ma.\n\nNăm 2008, một nhóm nghiên cứu Nhật Bản cho thấy nó ra đời thế nào. Họ cho 22 chiếc xe chạy trên một đường vòng dài 230 mét và yêu cầu giữ đều 30 kilômét một giờ. Như vậy mỗi xe chỉ có khoảng mười mét đường, tính cả thân xe. Lúc đầu xe chạy trơn tru. Rồi những chênh lệch tốc độ rất nhỏ lớn dần, cho đến khi vài chiếc phải dừng lại một lát.\n\nNguyên nhân là thời gian phản ứng của chúng ta. Ta nhận ra hơi muộn rằng xe trước đang chậm lại, nên phanh mạnh hơn nó một chút. Người phía sau ta cũng vậy. Từ xe này sang xe khác, cú chạm phanh nhẹ cứ mạnh dần lên. Khi số xe trên mỗi kilômét còn dưới một mức nào đó, những xáo động ấy tự tắt. Vượt quá mức đó, chúng lớn lên.\n\nSau đó đám kẹt lăn ngược về phía sau như một con sóng, còn từng chiếc xe thì đi xuyên qua nó rồi chạy tiếp.\n\nLàm gì để đỡ hơn? Hãy giữ khoảng cách và chạy thật đều. Trong một thí nghiệm đường vòng sau này với hơn 20 xe, chỉ một chiếc chạy với tốc độ được chọn khéo là đủ làm dịu các con sóng. Còn trên một đường cao tốc gần Nashville, các nhà nghiên cứu đưa 100 chiếc xe được điều khiển đặc biệt vào giờ cao điểm buổi sáng. Dòng xe quanh chúng dường như tốn ít năng lượng hơn 15 đến 20 phần trăm. Chính nhóm nghiên cứu cũng nói rằng đo cho chính xác là việc khó.",
+      "deep_dive": "Có thể mô tả giao thông hơi giống một chất lỏng đang chảy. Khi đường còn ít xe, mỗi chiếc thêm vào làm dòng xe lớn hơn. Vượt quá mật độ tới hạn, điều ngược lại xảy ra. Mỗi chiếc xe thêm vào làm chậm những chiếc khác, và số xe đi qua trong một giờ lại ít hơn trước. Ở trạng thái này, dòng xe đều đặn không bền, giống như cây bút chì dựng đứng trên đầu nhọn. Chỉ cần một cú chạm nhẹ nhất.\n\nNhững mô hình toán học đầu tiên về các con sóng này ra đời vào thập niên 1950, mượn phương trình từ vật lý chất lỏng. Về sau, các nhà toán học ở MIT so sánh kẹt xe ma với sóng của một vụ nổ và đặt cho chúng cái tên vui là “jamiton”.\n\nLàm thêm đường có giúp được không? Không phải lúc nào cũng vậy. Hãy hình dung 4.000 tài xế và hai lộ trình tốt như nhau. Mỗi lộ trình có một đoạn hẹp, nơi thời gian tính bằng phút bằng số xe chia cho 100, và một đoạn rộng luôn mất 45 phút. Mỗi lộ trình có một nửa số tài xế, nên ai cũng cần 20 cộng 45, tức 65 phút.\n\nGiờ người ta xây một đường nối rất nhanh giữa hai đoạn hẹp. Tài xế nào cũng thấy có lợi và đi qua cả hai đoạn hẹp. Nhưng khi đó cả 4.000 xe đều ở đấy, và mỗi đoạn mất 40 phút. Chuyến đi giờ kéo dài 80 phút. Không ai có thể thoát ra một mình, vì người quay lại lộ trình cũ sẽ cần tới 85 phút.\n\nĐó là nghịch lý Braess: một con đường mới có thể khiến chuyến đi của tất cả mọi người dài hơn. Chiều ngược lại đã được ghi nhận ở vài thành phố thật. Ở Seoul, xe cộ chạy nhanh hơn sau khi một đường cao tốc trong thành phố bị dỡ bỏ. Ở New York, việc đóng đường 42 trong một ngày năm 1990 làm giảm ùn tắc chứ không gây hỗn loạn. Người ta hay dùng nghịch lý này để giải thích, nhưng ở một thành phố thật thì nhiều thứ thay đổi cùng lúc."
+    }
+  },
+  "didYouKnow": {
+    "en": "A new road can make every trip longer! It is called Braess's paradox, and you can check it with simple sums.",
+    "vi": "Một con đường mới có thể khiến mọi chuyến đi dài hơn! Đó là nghịch lý Braess, và bạn có thể kiểm tra bằng vài phép tính đơn giản."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "phantom jam",
+        "vi": "kẹt xe ma"
+      },
+      "meaning": {
+        "en": "a traffic jam without any visible cause",
+        "vi": "đám kẹt xe không có nguyên nhân nào nhìn thấy được"
+      }
+    },
+    {
+      "term": {
+        "en": "reaction time",
+        "vi": "thời gian phản ứng"
+      },
+      "meaning": {
+        "en": "the moment between seeing something and doing something",
+        "vi": "khoảng thời gian từ lúc thấy đến lúc hành động"
+      }
+    },
+    {
+      "term": {
+        "en": "density",
+        "vi": "mật độ"
+      },
+      "meaning": {
+        "en": "here: how many cars there are on each kilometer of road",
+        "vi": "ở đây: số xe trên mỗi kilômét đường"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "One driver brakes a little. Why does the next driver brake too?",
+        "vi": "Một tài xế phanh nhẹ. Vì sao người phía sau cũng phanh?"
+      },
+      "choices": [
+        {
+          "en": "A tree has fallen on the road",
+          "vi": "Có cây đổ xuống đường"
+        },
+        {
+          "en": "The car ahead shows red lights",
+          "vi": "Xe trước sáng đèn đỏ"
+        },
+        {
+          "en": "The radio plays a sad song",
+          "vi": "Đài đang phát bài hát buồn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Red lights at the back mean: I am braking! So everyone behind brakes too, each a bit harder.",
+        "vi": "Đèn đỏ phía sau xe có nghĩa là: tôi đang phanh! Thế là những người phía sau cũng phanh, mỗi người mạnh hơn một chút."
+      }
+    },
+    {
+      "question": {
+        "en": "What can happen when a new road is built?",
+        "vi": "Chuyện gì có thể xảy ra khi có thêm một con đường mới?"
+      },
+      "choices": [
+        {
+          "en": "Every trip can take longer",
+          "vi": "Mọi chuyến đi có thể lâu hơn"
+        },
+        {
+          "en": "All the old roads disappear",
+          "vi": "Mọi con đường cũ đều biến mất"
+        },
+        {
+          "en": "The cars forget the way",
+          "vi": "Xe cộ quên mất đường đi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "If everybody chooses the same way, it fills up, and all are slower. This is called Braess's paradox.",
+        "vi": "Nếu ai cũng chọn cùng một lối, lối đó sẽ đông nghịt và tất cả đều chậm hơn. Đó là nghịch lý Braess."
+      }
+    }
+  ],
+  "related": [
+    "what-is-game-theory",
+    "how-mazes-are-solved",
+    "how-crowds-guess-well"
+  ],
+  "sources": [
+    {
+      "title": "Traffic jams without a cause (New Journal of Physics, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/677375"
+    },
+    {
+      "title": "Traffic wave (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Traffic_wave"
+    },
+    {
+      "title": "Scaling up reinforcement learning for traffic smoothing (Berkeley AI Research)",
+      "url": "https://bair.berkeley.edu/blog/2025/03/25/rl-av-smoothing/"
+    },
+    {
+      "title": "Dissipation of stop-and-go waves (arXiv)",
+      "url": "https://arxiv.org/abs/1705.01693"
+    },
+    {
+      "title": "Braess's paradox (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Braess%27s_paradox"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "slug": "why-geckos-inspired-tape",
+  "category": "science",
+  "color": "space",
+  "icon": "🦎",
+  "title": {
+    "en": "Tape That Learned From Geckos",
+    "vi": "Miếng dán học từ con tắc kè"
+  },
+  "hook": {
+    "en": "No glue, no suction cups, and it still holds. A little lizard showed us how.",
+    "vi": "Không keo, không giác hút mà vẫn bám chắc. Một con vật nhỏ đã chỉ cho ta cách làm."
+  },
+  "search": {
+    "en": [
+      "adhesive",
+      "sticky",
+      "lizard",
+      "robot",
+      "climbing",
+      "van der Waals",
+      "biomimicry"
+    ],
+    "vi": [
+      "keo dán",
+      "độ bám",
+      "thằn lằn",
+      "robot",
+      "leo tường",
+      "van der Waals",
+      "phỏng sinh học"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Blue robot arms with gecko-like pads hold a box wrapped in golden foil on the International Space Station",
+      "vi": "Những cánh tay robot màu xanh có miếng bám kiểu tắc kè giữ một chiếc hộp bọc giấy vàng trên Trạm Vũ trụ Quốc tế"
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss072e593737"
+  },
+  "guess": {
+    "question": {
+      "en": "The first gecko tape was as small as a fingernail. What did the researchers hang from glass with it?",
+      "vi": "Miếng dán tắc kè đầu tiên chỉ to bằng móng tay. Các nhà nghiên cứu đã treo gì lên kính bằng nó?"
+    },
+    "choices": [
+      {
+        "en": "A big heavy book",
+        "vi": "Một quyển sách nặng"
+      },
+      {
+        "en": "A toy Spider-Man",
+        "vi": "Người Nhện đồ chơi"
+      },
+      {
+        "en": "A real live gecko",
+        "vi": "Một con tắc kè thật"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The little figure weighed about 40 grams and hung by one hand. A person would need a piece as big as a palm, they calculated.",
+      "vi": "Hình nộm nhỏ nặng khoảng 40 gam và treo mình bằng một tay. Họ tính rằng một người sẽ cần miếng dán to bằng lòng bàn tay."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A gecko can run up a window. It doesn't use glue! Under its toes are very, very fine hairs. There are so many that they can hold on to smooth glass.\n\nPeople wanted to do that too. So they made tape with tiny hairs on it. The first piece was as small as your fingernail. But it could hold a toy on a glass pane!\n\nToday robots use pads like that. On the space station, a flying robot has caught boxes with them. The pads leave no sticky spots behind.",
+      "explorer": "Normal tape gets dirty and stops sticking. A gecko's foot holds thousands of times. How does it do that?\n\nEach toe pad has about half a million fine hairs, and each hair splits into hundreds of even finer tips. They get so close to the wall that the tiny pull between the molecules is enough. This pull is called the van der Waals force.\n\nIn 2003 researchers in Manchester, England, copied the trick. They covered a thin sheet of plastic with tiny artificial hairs. Their piece measured just one square centimeter, but a toy superhero could hang from it.\n\nThe best part is letting go. The hairs only grip when they are pulled sideways and bend. Without the pull, they let go. So the pad can be switched on and off, thousands of times. NASA researchers tested it more than 30,000 times.\n\nAt Stanford University, a climber weighing 70 kilograms even went up a glass wall with such pads in both hands!",
+      "adult": "Aristotle already wondered how geckos run up walls. The answer came only around the year 2000: millions of fine hairs on their toes come so close to a surface that the weak attraction between molecules adds up to a strong hold.\n\nEngineers soon wanted the same. In 2003 a team led by Andre Geim in Manchester presented the first gecko tape, plastic hairs just two thousandths of a millimeter long. One square centimeter held a toy Spider-Man on a pane of glass. A palm-sized piece, they calculated, would carry a person.\n\nThat proved harder than expected. Large pads don't touch evenly everywhere, and where a gap opens, the grip fails. Two ideas helped. A team in Massachusetts put its soft material on a stiff fabric, inspired by the gecko's tendons. A piece the size of an index card held over 300 kilograms on glass. A Stanford team built hand-sized pads that grip as well as tiny ones, and a climber weighing 70 kilograms went up a glass wall.\n\nThe great advantage is not strength but control. Pull sideways and the hairs bend and hold. Stop pulling and they let go without leaving a trace. Ideal for robots handling glass.\n\nIt is even more useful in space, where suction cups fail because there is no air. In 2025 a small robot on the International Space Station used arms with such pads to grab a floating box. One day, arms like these may collect space debris.",
+      "deep_dive": "The attraction that carries a gecko acts between all molecules, but only over tiny distances. Two ordinary surfaces, however smooth they look, touch at just a few points. The hairs solve this problem. Each one bends and fits itself to the wall by itself, so that millions of small contacts arise. The material hardly matters, the shape does. That is why plastic or silicone can do it as well.\n\nMany modern pads no longer copy the branching hairs at all. They have rows of tiny slanted wedges. Unloaded, only the tips touch, and the pad feels hardly sticky. Under a sideways pull, the wedges lie down flat, and the contact area grows many times over. That is the switch.\n\nNature is still ahead in several ways. A gecko's toes clean themselves while walking. Artificial pads collect dust and then lose their hold. One company simply rolls its robot fingers over a sticky roller, like someone removing lint from a coat. Its pads are said to survive two million grips, as long as they are not overloaded. Geckos also manage rough bark and stone, while the copies need smooth surfaces such as glass, metal or foil.\n\nThe original has not given up all its secrets either. In 2022 researchers found that the hairs are coated with a film of fat molecules just one millionth of a millimeter thick. It may push water aside, so that the feet hold on wet leaves as well. That could be the next thing to copy.\n\nAnd there is something geckos struggle with. On dry Teflon, the coating of many frying pans, their feet find hardly any hold. The fluorine atoms on its surface attract other molecules only very weakly."
+    },
+    "vi": {
+      "kids": "Tắc kè chạy được lên cửa kính. Mà nó chẳng dùng keo đâu! Dưới ngón chân nó có những sợi lông rất, rất mảnh. Chúng nhiều đến mức bám được cả vào kính trơn.\n\nCon người cũng muốn làm được như thế. Thế là họ làm ra miếng dán có những sợi lông tí hon. Miếng đầu tiên chỉ to bằng móng tay bạn. Vậy mà nó giữ được một món đồ chơi trên tấm kính!\n\nNgày nay robot dùng những miếng bám như vậy. Trên trạm vũ trụ, một robot bay đã dùng chúng để bắt lấy chiếc hộp. Chúng không để lại vết dính nào.",
+      "explorer": "Băng dính thường bị bẩn rồi hết dính. Chân tắc kè thì bám được hàng nghìn lần. Làm sao nó làm được vậy?\n\nMỗi đệm ngón chân có khoảng nửa triệu sợi lông mảnh, và mỗi sợi lại chẻ thành hàng trăm đầu còn mảnh hơn nữa. Chúng áp sát vào tường đến mức lực hút tí xíu giữa các phân tử là đủ. Lực hút này gọi là lực van der Waals.\n\nNăm 2003, các nhà nghiên cứu ở Manchester, nước Anh, bắt chước mẹo ấy. Họ phủ lên một tấm nhựa mỏng những sợi lông nhân tạo tí hon. Miếng của họ chỉ rộng một xentimét vuông, nhưng một siêu anh hùng đồ chơi treo mình được trên đó.\n\nHay nhất là lúc buông ra. Các sợi lông chỉ bám khi bị kéo ngang và cong xuống. Không kéo nữa thì chúng buông. Vì vậy, miếng bám có thể bật và tắt hàng nghìn lần. Các nhà nghiên cứu của NASA đã thử hơn 30.000 lần.\n\nỞ Đại học Stanford, một người nặng 70 kilôgam thậm chí đã leo lên tường kính nhờ những miếng bám như thế trong hai tay!",
+      "adult": "Ngay từ thời xưa, Aristotle đã thắc mắc vì sao tắc kè chạy được trên tường. Mãi đến khoảng năm 2000 mới có câu trả lời: hàng triệu sợi lông mảnh dưới ngón chân áp sát vào bề mặt đến mức lực hút yếu ớt giữa các phân tử cộng lại thành một sức bám mạnh.\n\nCác kỹ sư nhanh chóng muốn có thứ tương tự. Năm 2003, nhóm của Andre Geim ở Manchester giới thiệu miếng dán tắc kè đầu tiên, với những sợi lông nhựa chỉ dài hai phần nghìn milimét. Một xentimét vuông giữ được một hình Người Nhện đồ chơi trên tấm kính. Theo tính toán của họ, một miếng to bằng lòng bàn tay sẽ giữ được một người.\n\nThực tế khó hơn dự kiến. Miếng lớn không áp đều ở mọi chỗ, và nơi nào hở ra thì nơi ấy mất bám. Hai ý tưởng đã giúp giải quyết. Một nhóm ở Massachusetts đặt lớp vật liệu mềm lên một tấm vải cứng, lấy cảm hứng từ gân của tắc kè. Một miếng cỡ tấm bưu thiếp giữ được hơn 300 kilôgam trên kính. Một nhóm ở Stanford làm ra miếng to bằng bàn tay mà bám tốt như miếng tí hon, và một người nặng 70 kilôgam đã leo lên bức tường kính.\n\nƯu điểm lớn nhất không phải là sức mạnh mà là khả năng điều khiển. Kéo ngang thì các sợi lông cong xuống và bám. Ngừng kéo thì chúng buông ra mà không để lại dấu vết. Điều đó rất hợp với những robot cầm kính.\n\nTrong vũ trụ, nó còn hữu ích hơn, vì ở đó giác hút vô dụng do không có không khí. Năm 2025, một robot nhỏ trên Trạm Vũ trụ Quốc tế dùng những cánh tay gắn miếng bám như vậy để chộp lấy một chiếc hộp đang trôi. Một ngày nào đó, những cánh tay kiểu này có thể đi thu gom rác vũ trụ.",
+      "deep_dive": "Lực hút giữ con tắc kè tồn tại giữa mọi phân tử, nhưng chỉ ở khoảng cách cực nhỏ. Hai bề mặt bình thường, dù trông nhẵn đến đâu, cũng chỉ chạm nhau ở vài điểm. Những sợi lông giải quyết chuyện này. Mỗi sợi tự uốn mình cho khớp với bức tường, nhờ vậy sinh ra hàng triệu chỗ tiếp xúc nhỏ. Chất liệu gần như không quan trọng, hình dạng mới quan trọng. Vì thế nhựa hay silicone cũng làm được.\n\nNhiều miếng bám hiện đại không còn bắt chước những sợi lông chẻ nhánh nữa. Chúng có từng hàng gờ nhỏ hình nêm, nằm nghiêng. Khi không chịu lực, chỉ có đầu nhọn chạm vào, và sờ vào gần như không thấy dính. Khi bị kéo ngang, các gờ nằm rạp xuống, và diện tích tiếp xúc tăng lên gấp nhiều lần. Đó chính là công tắc.\n\nThiên nhiên vẫn đi trước ở nhiều điểm. Ngón chân tắc kè tự sạch trong lúc đi. Miếng nhân tạo thì bám bụi rồi mất độ bám. Một công ty đơn giản là cho ngón tay robot lăn qua một con lăn dính, như người ta lăn bụi trên áo khoác. Miếng bám của họ được cho là chịu được hai triệu lần gắp, miễn là không bị quá tải. Tắc kè còn leo được cả vỏ cây và đá sần sùi, trong khi các bản sao cần bề mặt nhẵn như kính, kim loại hay màng mỏng.\n\nBản gốc cũng chưa để lộ hết bí mật. Năm 2022, các nhà nghiên cứu phát hiện những sợi lông ấy được phủ một lớp phân tử chất béo chỉ dày một phần triệu milimét. Có thể nó đẩy nước sang một bên để bàn chân bám được cả trên lá ướt. Đó có thể là điều tiếp theo để ta học theo.\n\nVà cũng có thứ làm khó tắc kè. Trên Teflon khô, lớp phủ của nhiều chiếc chảo, chân chúng gần như không tìm được chỗ bám. Các nguyên tử flo trên bề mặt ấy hút những phân tử khác rất yếu."
+    }
+  },
+  "didYouKnow": {
+    "en": "Suction cups are useless in empty space, because there is no air to press them on. Gecko pads still hold there!",
+    "vi": "Giác hút vô dụng ngoài không gian, vì chẳng có không khí ép chúng vào. Miếng bám kiểu tắc kè thì vẫn giữ được ở đó!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "molecule",
+        "vi": "phân tử"
+      },
+      "meaning": {
+        "en": "a tiny group of atoms that belong together",
+        "vi": "một nhóm nguyên tử tí hon gắn với nhau"
+      }
+    },
+    {
+      "term": {
+        "en": "van der Waals force",
+        "vi": "lực van der Waals"
+      },
+      "meaning": {
+        "en": "a weak pull between molecules that are very close",
+        "vi": "lực hút yếu giữa các phân tử ở rất gần nhau"
+      }
+    },
+    {
+      "term": {
+        "en": "space debris",
+        "vi": "rác vũ trụ"
+      },
+      "meaning": {
+        "en": "broken and useless things that circle the Earth",
+        "vi": "những thứ hỏng, vô dụng bay quanh Trái Đất"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What helps a gecko hold on to smooth glass?",
+        "vi": "Điều gì giúp tắc kè bám được vào kính trơn?"
+      },
+      "choices": [
+        {
+          "en": "Very fine hairs under its toes",
+          "vi": "Những sợi lông rất mảnh dưới ngón chân"
+        },
+        {
+          "en": "Sharp claws that scratch the glass",
+          "vi": "Móng vuốt nhọn cào được vào mặt kính"
+        },
+        {
+          "en": "A sticky juice from its long tail",
+          "vi": "Chất nhờn dính tiết ra từ cái đuôi dài"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "There are so many hairs that their tiny pulls add up to a strong hold.",
+        "vi": "Lông nhiều đến mức những lực hút tí xíu cộng lại thành sức bám mạnh."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are suction cups useless in empty space?",
+        "vi": "Vì sao giác hút vô dụng ngoài không gian?"
+      },
+      "choices": [
+        {
+          "en": "They get much too heavy there",
+          "vi": "Ở đó chúng trở nên quá nặng"
+        },
+        {
+          "en": "The robots don't like them",
+          "vi": "Các robot không thích chúng"
+        },
+        {
+          "en": "There is no air to press on them",
+          "vi": "Không có không khí ép chúng vào"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "On Earth the air presses a suction cup against the wall. Gecko pads don't need any air.",
+        "vi": "Trên Trái Đất, không khí ép giác hút vào tường. Miếng bám kiểu tắc kè thì không cần không khí."
+      }
+    }
+  ],
+  "related": [
+    "how-geckos-climb-walls",
+    "how-velcro-was-copied-from-burrs",
+    "how-nonstick-pans-work"
+  ],
+  "sources": [
+    {
+      "title": "Gecko grippers moving on up (NASA)",
+      "url": "https://www.nasa.gov/jpl/gecko-grippers-moving-on-up/"
+    },
+    {
+      "title": "New commercial robot copies geckos' toes (NASA Spinoff)",
+      "url": "https://www.nasa.gov/directorates/spacetech/spinoff/New_Commercial_Robot_Copies_Geckos_Toes"
+    },
+    {
+      "title": "Gecko-inspired adhesive sticks it to traditional tape (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/gecko-inspired-adhesive-s/"
+    },
+    {
+      "title": "Geckskin (University of Massachusetts Amherst)",
+      "url": "https://www.umass.edu/natural-sciences/news/geckskin"
+    },
+    {
+      "title": "Human climbing with gecko-inspired adhesives (Stanford University)",
+      "url": "https://bdml.stanford.edu/pmwiki/pmwiki.php/Main/Climb"
+    },
+    {
+      "title": "Gecko feet are coated in a thin layer of lipids (NIST, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/957882"
+    }
+  ]
+}

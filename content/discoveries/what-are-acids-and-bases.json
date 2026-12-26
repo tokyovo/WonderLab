@@ -1,0 +1,204 @@
+{
+  "slug": "what-are-acids-and-bases",
+  "category": "science",
+  "color": "berry",
+  "icon": "🧪",
+  "title": {
+    "en": "Sour, Soapy and a Purple Juice",
+    "vi": "Chua, xà phòng và nước bắp cải tím"
+  },
+  "hook": {
+    "en": "One purple cabbage can make a whole rainbow. All it takes is lemon and soap.",
+    "vi": "Một cây bắp cải tím làm ra được cả dải cầu vồng. Chỉ cần thêm chanh và xà phòng."
+  },
+  "search": {
+    "en": [
+      "acid",
+      "base",
+      "pH",
+      "litmus",
+      "red cabbage",
+      "vinegar",
+      "stomach",
+      "chemistry"
+    ],
+    "vi": [
+      "axit",
+      "bazơ",
+      "độ pH",
+      "quỳ tím",
+      "giấm",
+      "dạ dày",
+      "hoa đậu biếc",
+      "hóa học"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "In a lab, purple cabbage juice stands in a beaker and a flask. Beside it, test tubes hold the same juice in pink, purple, blue, green and yellow",
+      "vi": "Trong phòng thí nghiệm, nước bắp cải tím đựng trong cốc và bình. Bên cạnh, các ống nghiệm chứa cùng thứ nước ấy với màu hồng, tím, xanh lam, xanh lục và vàng"
+    },
+    "credit": "Alessandro e Damiano",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Extract_of_red_cabbage_in_the_beacker_(pH_indicator).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "You drip lemon juice into purple cabbage juice. What color does it get?",
+      "vi": "Bạn nhỏ nước chanh vào nước bắp cải tím. Nó chuyển sang màu gì?"
+    },
+    "choices": [
+      {
+        "en": "Greenish",
+        "vi": "Xanh lục"
+      },
+      {
+        "en": "Reddish",
+        "vi": "Đỏ hồng"
+      },
+      {
+        "en": "Yellow",
+        "vi": "Vàng tươi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Acids turn the plant color red. Soap and other bases turn it blue or green.",
+      "vi": "Acid làm sắc tố của cây hóa đỏ. Xà phòng và các bazơ khác làm nó hóa xanh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Lemons are sour. Vinegar is sour too. Things like these are called acids.\n\nThen there is the opposite. It is called a base. Soap is one. Bases often feel slippery.\n\nHow can you tell which is which? With purple cabbage juice! Drip in some lemon, and it turns pinkish red. Drip in soapy water, and it turns blue or green.\n\nNever taste things to find out! Some acids and bases burn your skin. Cleaning products are only for grown-ups.",
+      "explorer": "Water, lemon juice and soapy water all look wet and harmless. Yet they are very different. In acids, a lot of tiny charged hydrogen particles are on the move. In bases there are very few of them.\n\nHow sour or soapy something is can be read on the pH scale. It usually goes from 0 to 14. Pure water is in the middle, at 7. Vinegar lies between 2 and 3. Bleach is at more than 12. Each step means ten times as much! So something with pH 5 is a hundred times as acidic as pure water.\n\nSome plants show it with their color. Red cabbage is one, and so is the butterfly pea flower. Its blue tea is popular in Vietnam. Squeeze in some lemon, and the tea turns purple!\n\nStrong acids and strong bases are both dangerous. They eat into skin and eyes. That's why you never play with cleaning products.",
+      "adult": "The word “acid” sounds like danger, but you carry one inside you. Your stomach makes about one and a half liters of gastric juice a day, with a pH between 1 and 3. That is at least as sour as vinegar. It helps digest protein and kills many germs. A layer of slime protects the stomach from its own juice.\n\nWhat counts is hydrogen. An acid gives off hydrogen ions, a base takes them up. When both meet in the right amounts, they cancel each other out, and water and a salt are formed. This is what happens when medicine for heartburn takes effect.\n\nThe pH scale measures how many of these ions are on the move. Each step means ten times as much. Water that drains from an abandoned coal mine may be as low as pH 2. This makes it 100,000 times as acidic as neutral water, and hardly any fish can live in it. Rain is slightly acidic by nature, at around 5.6, because it takes up carbon dioxide from the air.\n\nYour blood is much more sensitive. It has to stay close to 7.4. Lungs and kidneys see to that all day long, and no lemon water or special diet needs to help them.\n\nIn the kitchen, never mix cleaning products. Bleach together with an acid cleaner, for instance, gives off poisonous chlorine gas. This is one of the few pieces of chemistry that everyone should know by heart.",
+      "deep_dive": "For a long time acids were recognized by their taste, which is not a method to be recommended. A better way came from lichens. The dye litmus, obtained from them, turns red in acid and blue in bases. It was already used by a doctor around the year 1300, and strips of litmus paper are still found in every chemistry room.\n\nBut what is an acid? In 1884 the Swede Svante Arrhenius said: something that sets hydrogen ions free in water. In 1923 Johannes Brønsted and Thomas Lowry each found a wider answer. An acid gives away a proton, a base accepts it. So it is about a relationship, not about a fixed property. Water can do both, depending on its partner.\n\nThe pH scale has to do with beer. In 1909 Søren Sørensen was working at the Carlsberg Laboratory in Copenhagen, which belonged to a brewery. Instead of tiny numbers with many zeros, he wrote down only the power of ten. What the letter p stands for, he never explained, and people still argue about it.\n\nPlants play their own game with it. The pigments in red cabbage, called anthocyanins, change their shape when hydrogen ions are added or removed. Then they swallow a different part of the light. Hydrangeas are odder. On acidic soil many of them bloom blue, on alkaline soil pink, so exactly the other way around from cabbage. The reason is aluminum. Only in acidic soil does it dissolve so well that the roots can take it up, and in the petals it joins the pigment and makes it blue. Gardeners who want blue flowers therefore don't dye them, they make the soil more acidic."
+    },
+    "vi": {
+      "kids": "Quả chanh thì chua. Giấm cũng chua. Những thứ như thế gọi là acid.\n\nRồi có những thứ ngược lại, gọi là bazơ. Xà phòng là một ví dụ. Bazơ thường cho cảm giác trơn trơn.\n\nLàm sao biết cái nào là cái nào? Nhờ nước bắp cải tím đấy! Nhỏ chút chanh vào, nó hóa đỏ hồng. Nhỏ nước xà phòng vào, nó hóa xanh lam hoặc xanh lục.\n\nĐừng bao giờ nếm thử để tìm hiểu nhé! Có những acid và bazơ làm bỏng da. Các chất tẩy rửa thì chỉ người lớn mới được dùng.",
+      "explorer": "Nước lọc, nước chanh và nước xà phòng trông đều ướt và vô hại như nhau. Vậy mà chúng rất khác nhau. Trong acid có rất nhiều hạt hydrogen tí hon mang điện chạy qua chạy lại. Trong bazơ thì có rất ít.\n\nMột chất chua hay “xà phòng” đến đâu có thể đọc trên thang pH. Thang này thường đi từ 0 đến 14. Nước tinh khiết ở chính giữa, tức là 7. Giấm nằm giữa 2 và 3. Thuốc tẩy thì trên 12. Mỗi bậc nghĩa là gấp mười lần! Vậy một chất có pH 5 có tính acid gấp một trăm lần nước tinh khiết.\n\nCó những loài cây cho ta thấy điều đó bằng màu sắc. Bắp cải tím là một, hoa đậu biếc cũng vậy. Trà hoa đậu biếc màu xanh được nhiều người Việt yêu thích. Vắt chút chanh vào, trà hóa tím!\n\nAcid mạnh và bazơ mạnh đều nguy hiểm. Chúng ăn mòn da và mắt. Vì thế bạn đừng bao giờ nghịch chất tẩy rửa.",
+      "adult": "Chữ “acid” nghe thật đáng sợ, nhưng bạn mang nó ngay trong người. Mỗi ngày dạ dày tiết ra khoảng một lít rưỡi dịch vị, có độ pH từ 1 đến 3. Như thế là chua ít nhất cũng bằng giấm. Nó giúp tiêu hóa chất đạm và diệt nhiều mầm bệnh. Một lớp chất nhầy bảo vệ dạ dày khỏi chính dịch vị của mình.\n\nĐiều quyết định là hydrogen. Acid nhả ra ion hydrogen, còn bazơ nhận lấy chúng. Khi hai bên gặp nhau với lượng vừa đủ, chúng trung hòa nhau, tạo thành nước và một loại muối. Đó là điều xảy ra khi thuốc chữa ợ nóng phát huy tác dụng.\n\nThang pH đo xem có bao nhiêu ion như thế đang di chuyển. Mỗi bậc nghĩa là gấp mười lần. Nước chảy ra từ một mỏ than cũ có thể có pH bằng 2. Nghĩa là nó có tính acid gấp 100.000 lần nước trung tính, và hầu như không loài cá nào sống nổi. Nước mưa vốn đã hơi có tính acid, khoảng 5,6, vì nó hòa tan khí carbonic trong không khí.\n\nMáu của bạn nhạy cảm hơn nhiều. Nó phải luôn ở gần mức 7,4. Phổi và thận lo việc này suốt ngày đêm, và chẳng cần nước chanh hay chế độ ăn đặc biệt nào giúp sức.\n\nTrong nhà bếp, đừng bao giờ trộn các chất tẩy rửa với nhau. Chẳng hạn, thuốc tẩy gặp chất tẩy có acid sẽ sinh ra khí clo độc. Đây là một trong số ít kiến thức hóa học mà ai cũng nên thuộc lòng.",
+      "deep_dive": "Suốt một thời gian dài, người ta nhận ra acid nhờ nếm, một cách chẳng nên làm theo chút nào. Cách tốt hơn đến từ địa y. Chất màu quỳ lấy từ địa y hóa đỏ trong acid và hóa xanh trong bazơ. Khoảng năm 1300, một thầy thuốc đã dùng đến nó, và đến nay phòng hóa học nào cũng có những mẩu giấy quỳ.\n\nNhưng acid là gì? Năm 1884, nhà khoa học Thụy Điển Svante Arrhenius nói: đó là chất giải phóng ion hydrogen trong nước. Năm 1923, Johannes Brønsted và Thomas Lowry, mỗi người một cách, tìm ra câu trả lời rộng hơn. Acid cho đi một proton, bazơ nhận lấy proton ấy. Như vậy đây là chuyện quan hệ, chứ không phải một tính chất cố định. Nước có thể làm cả hai vai, tùy vào chất đi cùng.\n\nThang pH có dính dáng tới bia. Năm 1909, Søren Sørensen làm việc tại Phòng thí nghiệm Carlsberg ở Copenhagen, vốn thuộc về một hãng bia. Thay vì những con số li ti với nhiều số 0, ông chỉ ghi số mũ của mười. Chữ p nghĩa là gì thì ông không hề giải thích, và đến nay người ta vẫn còn tranh cãi.\n\nCây cối có trò chơi riêng với chuyện này. Các sắc tố trong bắp cải tím, gọi là anthocyanin, đổi hình dạng khi được thêm hay bớt ion hydrogen. Khi ấy chúng hấp thụ một phần khác của ánh sáng. Hoa cẩm tú cầu còn lạ hơn. Trên đất chua, nhiều cây nở hoa xanh lam, trên đất kiềm thì nở hoa hồng, tức là ngược hẳn với bắp cải. Lý do là nhôm. Chỉ trong đất chua, nhôm mới tan đủ nhiều để rễ hút được, rồi vào cánh hoa nó kết hợp với sắc tố và làm hoa hóa xanh. Vì vậy, người làm vườn muốn có hoa xanh thì không nhuộm hoa, mà làm cho đất chua hơn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Your stomach makes about one and a half liters of sour juice a day. A layer of slime protects it from its own acid!",
+    "vi": "Mỗi ngày dạ dày của bạn tiết ra khoảng một lít rưỡi dịch chua. Một lớp chất nhầy bảo vệ nó khỏi chính acid của mình!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "acid",
+        "vi": "acid"
+      },
+      "meaning": {
+        "en": "a substance that gives off hydrogen ions, like lemon juice",
+        "vi": "chất nhả ra ion hydrogen, như nước chanh"
+      }
+    },
+    {
+      "term": {
+        "en": "base",
+        "vi": "bazơ"
+      },
+      "meaning": {
+        "en": "the opposite of an acid, like soapy water",
+        "vi": "chất ngược lại với acid, như nước xà phòng"
+      }
+    },
+    {
+      "term": {
+        "en": "pH",
+        "vi": "độ pH"
+      },
+      "meaning": {
+        "en": "a number that tells how acidic something is",
+        "vi": "con số cho biết một chất có tính acid đến đâu"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which of these is a base?",
+        "vi": "Thứ nào trong số này là bazơ?"
+      },
+      "choices": [
+        {
+          "en": "Vinegar",
+          "vi": "Giấm"
+        },
+        {
+          "en": "Lemon",
+          "vi": "Chanh"
+        },
+        {
+          "en": "Soap",
+          "vi": "Xà phòng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Soapy water is slippery and turns cabbage juice blue or green. Lemon and vinegar are acids.",
+        "vi": "Nước xà phòng trơn và làm nước bắp cải tím hóa xanh. Chanh và giấm là acid."
+      }
+    },
+    {
+      "question": {
+        "en": "How can you safely find out if something is an acid?",
+        "vi": "Làm sao biết một chất có phải acid không mà vẫn an toàn?"
+      },
+      "choices": [
+        {
+          "en": "Test it with cabbage juice",
+          "vi": "Thử bằng nước bắp cải tím"
+        },
+        {
+          "en": "Taste a very small drop",
+          "vi": "Nếm thử một giọt nhỏ"
+        },
+        {
+          "en": "Rub a little on the skin",
+          "vi": "Xoa một ít lên da tay"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The juice changes color. Never taste or touch unknown things, they could burn you.",
+        "vi": "Nước bắp cải đổi màu. Đừng nếm hay chạm vào chất lạ, chúng có thể làm bạn bỏng."
+      }
+    }
+  ],
+  "related": [
+    "why-baking-soda-fizzes",
+    "how-soap-works",
+    "how-yogurt-thickens"
+  ],
+  "sources": [
+    {
+      "title": "pH and water (US Geological Survey)",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/ph-and-water"
+    },
+    {
+      "title": "pH (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/PH"
+    },
+    {
+      "title": "Acid (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Acid"
+    },
+    {
+      "title": "pH indicator (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/PH_indicator"
+    },
+    {
+      "title": "Gastric acid (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gastric_acid"
+    },
+    {
+      "title": "Clitoria ternatea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Clitoria_ternatea"
+    }
+  ]
+}

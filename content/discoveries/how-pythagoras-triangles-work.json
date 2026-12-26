@@ -1,0 +1,196 @@
+{
+  "slug": "how-pythagoras-triangles-work",
+  "category": "science",
+  "color": "sky",
+  "icon": "📐",
+  "title": {
+    "en": "Pythagoras Was Not the First",
+    "vi": "Pythagoras không phải người đầu tiên"
+  },
+  "hook": {
+    "en": "The most famous rule about triangles is far older than the man it is named after.",
+    "vi": "Quy tắc nổi tiếng nhất về hình tam giác có từ rất lâu trước người mà nó mang tên."
+  },
+  "search": {
+    "en": [
+      "triangle",
+      "theorem",
+      "right angle",
+      "square",
+      "Babylon",
+      "geometry",
+      "proof"
+    ],
+    "vi": [
+      "tam giác vuông",
+      "định lý",
+      "hình vuông",
+      "góc vuông",
+      "Pi-ta-go",
+      "Babylon",
+      "hình học"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a white right triangle with a square of tiles on each side. The squares have 9 orange, 16 blue and 25 green tiles",
+      "vi": "Hình vẽ: một tam giác vuông màu trắng, mỗi cạnh có một hình vuông lát gạch. Các hình vuông có 9 ô cam, 16 ô xanh dương và 25 ô xanh lá"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A clay tablet from ancient Iraq already uses this rule. It is well over 3,000 years old. Who probably wrote it?",
+      "vi": "Một tấm đất sét ở Iraq cổ đại đã dùng quy tắc này. Nó hơn 3.000 năm tuổi. Ai có lẽ đã viết nó?"
+    },
+    "choices": [
+      {
+        "en": "A king planning his palace",
+        "vi": "Một vị vua đang tính xây cung điện"
+      },
+      {
+        "en": "A student doing an exercise",
+        "vi": "Một học trò đang làm bài tập"
+      },
+      {
+        "en": "Pythagoras on a long journey",
+        "vi": "Pythagoras trong một chuyến đi xa"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The tablet is small and round, made to be held in the hand, and the writing is large. Experts take it for a pupil's work.",
+      "vi": "Tấm đất sét nhỏ và tròn, vừa để cầm trong tay, còn chữ thì viết to. Các chuyên gia cho rằng đó là bài của một học trò."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look at the picture. There is a triangle in the middle, and each side has a square made of tiles.\n\nCount the tiles! The small square has 9. The next one has 16. And the biggest has 25. Now add: 9 and 16 make 25. The two smaller squares are exactly as big as the biggest one!\n\nThis works for every triangle with a square corner, like the corner of a book.\n\nPeople call it the rule of Pythagoras. But pupils in ancient Iraq learned it more than a thousand years before he was born!",
+      "explorer": "Take a triangle with one square corner, called a right angle. Say the two short sides are 3 and 4 long. Then the longest side is exactly 5. Why? Because 3 times 3 is 9, 4 times 4 is 16, and together that makes 25, which is 5 times 5.\n\nIt works for every right triangle. That is useful! Walk around two sides of a field, 30 meters and then 40, and you go 70 meters. Straight across the corner it is only 50.\n\nThe rule is named after Pythagoras, a Greek who lived about 2,500 years ago. But scribes in Babylonia, in today's Iraq, had used it for more than a thousand years by then. People in ancient India and China knew it too.\n\nYou can use it to make a right angle. Mark a string into 12 equal parts and pull it into a triangle with sides of 3, 4 and 5. The corner between 3 and 4 is perfectly square.",
+      "adult": "In a right triangle, the squares on the two shorter sides add up to the square on the longest. Many of us remember it as a² + b² = c². Builders use it to check a corner: measure 3 meters along one wall and 4 along the other, and if the distance between the two marks is 5 meters, the corner is square.\n\nThe name is misleading. Historians have found that the rule was widely used in Babylonia between the 20th and 16th centuries BC, more than a thousand years before Pythagoras was born. A small round tablet, now at Yale, shows a square with its diagonals. The number written on it matches the true diagonal to better than one part in a million. It was probably the work of a student.\n\nWhat did Pythagoras himself do? Nobody can say. In the Greek writings that survive from the first five centuries after him, no great geometrical discovery is credited to him by name. The rule was also written down in ancient India, and an old Chinese text explains it for the triangle with sides 3, 4 and 5.\n\nOne popular story needs care. It is often said that Egyptian surveyors made right angles with a rope of 12 equal parts. The trick works, but there is no surviving evidence that they used it. The idea was a historian's guess from 1882.",
+      "deep_dive": "A rule that holds for a few triangles is an observation. To know that it always holds, you need a proof, and this theorem has more known proofs than almost any other. One book alone collects 370.\n\nOne of the prettiest needs only paper. Cut out four identical right triangles with short sides a and b and long side c. Lay them inside a big square with sides of a + b, one in each corner, so that a tilted square is left open in the middle. Its side is c, so its area is c². Now slide the triangles together into two rectangles. The space left open consists of two squares with areas a² and b². The big square and the four triangles have not changed, so the open space must be the same: a² + b² = c².\n\nDid the Babylonians have a proof? None is known from their tablets, but they clearly had a method. The tablet Plimpton 322, from about 1800 BC, lists 15 rows of numbers that belong to right triangles, some of them very large. What the table was for is still disputed.\n\nThe story goes on. For a long time many thought that trigonometry could not prove the theorem, because it seems to rest on the theorem itself. That would be going around in a circle. In 2022 Calcea Johnson and Ne'Kiya Jackson, two high school students in New Orleans, found a way that avoids the circle. Only two professional mathematicians had managed that before. In 2024 the two published ten proofs, nine of them completely new.\n\nThe theorem has one important limit: it holds on a flat surface. On a globe, a triangle can have three right angles, and there the sum no longer works."
+    },
+    "vi": {
+      "kids": "Bạn nhìn hình nhé. Ở giữa có một hình tam giác, và mỗi cạnh có một hình vuông lát gạch.\n\nBạn đếm gạch xem! Hình vuông nhỏ có 9 ô. Hình tiếp theo có 16 ô. Còn hình to nhất có 25 ô. Giờ hãy cộng lại: 9 với 16 là 25. Hai hình vuông nhỏ cộng lại đúng bằng hình to nhất!\n\nMọi tam giác có một góc vuông, giống như góc quyển sách, đều như thế.\n\nNgười ta gọi đó là định lý Pythagoras. Nhưng học trò ở Iraq cổ đại đã học quy tắc này hơn một nghìn năm trước khi ông ra đời!",
+      "explorer": "Hãy lấy một tam giác có một góc vuông. Giả sử hai cạnh ngắn dài 3 và 4. Khi đó cạnh dài nhất đúng bằng 5. Vì sao? Vì 3 nhân 3 là 9, 4 nhân 4 là 16, cộng lại được 25, mà 25 chính là 5 nhân 5.\n\nMọi tam giác vuông đều như vậy. Điều này rất có ích! Nếu bạn đi vòng theo hai cạnh của một sân bóng, 30 mét rồi 40 mét, bạn đi hết 70 mét. Còn đi chéo thẳng qua góc sân thì chỉ mất 50 mét.\n\nQuy tắc này mang tên Pythagoras, một người Hy Lạp sống cách đây khoảng 2.500 năm. Nhưng trước đó hơn một nghìn năm, những người chép chữ ở Babylonia, thuộc Iraq ngày nay, đã dùng nó rồi. Người Ấn Độ và Trung Quốc cổ đại cũng biết.\n\nBạn có thể dùng nó để tạo một góc vuông. Hãy đánh dấu sợi dây thành 12 đoạn bằng nhau rồi kéo thành tam giác có các cạnh 3, 4 và 5 đoạn. Góc nằm giữa cạnh 3 và cạnh 4 sẽ vuông chằn chặn.",
+      "adult": "Trong một tam giác vuông, tổng bình phương hai cạnh ngắn bằng bình phương cạnh dài nhất. Nhiều người trong chúng ta nhớ nó dưới dạng a² + b² = c². Thợ xây dùng nó để kiểm tra góc nhà: đo 3 mét dọc một bức tường, 4 mét dọc bức tường kia, nếu khoảng cách giữa hai vạch là 5 mét thì góc ấy vuông.\n\nCái tên của định lý dễ gây hiểu lầm. Các nhà sử học nhận thấy quy tắc này được dùng rộng rãi ở Babylonia từ thế kỷ 20 đến thế kỷ 16 trước Công nguyên, hơn một nghìn năm trước khi Pythagoras ra đời. Một tấm đất sét nhỏ hình tròn, nay ở Đại học Yale, vẽ một hình vuông cùng hai đường chéo. Con số ghi trên đó khớp với độ dài thật của đường chéo, sai chưa tới một phần triệu. Đó có lẽ là bài làm của một học trò.\n\nVậy bản thân Pythagoras đã làm gì? Không ai dám chắc. Trong các tác phẩm Hy Lạp còn lại từ năm thế kỷ đầu sau thời ông, không chỗ nào ghi đích danh ông là người có một khám phá hình học lớn. Quy tắc này cũng được chép lại ở Ấn Độ cổ đại, và một cuốn sách cổ của Trung Quốc giải thích nó cho tam giác có các cạnh 3, 4 và 5.\n\nCó một câu chuyện phổ biến cần dè dặt. Người ta hay kể rằng thợ đo đất Ai Cập tạo góc vuông bằng sợi dây chia 12 đoạn đều nhau. Mẹo này đúng, nhưng không còn bằng chứng nào cho thấy họ đã dùng nó. Đó là phỏng đoán của một nhà sử học năm 1882.",
+      "deep_dive": "Một quy tắc đúng với vài hình tam giác mới chỉ là điều quan sát được. Muốn biết nó luôn đúng thì phải có chứng minh, và hiếm có định lý nào được chứng minh theo nhiều cách như định lý này. Chỉ riêng một cuốn sách đã gom được 370 cách.\n\nMột trong những cách đẹp nhất chỉ cần giấy. Hãy cắt bốn tam giác vuông giống hệt nhau, có hai cạnh ngắn a và b, cạnh dài c. Đặt chúng vào một hình vuông lớn có cạnh a + b, mỗi góc một hình, sao cho ở giữa còn trống một hình vuông nằm nghiêng. Cạnh của nó là c, nên diện tích là c². Giờ hãy đẩy các tam giác ghép lại thành hai hình chữ nhật. Khoảng trống lúc này gồm hai hình vuông có diện tích a² và b². Hình vuông lớn và bốn tam giác không hề thay đổi, nên khoảng trống phải bằng nhau: a² + b² = c².\n\nNgười Babylonia có chứng minh nào không? Trên các tấm đất sét của họ chưa thấy, nhưng rõ ràng họ có phương pháp. Tấm Plimpton 322, khoảng năm 1800 trước Công nguyên, có 15 hàng số ứng với các tam giác vuông, trong đó có những số rất lớn. Bảng số ấy dùng để làm gì thì đến nay vẫn còn tranh cãi.\n\nCâu chuyện vẫn tiếp diễn. Suốt một thời gian dài, nhiều người cho rằng không thể dùng lượng giác để chứng minh định lý này, vì có vẻ chính lượng giác lại dựa vào nó. Như thế là lý luận vòng tròn. Năm 2022, Calcea Johnson và Ne'Kiya Jackson, hai học sinh trung học ở New Orleans, tìm ra cách tránh được vòng tròn ấy. Trước đó chỉ có hai nhà toán học chuyên nghiệp làm được. Năm 2024, hai bạn công bố mười cách chứng minh, trong đó có chín cách hoàn toàn mới.\n\nĐịnh lý có một giới hạn quan trọng: nó chỉ đúng trên mặt phẳng. Trên quả địa cầu, một tam giác có thể có tới ba góc vuông, và khi đó phép cộng không còn đúng nữa."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 2022 two high school students in New Orleans found a new kind of proof for this ancient rule. Two years later they published ten proofs!",
+    "vi": "Năm 2022, hai học sinh trung học ở New Orleans tìm ra một kiểu chứng minh mới cho quy tắc cổ xưa này. Hai năm sau, hai bạn công bố mười cách chứng minh!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "right angle",
+        "vi": "góc vuông"
+      },
+      "meaning": {
+        "en": "a square corner, like the corner of a book",
+        "vi": "góc giống như góc của một quyển sách"
+      }
+    },
+    {
+      "term": {
+        "en": "theorem",
+        "vi": "định lý"
+      },
+      "meaning": {
+        "en": "a rule in math that has been proved",
+        "vi": "quy tắc toán học đã được chứng minh"
+      }
+    },
+    {
+      "term": {
+        "en": "proof",
+        "vi": "chứng minh"
+      },
+      "meaning": {
+        "en": "steps of thinking that show a rule is always true",
+        "vi": "các bước suy luận cho thấy một quy tắc luôn đúng"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "The two smaller squares have 9 and 16 tiles. How many does the biggest square have?",
+        "vi": "Hai hình vuông nhỏ có 9 và 16 ô gạch. Hình vuông to nhất có bao nhiêu ô?"
+      },
+      "choices": [
+        {
+          "en": "20",
+          "vi": "20"
+        },
+        {
+          "en": "30",
+          "vi": "30"
+        },
+        {
+          "en": "25",
+          "vi": "25"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "9 and 16 make 25. The two smaller squares together are exactly as big as the biggest one.",
+        "vi": "9 với 16 là 25. Hai hình vuông nhỏ cộng lại đúng bằng hình to nhất."
+      }
+    },
+    {
+      "question": {
+        "en": "For which triangles does this rule always work?",
+        "vi": "Quy tắc này luôn đúng với những tam giác nào?"
+      },
+      "choices": [
+        {
+          "en": "Those with a square corner",
+          "vi": "Tam giác có một góc vuông"
+        },
+        {
+          "en": "Those with three equal sides",
+          "vi": "Tam giác có ba cạnh bằng nhau"
+        },
+        {
+          "en": "Those that are very small",
+          "vi": "Tam giác thật là bé"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "A square corner is called a right angle. You can find one on every page of a book.",
+        "vi": "Góc giống như góc quyển sách gọi là góc vuông. Trang sách nào cũng có."
+      }
+    }
+  ],
+  "related": [
+    "how-ancient-people-measured-earth",
+    "how-writing-began",
+    "great-pyramid",
+    "how-maps-got-better"
+  ],
+  "sources": [
+    {
+      "title": "Pythagoras's theorem in Babylonian mathematics (University of St Andrews)",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/"
+    },
+    {
+      "title": "Pythagorean theorem (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem"
+    },
+    {
+      "title": "YBC 7289 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/YBC_7289"
+    },
+    {
+      "title": "Knotted cord (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Knotted_cord"
+    },
+    {
+      "title": "New proofs of Pythagoras' theorem (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1062333"
+    }
+  ]
+}
