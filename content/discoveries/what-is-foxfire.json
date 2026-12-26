@@ -8,8 +8,8 @@
     "vi": "Lửa cáo là gì?"
   },
   "hook": {
-    "en": "Rotten wood can glow at night. It once even lit up the dials in a submarine.",
-    "vi": "Gỗ mục có thể phát sáng trong đêm. Nó từng soi sáng kim đồng hồ trong một tàu ngầm."
+    "en": "In the dark forest, an old piece of wood may glow. Who or what is behind it?",
+    "vi": "Giữa rừng tối, một khúc gỗ mục có thể phát sáng. Ai hay cái gì đứng sau chuyện này?"
   },
   "search": {
     "en": [
@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "Why can rotten wood glow at night?",
-      "vi": "Vì sao gỗ mục có thể phát sáng vào ban đêm?"
+      "en": "In 1775, an inventor used bits of glowing wood as lamps. When did they go out?",
+      "vi": "Năm 1775, một nhà phát minh dùng những mẩu gỗ phát sáng làm đèn. Khi nào chúng tắt?"
     },
     "choices": [
       {
-        "en": "Fireflies sleep inside",
-        "vi": "Đom đóm ngủ bên trong"
+        "en": "When it rained hard",
+        "vi": "Khi trời mưa to"
       },
       {
-        "en": "A fungus lives in it",
-        "vi": "Có nấm sống trong gỗ"
+        "en": "When it got very cold",
+        "vi": "Khi trời quá lạnh"
       },
       {
-        "en": "It has stored sunlight",
-        "vi": "Gỗ tích trữ ánh nắng"
+        "en": "When the moon came up",
+        "vi": "Khi mặt trăng mọc lên"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "Some fungi make their own light. When they grow through wood, the wood seems to glow.",
-      "vi": "Một số loài nấm tự tạo ra ánh sáng. Khi chúng mọc khắp khúc gỗ, gỗ trông như phát sáng."
+      "en": "The light is made by a fungus that lives in the wood. In the cold of November, the glow failed.",
+      "vi": "Ánh sáng ấy do một loài nấm sống trong gỗ tạo ra. Đến tháng 11 trời trở lạnh thì nó tắt."
     }
   },
   "body": {
