@@ -1,0 +1,210 @@
+{
+  "slug": "gravitational-waves",
+  "category": "space",
+  "color": "space",
+  "icon": "🌊",
+  "title": {
+    "en": "Ripples in Space",
+    "vi": "Gợn sóng của không gian"
+  },
+  "hook": {
+    "en": "Two black holes crashed together. More than a billion years later, the news reached us.",
+    "vi": "Ở rất xa, hai hố đen đâm vào nhau. Hơn một tỉ năm sau, tin ấy mới tới chỗ chúng ta."
+  },
+  "search": {
+    "en": [
+      "gravity",
+      "black holes",
+      "LIGO",
+      "Einstein",
+      "spacetime",
+      "collision",
+      "neutron stars"
+    ],
+    "vi": [
+      "sóng hấp dẫn",
+      "hố đen",
+      "LIGO",
+      "Einstein",
+      "va chạm",
+      "sao neutron"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Artist's impression of two neutron stars merging: a blinding white and blue burst of light with glowing blue clouds and ripples around it",
+      "vi": "Hình họa sĩ vẽ hai sao neutron nhập vào nhau: một chớp sáng trắng xanh chói lòa, xung quanh là những đám mây và gợn sóng màu xanh"
+    },
+    "credit": "ESO/L. Calçada/M. Kornmesser",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.eso.org/public/images/eso1733a/"
+  },
+  "guess": {
+    "question": {
+      "en": "When black holes crash, ripples run through space. Some are passing through you right now! What do they do to your body?",
+      "vi": "Khi các hố đen đâm nhau, không gian gợn sóng. Có những gợn đang đi xuyên qua bạn ngay lúc này! Chúng làm gì cơ thể bạn?"
+    },
+    "choices": [
+      {
+        "en": "They make it glow a little",
+        "vi": "Làm nó sáng lên một chút"
+      },
+      {
+        "en": "They stretch it a tiny bit",
+        "vi": "Kéo giãn nó một tí tẹo"
+      },
+      {
+        "en": "They tickle your stomach",
+        "vi": "Làm nó buồn cười vì nhột"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "You are stretched and squeezed by much less than the width of an atom. Nobody can feel that.",
+      "vi": "Bạn bị kéo ra rồi ép lại, nhưng ít hơn bề rộng một nguyên tử rất nhiều. Không ai cảm thấy được."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Throw a stone into a pond. Ripples run over the water in circles.\n\nSpace can ripple too! It happens when very heavy things race around each other. Long ago, two black holes did that. Closer, closer, crash! Ripples ran off in all directions, as fast as light.\n\nThey stretch and squeeze everything on their way, even you. But only by a teeny tiny bit, so you feel nothing.\n\nIn 2015, people noticed such ripples for the first time. They needed a huge, clever measuring machine with laser light.",
+      "explorer": "Albert Einstein worked out in 1916 that such waves had to exist. But he doubted that anybody would ever be able to measure them. It took almost 100 years.\n\nThe machine is called LIGO. It has two arms, each four kilometers long, which meet in a corner like the letter L. A laser beam is split and sent down both arms. Mirrors at the ends send the light back. If a wave passes, one arm becomes a bit longer and the other a bit shorter. Then the two halves of the light no longer fit together exactly.\n\nA passing truck can shake the mirrors, too. So there are two such machines, 3,000 kilometers apart. Only a signal that both of them notice counts.\n\nOn September 14, 2015, it happened. The signal lasted just a fifth of a second. Turned into sound, it is like the chirp of a bird.",
+      "adult": "\"Measuring\" is almost too weak a word. At its best, LIGO notices when its four-kilometer arms change by one ten-thousandth of the width of a proton, a tiny part of an atom. That is like measuring the distance to the nearest star and noticing that it has grown by the width of a hair.\n\nThe people involved did not trust their luck at first. Now and then, a few colleagues had secretly slipped fake signals into the data to test whether the others were paying attention. This time, it was no exercise. Two black holes had circled each other faster and faster and merged. In the last moments, they radiated more power than all the stars in the observable universe together. It was not light, though. It was pure trembling of space, and it was on the way to us for 1.3 billion years.\n\nTwo years later came an event that could be heard and seen. In August 2017, two neutron stars merged, the very dense remains of dead stars. Less than two seconds after the wave, a flash of gamma rays arrived. About 70 observatories swung around and watched the wreckage glow. In its light they found signs of freshly made heavy elements. So some of the gold in the world may come from crashes like this one.\n\nFor centuries, astronomy could only look. Now it has a second sense.",
+      "deep_dive": "What exactly ripples there? In Einstein's theory, space and time are not an empty stage but something that can bend. Mass curves it, and we feel this curvature as gravity. When masses speed up, the change travels outward at the speed of light. Strictly speaking, you also send out gravitational waves when you wave your hand. They are just hopelessly weak.\n\nThere was indirect evidence long before 2015. In 1974, Russell Hulse and Joseph Taylor discovered two neutron stars circling each other. Their orbit shrinks year after year, exactly as it must if the pair is losing energy to waves.\n\nThe signals reveal a lot. The pitch and its rise tell how heavy the objects were, and the strength tells how far away. The direction comes from comparing the arrival times. In 2015, the wave reached the station in Louisiana seven thousandths of a second before the one in Washington State. A third detector, Virgo in Italy, narrows down the place much further. In Japan, there is a fourth, KAGRA.\n\nOnce a single event was a sensation. By May 2026, the teams had listed 390 of them. Most are pairs of black holes, and some are heavier than the usual theories of dying stars allow. Some of these giants may themselves have come from earlier mergers.\n\nAt the moment, the detectors are being improved. The next period of observation is to begin in January 2027. But on the ground, slow waves are drowned out by the Earth's own rumbling. For these, Europe is building LISA with help from NASA. From about 2035, three spacecraft are to fly in a triangle with sides 2.5 million kilometers long and exchange laser beams. They would be able to notice the mergers of giant black holes in the centers of galaxies.\n\nLight cannot tell us about such events if nothing shines. Two black holes in empty space may meet in complete darkness. Only the trembling gives them away."
+    },
+    "vi": {
+      "kids": "Ném hòn đá xuống ao, những vòng sóng sẽ lan ra trên mặt nước.\n\nKhông gian cũng gợn sóng được đấy! Chuyện ấy xảy ra khi những vật cực nặng lao vòng quanh nhau. Ngày xửa ngày xưa, có hai hố đen đã làm thế. Gần hơn, gần hơn nữa, rầm! Các gợn sóng tỏa đi mọi hướng, nhanh bằng ánh sáng.\n\nĐi tới đâu, chúng kéo giãn rồi ép lại mọi thứ tới đó, kể cả bạn. Nhưng chỉ một tí tẹo teo thôi, nên bạn chẳng thấy gì.\n\nNăm 2015, lần đầu tiên con người nhận ra những gợn sóng ấy. Phải có một cỗ máy đo khổng lồ và tinh khôn, dùng tia laser.",
+      "explorer": "Năm 1916, Albert Einstein tính ra rằng phải có loại sóng này. Nhưng chính ông cũng nghi ngờ, không biết có ai đo được nó không. Mất gần 100 năm mới làm được.\n\nCỗ máy ấy tên là LIGO. Nó có hai cánh tay, mỗi cánh dài bốn kilômét, gặp nhau ở một góc như chữ L. Một tia laser được tách đôi rồi gửi dọc theo hai cánh. Gương ở cuối đường hắt ánh sáng trở lại. Nếu có sóng đi qua, một cánh dài ra một chút, cánh kia ngắn lại một chút. Khi ấy, hai nửa tia sáng không còn khớp nhau hoàn toàn.\n\nXe tải chạy ngang cũng làm gương rung. Vì vậy, người ta xây hai cỗ máy như thế, cách nhau 3.000 kilômét. Chỉ tín hiệu nào cả hai cùng nhận ra thì mới tính.\n\nNgày 14 tháng 9 năm 2015, chuyện ấy đã xảy ra. Tín hiệu chỉ kéo dài một phần năm giây. Đổi thành âm thanh, nó nghe như tiếng chim chiếp.",
+      "adult": "Gọi là \"đo\" thì gần như còn quá nhẹ. Lúc nhạy nhất, LIGO nhận ra được khi cánh tay bốn kilômét của nó thay đổi một phần mười nghìn bề rộng của proton, một mẩu tí xíu trong nguyên tử. Việc này giống như đo khoảng cách tới ngôi sao gần nhất rồi phát hiện nó vừa dài thêm một sợi tóc.\n\nThoạt đầu, những người trong cuộc không dám tin vào vận may. Thỉnh thoảng, vài đồng nghiệp vẫn bí mật cài tín hiệu giả vào dữ liệu để thử xem mọi người có để ý không. Lần này thì không phải diễn tập. Hai hố đen đã quay quanh nhau mỗi lúc một nhanh rồi nhập làm một. Trong những khoảnh khắc cuối, chúng tỏa ra công suất lớn hơn tất cả các ngôi sao trong vũ trụ quan sát được cộng lại. Nhưng đó không phải là ánh sáng. Đó thuần túy là sự rung động của không gian, đi 1,3 tỉ năm mới tới chỗ ta.\n\nHai năm sau, có một sự kiện vừa \"nghe\" vừa nhìn được. Tháng 8 năm 2017, hai sao neutron, tức là xác cực đặc của những ngôi sao đã chết, nhập vào nhau. Chưa đầy hai giây sau sóng, một chớp tia gamma cũng tới. Khoảng 70 đài quan sát quay về phía đó, ngắm đống tàn tích phát sáng. Trong ánh sáng ấy, họ tìm thấy dấu hiệu của những nguyên tố nặng vừa mới sinh ra. Vậy nên một phần vàng trên đời có thể đến từ những vụ va chạm như thế.\n\nSuốt nhiều thế kỷ, ngành thiên văn chỉ biết nhìn. Giờ đây, nó có thêm một giác quan thứ hai.",
+      "deep_dive": "Chính xác thì cái gì đang gợn sóng? Theo thuyết của Einstein, không gian và thời gian không phải là một sân khấu trống rỗng mà là thứ có thể uốn cong. Khối lượng làm nó cong đi, và ta cảm nhận độ cong ấy là trọng lực. Khi các khối lượng tăng tốc, sự thay đổi lan ra ngoài với tốc độ ánh sáng. Nói cho đúng thì lúc bạn vẫy tay, bạn cũng phát ra sóng hấp dẫn. Có điều nó yếu đến mức vô vọng.\n\nBằng chứng gián tiếp đã có từ rất lâu trước năm 2015. Năm 1974, Russell Hulse và Joseph Taylor phát hiện hai sao neutron quay quanh nhau. Quỹ đạo của chúng thu nhỏ dần qua từng năm, đúng như phải thế nếu cặp sao đang mất năng lượng cho sóng.\n\nCác tín hiệu tiết lộ nhiều điều. Độ cao của \"âm\" và cách nó tăng lên cho biết các vật nặng bao nhiêu, còn độ mạnh cho biết chúng ở xa đến đâu. Muốn biết hướng thì so thời điểm sóng tới từng nơi. Năm 2015, sóng đến trạm ở bang Louisiana sớm hơn trạm ở bang Washington bảy phần nghìn giây. Máy dò thứ ba là Virgo ở Ý giúp khoanh vùng hẹp hơn nhiều. Nhật Bản có máy thứ tư, tên là KAGRA.\n\nNgày trước, chỉ một sự kiện đã gây chấn động. Đến tháng 5 năm 2026, các nhóm đã liệt kê được 390 sự kiện. Phần lớn là những cặp hố đen, trong đó có những hố đen nặng hơn mức mà các lý thuyết thông thường về cái chết của sao cho phép. Vài gã khổng lồ này có thể chính là kết quả của những lần sáp nhập trước đó.\n\nHiện nay, các máy dò đang được nâng cấp. Đợt quan sát tiếp theo dự kiến bắt đầu vào tháng 1 năm 2027. Nhưng ở mặt đất, những sóng chậm bị tiếng rung của chính Trái Đất át mất. Để bắt chúng, châu Âu đang chế tạo LISA với sự góp sức của NASA. Từ khoảng năm 2035, ba con tàu sẽ bay thành hình tam giác, mỗi cạnh dài 2,5 triệu kilômét, và chiếu laser cho nhau. Chúng có thể nhận ra các vụ sáp nhập của những hố đen khổng lồ ở tâm thiên hà.\n\nÁnh sáng chẳng kể được gì về những sự kiện ấy nếu không có thứ gì phát sáng. Hai hố đen giữa khoảng không có thể gặp nhau trong bóng tối hoàn toàn. Chỉ có sự rung động mới để lộ chúng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Turned into sound, the first signal is a short chirp, almost like a little bird!",
+    "vi": "Đổi thành âm thanh, tín hiệu đầu tiên là một tiếng chiếp ngắn, gần giống tiếng chim non!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "black hole",
+        "vi": "hố đen"
+      },
+      "meaning": {
+        "en": "A place with such strong gravity that not even light can get out.",
+        "vi": "Nơi có lực hút mạnh đến nỗi ánh sáng cũng không thoát ra được."
+      }
+    },
+    {
+      "term": {
+        "en": "neutron star",
+        "vi": "sao neutron"
+      },
+      "meaning": {
+        "en": "The small, very heavy rest of a big star that has exploded.",
+        "vi": "Phần còn lại nhỏ mà cực nặng của một ngôi sao lớn đã nổ."
+      }
+    },
+    {
+      "term": {
+        "en": "laser",
+        "vi": "laser"
+      },
+      "meaning": {
+        "en": "A device that makes a very narrow and even beam of light.",
+        "vi": "Thiết bị tạo ra một tia sáng rất hẹp và đều."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How fast do the ripples run through space?",
+        "vi": "Các gợn sóng lan đi trong không gian nhanh cỡ nào?"
+      },
+      "choices": [
+        {
+          "en": "As fast as light",
+          "vi": "Nhanh như ánh sáng"
+        },
+        {
+          "en": "As fast as a car",
+          "vi": "Nhanh như ô tô"
+        },
+        {
+          "en": "As fast as a snail",
+          "vi": "Nhanh như ốc sên"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Even so, they were on their way for more than a billion years.",
+        "vi": "Dù vậy, chúng vẫn phải đi hơn một tỉ năm mới tới nơi."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the first signal sound like when it is turned into sound?",
+        "vi": "Khi đổi thành âm thanh, tín hiệu đầu tiên nghe giống gì?"
+      },
+      "choices": [
+        {
+          "en": "A barking dog",
+          "vi": "Tiếng chó sủa"
+        },
+        {
+          "en": "A church bell",
+          "vi": "Tiếng chuông ngân"
+        },
+        {
+          "en": "A chirping bird",
+          "vi": "Tiếng chim chiếp"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It lasted only a fifth of a second.",
+        "vi": "Nó chỉ kéo dài một phần năm giây."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-neutron-star",
+    "time-near-black-holes",
+    "what-is-gravity",
+    "how-black-holes-were-photographed"
+  ],
+  "sources": [
+    {
+      "title": "What are Gravitational Waves?, LIGO Caltech",
+      "url": "https://www.ligo.caltech.edu/page/what-are-gw"
+    },
+    {
+      "title": "Facts, LIGO Caltech",
+      "url": "https://www.ligo.caltech.edu/page/facts"
+    },
+    {
+      "title": "What Is a Gravitational Wave?, NASA Space Place",
+      "url": "https://spaceplace.nasa.gov/gravitational-waves/en/"
+    },
+    {
+      "title": "GWTC-5.0: Updated Catalog, LIGO-Virgo-KAGRA",
+      "url": "https://ligo.org/gwtc-5-0-updated-ligo-virgo-kagra-catalog-sets-new-records-in-precision-gravitational-wave-astronomy/"
+    },
+    {
+      "title": "Observing Run Plans, LIGO, Virgo and KAGRA",
+      "url": "https://observing.docs.ligo.org/plan/"
+    },
+    {
+      "title": "First observation of gravitational waves, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves"
+    },
+    {
+      "title": "GW170817, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GW170817"
+    },
+    {
+      "title": "Laser Interferometer Space Antenna, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Laser_Interferometer_Space_Antenna"
+    }
+  ]
+}

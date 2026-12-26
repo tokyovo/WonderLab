@@ -1,0 +1,210 @@
+{
+  "slug": "what-is-space-junk",
+  "category": "space",
+  "color": "earth",
+  "icon": "🗑️",
+  "title": {
+    "en": "What Is Space Junk?",
+    "vi": "Rác vũ trụ là gì?"
+  },
+  "hook": {
+    "en": "Nobody can sweep up here, and the trash flies faster than any bullet.",
+    "vi": "Trên đó chẳng ai quét dọn được, mà rác thì bay nhanh hơn mọi viên đạn."
+  },
+  "search": {
+    "en": [
+      "trash",
+      "satellite",
+      "debris",
+      "rocket parts",
+      "space station",
+      "collision",
+      "pollution"
+    ],
+    "vi": [
+      "vệ tinh hỏng",
+      "mảnh vỡ",
+      "tên lửa",
+      "trạm vũ trụ",
+      "va chạm",
+      "ô nhiễm"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Computer picture of the Earth in 2019 with thousands of white dots around it. Each dot is a tracked object, drawn much too big",
+      "vi": "Hình máy tính vẽ Trái Đất năm 2019 với hàng nghìn chấm trắng vây quanh. Mỗi chấm là một vật được theo dõi, vẽ to hơn thật rất nhiều"
+    },
+    "credit": "NASA ODPO",
+    "license": "Public domain",
+    "sourceUrl": "https://orbitaldebris.jsc.nasa.gov/photo-gallery/"
+  },
+  "guess": {
+    "question": {
+      "en": "In 1983, something chipped the window of a space shuttle in orbit. What was it?",
+      "vi": "Năm 1983, có thứ gì đó làm mẻ cửa kính một tàu con thoi đang bay. Đó là gì?"
+    },
+    "choices": [
+      {
+        "en": "A tiny bit of paint",
+        "vi": "Một mẩu sơn bé tí"
+      },
+      {
+        "en": "A lost wrench",
+        "vi": "Một chiếc cờ lê đánh rơi"
+      },
+      {
+        "en": "A pebble from the Moon",
+        "vi": "Một viên sỏi từ Mặt Trăng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The paint had come off a spacecraft. At such a speed, even a fleck can make a pit 4 millimeters wide in the glass.",
+      "vi": "Mẩu sơn ấy bong ra từ một tàu vũ trụ. Bay nhanh như thế thì mẩu sơn cũng khoét được vết lõm 4 milimét trên kính."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Old satellites, empty rockets, lost screws: people have left a lot of trash around the Earth. We call it space junk.\n\nThe junk does not lie still. It races around the world. Even a bit of paint can hurt a spaceship, because it is so fast! That happened to a space shuttle. A fleck of paint made a little pit in its window.\n\nPeople on the ground watch the big pieces with radar. If one comes too close to the space station, the station moves out of the way.",
+      "explorer": "Space junk is everything that people have left in orbit and no longer need. In November 2026, the European Space Agency counted about 47,600 objects big enough to follow from the ground. Only about 15,700 of them were working satellites.\n\nThe small stuff is the bigger worry. There may be 1.5 million pieces between the size of a marble and the size of an orange. They are too small to be followed, and much too fast to dodge. Junk near the Earth flies seven to eight kilometers every second.\n\nThe International Space Station wears shields that can stop bits up to about one centimeter. For large pieces, it steps aside. By August 2026 it had done that 41 times.\n\nDoes junk ever come down? Yes, if it flies low. Thin air slows it until it burns up. But at 800 kilometers this often takes centuries.",
+      "adult": "On February 10, 2009, two satellites met 789 kilometers above Siberia. One was carrying phone calls. The other had been dead for years. They hit each other at 11.7 kilometers per second, and more than 2,000 pieces large enough to track were later counted. Many of them were still up there 15 years later.\n\nThat is the heart of the problem. Junk makes more junk. In 1978, the NASA scientist Donald Kessler described how this could end: collisions produce fragments, fragments cause collisions, and some orbits become too dangerous to use. The European Space Agency now says that the amount would keep growing even if nobody launched another rocket.\n\nSo what can be done? The best way is not to leave trash in the first place. Rockets can empty their tanks, so that they do not explode later. Satellites can use their last fuel to dive into the air and burn. On average, more than three large objects come down every day.\n\nCleaning up is harder. Europe is building a robot called ClearSpace-1 that should grab a dead satellite and drag it down, at the earliest in 2030. It was first meant to fetch a piece of an old rocket. Then, in 2023, that piece of junk was probably hit by other junk, and a new target had to be found.",
+      "deep_dive": "Why is a fleck of paint dangerous? The energy of a moving thing grows with the square of its speed. In low orbit, junk flies at seven to eight kilometers per second. If two objects cross paths, the difference between their speeds is about 10 kilometers per second on average and can reach 15. That is more than ten times as fast as a bullet.\n\nSize decides what can be done. NASA describes three groups. Below about one centimeter, shields can protect the most important parts of the space station. Above about ten centimeters, radar can follow a piece, and a spacecraft can avoid it. The station normally moves if the risk of a hit is greater than 1 in 10,000. In between lies the awkward group: too big for shields, too small to follow. Models suggest about 1.5 million such pieces, and some 230 million more that are smaller, down to one millimeter. These are estimates, not counts. For robot satellites with thinner walls, even millimeter-sized bits are the greatest danger.\n\nHeight decides how long the trouble lasts. Below 600 kilometers, the last traces of air bring junk down within several years. At 800 kilometers, it often takes centuries. Above 1,000 kilometers, it takes a thousand years or more. Unluckily, junk is densest between about 750 and 1,000 kilometers.\n\nHas Kessler's chain reaction begun? Experts judge this differently. His own later sums suggested that the crowded zone near 1,000 kilometers should already be unstable. Yet there has been only one great crash between two whole satellites, the one of 2009. Some take this as a sign that the danger was overrated. Kessler answered that the early stages are easy to miss, because they may take many years.\n\nAnd could junk fall on you? Most of it burns up in the air. What is left usually drops into an ocean or an empty area, so the risk for any one person is tiny."
+    },
+    "vi": {
+      "kids": "Vệ tinh cũ, tên lửa rỗng, ốc vít đánh rơi: con người đã bỏ lại rất nhiều rác quanh Trái Đất. Ta gọi đó là rác vũ trụ.\n\nRác ấy không nằm yên đâu. Nó lao vun vút quanh Trái Đất. Vì bay quá nhanh, một mẩu sơn cũng làm hỏng được tàu vũ trụ! Chuyện này từng xảy ra với một tàu con thoi. Một mẩu sơn tí xíu đã khoét một vết lõm nhỏ trên cửa kính.\n\nỞ mặt đất, người ta dùng radar canh chừng những mảnh to. Nếu có mảnh nào bay tới quá gần trạm vũ trụ, trạm sẽ tránh sang chỗ khác.",
+      "explorer": "Rác vũ trụ là mọi thứ con người bỏ lại trên quỹ đạo mà không còn dùng nữa. Tháng 11 năm 2026, Cơ quan Vũ trụ châu Âu đếm được khoảng 47.600 vật đủ lớn để theo dõi từ mặt đất. Trong số đó chỉ có khoảng 15.700 vệ tinh còn hoạt động.\n\nĐáng lo hơn lại là những mảnh nhỏ. Có lẽ có tới 1,5 triệu mảnh to từ cỡ viên bi đến cỡ quả cam. Chúng quá nhỏ nên không theo dõi được, mà lại quá nhanh nên không né kịp. Rác ở gần Trái Đất bay mỗi giây bảy đến tám kilômét.\n\nTrạm Vũ trụ Quốc tế có những lớp giáp chặn được mảnh to tới khoảng một xentimét. Gặp mảnh lớn thì trạm phải tránh. Tính đến tháng 8 năm 2026, trạm đã tránh 41 lần.\n\nRác có bao giờ rơi xuống không? Có, nếu nó bay thấp. Không khí loãng hãm nó chậm dần cho đến khi nó cháy hết. Nhưng ở độ cao 800 kilômét, việc ấy thường mất hàng trăm năm.",
+      "adult": "Ngày 10 tháng 2 năm 2009, hai vệ tinh gặp nhau ở độ cao 789 kilômét trên vùng Siberia. Một chiếc đang chuyển các cuộc điện thoại. Chiếc kia đã hỏng từ nhiều năm trước. Chúng đâm nhau ở tốc độ 11,7 kilômét mỗi giây. Về sau người ta đếm được hơn 2.000 mảnh đủ lớn để theo dõi. Mười lăm năm sau, nhiều mảnh vẫn còn ở trên đó.\n\nCái khó nằm ngay ở đây: rác lại sinh ra rác. Năm 1978, nhà khoa học Donald Kessler của NASA mô tả một kết cục đáng ngại. Va chạm tạo ra mảnh vỡ, mảnh vỡ lại gây va chạm, và rồi có những quỹ đạo trở nên quá nguy hiểm, không dùng được nữa. Ngày nay, Cơ quan Vũ trụ châu Âu cho rằng dù không ai phóng thêm tên lửa nào, lượng rác vẫn cứ tăng.\n\nVậy phải làm gì? Tốt nhất là đừng xả rác ngay từ đầu. Tên lửa có thể xả cạn bình nhiên liệu để về sau không phát nổ. Vệ tinh có thể dùng chút nhiên liệu cuối cùng lao xuống khí quyển mà cháy. Tính trung bình, mỗi ngày có hơn ba vật lớn rơi xuống như thế.\n\nDọn dẹp thì khó hơn. Châu Âu đang chế tạo robot ClearSpace-1 để tóm một vệ tinh hỏng rồi kéo nó xuống, sớm nhất là năm 2030. Ban đầu, robot này định đi nhặt một bộ phận của tên lửa cũ. Nhưng năm 2023, chính mảnh rác ấy có lẽ đã bị mảnh rác khác đâm trúng, nên người ta phải chọn mục tiêu mới.",
+      "deep_dive": "Vì sao một mẩu sơn lại nguy hiểm? Năng lượng của một vật đang bay tăng theo bình phương tốc độ. Ở quỹ đạo thấp, rác bay bảy đến tám kilômét mỗi giây. Khi hai vật cắt ngang đường nhau, chúng lao vào nhau với tốc độ trung bình khoảng 10 kilômét mỗi giây, có khi tới 15. Như vậy là nhanh gấp hơn mười lần viên đạn.\n\nKích thước quyết định cách đối phó. NASA chia rác thành ba nhóm. Dưới khoảng một xentimét, các lớp giáp bảo vệ được những phần quan trọng nhất của trạm vũ trụ. Trên khoảng mười xentimét, radar theo dõi được, nên tàu có thể tránh. Trạm thường đổi đường bay nếu nguy cơ va chạm lớn hơn 1 phần 10.000. Khó nhất là nhóm ở giữa: quá to đối với lớp giáp, lại quá nhỏ để theo dõi. Theo mô hình tính toán, có khoảng 1,5 triệu mảnh như vậy, cùng chừng 230 triệu mảnh nhỏ hơn, xuống đến cỡ một milimét. Đây là số ước tính, không phải số đếm được. Với các vệ tinh không người, vỏ mỏng hơn, ngay cả mảnh cỡ milimét cũng là mối nguy lớn nhất.\n\nĐộ cao quyết định rác ở lại bao lâu. Dưới 600 kilômét, chút không khí còn sót lại kéo rác xuống trong vài năm. Ở 800 kilômét, việc ấy thường mất hàng thế kỷ. Trên 1.000 kilômét thì phải một nghìn năm hoặc lâu hơn. Không may, rác lại dày đặc nhất ở khoảng 750 đến 1.000 kilômét.\n\nPhản ứng dây chuyền mà Kessler nói tới đã bắt đầu chưa? Giới chuyên môn đánh giá khác nhau. Về sau, chính ông tính ra rằng vùng đông đúc gần 1.000 kilômét lẽ ra đã mất ổn định rồi. Vậy mà cho tới nay mới chỉ có một vụ đâm lớn giữa hai vệ tinh nguyên vẹn, đó là vụ năm 2009. Có người coi đó là dấu hiệu cho thấy mối nguy đã bị thổi phồng. Kessler đáp rằng giai đoạn đầu rất dễ bị bỏ sót, vì nó có thể kéo dài nhiều năm.\n\nThế rác có rơi trúng bạn không? Phần lớn cháy hết trong không khí. Phần còn lại thường rơi xuống đại dương hay nơi vắng người, nên nguy cơ cho từng người là vô cùng nhỏ."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 2008, a bag of tools floated away from an astronaut during a spacewalk. A stargazer on the ground later saw it fly by, before it burned up!",
+    "vi": "Năm 2008, một túi dụng cụ trôi khỏi tay phi hành gia khi đang làm việc ngoài tàu. Sau đó, một người ngắm sao dưới đất còn thấy nó bay ngang, trước khi nó cháy rụi!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "orbit",
+        "vi": "quỹ đạo"
+      },
+      "meaning": {
+        "en": "The path of something that circles the Earth or another body in space.",
+        "vi": "Đường bay của một vật vòng quanh Trái Đất hay một thiên thể khác."
+      }
+    },
+    {
+      "term": {
+        "en": "radar",
+        "vi": "radar"
+      },
+      "meaning": {
+        "en": "A machine that sends out radio waves and listens for the echo, to find things far away.",
+        "vi": "Máy phát sóng vô tuyến rồi bắt tiếng vọng lại để tìm vật ở xa."
+      }
+    },
+    {
+      "term": {
+        "en": "collision",
+        "vi": "va chạm"
+      },
+      "meaning": {
+        "en": "When two things crash into each other.",
+        "vi": "Khi hai vật đâm vào nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the space station do when a big piece of junk comes too close?",
+        "vi": "Trạm vũ trụ làm gì khi một mảnh rác to bay tới quá gần?"
+      },
+      "choices": [
+        {
+          "en": "It catches it in a net",
+          "vi": "Giăng lưới bắt lấy"
+        },
+        {
+          "en": "It moves out of the way",
+          "vi": "Tránh sang chỗ khác"
+        },
+        {
+          "en": "It turns off its lights",
+          "vi": "Tắt hết đèn đi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "People on the ground watch the big pieces and warn the crew in time.",
+        "vi": "Người ở mặt đất canh chừng những mảnh to và kịp báo cho phi hành đoàn."
+      }
+    },
+    {
+      "question": {
+        "en": "What floated away from an astronaut in 2008?",
+        "vi": "Năm 2008, thứ gì trôi khỏi tay một phi hành gia?"
+      },
+      "choices": [
+        {
+          "en": "A birthday cake",
+          "vi": "Một chiếc bánh sinh nhật"
+        },
+        {
+          "en": "A pair of boots",
+          "vi": "Một đôi ủng"
+        },
+        {
+          "en": "A bag of tools",
+          "vi": "Một túi dụng cụ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It circled the Earth like a little satellite and burned up in the end.",
+        "vi": "Nó bay quanh Trái Đất như một vệ tinh nhỏ rồi cuối cùng cháy rụi."
+      }
+    }
+  ],
+  "related": [
+    "how-satellites-stay-up",
+    "sputnik-first-satellite",
+    "living-on-the-space-station",
+    "how-rockets-land-again"
+  ],
+  "sources": [
+    {
+      "title": "Frequently Asked Questions, NASA Orbital Debris Program Office",
+      "url": "https://orbitaldebris.jsc.nasa.gov/faq/"
+    },
+    {
+      "title": "Space Environment Statistics, European Space Agency",
+      "url": "https://sdup.esoc.esa.int/discosweb/statistics/"
+    },
+    {
+      "title": "Micrometeoroid and Orbital Debris Threat Mitigation Techniques for the Space Shuttle Orbiter, NASA",
+      "url": "https://ntrs.nasa.gov/api/citations/20090010336/downloads/20090010336.pdf"
+    },
+    {
+      "title": "ESA Space Environment Report 2025",
+      "url": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025"
+    },
+    {
+      "title": "2009 satellite collision, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2009_satellite_collision"
+    },
+    {
+      "title": "ClearSpace-1, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ClearSpace-1"
+    },
+    {
+      "title": "STS-126, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/STS-126"
+    },
+    {
+      "title": "Space debris, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Space_debris"
+    }
+  ]
+}
