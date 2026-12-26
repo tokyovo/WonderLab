@@ -1,0 +1,201 @@
+{
+  "slug": "how-velociraptor-had-feathers",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🪶",
+  "title": {
+    "en": "How Velociraptor had feathers",
+    "vi": "Velociraptor có lông vũ"
+  },
+  "hook": {
+    "en": "In the movies it has bare skin. The real one looked more like a strange bird!",
+    "vi": "Trong phim, da nó trơ trụi. Con thật thì trông giống một loài chim kỳ lạ hơn!"
+  },
+  "search": {
+    "en": [
+      "dinosaur",
+      "raptor",
+      "jurassic park",
+      "claw",
+      "mongolia",
+      "hunter"
+    ],
+    "vi": [
+      "khủng long",
+      "khủng long ăn thịt",
+      "công viên kỷ jura",
+      "móng vuốt",
+      "mông cổ",
+      "săn mồi"
+    ]
+  },
+  "guess": {
+    "question": {
+      "en": "How tall was the real Velociraptor beside a grown-up person?",
+      "vi": "Velociraptor thật đứng cạnh người lớn thì cao tới đâu?"
+    },
+    "choices": [
+      {
+        "en": "Up to the hips or lower",
+        "vi": "Tới hông hoặc thấp hơn"
+      },
+      {
+        "en": "As tall as the person",
+        "vi": "Cao bằng đúng người đó"
+      },
+      {
+        "en": "Tall enough to look over a door",
+        "vi": "Cao đến mức nhìn qua được cửa"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The movies made it about twice as big. The real one was closer to a large turkey or a small dog.",
+      "vi": "Phim ảnh phóng nó to gần gấp đôi. Con thật chỉ nặng bằng một con gà tây to hoặc một con chó nhỏ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Velociraptor was a small, quick hunter. It lived in a sandy land that is now Mongolia. On each foot it had one big, curved claw to hold its prey.\n\nIt had feathers, but it could not fly. How do we know about the feathers? Its close relatives left fossils with feathers you can still see in the stone. One raptor arm bone even has a row of little bumps. Birds have such bumps too. That is where big feathers are fixed.\n\nMaybe the feathers kept it warm. Maybe they helped it to show off.",
+      "explorer": "The name means \"swift thief\". Velociraptor lived 74 to 70 million years ago. It was up to 2 meters long, but a good part of that was tail. The giant \"raptors\" of the movies were modeled on a bigger relative, Deinonychus, and got no feathers.\n\nFeathers rot quickly, so scientists look for traces. In the northeast of China, fine mud covered many small dinosaurs and kept the shape of every feather. Among them are close relatives of Velociraptor with real wings on their arms, although they were too heavy to fly.\n\nIn the desert of Mongolia the ground was sand, and sand keeps no feathers. But in 2007 a team found six bumps in a row on an arm bone. In birds, big feathers are tied to such bumps.\n\nFor years everybody said that this arm belonged to Velociraptor. In December 2026, a new study gave it to a close relative and a new name: Pterolestes, the \"wing thief\". Science is never quite finished!",
+      "adult": "For almost twenty years, one arm bone was the star witness. In 2007, Alan Turner and colleagues described six evenly spaced knobs on it. In living birds, ligaments tie the big wing feathers to such knobs. The bone came from Mongolia and was labeled Velociraptor, so the case seemed closed.\n\nIn December 2026, a team led by James Napoli compared fine details in the skulls of ten animals that had all been called Velociraptor mongoliensis. As a yardstick they used two living species of alligator. Their result: four species, not one. The animal with the famous arm even got a genus of its own, Pterolestes. Other experts find the case strong but want to see the method tested on birds as well.\n\nDoes Velociraptor now lose its feathers? Hardly. Its whole family tree is full of them. Zhenyuanlong, a relative about as big, was preserved with wings and a feathered tail. What is missing is a feather trace on a skeleton that is certainly Velociraptor.\n\nWhat were they for, if not for flying? Warmth, courtship, shading a nest and steering while running have all been suggested. None is proven.\n\nThis is a good story to tell children who love the movies. The animal on the screen was already too big when the film was made. The feathers were added by science later. Ask them which dinosaur in their books might need new clothes next.",
+      "deep_dive": "How do you tell a species from a skeleton? With living animals there is DNA, behavior and voice. With fossils there is only shape, and shape also changes with age, sex and plain chance. Lions and tigers are easy to separate by their coats, yet their skulls differ in very few points. Hidden species of this kind are called cryptic.\n\nNapoli's team built a statistical tool, named PRION. It was trained on CT scans of about 30 skulls of American and Chinese alligators, to learn how much animals vary within a species and how much between two. Then it was given ten skulls of supposed Velociraptor mongoliensis. It found four groups: the original species, two new ones named Velociraptor galtuul and Velociraptor djadokhtari, and Pterolestes fenex. The weak point is known. Alligators grow slowly, while dinosaurs grew fast like birds, and that could change how much their skulls vary. Paul Barrett in London and Thomas Carr in Wisconsin have therefore asked for tests with more kinds of living animals.\n\nBumps on a bone are strong evidence when they are there and weak evidence when they are missing. Many birds that soar or no longer fly have no visible knobs, although they are covered in feathers. In 2007 the authors suggested that the ancestors of these animals had been able to fly, and that the feathers stayed when the flying ended. That is a possibility, not a fact.\n\nThe big claw has a new story, too. It used to be drawn as a knife for slitting bellies. A fossil from 1971 speaks for something else. It shows a Velociraptor and a horned dinosaur, Protoceratops, buried in the middle of a struggle, probably by sand. The raptor's claw is at the throat of its opponent. Today most researchers believe that the claw gripped and pinned prey down, much as hawks do.\n\nAnd hunting in packs, as in the films? There is no good evidence for that in Velociraptor."
+    },
+    "vi": {
+      "kids": "Velociraptor là một kẻ săn mồi nhỏ và nhanh. Nó sống ở vùng đất nhiều cát, nay là nước Mông Cổ. Mỗi bàn chân có một chiếc vuốt to, cong để giữ chặt con mồi.\n\nNó có lông vũ nhưng không biết bay. Sao ta biết là có lông? Những họ hàng gần của nó để lại hóa thạch còn thấy rõ lông in trên đá. Có một khúc xương tay còn mang cả hàng nốt nhỏ. Chim cũng có những nốt như vậy. Đó là chỗ lông to bám vào.\n\nCó thể lông giúp nó giữ ấm. Cũng có thể lông giúp nó khoe mẽ.",
+      "explorer": "Tên nó có nghĩa là \"kẻ trộm nhanh nhẹn\". Velociraptor sống cách đây 74 đến 70 triệu năm. Nó dài tới 2 mét, nhưng riêng cái đuôi đã chiếm một phần lớn. Những con \"raptor\" khổng lồ trong phim được phỏng theo một họ hàng to hơn tên là Deinonychus, và người ta vẽ chúng không có lông.\n\nLông vũ phân hủy rất nhanh, nên các nhà khoa học phải tìm dấu vết. Ở đông bắc Trung Quốc, bùn mịn đã phủ lên nhiều con khủng long nhỏ và giữ lại hình dáng từng chiếc lông. Trong số đó có họ hàng gần của Velociraptor, trên tay mang cả đôi cánh thật, dù chúng quá nặng để bay.\n\nỞ sa mạc Mông Cổ thì toàn cát, mà cát không giữ được lông. Nhưng năm 2007, một nhóm tìm thấy sáu nốt nhỏ xếp thành hàng trên một khúc xương tay. Ở chim, lông to được buộc vào những nốt như thế.\n\nSuốt nhiều năm, ai cũng nói cánh tay ấy là của Velociraptor. Tháng 12 năm 2026, một nghiên cứu mới xếp nó cho một họ hàng gần và đặt tên mới: Pterolestes, nghĩa là \"kẻ trộm có cánh\". Khoa học chẳng bao giờ xong hẳn!",
+      "adult": "Suốt gần hai mươi năm, một khúc xương tay là nhân chứng quan trọng nhất. Năm 2007, Alan Turner và đồng nghiệp mô tả sáu nốt nhỏ cách đều nhau trên khúc xương ấy. Ở chim ngày nay, dây chằng buộc những chiếc lông cánh lớn vào các nốt như thế. Khúc xương đến từ Mông Cổ và được ghi tên Velociraptor, nên mọi chuyện tưởng như đã ngã ngũ.\n\nTháng 12 năm 2026, nhóm của James Napoli so sánh những chi tiết rất nhỏ trên hộp sọ của mười cá thể vốn đều mang tên Velociraptor mongoliensis. Họ dùng hai loài cá sấu mõm ngắn đang sống làm thước đo. Kết quả: bốn loài chứ không phải một. Con vật có cánh tay nổi tiếng còn được tách hẳn thành một chi riêng, Pterolestes. Các chuyên gia khác thấy lập luận này khá thuyết phục, nhưng muốn phương pháp được thử thêm trên chim.\n\nVậy Velociraptor có mất bộ lông không? Khó lắm. Cả dòng họ của nó đầy lông vũ. Zhenyuanlong, một họ hàng to xấp xỉ, được bảo tồn cùng đôi cánh và chiếc đuôi đầy lông. Cái còn thiếu là dấu vết lông trên một bộ xương chắc chắn là của Velociraptor.\n\nKhông bay thì lông để làm gì? Người ta từng nêu ra: giữ ấm, tán tỉnh bạn tình, che ổ trứng, giữ thăng bằng khi đổi hướng lúc chạy. Chưa điều nào được chứng minh.\n\nĐây là câu chuyện hay để kể cho những bạn nhỏ mê phim khủng long. Con vật trên màn ảnh ngay từ lúc làm phim đã quá to. Còn bộ lông thì về sau khoa học mới khoác cho nó. Bạn thử hỏi trẻ xem con khủng long nào trong sách sắp tới sẽ cần thay áo mới.",
+      "deep_dive": "Làm sao nhận ra một loài chỉ từ bộ xương? Với động vật đang sống, ta có ADN, tập tính và tiếng kêu. Với hóa thạch, ta chỉ có hình dạng, mà hình dạng thì còn thay đổi theo tuổi, theo giới tính và cả ngẫu nhiên. Sư tử và hổ rất dễ phân biệt nhờ bộ lông, nhưng hộp sọ của chúng chỉ khác nhau ở vài điểm. Những loài ẩn mình như vậy được gọi là loài ẩn.\n\nNhóm của Napoli dựng một công cụ thống kê tên là PRION. Công cụ được huấn luyện bằng ảnh chụp cắt lớp khoảng 30 hộp sọ của cá sấu mõm ngắn Mỹ và Trung Quốc, để biết các cá thể khác nhau bao nhiêu trong một loài và bao nhiêu giữa hai loài. Sau đó người ta đưa vào mười hộp sọ vốn được coi là Velociraptor mongoliensis. Nó tìm ra bốn nhóm: loài ban đầu, hai loài mới là Velociraptor galtuul và Velociraptor djadokhtari, cùng Pterolestes fenex. Điểm yếu của cách này đã được chỉ ra. Cá sấu lớn chậm, còn khủng long lớn nhanh như chim, và điều đó có thể khiến hộp sọ của chúng biến đổi theo kiểu khác. Vì vậy Paul Barrett ở London và Thomas Carr ở Wisconsin đề nghị thử thêm với nhiều nhóm động vật đang sống khác.\n\nNhững nốt trên xương là bằng chứng mạnh khi chúng có mặt, nhưng là bằng chứng yếu khi vắng mặt. Nhiều loài chim lượn hoặc không còn bay nữa cũng không có nốt nào thấy được, dù mình đầy lông. Năm 2007, các tác giả nêu ý kiến rằng tổ tiên của những con vật này từng biết bay, và lông vẫn còn lại sau khi chúng thôi bay. Đó là một khả năng chứ chưa phải sự thật.\n\nChiếc vuốt lớn cũng có câu chuyện mới. Trước kia nó hay được vẽ như con dao để rạch bụng con mồi. Một hóa thạch tìm thấy năm 1971 lại gợi ý điều khác. Trong đó, một con Velociraptor và một con khủng long có sừng tên là Protoceratops bị vùi ngay giữa lúc vật lộn, có lẽ dưới cát. Vuốt của kẻ săn mồi đang ở cổ họng đối thủ. Ngày nay, phần lớn nhà nghiên cứu cho rằng chiếc vuốt dùng để ghì chặt con mồi xuống, gần giống cách diều hâu làm.\n\nCòn chuyện đi săn theo bầy như trong phim? Ở Velociraptor, chưa có bằng chứng nào đáng tin."
+    }
+  },
+  "didYouKnow": {
+    "en": "One famous fossil shows a Velociraptor and a Protoceratops in the middle of a fight. Sand seems to have buried them so fast that they never let go of each other.",
+    "vi": "Có một hóa thạch nổi tiếng: Velociraptor và Protoceratops đang đánh nhau. Có vẻ cát đã vùi chúng nhanh đến mức hai con không kịp buông nhau ra."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "prey",
+        "vi": "con mồi"
+      },
+      "meaning": {
+        "en": "An animal that is hunted by another animal.",
+        "vi": "Con vật bị con vật khác săn."
+      }
+    },
+    {
+      "term": {
+        "en": "relative",
+        "vi": "họ hàng"
+      },
+      "meaning": {
+        "en": "An animal of the same big family.",
+        "vi": "Con vật cùng một dòng họ lớn."
+      }
+    },
+    {
+      "term": {
+        "en": "species",
+        "vi": "loài"
+      },
+      "meaning": {
+        "en": "One kind of living thing.",
+        "vi": "Một loại sinh vật, ví dụ loài hổ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What sat on the little bumps of the arm bone?",
+        "vi": "Cái gì từng bám vào những nốt nhỏ trên xương tay?"
+      },
+      "choices": [
+        {
+          "en": "Sharp thorns",
+          "vi": "Gai nhọn"
+        },
+        {
+          "en": "Big feathers",
+          "vi": "Lông to"
+        },
+        {
+          "en": "Extra fingers",
+          "vi": "Ngón tay phụ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Birds have the same kind of bumps where their big wing feathers are fixed.",
+        "vi": "Chim cũng có những nốt như thế ở chỗ lông cánh lớn bám vào."
+      }
+    },
+    {
+      "question": {
+        "en": "Which animal is Velociraptor fighting in a famous fossil?",
+        "vi": "Trong hóa thạch nổi tiếng, Velociraptor đang đánh nhau với con gì?"
+      },
+      "choices": [
+        {
+          "en": "A mammoth",
+          "vi": "Voi ma mút"
+        },
+        {
+          "en": "A crocodile",
+          "vi": "Cá sấu"
+        },
+        {
+          "en": "A Protoceratops",
+          "vi": "Protoceratops"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It was a plant eater with a beak and a frill. The two were buried together.",
+        "vi": "Đó là một con ăn thực vật, có mỏ và diềm cổ. Hai con bị vùi cùng nhau."
+      }
+    }
+  ],
+  "related": [
+    "how-birds-came-from-dinosaurs",
+    "what-color-dinosaurs-were",
+    "how-t-rex-really-lived",
+    "how-dinosaurs-get-their-names"
+  ],
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A Velociraptor skeleton in a museum, bent low to the ground. It has a long head, long fingers and a curved claw on the foot",
+      "vi": "Bộ xương Velociraptor trong bảo tàng, cúi thấp sát đất. Đầu dài, ngón tay dài, trên bàn chân có vuốt cong"
+    },
+    "credit": "Ben Townsend",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Velociraptor_Wyoming_Dinosaur_Center.jpg"
+  },
+  "sources": [
+    {
+      "title": "American Museum of Natural History: Velociraptor had feathers (2007)",
+      "url": "https://www.eurekalert.org/news-releases/912888"
+    },
+    {
+      "title": "National Geographic: The most famous Velociraptor was never just one species",
+      "url": "https://www.nationalgeographic.com/science/article/velociraptor-mongoliensis-four-species"
+    },
+    {
+      "title": "Live Science: Velociraptor may be four different species",
+      "url": "https://www.livescience.com/animals/dinosaurs/fearsome-velociraptor-may-actually-be-4-different-dinosaur-species-study-suggests"
+    },
+    {
+      "title": "Natural History Museum, London: Velociraptor",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/velociraptor.html"
+    },
+    {
+      "title": "Wikipedia: Velociraptor",
+      "url": "https://en.wikipedia.org/wiki/Velociraptor"
+    },
+    {
+      "title": "Wikipedia: Zhenyuanlong",
+      "url": "https://en.wikipedia.org/wiki/Zhenyuanlong"
+    }
+  ]
+}
