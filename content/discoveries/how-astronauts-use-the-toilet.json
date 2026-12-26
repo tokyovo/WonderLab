@@ -51,15 +51,15 @@
     "choices": [
       {
         "en": "On a rocking horse",
-        "vi": "Trên ngựa gỗ"
+        "vi": "Nhờ con ngựa gỗ"
       },
       {
         "en": "With a camera in the hole",
-        "vi": "Có máy quay trong lỗ"
+        "vi": "Nhờ máy quay đặt trong lỗ"
       },
       {
         "en": "In a boat on a stormy sea",
-        "vi": "Trên thuyền giữa biển động"
+        "vi": "Nhờ chiếc thuyền giữa biển động"
       }
     ],
     "correct": 1,
@@ -84,7 +84,7 @@
   },
   "didYouKnow": {
     "en": "Solid waste from the space station is packed into an old cargo ship. The ship burns up in the air like a shooting star.",
-    "vi": "Chất thải rắn trên trạm vũ trụ được chất vào một tàu hàng cũ. Con tàu bốc cháy trong khí quyển như sao băng."
+    "vi": "Chất thải rắn trên trạm vũ trụ được xếp vào một tàu hàng cũ. Con tàu bốc cháy trong khí quyển như sao băng."
   },
   "words": [
     {
@@ -147,20 +147,20 @@
     {
       "question": {
         "en": "What happens to pee on the space station?",
-        "vi": "Trên trạm vũ trụ, nước tiểu được làm gì?"
+        "vi": "Trên trạm vũ trụ, người ta làm gì với nước tiểu?"
       },
       "choices": [
         {
           "en": "It is cleaned to make drinking water",
-          "vi": "Được lọc thành nước uống"
+          "vi": "Lọc thành nước uống"
         },
         {
           "en": "It is used to wash the station windows",
-          "vi": "Được dùng để lau cửa sổ"
+          "vi": "Dùng để lau cửa sổ"
         },
         {
           "en": "It is kept in a bucket",
-          "vi": "Được giữ trong xô"
+          "vi": "Giữ trong xô"
         }
       ],
       "correct": 0,
