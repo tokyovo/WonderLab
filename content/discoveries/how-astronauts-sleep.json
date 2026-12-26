@@ -1,0 +1,206 @@
+{
+  "slug": "how-astronauts-sleep",
+  "category": "space",
+  "color": "night",
+  "icon": "😴",
+  "title": {
+    "en": "How do astronauts sleep?",
+    "vi": "Phi hành gia ngủ thế nào?"
+  },
+  "hook": {
+    "en": "In space you can sleep on the wall, and it is just as comfy as the floor.",
+    "vi": "Ngoài vũ trụ, ngủ trên tường cũng thoải mái y như ngủ dưới sàn."
+  },
+  "search": {
+    "en": [
+      "bed",
+      "sleeping bag",
+      "dream",
+      "night",
+      "floating",
+      "earplugs",
+      "tired",
+      "space station"
+    ],
+    "vi": [
+      "giường",
+      "túi ngủ",
+      "giấc mơ",
+      "ban đêm",
+      "lơ lửng",
+      "nút tai",
+      "mất ngủ",
+      "trạm vũ trụ"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Picture pending",
+      "vi": "Đang chờ hình"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What do some astronauts see after they close their eyes to sleep?",
+      "vi": "Một số phi hành gia thấy gì sau khi nhắm mắt để ngủ?"
+    },
+    "choices": [
+      {
+        "en": "Tiny green aliens dancing",
+        "vi": "Người ngoài hành tinh tí hon"
+      },
+      {
+        "en": "Their own feet",
+        "vi": "Bàn chân của mình"
+      },
+      {
+        "en": "Little flashes of light",
+        "vi": "Những đốm sáng lóe lên"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Tiny fast particles from space pass through their eyes.",
+      "vi": "Những hạt tí hon rất nhanh từ vũ trụ bay xuyên qua mắt họ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In space there is no up or down. So you cannot lie down! Astronauts zip themselves into a sleeping bag that is tied in place, or else they would drift around and bump into things.\n\nOn the space station, each one has a tiny bedroom, as small as a phone booth. A fan must blow there. Without it, the used air from their own breath would hang around their face.\n\nIt is noisy, so many wear earplugs. And when they close their eyes, some see little flashes of light!",
+      "explorer": "The strangest thing about bedtime in space may be the light show. Astronaut Don Pettit called the flashes \"luminous dancing fairies.\" They have been reported since the Apollo flights to the Moon.\n\nThey come from cosmic rays, tiny particles that race through space almost as fast as light. When one goes through the back of the eye, the cells there fire, and the brain sees a spot or a streak. On Earth, the air stops most of these particles.\n\nThere are other surprises. The station goes around Earth in about 90 minutes, so the Sun rises 16 times a day. The crew uses sleep masks and follows the clock of Greenwich in England.\n\nAnd a sleeping body does not lie flat. Muscles relax, and the arms rise up and float in front. Back on Earth, some astronauts still feel for a few days that they are floating above the mattress.",
+      "adult": "No weight on your shoulder, no hard mattress: sleep in orbit sounds perfect. The measurements say otherwise.\n\nIn a study that took ten years and came out in 2014, researchers from Harvard and other institutions followed 85 astronauts through more than 4,200 nights in space. NASA scheduled eight and a half hours of sleep. The crews of the space shuttle got just under six on average, those on the station just over six. The shortage began long before launch. In a training period about three months earlier, they already slept less than six and a half hours.\n\nMany turned to medicine. About three out of four took sleeping pills at some point during a flight. The authors worried about this, because a crew must be able to wake up and act at once when an alarm sounds.\n\nWhat keeps people awake? Fans and pumps run all night. There is work, excitement and discomfort. Some miss the feeling of a mattress, so the station's sleeping bags have a stiff pad that presses against the back.\n\nOn the way to the Moon, there are no bedrooms. In April 2026 the four people of Artemis II hung their sleeping bags inside a cabin with about as much room as two minivans. Their plan set aside eight hours a day, with everybody asleep at the same time for most of the trip.",
+      "deep_dive": "Our body clock follows light. Cells in the brain use bright and dark to decide when we feel sleepy, and the rhythm runs for about 24 hours. In low orbit, the outside world offers a sunrise every 90 minutes. So the crew must build a day of its own: a fixed bedtime, and a mask against the light. Greenwich time was chosen as a compromise between the control centers in Houston and Moscow.\n\nThe bubble of used air is a matter of physics. On Earth, warm breath rises because cooler, heavier air sinks beneath it. Without weight there is no such movement. The carbon dioxide you breathe out stays near your head unless something moves it. According to the European Space Agency, a badly placed sleeper can wake up gasping, with a splitting headache. For this reason every sleeping place is near an air vent.\n\nThe light flashes were a puzzle until Apollo crews ran an experiment. Astronauts wore blindfolds and called out each flash, and later a detector recorded particles passing through the head. During the lunar flights, someone whose eyes were used to the dark saw one about every three minutes. In low orbit it varies. Don Pettit counted one or two in ten minutes, and several a minute over the South Atlantic, where Earth's magnetic shield lets more particles come close. How exactly a particle makes a person see light is still being discussed. It may trigger the nerve cells directly or produce a real glimmer inside the eye.\n\nAs for the floating arms, photographs from the station Skylab in the 1970s showed crews resting with raised arms and bent knees. For years this was treated as the standard posture. A later study on the shuttle found that people differ, and not one of its astronauts matched the standard exactly."
+    },
+    "vi": {
+      "kids": "Ngoài vũ trụ không có trên hay dưới. Vì thế chẳng thể nằm xuống được! Phi hành gia chui vào chiếc túi ngủ được buộc cố định, nếu không họ sẽ trôi lung tung và va vào đồ đạc.\n\nTrên trạm vũ trụ, mỗi người có một phòng ngủ bé xíu, chỉ bằng buồng điện thoại. Ở đó phải có quạt thổi. Nếu không, khí họ vừa thở ra sẽ lởn vởn quanh mặt.\n\nỞ đó khá ồn, nên nhiều người đeo nút tai. Và khi nhắm mắt lại, có người thấy những đốm sáng lóe lên!",
+      "explorer": "Điều lạ nhất lúc đi ngủ ngoài vũ trụ có lẽ là màn trình diễn ánh sáng. Phi hành gia Don Pettit gọi những đốm lóe ấy là \"các nàng tiên phát sáng đang nhảy múa\". Người ta đã kể về chúng từ những chuyến Apollo bay lên Mặt Trăng.\n\nChúng đến từ tia vũ trụ, những hạt tí hon lao đi gần nhanh bằng ánh sáng. Khi một hạt xuyên qua đáy mắt, các tế bào ở đó phát tín hiệu, và não thấy một chấm hoặc một vệt sáng. Trên Trái Đất, không khí chặn phần lớn các hạt này.\n\nCòn nhiều điều bất ngờ khác. Trạm bay một vòng quanh Trái Đất trong khoảng 90 phút, nên mỗi ngày Mặt Trời mọc 16 lần. Phi hành đoàn đeo bịt mắt khi ngủ và sống theo giờ Greenwich ở nước Anh.\n\nCơ thể đang ngủ cũng không nằm thẳng. Cơ bắp thả lỏng, hai cánh tay tự nâng lên và lơ lửng trước ngực. Khi về Trái Đất, có người mấy ngày liền vẫn thấy như mình đang nổi bên trên tấm nệm.",
+      "adult": "Vai không bị đè, chẳng có tấm nệm cứng nào: ngủ trên quỹ đạo nghe thật lý tưởng. Nhưng số đo lại nói khác.\n\nTrong một nghiên cứu kéo dài mười năm, công bố năm 2014, các nhà khoa học ở Harvard và những nơi khác theo dõi 85 phi hành gia qua hơn 4.200 đêm ngoài vũ trụ. NASA xếp lịch cho họ ngủ tám tiếng rưỡi. Phi hành đoàn tàu con thoi trung bình ngủ chưa tới sáu tiếng, người trên trạm thì hơn sáu tiếng một chút. Chuyện thiếu ngủ bắt đầu từ lâu trước khi phóng. Trong đợt tập luyện khoảng ba tháng trước đó, họ đã ngủ chưa đến sáu tiếng rưỡi.\n\nNhiều người tìm đến thuốc. Khoảng ba phần tư từng uống thuốc ngủ vào lúc nào đó trong chuyến bay. Nhóm tác giả lo về điều này, vì phi hành đoàn phải tỉnh dậy và hành động ngay khi có báo động.\n\nĐiều gì làm họ khó ngủ? Quạt và máy bơm chạy suốt đêm. Rồi công việc, sự háo hức, sự khó chịu trong người. Có người nhớ cảm giác nằm nệm, nên túi ngủ trên trạm có một tấm cứng ép nhẹ vào lưng.\n\nTrên đường tới Mặt Trăng thì không có phòng ngủ. Tháng 4 năm 2026, bốn người của Artemis II treo túi ngủ trong một khoang tàu rộng chừng bằng hai chiếc xe gia đình cỡ lớn. Lịch của họ dành tám tiếng mỗi ngày để ngủ, và hầu hết chuyến đi thì cả bốn cùng ngủ một lúc.",
+      "deep_dive": "Đồng hồ sinh học của ta chạy theo ánh sáng. Các tế bào trong não dựa vào sáng và tối để quyết định khi nào ta buồn ngủ, và nhịp ấy dài khoảng 24 giờ. Trên quỹ đạo thấp, thế giới bên ngoài cứ 90 phút lại có một bình minh. Vì vậy phi hành đoàn phải tự tạo ra ngày của mình: giờ đi ngủ cố định, và bịt mắt để chắn ánh sáng. Giờ Greenwich được chọn như một cách dung hòa giữa trung tâm điều khiển ở Houston và ở Moskva.\n\nBong bóng khí thở ra là chuyện vật lý. Trên Trái Đất, hơi thở ấm bay lên vì không khí mát và nặng hơn chìm xuống bên dưới. Không có trọng lượng thì không có chuyển động ấy. Khí CO2 ta thở ra cứ ở quanh đầu nếu không có gì đẩy đi. Theo Cơ quan Vũ trụ châu Âu, ai chọn chỗ ngủ không tốt có thể tỉnh dậy trong cảnh thở hổn hển, đầu đau như búa bổ. Vì thế chỗ ngủ nào cũng phải gần lỗ thông gió.\n\nNhững đốm sáng từng là điều bí ẩn, cho đến khi các phi hành đoàn Apollo làm thí nghiệm. Họ bịt mắt và báo to mỗi lần thấy lóe sáng, về sau còn có máy ghi lại các hạt xuyên qua đầu. Trong những chuyến bay lên Mặt Trăng, người đã quen mắt với bóng tối cứ khoảng ba phút lại thấy một lần. Trên quỹ đạo thấp thì tùy nơi. Don Pettit đếm được một hoặc hai lần trong mười phút, còn trên vùng Nam Đại Tây Dương thì vài lần mỗi phút, vì ở đó lá chắn từ trường của Trái Đất để các hạt đến gần hơn. Một hạt làm ta thấy sáng bằng cách nào thì vẫn đang được bàn cãi. Nó có thể kích thích thẳng tế bào thần kinh, hoặc tạo ra một ánh sáng thật rất yếu trong mắt.\n\nCòn về hai cánh tay lơ lửng, ảnh chụp trên trạm Skylab những năm 1970 cho thấy phi hành đoàn nghỉ ngơi với tay giơ lên và đầu gối gập. Suốt nhiều năm, đó được coi là tư thế chuẩn. Một nghiên cứu sau này trên tàu con thoi cho thấy mỗi người mỗi khác, và không phi hành gia nào trong đó khớp hẳn với chuẩn ấy."
+    }
+  },
+  "didYouKnow": {
+    "en": "Back on Earth, some astronauts feel for a few days as if they are floating above their mattress.",
+    "vi": "Khi về Trái Đất, có phi hành gia mấy ngày liền vẫn thấy như mình đang nổi bên trên tấm nệm."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cosmic ray",
+        "vi": "tia vũ trụ"
+      },
+      "meaning": {
+        "en": "A tiny particle that races through space very fast.",
+        "vi": "Hạt tí hon lao đi rất nhanh trong vũ trụ."
+      }
+    },
+    {
+      "term": {
+        "en": "carbon dioxide",
+        "vi": "khí CO2"
+      },
+      "meaning": {
+        "en": "A gas that we breathe out.",
+        "vi": "Chất khí ta thở ra."
+      }
+    },
+    {
+      "term": {
+        "en": "orbit",
+        "vi": "quỹ đạo"
+      },
+      "meaning": {
+        "en": "The path of one thing around another in space.",
+        "vi": "Đường đi của một vật quanh một vật khác trong vũ trụ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why must a fan blow where astronauts sleep?",
+        "vi": "Vì sao chỗ ngủ của phi hành gia phải có quạt thổi?"
+      },
+      "choices": [
+        {
+          "en": "To move their used air away",
+          "vi": "Để đẩy khí vừa thở ra đi"
+        },
+        {
+          "en": "To dry their hair after a shower",
+          "vi": "Để sấy tóc sau khi tắm xong"
+        },
+        {
+          "en": "To scare away flies",
+          "vi": "Để đuổi ruồi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Without weight, warm breath does not rise by itself.",
+        "vi": "Không có trọng lượng, hơi thở ấm không tự bay lên."
+      }
+    },
+    {
+      "question": {
+        "en": "Why is the sleeping bag tied in place?",
+        "vi": "Vì sao túi ngủ phải buộc cố định?"
+      },
+      "choices": [
+        {
+          "en": "So that nobody can steal it",
+          "vi": "Để không ai lấy trộm"
+        },
+        {
+          "en": "So they do not drift around",
+          "vi": "Để họ không trôi đi"
+        },
+        {
+          "en": "To keep it clean and dry",
+          "vi": "Để giữ nó sạch và khô ráo"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A sleeping astronaut would float off and bump into things.",
+        "vi": "Phi hành gia đang ngủ sẽ trôi đi và va vào đồ đạc."
+      }
+    }
+  ],
+  "related": [
+    "living-on-the-space-station",
+    "why-we-sleep",
+    "how-your-eyes-see",
+    "what-space-does-to-the-body"
+  ],
+  "sources": [
+    {
+      "title": "Canadian Space Agency: Sleeping in space",
+      "url": "https://www.asc-csa.gc.ca/eng/astronauts/living-in-space/sleeping-in-space.asp"
+    },
+    {
+      "title": "ESA: Daily life",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Astronauts/Daily_life"
+    },
+    {
+      "title": "NASA: \"Seeing\" cosmic rays in space",
+      "url": "https://www.nasa.gov/wp-content/uploads/2021/11/seeingcosmicraysinspace.pdf"
+    },
+    {
+      "title": "Brigham and Women's Hospital: Astronauts and sleep deficiency",
+      "url": "https://www.eurekalert.org/news-releases/595450"
+    },
+    {
+      "title": "NASA: Life inside Orion for Artemis II (2026)",
+      "url": "https://www.nasa.gov/humans-in-space/life-encapsulated-inside-nasas-orion-for-artemis-ii-moon-mission/"
+    },
+    {
+      "title": "Wikipedia: Cosmic ray visual phenomena",
+      "url": "https://en.wikipedia.org/wiki/Cosmic_ray_visual_phenomena"
+    },
+    {
+      "title": "Wikipedia: Neutral body posture",
+      "url": "https://en.wikipedia.org/wiki/Neutral_body_posture"
+    }
+  ]
+}
