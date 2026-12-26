@@ -1,0 +1,201 @@
+{
+  "slug": "why-bananas-have-no-seeds",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🍌",
+  "title": {
+    "en": "Why Bananas Have No Seeds",
+    "vi": "Vì sao chuối không có hạt?"
+  },
+  "hook": {
+    "en": "Its wild cousin is so full of stones that you could hardly bite into it.",
+    "vi": "Người họ hàng hoang dã của nó đầy hạt cứng, khó mà cắn nổi."
+  },
+  "search": {
+    "en": [
+      "fruit",
+      "farmer",
+      "wild plant",
+      "clone",
+      "plant disease",
+      "Cavendish",
+      "garden"
+    ],
+    "vi": [
+      "chuối hột",
+      "trái cây",
+      "nông dân",
+      "cây chuối con",
+      "bệnh của cây",
+      "nhân bản"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Small green bananas stand up in a ring around a thick green stem. This is a wild kind of banana.",
+      "vi": "Những quả chuối xanh nhỏ mọc thành vòng quanh một cuống to màu xanh. Đây là một loài chuối dại."
+    },
+    "credit": "iNaturalist (observation 142913750)",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://www.inaturalist.org/observations/142913750"
+  },
+  "guess": {
+    "question": {
+      "en": "How does a farmer get a new banana plant without seeds?",
+      "vi": "Không có hạt, nông dân làm sao có cây chuối mới?"
+    },
+    "choices": [
+      {
+        "en": "By burying a whole ripe banana in the ground",
+        "vi": "Chôn cả một quả chuối chín xuống đất"
+      },
+      {
+        "en": "By waiting for birds to bring one",
+        "vi": "Chờ chim mang một cây đến"
+      },
+      {
+        "en": "By digging up a shoot next to the old plant",
+        "vi": "Đào cây con mọc cạnh cây cũ"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Young shoots come up from the root stock of the old plant. The farmer moves one, and it grows into a new plant.",
+      "vi": "Cây con mọc lên từ củ của cây mẹ. Nông dân đem một cây trồng chỗ khác, và nó lớn thành cây mới."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A banana from the shop is soft all through. But wild bananas are full of big, hard seeds! In Vietnam, people know one of them as chuối hột, the banana with seeds.\n\nLong ago, people found plants whose fruit had fewer seeds. They liked those best, so they planted them again and again. In the end, there were almost no seeds left.\n\nThen how does a new plant grow? Little shoots come up beside the old one. The farmer digs one up and plants it in a new place.",
+      "explorer": "Most fruits grow only when pollen has reached the flower. Then seeds form, and the fruit swells around them. The bananas we eat do not wait for that. Their fruit grows all by itself, without pollen and without seeds.\n\nWild bananas are different. They are full of seeds as hard as little stones. In Vietnam, one wild kind is called chuối hột, and it is one of the ancestors of our bananas.\n\nThousands of years ago, people noticed plants that had more flesh and fewer seeds. They dug up their shoots and planted them near their homes. Generation after generation, the seeds disappeared.\n\nBy the way, a banana plant is not a tree. There is no wood in it. What looks like a trunk is made of leaf stalks, wrapped tightly around each other. After the fruit is ripe, this stem dies, and a shoot takes its place.",
+      "adult": "Two things had to come together to make the banana so easy to eat.\n\nFirst, the fruit had to grow without pollination. In some wild bananas this happened by chance. Farmers in Southeast Asia and New Guinea took shoots from such plants. In Papua New Guinea, traces of planted bananas are at least 7,000 years old.\n\nSecond, the plants had to stop making seeds. Wild bananas have two sets of chromosomes, the packages in which genes are stored, as we do. When different bananas crossed, some offspring got three sets. Three cannot be shared out evenly, and so there are hardly ever working eggs or pollen. The plant is healthy, but it has almost no chance of a seed.\n\nWhat remains is the shoot. It has the same genes as its mother, so a whole plantation can consist of copies of one plant. This is handy, because all bananas ripen and taste alike. But it is also a weakness. If a disease can harm one plant, it can harm them all.\n\nThat has already happened. Until the 1950s, the banana in shops abroad was mostly the Gros Michel, in Vietnamese chuối tiêu cao. Then a fungus in the soil destroyed huge plantations in Central America. Growers switched to the Cavendish, which could live with that fungus. Gros Michel did not die out. It still grows where the soil is healthy.",
+      "deep_dive": "The banana shows how closely plants and people can depend on each other. Without farmers, our seedless kinds could hardly spread. Each plant can only send up shoots right beside itself.\n\nResearchers write the family history of a banana in letters. A stands for Musa acuminata, B for Musa balbisiana, the chuối hột. A Cavendish is AAA, so it has three sets from the first species. Many plantains, which are cooked, are AAB. A set of three comes about when one parent passes on both of its sets by mistake and the other only one.\n\nThat the seeds are missing has more than one reason. Three sets are hard to share out. In addition, the ancestors came from distant relatives whose chromosomes do not fit together well. And for thousands of years, farmers kept choosing the plants with the fewest seeds.\n\nNow a new form of the old fungus, called TR4, is attacking the Cavendish too. It has reached most banana-growing countries in Asia, Mozambique in 2013 and Colombia in 2019. It can stay in the soil for a very long time, and no spray gets rid of it. People can eat the fruit without worry, since the fungus is a disease of plants. Farmers try to keep it out of healthy fields and test kinds that can stand up to it.\n\nThe answer may lie with the wild relatives. They have seeds, and therefore variety. Each seed is a new mixture, and some of them can resist the fungus. But breeding is slow work when one parent hardly ever makes seeds. That is why banana collections are kept in gene banks around the world, including many kinds that nobody sells. There is no single banana that must be saved. There is a large family, and the more of its members we grow, the safer it is."
+    },
+    "vi": {
+      "kids": "Quả chuối ở chợ mềm từ đầu đến cuối. Nhưng chuối dại thì đầy hạt to và cứng! Ở Việt Nam, có một loài như thế tên là chuối hột.\n\nNgày xưa, người ta tìm thấy những cây cho quả ít hạt hơn. Họ thích những cây ấy nhất, nên cứ trồng đi trồng lại. Cuối cùng, quả gần như không còn hạt nào.\n\nVậy cây mới mọc lên bằng cách nào? Bên cạnh cây cũ nhú lên những cây con. Nông dân đào một cây con lên rồi trồng ở chỗ mới.",
+      "explorer": "Phần lớn các loại quả chỉ lớn lên khi phấn hoa đã đến được với hoa. Khi ấy hạt hình thành, và quả phình ra quanh hạt. Chuối ta ăn thì chẳng chờ chuyện đó. Quả tự lớn lên, không cần phấn hoa, cũng chẳng cần hạt.\n\nChuối dại thì khác. Chúng đầy những hạt cứng như viên sỏi nhỏ. Ở Việt Nam, một loài chuối dại được gọi là chuối hột, và nó là một trong những tổ tiên của chuối ngày nay.\n\nHàng nghìn năm trước, con người để ý đến những cây có nhiều thịt quả hơn và ít hạt hơn. Họ đào cây con của chúng về trồng gần nhà. Hết đời này sang đời khác, hạt dần biến mất.\n\nNhân tiện, cây chuối không phải là cây thân gỗ. Trong nó không có gỗ. Thứ trông như thân cây thật ra là các bẹ lá cuộn chặt vào nhau. Sau khi quả chín, thân này chết đi, và một cây con lên thay.",
+      "adult": "Phải có hai điều cùng xảy ra thì quả chuối mới dễ ăn như thế.\n\nThứ nhất, quả phải lớn được mà không cần thụ phấn. Ở một số cây chuối dại, chuyện này tình cờ xảy ra. Nông dân ở Đông Nam Á và New Guinea lấy cây con từ những cây ấy. Tại Papua New Guinea, dấu vết chuối trồng có tuổi ít nhất 7.000 năm.\n\nThứ hai, cây phải thôi tạo hạt. Chuối dại có hai bộ nhiễm sắc thể, tức là những gói chứa gen, giống như chúng ta. Khi các loại chuối khác nhau lai với nhau, một số cây con nhận được ba bộ. Ba bộ thì không chia đều được, nên hầu như không có tế bào trứng hay phấn hoa nào hoạt động tốt. Cây vẫn khỏe mạnh, nhưng gần như không thể có hạt.\n\nChỉ còn lại cây con mọc bên gốc. Nó có bộ gen giống hệt cây mẹ, nên cả một đồn điền có thể gồm toàn bản sao của một cây. Như vậy rất tiện, vì mọi quả chuối chín và có vị như nhau. Nhưng đó cũng là điểm yếu. Bệnh nào làm hại được một cây thì cũng làm hại được tất cả.\n\nChuyện ấy đã từng xảy ra. Cho đến những năm 1950, chuối bán ở nước ngoài chủ yếu là giống Gros Michel, tiếng Việt gọi là chuối tiêu cao. Rồi một loài nấm trong đất phá hủy những đồn điền rộng lớn ở Trung Mỹ. Người trồng chuyển sang giống Cavendish, vốn sống được với loài nấm đó. Gros Michel không biến mất. Nó vẫn mọc ở những nơi đất còn khỏe.",
+      "deep_dive": "Cây chuối cho thấy cây cối và con người có thể gắn bó với nhau đến mức nào. Không có nông dân, các giống không hạt khó mà lan đi xa. Mỗi cây chỉ mọc được cây con ngay bên cạnh mình.\n\nCác nhà nghiên cứu ghi lịch sử gia đình của chuối bằng chữ cái. A là Musa acuminata, B là Musa balbisiana, tức chuối hột. Giống Cavendish là AAA, nghĩa là cả ba bộ đều từ loài thứ nhất. Nhiều giống chuối dùng để nấu là AAB. Bộ ba xuất hiện khi một cây bố mẹ do trục trặc mà truyền lại cả hai bộ của mình, còn cây kia chỉ truyền một.\n\nViệc không có hạt có nhiều lý do. Ba bộ thì khó chia. Thêm vào đó, tổ tiên của chúng là họ hàng xa của nhau, nên nhiễm sắc thể không khớp nhau lắm. Và suốt hàng nghìn năm, nông dân luôn chọn những cây ít hạt nhất.\n\nGiờ đây, một dạng mới của loài nấm cũ, tên là TR4, tấn công cả giống Cavendish. Nó đã đến hầu hết các nước trồng chuối ở châu Á, đến Mozambique năm 2013 và Colombia năm 2019. Nó sống rất lâu trong đất, và không loại thuốc phun nào diệt hết được. Mọi người cứ yên tâm ăn chuối, vì đây là bệnh của cây. Nông dân cố ngăn nó vào những cánh đồng khỏe mạnh và trồng thử các giống chịu được nó.\n\nCâu trả lời có thể nằm ở những người họ hàng hoang dã. Chúng có hạt, và vì thế có sự đa dạng. Mỗi hạt là một cách pha trộn mới, và một số cây chống chịu được nấm. Nhưng lai giống là việc chậm chạp khi một bên bố mẹ hầu như không bao giờ tạo hạt. Vì vậy, các bộ sưu tập chuối được giữ trong những ngân hàng gen trên khắp thế giới, trong đó có nhiều giống chẳng ai bán. Không phải chỉ có một loại chuối cần cứu. Đó là cả một đại gia đình, và ta trồng càng nhiều thành viên thì gia đình ấy càng an toàn."
+    }
+  },
+  "didYouKnow": {
+    "en": "A banana plant is not a tree. Its trunk has no wood and is made of rolled-up leaf stalks!",
+    "vi": "Cây chuối không phải là cây thân gỗ. Thân của nó chỉ là các bẹ lá cuộn chặt vào nhau!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "shoot",
+        "vi": "cây con"
+      },
+      "meaning": {
+        "en": "A young stem that comes up beside the old plant.",
+        "vi": "Thân non mọc lên bên cạnh cây cũ."
+      }
+    },
+    {
+      "term": {
+        "en": "pollen",
+        "vi": "phấn hoa"
+      },
+      "meaning": {
+        "en": "Fine dust from flowers that helps to make seeds.",
+        "vi": "Bụi mịn từ hoa, giúp tạo ra hạt."
+      }
+    },
+    {
+      "term": {
+        "en": "clone",
+        "vi": "bản sao"
+      },
+      "meaning": {
+        "en": "A living thing with the same genes as another one.",
+        "vi": "Sinh vật có bộ gen giống hệt một sinh vật khác."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is inside a wild banana?",
+        "vi": "Bên trong quả chuối dại có gì?"
+      },
+      "choices": [
+        {
+          "en": "Many big, hard seeds",
+          "vi": "Nhiều hạt to và cứng"
+        },
+        {
+          "en": "Sweet white milk to drink",
+          "vi": "Sữa trắng ngọt để uống"
+        },
+        {
+          "en": "Nothing but air",
+          "vi": "Chỉ toàn không khí"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "People chose plants with fewer and fewer seeds. That is how our soft banana came about.",
+        "vi": "Con người chọn những cây ngày càng ít hạt. Nhờ vậy mới có quả chuối mềm của ta."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the trunk of a banana plant made of?",
+        "vi": "Thân cây chuối làm bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "Brown wood and bark",
+          "vi": "Gỗ nâu và vỏ cây"
+        },
+        {
+          "en": "Rolled-up leaf stalks",
+          "vi": "Các bẹ lá cuộn lại"
+        },
+        {
+          "en": "Old banana peels, pressed hard",
+          "vi": "Vỏ chuối cũ ép chặt"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "That is why a banana plant is not a real tree, even if it is as tall as a house.",
+        "vi": "Vì thế cây chuối không phải là cây thân gỗ, dù nó có thể cao bằng ngôi nhà."
+      }
+    }
+  ],
+  "related": [
+    "how-seeds-travel",
+    "how-fig-trees-need-wasps",
+    "how-coconuts-cross-the-sea"
+  ],
+  "sources": [
+    {
+      "title": "ProMusa: Domestication of the banana",
+      "url": "https://promusa.org/Domestication+of+the+banana"
+    },
+    {
+      "title": "ProMusa: Morphology of the banana plant",
+      "url": "https://www.promusa.org/Morphology+of+banana+plant"
+    },
+    {
+      "title": "ProMusa: Tropical race 4",
+      "url": "https://promusa.org/Tropical+race+4+-+TR4"
+    },
+    {
+      "title": "Scientific American: How do seedless fruits arise?",
+      "url": "https://www.scientificamerican.com/article/how-do-seedless-fruits-ar/"
+    },
+    {
+      "title": "Wikipedia: Banana",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    },
+    {
+      "title": "Wikipedia (tiếng Việt): Chuối hột",
+      "url": "https://vi.wikipedia.org/wiki/Chu%E1%BB%91i_h%E1%BB%99t"
+    }
+  ]
+}

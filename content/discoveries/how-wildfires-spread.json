@@ -1,0 +1,209 @@
+{
+  "slug": "how-wildfires-spread",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🔥",
+  "title": {
+    "en": "How Wildfires Spread",
+    "vi": "Cháy rừng lan đi như thế nào?"
+  },
+  "hook": {
+    "en": "Some fires can leap across a river without getting wet.",
+    "vi": "Có đám cháy nhảy qua được cả con sông mà chẳng hề bị ướt."
+  },
+  "search": {
+    "en": [
+      "forest fire",
+      "wind",
+      "smoke",
+      "bushfire",
+      "firefighter",
+      "pine",
+      "mountain",
+      "U Minh"
+    ],
+    "vi": [
+      "cháy rừng",
+      "gió",
+      "khói",
+      "lính cứu hỏa",
+      "rừng tràm",
+      "U Minh",
+      "cây thông",
+      "mùa khô"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Low flames move through dry grass between tall pines. Experts lit this fire on purpose, in Georgia, USA.",
+      "vi": "Ngọn lửa thấp lan qua lớp cỏ khô giữa những cây thông cao. Lửa này do các chuyên gia chủ động đốt, ở bang Georgia, nước Mỹ."
+    },
+    "credit": "Morgan Varner, Tall Timbers / USGS",
+    "license": "Public domain",
+    "sourceUrl": "https://www.usgs.gov/media/images/prescribed-burn-georgia"
+  },
+  "guess": {
+    "question": {
+      "en": "You are slower when you climb a hill. And a wildfire?",
+      "vi": "Khi leo dốc, bạn đi chậm lại. Còn đám cháy rừng thì sao?"
+    },
+    "choices": [
+      {
+        "en": "It slows down, too",
+        "vi": "Nó cũng chậm lại"
+      },
+      {
+        "en": "It gets faster",
+        "vi": "Nó lan nhanh hơn"
+      },
+      {
+        "en": "It stops at the bottom",
+        "vi": "Nó dừng dưới chân đồi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Heat rises. On a slope, the flames come close to the plants above them and dry them out in advance.",
+      "vi": "Hơi nóng bốc lên cao. Trên sườn dốc, lửa ở sát cây cỏ phía trên và làm chúng khô trước."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A wildfire needs dry plants, air and heat. Wind pushes it along.\n\nFire runs uphill faster than downhill! Hot air rises and dries the plants higher up. Then they catch fire easily.\n\nSparks can fly, too. The wind carries glowing bits of bark over roads and rivers, and a new fire may start on the other side.\n\nPeople watch over the forest from towers. Firefighters clear strips where nothing is left to burn.\n\nIf you see smoke or fire, do not go closer. Tell a grown-up at once, and leave together.",
+      "explorer": "Why does one fire die out quickly while another runs across the land? Three things decide: what can burn, the weather, and the shape of the ground.\n\nDamp wood burns badly, because the water in it has to evaporate first. After weeks without rain, however, grass, leaves and twigs are ready to burn. Wind brings fresh oxygen and bends the flames forward. That dries out the next bushes before the fire even gets there.\n\nHills matter as well. As a rule of thumb, a fire goes twice as fast for every ten degrees of slope. Downhill it is slower.\n\nThen there are sparks. Burning bark sails through the air and can light new fires far ahead of the first one. A road or a river does not always stop it.\n\nSo never play with fire outdoors. If you see a fire in Vietnam, get away, tell a grown-up and call 114.",
+      "adult": "Experts speak of the fire behavior triangle: fuel, weather and land. Whoever knows all three can estimate where a fire will go next. In forests it can reach about 11 kilometers per hour, and in dry grassland about 22. That is faster than most people can run for long. This is why the most important rule is to leave early.\n\nNot all fires look the same. Some run along the ground through grass and leaves. Others climb into the crowns of the trees. A third kind hardly shows itself. In dried-out peat it smolders underground, sometimes for months.\n\nIn U Minh Ha, the forest in the far south of Vietnam, people prepare before the dry season. They close gates and small dams so that the canals stay full and the ground stays damp. Guards sit in high towers and watch day and night. A small fire that is found early can still be put out.\n\nFire is not only an enemy of nature, though. Many grasslands and pine forests have lived with it for a very long time. After a light fire, sunlight reaches the ground, and ash feeds young plants. Problems begin when fires come too often, burn too hot, or reach forests that do not know fire at all, such as rainforests.",
+      "deep_dive": "What does fire do in the seconds before a bush burns? It sends out heat ahead of itself. The water in leaves and twigs evaporates, then the hot wood gives off gases, and these catch fire. Everything that helps this warming up makes the fire faster. Dry air, thin twigs, wind and slope all pull in the same direction. If the flames lean toward the fuel, the heating works best. On a slope, the ground does what the wind does on flat land.\n\nA big fire also makes its own weather. Hot air shoots upward, and cooler air rushes in from the sides. Clouds may form above it, and the wind can turn all of a sudden. That makes predictions hard, even with computers and satellites.\n\nFor a long time, many countries tried to put out every fire at once. That sounds sensible, but it had a side effect. Dead wood and bushes piled up, and some later fires burned all the hotter. Many Indigenous peoples in North America had known another way for thousands of years. They lit small fires on purpose and with great care. Today, trained teams in several countries work in a similar way. Warmer, drier years make this work more important, and the days on which it is safe have to be chosen well.\n\nSome questions are still open. In northern Australia, Aboriginal people tell of birds of prey that carry burning sticks to new places, to drive small animals out of the grass. Researchers collected many such reports, but in 2018 they still had no usable film of it. Whether the birds do it on purpose is something they would like to find out."
+    },
+    "vi": {
+      "kids": "Cháy rừng cần cây cỏ khô, không khí và sức nóng. Gió đẩy nó đi.\n\nLửa chạy lên dốc nhanh hơn xuống dốc! Hơi nóng bốc lên, làm khô cây cỏ ở phía trên. Thế là chúng rất dễ bén lửa.\n\nTàn lửa còn biết bay. Gió mang những mẩu vỏ cây đỏ rực qua đường, qua sông, và ở bờ bên kia có thể có đám cháy mới.\n\nNgười ta canh rừng từ những chòi cao. Lính cứu hỏa dọn trống từng dải đất để lửa không còn gì mà cháy.\n\nNếu thấy khói hay lửa, bạn đừng lại gần. Hãy báo ngay cho người lớn và cùng nhau rời đi.",
+      "explorer": "Vì sao có đám cháy tắt rất nhanh, có đám lại chạy băng băng qua cả vùng? Có ba điều quyết định: cái gì cháy được, thời tiết ra sao và địa hình thế nào.\n\nGỗ ẩm khó cháy, vì nước trong gỗ phải bốc hơi hết đã. Nhưng sau nhiều tuần không mưa, cỏ, lá và cành khô sẵn sàng bén lửa. Gió mang thêm oxygen đến và thổi rạp ngọn lửa về phía trước. Những bụi cây kế tiếp bị hong khô từ khi lửa còn chưa tới.\n\nĐồi dốc cũng quan trọng. Người ta ước chừng cứ dốc thêm mười độ thì lửa chạy nhanh gấp đôi. Khi xuống dốc, nó chậm hơn.\n\nRồi còn tàn lửa. Mẩu vỏ cây đang cháy bay theo gió, có thể gây ra đám cháy mới cách xa đám cũ. Con đường hay dòng sông không phải lúc nào cũng chặn được nó.\n\nVì vậy, bạn đừng bao giờ nghịch lửa ngoài trời. Nếu thấy cháy, hãy tránh ra xa, báo cho người lớn và gọi 114.",
+      "adult": "Giới chuyên môn nói đến tam giác hành vi của lửa: vật cháy, thời tiết và địa hình. Ai nắm được cả ba thì có thể ước đoán lửa sẽ đi về đâu. Trong rừng, lửa có thể đạt khoảng 11 kilômét một giờ, còn ở đồng cỏ khô là khoảng 22. Phần lớn chúng ta không thể chạy nhanh như thế được lâu. Vì vậy, quy tắc quan trọng nhất là rời đi thật sớm.\n\nKhông phải đám cháy nào cũng giống nhau. Có đám chạy sát mặt đất, qua cỏ và lá rụng. Có đám leo lên tận ngọn cây. Loại thứ ba thì gần như không lộ mặt. Nó cháy âm ỉ dưới lớp than bùn đã khô, có khi hàng tháng trời.\n\nỞ U Minh Hạ, khu rừng ở tận cực Nam của Việt Nam, người ta chuẩn bị cho mùa khô từ sớm. Cống và đập được đóng lại để kênh còn đầy nước và mặt đất giữ được ẩm. Trên những chòi canh cao, lực lượng bảo vệ rừng quan sát suốt ngày đêm. Đám cháy nhỏ mà phát hiện sớm thì vẫn dập được.\n\nDù vậy, lửa không chỉ là kẻ thù của thiên nhiên. Nhiều đồng cỏ và rừng thông đã sống chung với lửa từ rất lâu. Sau một đám cháy nhẹ, ánh nắng chiếu được tới mặt đất, và tro nuôi những cây non. Rắc rối nảy sinh khi lửa đến quá thường xuyên, cháy quá nóng, hoặc lan tới những khu rừng vốn không quen với lửa, như rừng mưa.",
+      "deep_dive": "Trong những giây trước khi một bụi cây bốc cháy, lửa làm gì? Nó gửi sức nóng đi trước. Nước trong lá và cành bốc hơi, rồi gỗ nóng tỏa ra các khí, và chính các khí này bắt lửa. Điều gì giúp cho việc hâm nóng ấy đều khiến lửa lan nhanh hơn. Không khí khô, cành mảnh, gió và dốc đều đẩy về cùng một hướng. Khi ngọn lửa ngả về phía vật cháy, nó hâm nóng tốt nhất. Trên sườn dốc, mặt đất làm thay công việc mà gió làm ở nơi bằng phẳng.\n\nĐám cháy lớn còn tự tạo ra thời tiết riêng. Khí nóng vọt lên cao, không khí mát hơn từ hai bên ùa vào. Phía trên có thể hình thành mây, còn gió thì có thể đổi hướng đột ngột. Vì thế rất khó dự đoán, dù đã có máy tính và vệ tinh.\n\nSuốt một thời gian dài, nhiều nước cố dập ngay mọi đám cháy. Nghe thì hợp lý, nhưng việc đó có tác dụng phụ. Củi khô và bụi rậm chất đống, khiến một số đám cháy về sau càng dữ dội. Từ hàng nghìn năm trước, nhiều cộng đồng bản địa ở Bắc Mỹ đã biết một cách khác. Họ chủ động đốt những đám lửa nhỏ, rất cẩn thận. Ngày nay, ở nhiều nước, các đội được huấn luyện cũng làm tương tự. Những năm nóng và khô hơn khiến công việc này càng quan trọng, và phải chọn thật kỹ ngày nào đốt mới an toàn.\n\nVẫn còn vài câu hỏi chưa có lời đáp. Ở miền bắc nước Úc, thổ dân kể về những loài chim săn mồi tha que đang cháy đến chỗ mới để xua thú nhỏ chạy ra khỏi đám cỏ. Các nhà nghiên cứu đã thu thập nhiều lời kể như vậy, nhưng đến năm 2018 vẫn chưa có đoạn phim nào dùng được. Liệu chim có cố ý làm thế không, đó là điều họ rất muốn biết."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some pine cones are glued shut with resin. Only the heat of a fire melts it, and then the seeds fall onto the open, sunny ground.",
+    "vi": "Có những quả thông bị nhựa dán kín. Chỉ khi gặp sức nóng của đám cháy, nhựa mới chảy ra, và hạt rơi xuống mặt đất thoáng đãng đầy nắng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "ember",
+        "vi": "tàn lửa"
+      },
+      "meaning": {
+        "en": "A small glowing piece left by a fire.",
+        "vi": "Mẩu nhỏ còn cháy đỏ do lửa để lại."
+      }
+    },
+    {
+      "term": {
+        "en": "peat",
+        "vi": "than bùn"
+      },
+      "meaning": {
+        "en": "Soil made of old plants that never fully rotted.",
+        "vi": "Loại đất gồm xác cây cỏ lâu năm chưa mục hết."
+      }
+    },
+    {
+      "term": {
+        "en": "resin",
+        "vi": "nhựa cây"
+      },
+      "meaning": {
+        "en": "A sticky liquid that some trees make.",
+        "vi": "Chất lỏng dính do một số loài cây tiết ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How can a wildfire get across a river?",
+        "vi": "Làm sao đám cháy rừng vượt được qua sông?"
+      },
+      "choices": [
+        {
+          "en": "Fish carry it across",
+          "vi": "Cá chở nó sang"
+        },
+        {
+          "en": "It dives under the water",
+          "vi": "Nó lặn dưới nước"
+        },
+        {
+          "en": "Sparks fly over on the wind",
+          "vi": "Tàn lửa bay theo gió"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Glowing bits of bark are light. The wind can carry them to the other side.",
+        "vi": "Những mẩu vỏ cây cháy đỏ rất nhẹ. Gió có thể mang chúng sang bờ bên kia."
+      }
+    },
+    {
+      "question": {
+        "en": "What opens some pine cones that are glued shut?",
+        "vi": "Điều gì làm những quả thông bị dán kín mở ra?"
+      },
+      "choices": [
+        {
+          "en": "The heat of a fire",
+          "vi": "Sức nóng của đám cháy"
+        },
+        {
+          "en": "The beak of a hungry woodpecker",
+          "vi": "Cái mỏ của chim gõ kiến đói"
+        },
+        {
+          "en": "The first snow of winter",
+          "vi": "Trận tuyết đầu mùa đông"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The resin melts, and the seeds drop out. The young trees then have plenty of light.",
+        "vi": "Nhựa chảy ra và hạt rơi xuống. Cây non nhờ thế có thật nhiều ánh sáng."
+      }
+    }
+  ],
+  "related": [
+    "how-fire-burns",
+    "what-is-a-fire-whirl",
+    "how-firefighters-beat-fire",
+    "how-droughts-begin"
+  ],
+  "sources": [
+    {
+      "title": "U.S. National Park Service: Wildland fire behavior",
+      "url": "https://www.nps.gov/articles/wildland-fire-behavior.htm"
+    },
+    {
+      "title": "Government of South Australia: Fire behaviour",
+      "url": "https://www.environment.sa.gov.au/topics/fire-management/fire-science/fire-behaviour"
+    },
+    {
+      "title": "U.S. National Park Service: Lodgepole pine and fire",
+      "url": "https://www.nps.gov/articles/wildland-fire-lodgepole-pine.htm"
+    },
+    {
+      "title": "U.S. National Park Service: Indigenous fire practices shape our land",
+      "url": "https://www.nps.gov/subjects/fire/indigenous-fire-practices-shape-our-land.htm"
+    },
+    {
+      "title": "Nhân Dân: “Lá chắn” giữ rừng U Minh Hạ",
+      "url": "https://nhandan.vn/la-chan-giu-rung-u-minh-ha-post949168.html"
+    },
+    {
+      "title": "National Geographic: Birds that may spread fires in Australia",
+      "url": "https://www.nationalgeographic.com/animals/article/wildfires-birds-animals-australia"
+    },
+    {
+      "title": "Wikipedia: Wildfire",
+      "url": "https://en.wikipedia.org/wiki/Wildfire"
+    }
+  ]
+}
