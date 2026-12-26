@@ -34,11 +34,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A dusty wheel of the Apollo 17 Moon car. Paper maps are clamped on to replace a broken piece of its fender.",
+      "vi": "Bánh xe phủ bụi của chiếc xe Mặt Trăng Apollo 17. Mấy tấm bản đồ giấy được kẹp vào thay cho mảnh chắn bùn bị gãy."
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/as17-137-20979"
   },
   "guess": {
     "question": {
