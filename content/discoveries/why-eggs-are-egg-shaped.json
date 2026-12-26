@@ -12,14 +12,11 @@
     "vi": "Trứng cú tròn, trứng chim choắt nhọn. Vì sao trứng không giống nhau hết?"
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "PICTURE",
-      "vi": "PICTURE"
-    },
-    "credit": "PICTURE",
-    "license": "CC0 1.0",
-    "sourceUrl": "https://example.org/"
+      "en": "Drawing of four eggs on a table: a round white one, a brown hen's egg, a speckled pointy one and a long pale blue one.",
+      "vi": "Tranh vẽ bốn quả trứng trên bàn: một quả tròn màu trắng, một quả trứng gà màu nâu, một quả nhọn lốm đốm và một quả dài màu xanh nhạt."
+    }
   },
   "guess": {
     "question": {
