@@ -1,0 +1,195 @@
+{
+  "slug": "how-mosquitoes-find-you",
+  "category": "nature",
+  "color": "berry",
+  "icon": "🦟",
+  "title": {
+    "en": "How Mosquitoes Find You",
+    "vi": "Muỗi tìm ra bạn bằng cách nào?"
+  },
+  "hook": {
+    "en": "You lie quite still in a dark room. Then comes that thin little hum by your ear.",
+    "vi": "Bạn nằm im thin thít trong phòng tối. Thế mà bên tai lại nghe tiếng vo ve."
+  },
+  "search": {
+    "en": [
+      "bite",
+      "itch",
+      "dengue",
+      "insect",
+      "blood",
+      "repellent",
+      "mosquito net"
+    ],
+    "vi": [
+      "muỗi vằn",
+      "muỗi đốt",
+      "ngứa",
+      "sốt xuất huyết",
+      "côn trùng",
+      "hút máu",
+      "vo ve"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A close-up of a mosquito with white-striped legs standing on a person's skin. Its thin mouthpart is in the skin and its belly is red and round.",
+      "vi": "Ảnh chụp gần một con muỗi chân có khoang trắng đậu trên da người. Chiếc vòi mảnh cắm vào da, bụng nó đỏ và căng tròn."
+    },
+    "credit": "James Gathany, CDC",
+    "license": "Public domain",
+    "sourceUrl": "https://phil.cdc.gov/Details.aspx?pid=9257"
+  },
+  "guess": {
+    "question": {
+      "en": "A mosquito is still many steps away from you. What does it probably notice first?",
+      "vi": "Con muỗi còn ở cách bạn khá xa. Nhiều khả năng nó nhận ra điều gì trước tiên?"
+    },
+    "choices": [
+      {
+        "en": "The warmth of your skin",
+        "vi": "Hơi ấm từ làn da"
+      },
+      {
+        "en": "The sound of your heart",
+        "vi": "Tiếng tim bạn đập"
+      },
+      {
+        "en": "The breath you let out",
+        "vi": "Hơi thở bạn thở ra"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Your breath carries a gas called carbon dioxide. It drifts far through the air. The warmth of your skin can be felt only from close by.",
+      "vi": "Trong hơi thở của bạn có khí cacbonic, bay được khá xa trong không khí. Còn hơi ấm của da thì phải đến gần mới cảm nhận được."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Only mother mosquitoes bite. They need blood to make their eggs. But how do they find you in the dark?\n\nFirst they smell your breath. It drifts through the air like a trail. They follow it and look around for something dark. When they are close, they feel that you are warm. They smell your skin too. Then they land.\n\nSo holding still does not hide you. You would have to stop breathing, and please don't! A mosquito net and long sleeves work much better.",
+      "explorer": "A mosquito does not trust just one clue. It uses one after another, like a detective.\n\nClue one is breath. When you breathe out, you let go of carbon dioxide, a gas you cannot see or smell. A hungry female mosquito can pick it up from perhaps 10 to 50 meters away, and it makes her start searching.\n\nClue two is what she sees. Mosquitoes have weak eyes. But once they have smelled breath, they fly toward dark shapes. In a test without that smell, they took no notice of a dark spot at all.\n\nClue three is the body itself: warmth and the smell of skin. Tiny sensors at the tips of her antennae help her feel heat before she touches you.\n\nMale mosquitoes do none of this. They leave you alone, because only females need blood for their eggs.",
+      "adult": "Hold your breath and the mosquito still wins. It has too many ways of finding you.\n\nA team at Caltech let hungry females of the yellow fever mosquito fly through a wind tunnel, adding one signal at a time. A stream of carbon dioxide made them fly along it. It also changed what they looked at: suddenly a dark patch on the floor was interesting. Warm objects attracted them with or without the gas. From this the team built a likely sequence. Breath is noticed from 10 to 50 meters away, a person is seen from 5 to 15 meters, and warmth is felt from less than one.\n\nIn 2024, researchers in Santa Barbara added a further sense. The insects can feel the infrared rays that warm skin sends out, up to about 70 centimeters away. By itself that signal did nothing. Together with breath and body odor, it doubled the search.\n\nSome people really are bitten more. In a test at Rockefeller University, mosquitoes chose between stockings that volunteers had worn on their arms. The favorites had far more of certain fatty acids on their skin, and stayed favorites for years.\n\nIn many warm countries this matters for health, since some mosquitoes carry dengue. They bite mostly by day. Nets, long clothes and emptying standing water every week all help.",
+      "deep_dive": "What makes mosquitoes so hard to fool is that their senses back each other up.\n\nTake the yellow fever mosquito, Aedes aegypti, the best-studied hunter of humans. Carbon dioxide switches it into search mode. In a wind tunnel at Caltech, females that had met the gas kept flying to a dark object several seconds after leaving the stream, as if the smell had left a short memory. Without the gas they ignored the same object. Heat worked independently. The order of the clues comes simply from distance, because breath travels far, a body is visible from some meters away, and warm air fades quickly.\n\nInfrared was long thought to play no part, since earlier tests that offered it alone found nothing. In 2024, a group in Santa Barbara offered it together with human odor and carbon dioxide at the level of our breath. A source at 34 degrees Celsius, about as warm as skin, doubled the searching. The detector sits at the tip of each antenna, where tiny pegs stand in pits that keep out warm air but let rays in. The rays heat the peg, and a protein that reacts to heat, TRPA1, fires. For weaker rays, two proteins from the family of light sensors seem to pass the signal on.\n\nThen there is smell. The Rockefeller study first tested eight volunteers. Stockings from the most attractive one drew mosquitoes 100 times more strongly than those from the least attractive one. People with much carboxylic acid on their skin were the favorites, and a further 56 volunteers confirmed the pattern. That is a strong link, but not yet proof that these acids are the cause. For popular ideas about blood type, garlic or bananas, there is little good evidence.\n\nThe researchers also bred mosquitoes that lacked one family of smell receptors or the other. They still found people. That is bad news for anyone hoping to block a single sense, and a reason why nets and clothes remain so useful."
+    },
+    "vi": {
+      "kids": "Chỉ có muỗi mẹ mới đốt. Nó cần máu để tạo trứng. Nhưng trong bóng tối, làm sao nó tìm ra bạn?\n\nĐầu tiên, nó ngửi thấy hơi thở của bạn. Hơi thở bay trong không khí như một vệt dẫn đường. Muỗi bay theo và nhìn quanh xem có gì sẫm màu không. Đến gần, nó cảm thấy bạn ấm. Nó còn ngửi được mùi da bạn. Thế là nó đậu xuống.\n\nVậy nên nằm im cũng không trốn được đâu. Muốn trốn thì phải nín thở mãi, mà bạn đừng làm thế nhé! Nằm màn và mặc áo dài tay tốt hơn nhiều.",
+      "explorer": "Muỗi không chỉ dựa vào một manh mối. Nó lần theo hết manh mối này đến manh mối khác, y như thám tử.\n\nManh mối thứ nhất là hơi thở. Khi thở ra, bạn thải khí cacbonic, một chất khí không màu, không mùi. Muỗi cái đang đói có thể nhận ra khí này từ khoảng 10 đến 50 mét, và thế là nó bắt đầu lùng sục.\n\nManh mối thứ hai là hình ảnh. Mắt muỗi kém lắm. Nhưng hễ đã ngửi thấy hơi thở, nó sẽ bay về phía những vật sẫm màu. Trong một thử nghiệm không có mùi ấy, muỗi chẳng hề để ý đến một đốm đen.\n\nManh mối thứ ba là chính cơ thể bạn: hơi ấm và mùi da. Những bộ phận cảm nhận tí hon ở đầu râu giúp muỗi biết chỗ nào ấm trước cả khi chạm vào bạn.\n\nMuỗi đực không làm những việc này. Chúng để bạn yên, vì chỉ muỗi cái mới cần máu để tạo trứng.",
+      "adult": "Bạn có nín thở thì muỗi vẫn thắng. Nó có quá nhiều cách để tìm ra bạn.\n\nMột nhóm nghiên cứu ở Viện Công nghệ California thả những con muỗi vằn cái đang đói vào hầm gió, rồi thêm từng tín hiệu một. Gặp luồng khí cacbonic, muỗi bay dọc theo nó. Khí này còn làm thay đổi thứ mà muỗi để mắt tới: một đốm đen trên sàn bỗng trở nên hấp dẫn. Vật ấm thì lúc nào cũng thu hút muỗi, dù có khí ấy hay không. Từ đó, nhóm nghiên cứu dựng lại trình tự có lẽ đã diễn ra. Muỗi nhận ra hơi thở từ 10 đến 50 mét, nhìn thấy người từ 5 đến 15 mét, và cảm thấy hơi ấm khi còn cách chưa đến một mét.\n\nNăm 2024, các nhà nghiên cứu ở Santa Barbara tìm thêm được một giác quan nữa. Muỗi vằn cảm nhận được tia hồng ngoại tỏa ra từ làn da ấm, xa tới khoảng 70 xentimét. Nếu chỉ có một mình, tín hiệu này chẳng có tác dụng gì. Nhưng khi đi cùng hơi thở và mùi cơ thể, nó khiến muỗi lùng sục gấp đôi.\n\nQuả thật có người bị muỗi đốt nhiều hơn. Trong một thử nghiệm ở Đại học Rockefeller, muỗi được chọn giữa những chiếc tất mà người tham gia từng đeo trên cánh tay. Những người được muỗi \"mê\" nhất có nhiều axit béo nhất định trên da hơn hẳn, và nhiều năm sau vẫn thế.\n\nỞ nhiều nước nóng, trong đó có Việt Nam, đây là chuyện sức khỏe, vì muỗi vằn truyền bệnh sốt xuất huyết. Chúng đốt chủ yếu vào ban ngày. Nằm màn, mặc quần áo dài và mỗi tuần đổ bỏ nước đọng đều có ích.",
+      "deep_dive": "Muỗi khó bị đánh lừa vì các giác quan của nó hỗ trợ lẫn nhau.\n\nHãy xem muỗi vằn, tên khoa học là Aedes aegypti, loài chuyên tìm người và được nghiên cứu kỹ nhất. Khí cacbonic bật nó sang chế độ tìm kiếm. Trong hầm gió ở Viện Công nghệ California, những con muỗi cái đã gặp khí này vẫn bay đến một vật sẫm màu vài giây sau khi rời luồng khí, như thể mùi ấy để lại một trí nhớ ngắn. Không có khí, chúng bỏ qua chính vật đó. Hơi ấm thì tác động độc lập. Thứ tự các manh mối đơn giản là do khoảng cách: hơi thở bay xa, cơ thể nhìn thấy được từ vài mét, còn không khí ấm thì tan nhanh.\n\nTừ lâu, người ta cho rằng tia hồng ngoại không có vai trò gì, vì các thử nghiệm trước chỉ dùng riêng nó nên không thấy kết quả. Năm 2024, một nhóm ở Santa Barbara dùng nó cùng với mùi người và lượng khí cacbonic như trong hơi thở. Một nguồn nhiệt 34 độ C, ấm ngang làn da, khiến muỗi tìm kiếm nhiều gấp đôi. Bộ phận cảm nhận nằm ở đầu mỗi chiếc râu. Ở đó có những cái chốt tí hon đứng trong hốc, chặn không khí ấm nhưng để tia hồng ngoại lọt vào. Tia này làm chốt nóng lên và kích hoạt TRPA1, một protein phản ứng với nhiệt. Khi tia yếu hơn, có vẻ hai protein thuộc họ cảm nhận ánh sáng giúp chuyển tiếp tín hiệu.\n\nRồi còn mùi da. Nghiên cứu ở Đại học Rockefeller ban đầu thử với tám người. Tất của người hấp dẫn nhất lôi cuốn muỗi mạnh gấp 100 lần tất của người kém hấp dẫn nhất. Người có nhiều axit cacboxylic trên da được muỗi chuộng nhất, và 56 người tham gia thêm cũng cho kết quả tương tự. Đó là một mối liên hệ chặt chẽ, nhưng chưa chứng minh được các axit này là nguyên nhân. Còn những lời đồn về nhóm máu, tỏi hay chuối thì hầu như chưa có bằng chứng tốt.\n\nCác nhà nghiên cứu cũng tạo ra những con muỗi thiếu một trong hai họ thụ thể ngửi mùi. Chúng vẫn tìm ra người. Đó là tin buồn cho ai muốn chặn một giác quan duy nhất, và cũng là lý do màn cùng quần áo dài vẫn hữu ích đến thế."
+    }
+  },
+  "didYouKnow": {
+    "en": "Mosquitoes have favorites! In one test they chose between stockings that people had worn. One person's stockings drew them 100 times more than another person's.",
+    "vi": "Muỗi cũng có người mà nó \"mê\"! Trong một thử nghiệm, muỗi được chọn giữa những chiếc tất đã có người đeo. Tất của một người hút muỗi mạnh gấp 100 lần tất của người khác."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "carbon dioxide",
+        "vi": "khí cacbonic"
+      },
+      "meaning": {
+        "en": "A gas in the air that you breathe out. You cannot see it.",
+        "vi": "Chất khí có trong hơi bạn thở ra. Mắt không nhìn thấy được."
+      }
+    },
+    {
+      "term": {
+        "en": "infrared",
+        "vi": "tia hồng ngoại"
+      },
+      "meaning": {
+        "en": "Rays that warm things send out. We feel them as heat.",
+        "vi": "Loại tia phát ra từ những vật ấm. Ta cảm thấy nó như hơi nóng."
+      }
+    },
+    {
+      "term": {
+        "en": "dengue",
+        "vi": "sốt xuất huyết"
+      },
+      "meaning": {
+        "en": "An illness with fever that some mosquitoes carry from person to person.",
+        "vi": "Bệnh gây sốt cao do một số loài muỗi truyền từ người này sang người khác."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which mosquitoes bite people?",
+        "vi": "Con muỗi nào đốt người?"
+      },
+      "choices": [
+        {
+          "en": "Only the mothers",
+          "vi": "Chỉ muỗi mẹ"
+        },
+        {
+          "en": "Only the fathers",
+          "vi": "Chỉ muỗi bố"
+        },
+        {
+          "en": "Only the babies",
+          "vi": "Chỉ muỗi con"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Females need blood to make eggs. Males leave you alone.",
+        "vi": "Muỗi cái cần máu để tạo trứng. Muỗi đực thì để bạn yên."
+      }
+    },
+    {
+      "question": {
+        "en": "What did one stocking test show?",
+        "vi": "Thử nghiệm với những chiếc tất cho thấy điều gì?"
+      },
+      "choices": [
+        {
+          "en": "Mosquitoes hate all stockings",
+          "vi": "Muỗi ghét mọi loại tất"
+        },
+        {
+          "en": "Mosquitoes like some people more",
+          "vi": "Muỗi thích vài người hơn"
+        },
+        {
+          "en": "Mosquitoes like everyone the same",
+          "vi": "Muỗi thích ai cũng như ai"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The smell of the skin differs from person to person, and mosquitoes notice.",
+        "vi": "Mùi da mỗi người một khác, và muỗi nhận ra điều đó."
+      }
+    }
+  ],
+  "related": [
+    "why-mosquito-bites-itch",
+    "how-dragonflies-catch-prey",
+    "how-germs-spread",
+    "what-is-infrared"
+  ],
+  "sources": [
+    {
+      "title": "University of California: Mosquitoes sense infrared from body heat",
+      "url": "https://www.universityofcalifornia.edu/news/mosquitoes-sense-infrared-body-heat-help-track-humans-down"
+    },
+    {
+      "title": "Caltech: How mosquitoes combine smell, sight and heat",
+      "url": "https://www.eurekalert.org/news-releases/652117"
+    },
+    {
+      "title": "Rockefeller University: Why some people are mosquito magnets",
+      "url": "https://www.rockefeller.edu/news/33019-why-mosquitoes-bite-some-people-more/"
+    },
+    {
+      "title": "World Health Organization: Dengue",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    }
+  ]
+}
