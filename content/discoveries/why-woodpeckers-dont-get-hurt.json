@@ -1,0 +1,178 @@
+{
+  "slug": "why-woodpeckers-dont-get-hurt",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🪵",
+  "title": {
+    "en": "Why Woodpeckers Don't Get a Headache",
+    "vi": "Vì sao chim gõ kiến không đau đầu?"
+  },
+  "hook": {
+    "en": "Tock, tock, tock! It hits the tree with its head all day long. How can it stand that?",
+    "vi": "Cốc, cốc, cốc! Nó gõ đầu vào cây suốt ngày. Sao nó chịu được nhỉ?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "PICTURE",
+      "vi": "PICTURE"
+    },
+    "credit": "PICTURE",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://example.org/"
+  },
+  "guess": {
+    "question": {
+      "en": "What keeps a woodpecker's brain safe?",
+      "vi": "Điều gì giữ cho não chim gõ kiến an toàn?"
+    },
+    "choices": [
+      {
+        "en": "Its brain is very small and light",
+        "vi": "Não nó rất nhỏ và nhẹ"
+      },
+      {
+        "en": "It has a soft pillow inside its head",
+        "vi": "Trong đầu nó có chiếc gối mềm"
+      },
+      {
+        "en": "It pecks only on soft leaves",
+        "vi": "Nó chỉ mổ vào lá mềm"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "People long believed in a pillow. But videos show that the head is as stiff as a hammer. A tiny brain can take harder knocks than a big one.",
+      "vi": "Người ta từng tin là có chiếc gối. Nhưng video cho thấy đầu nó cứng như búa. Bộ não nhỏ xíu chịu va đập tốt hơn não to."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Tock, tock, tock! A woodpecker hits a tree with its beak. It is looking for insects to eat. It also makes holes for its nest, and it drums to say, \"This is my home!\"\n\nDoes its head hurt? Scientists don't think so. For a long time, people believed there was a soft pillow inside its head. But the head is hard, like a hammer.\n\nThe trick is being small. A tiny brain is light, so a knock does not harm it much. Your brain is much bigger. So never copy a woodpecker!",
+      "explorer": "A woodpecker can hit a tree at about 20 kilometers an hour. When it drums, it may strike up to 30 times in a second. A person who banged their head like that would be badly hurt.\n\nFor years, books and zoo signs explained it this way: the skull has spongy bone that works like a cushion. It sounds logical. But think of a hammer with a pillow on it. It would be terrible at hitting nails!\n\nSo scientists filmed three kinds of woodpeckers with very fast cameras. They looked at the beak and at the head. Both stopped at the same moment. There was no cushion.\n\nWhat does protect the bird is its size. A small, light brain presses much less against the skull when it stops suddenly. It is a bit like a fly that bumps into a window and just flies on.",
+      "adult": "The story of the woodpecker's shock absorber was almost too good. It appeared in textbooks, on zoo signs and in television programs, and it inspired engineers who design helmets. There was only one problem: nobody had properly tested it on living birds.\n\nThere had been doubts for a long time. In 1976, the psychiatrist Philip May and his colleagues pointed out that a bird with a cushioned beak would simply have to pound harder to get the same hole.\n\nA team led by Sam Van Wassenbergh of the University of Antwerp finally took a close look. They filmed black, great spotted and pileated woodpeckers and followed points on the beak and head through more than a hundred pecks. The head stopped just as sharply as the beak. In 2022 they published their result: the skull works like a stiff hammer.\n\nSo why is the brain not injured? The hardest pecks they measured reached about 400 times the acceleration of gravity. For people, around 135 can be enough for a concussion. But the brain of a woodpecker is only about one seventh as long as ours, and a shorter brain builds up less pressure when it is stopped. By the team's calculation, the bird's limit is somewhere near 1,000.\n\nIt is a good reminder that an explanation can be repeated everywhere and still be wrong.",
+      "deep_dive": "The physics behind this is fairly simple. When a head stops suddenly, the brain inside wants to keep moving. The back of the brain pushes on the front, and pressure builds up. How much pressure depends on three things: how sharply the head is slowed, how dense the brain is, and how long it is in the direction of the blow. Brain tissue is about equally dense in birds and people. The length is what makes the difference. Lorna Gibson of MIT worked this out in 2006, and she added two more points in the bird's favor: each impact is very short, and the brain sits in the skull at a favorable angle.\n\nThis also sets a limit. If a woodpecker were much bigger, its brain would come into the danger zone. That may be one reason why there are no giant woodpeckers drilling even deeper holes.\n\nIs the brain really completely unharmed? In 2018, researchers in Boston examined preserved woodpecker brains from museum collections. In two of three birds tested for it they found deposits of a protein called tau, which they did not see in the blackbirds used for comparison. In people, tau deposits are linked to brain disease, among other things to repeated blows to the head. But the sample was tiny, and nobody knows what the deposits mean in a bird. They could be a sign of damage, or they could even be part of some protection. The question is open.\n\nOther parts of the head have clearer jobs. Just before the beak hits, a thick inner eyelid closes and shields the eye from flying chips. Small feathers cover the nostrils. And the long tongue, which pulls insects out of deep holes, is supported by thin bones that curve all the way around the back of the skull. People have often said that they work like a seat belt for the brain, but that has not been shown in living birds."
+    },
+    "vi": {
+      "kids": "Cốc, cốc, cốc! Chim gõ kiến dùng mỏ gõ vào thân cây. Nó tìm côn trùng để ăn. Nó cũng khoét lỗ làm tổ, và gõ liên hồi như muốn nói: \"Đây là nhà của tôi!\"\n\nNó có đau đầu không? Các nhà khoa học nghĩ là không. Ngày trước, nhiều người tin rằng trong đầu nó có chiếc gối mềm. Nhưng thật ra đầu nó cứng như cái búa.\n\nBí quyết là nhỏ bé. Bộ não tí hon rất nhẹ nên va đập ít gây hại. Não của em to hơn nhiều. Vì vậy, đừng bao giờ bắt chước chim gõ kiến nhé!",
+      "explorer": "Chim gõ kiến có thể lao đầu vào cây với tốc độ khoảng 20 ki-lô-mét một giờ. Khi gõ liên hồi để báo hiệu, nó có thể gõ tới 30 lần mỗi giây. Người mà đập đầu như thế thì sẽ bị thương rất nặng.\n\nNhiều năm liền, sách vở và bảng giới thiệu ở vườn thú giải thích thế này: hộp sọ của nó có lớp xương xốp giống như tấm đệm. Nghe rất hợp lý. Nhưng thử nghĩ đến một cái búa bọc gối mà xem. Đóng đinh sao nổi!\n\nVì vậy, các nhà khoa học quay phim ba loài chim gõ kiến bằng máy quay cực nhanh. Họ theo dõi cái mỏ và cái đầu. Cả hai dừng lại cùng một lúc. Chẳng có tấm đệm nào cả.\n\nThứ bảo vệ con chim chính là kích thước của nó. Khi dừng đột ngột, bộ não nhỏ và nhẹ ép vào hộp sọ yếu hơn nhiều. Cũng gần giống như con ruồi đâm vào cửa kính rồi lại bay đi như không.",
+      "adult": "Câu chuyện về \"bộ giảm xóc\" của chim gõ kiến nghe hay đến mức khó tin. Nó có trong sách giáo khoa, trên bảng giới thiệu ở vườn thú, trong các chương trình truyền hình, và còn gợi ý cho các kỹ sư thiết kế mũ bảo hiểm. Chỉ có một vấn đề: chưa ai kiểm tra kỹ điều đó trên chim sống.\n\nTừ lâu đã có người nghi ngờ. Năm 1976, bác sĩ tâm thần Philip May và đồng nghiệp chỉ ra rằng nếu mỏ có đệm thì con chim sẽ phải gõ mạnh hơn nữa mới khoét được cái lỗ như cũ.\n\nCuối cùng, một nhóm do Sam Van Wassenbergh ở Đại học Antwerp dẫn đầu đã quan sát tận nơi. Họ quay phim ba loài chim gõ kiến ở châu Âu và Bắc Mỹ, rồi theo dõi các điểm trên mỏ và đầu qua hơn một trăm cú gõ. Đầu dừng lại đột ngột y như mỏ. Năm 2022, họ công bố kết quả: hộp sọ hoạt động như một chiếc búa cứng.\n\nVậy sao não không bị thương? Những cú gõ mạnh nhất họ đo được đạt khoảng 400 lần gia tốc trọng trường. Ở người, khoảng 135 lần đã có thể gây chấn động não. Nhưng não chim gõ kiến chỉ dài bằng khoảng một phần bảy não người, và bộ não ngắn hơn thì chịu áp suất nhỏ hơn khi bị chặn lại. Theo tính toán của nhóm, giới hạn của con chim vào khoảng 1.000 lần.\n\nĐây là lời nhắc rằng một cách giải thích có thể được lặp lại khắp nơi mà vẫn sai.",
+      "deep_dive": "Nguyên lý vật lý ở đây khá đơn giản. Khi đầu dừng đột ngột, bộ não bên trong vẫn muốn lao tới. Phần não phía sau dồn lên phần phía trước, và áp suất tăng lên. Áp suất lớn hay nhỏ tùy vào ba điều: đầu bị hãm gấp đến đâu, mô não đặc đến đâu và não dài bao nhiêu theo hướng va chạm. Mô não của chim và của người đặc gần như nhau. Chính chiều dài tạo nên khác biệt. Lorna Gibson ở Viện Công nghệ Massachusetts đã tính ra điều này vào năm 2006. Bà còn nêu thêm hai điểm có lợi cho con chim: mỗi cú va chạm diễn ra rất ngắn, và não nằm trong hộp sọ ở một góc thuận lợi.\n\nĐiều này cũng đặt ra một giới hạn. Nếu chim gõ kiến to hơn nhiều, não của nó sẽ rơi vào vùng nguy hiểm. Có lẽ đó là một lý do khiến không có loài chim gõ kiến khổng lồ nào khoét được những cái lỗ sâu hơn nữa.\n\nBộ não ấy có thật sự hoàn toàn vô sự không? Năm 2018, các nhà nghiên cứu ở Boston xem xét não chim gõ kiến được bảo quản trong các bộ sưu tập bảo tàng. Ở hai trong ba con được xét nghiệm, họ thấy có protein tên là tau tích tụ, còn ở những con chim khác loài dùng để so sánh thì không thấy. Ở người, tau tích tụ có liên quan đến bệnh về não, trong đó có trường hợp bị va đập đầu nhiều lần. Nhưng số mẫu quá ít, và chưa ai biết điều đó có nghĩa gì ở loài chim. Nó có thể là dấu hiệu tổn thương, cũng có thể lại là một phần của cơ chế bảo vệ. Câu hỏi này vẫn còn bỏ ngỏ.\n\nNhững bộ phận khác trên đầu có nhiệm vụ rõ ràng hơn. Ngay trước khi mỏ chạm vào cây, một mí mắt dày ở bên trong khép lại, che mắt khỏi mảnh gỗ văng ra. Những chiếc lông nhỏ che lỗ mũi. Còn chiếc lưỡi dài, dùng để kéo côn trùng ra khỏi lỗ sâu, được nâng đỡ bởi những xương mảnh uốn vòng ra tận phía sau hộp sọ. Người ta hay nói chúng giống như dây an toàn cho não, nhưng điều đó chưa được chứng minh trên chim sống."
+    }
+  },
+  "didYouKnow": {
+    "en": "Just before the beak hits the tree, a thick inner eyelid closes. It keeps bits of wood out of the bird's eyes.",
+    "vi": "Ngay trước khi mỏ chạm vào cây, một mí mắt dày ở bên trong khép lại. Nó che cho mắt chim khỏi vụn gỗ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "skull",
+        "vi": "hộp sọ"
+      },
+      "meaning": {
+        "en": "The bones of the head that surround the brain.",
+        "vi": "Phần xương đầu bao quanh não."
+      }
+    },
+    {
+      "term": {
+        "en": "drumming",
+        "vi": "gõ liên hồi"
+      },
+      "meaning": {
+        "en": "Very fast knocking that woodpeckers use as a signal.",
+        "vi": "Kiểu gõ thật nhanh mà chim gõ kiến dùng để báo hiệu."
+      }
+    },
+    {
+      "term": {
+        "en": "concussion",
+        "vi": "chấn động não"
+      },
+      "meaning": {
+        "en": "An injury to the brain from a hard blow to the head.",
+        "vi": "Tổn thương não do đầu bị va đập mạnh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is the woodpecker's head like?",
+        "vi": "Đầu chim gõ kiến giống cái gì?"
+      },
+      "choices": [
+        {
+          "en": "A soft pillow",
+          "vi": "Chiếc gối mềm"
+        },
+        {
+          "en": "A hammer",
+          "vi": "Cái búa"
+        },
+        {
+          "en": "A round balloon",
+          "vi": "Quả bóng bay"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The head and beak are stiff and stop at the same moment, like a hammer.",
+        "vi": "Đầu và mỏ đều cứng, dừng lại cùng một lúc, giống như cái búa."
+      }
+    },
+    {
+      "question": {
+        "en": "What closes just before the beak hits the tree?",
+        "vi": "Ngay trước khi mỏ chạm vào cây, cái gì khép lại?"
+      },
+      "choices": [
+        {
+          "en": "An eyelid",
+          "vi": "Một mí mắt"
+        },
+        {
+          "en": "Both of its wings",
+          "vi": "Đôi cánh của nó"
+        },
+        {
+          "en": "The hole in the tree",
+          "vi": "Cái lỗ trên cây"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "A thick inner eyelid protects the eye from bits of wood.",
+        "vi": "Một mí mắt dày ở bên trong che cho mắt khỏi vụn gỗ."
+      }
+    }
+  ],
+  "related": [
+    "how-owls-fly-silently",
+    "how-crows-solve-puzzles",
+    "how-trees-count-years"
+  ],
+  "sources": [
+    {
+      "title": "Physics Today: Why woodpeckers don't get concussions",
+      "url": "https://physicstoday.aip.org/quick-study/why-woodpeckers-dont-get-concussions"
+    },
+    {
+      "title": "Audubon: New study shakes up long-held belief on woodpecker hammering",
+      "url": "https://www.audubon.org/magazine/new-study-shakes-long-held-belief-woodpecker-hammering"
+    },
+    {
+      "title": "PLOS ONE: Tau accumulations in the brains of woodpeckers",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191526"
+    },
+    {
+      "title": "Science World: The truth about woodpeckers",
+      "url": "https://scienceworld.scholastic.com/issues/2022-23/011623/truth-about-woodpeckers.html"
+    },
+    {
+      "title": "Wikipedia: Woodpecker",
+      "url": "https://en.wikipedia.org/wiki/Woodpecker"
+    }
+  ]
+}
