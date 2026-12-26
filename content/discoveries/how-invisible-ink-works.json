@@ -141,27 +141,27 @@
     },
     {
       "question": {
-        "en": "Which hidden ink is used to mark valuable things today?",
-        "vi": "Ngày nay, loại mực ẩn nào dùng để đánh dấu đồ quý?"
+        "en": "Why must a grown-up warm the secret letter?",
+        "vi": "Vì sao phải để người lớn hơ ấm bức thư bí mật?"
       },
       "choices": [
         {
-          "en": "Ink that smells of fruit",
-          "vi": "Mực có mùi trái cây chín"
+          "en": "Children may not read secret letters",
+          "vi": "Trẻ em không được đọc thư mật"
         },
         {
-          "en": "Ink made from fresh milk",
-          "vi": "Mực làm từ sữa bò tươi"
+          "en": "The juice only listens to grown-ups",
+          "vi": "Nước chanh chỉ nghe lời người lớn"
         },
         {
-          "en": "Ink that glows in UV light",
-          "vi": "Mực sáng lên dưới đèn cực tím"
+          "en": "The paper can catch fire",
+          "vi": "Tờ giấy có thể bốc cháy"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "In normal light nobody sees it. Under an ultraviolet lamp it lights up brightly.",
-        "vi": "Dưới ánh sáng thường chẳng ai thấy nó. Dưới đèn cực tím, nó sáng rực lên."
+        "en": "Paper burns easily. So this part is never a job for children alone.",
+        "vi": "Giấy rất dễ cháy. Vì vậy trẻ em không bao giờ được tự làm việc này."
       }
     }
   ],
