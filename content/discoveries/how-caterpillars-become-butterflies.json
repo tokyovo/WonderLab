@@ -1,0 +1,192 @@
+{
+  "slug": "how-caterpillars-become-butterflies",
+  "category": "nature",
+  "color": "earth",
+  "icon": "🦋",
+  "title": {
+    "en": "How does a caterpillar become a butterfly?",
+    "vi": "Sâu hóa thành bướm bằng cách nào?"
+  },
+  "hook": {
+    "en": "Inside the chrysalis it is not just soup.",
+    "vi": "Bên trong nhộng không chỉ là một thứ súp."
+  },
+  "search": {
+    "en": [
+      "chrysalis",
+      "metamorphosis",
+      "pupa",
+      "monarch",
+      "life cycle",
+      "cocoon",
+      "insects"
+    ],
+    "vi": [
+      "nhộng",
+      "biến thái hoàn toàn",
+      "kén",
+      "vòng đời",
+      "bướm chúa",
+      "côn trùng",
+      "ấu trùng"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A pale green monarch chrysalis with tiny gold dots hangs from a grass stem",
+      "vi": "Nhộng bướm chúa màu xanh nhạt có những chấm vàng li ti treo trên một cọng cỏ"
+    },
+    "credit": "Grayson Smith, US Fish and Wildlife Service",
+    "license": "Public domain",
+    "sourceUrl": "https://www.fws.gov/media/monarch-chrysalis"
+  },
+  "guess": {
+    "question": {
+      "en": "When do a butterfly's wings begin to form?",
+      "vi": "Cánh bướm bắt đầu hình thành từ khi nào?"
+    },
+    "choices": [
+      {
+        "en": "While it is a caterpillar",
+        "vi": "Khi còn là sâu"
+      },
+      {
+        "en": "On its last day as a pupa",
+        "vi": "Ngày cuối trong nhộng"
+      },
+      {
+        "en": "After its first flight",
+        "vi": "Sau chuyến bay đầu tiên"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Tiny buds that will become wings are already hidden inside the caterpillar's body.",
+      "vi": "Những mầm cánh tí hon đã nằm sẵn bên trong cơ thể con sâu."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Munch, munch! A caterpillar eats leaves all day. Soon its skin gets too tight. So it slips out of it.\n\nOne day it stops eating. It hangs upside down and drops its skin one more time. Now it is a chrysalis.\n\nInside, big changes happen. The chewing mouth goes. Long legs grow. Do you know where the wings come from? They began as tiny buds inside the caterpillar!\n\nThen the case splits. A butterfly climbs out with soft, crumpled wings. It waits until they are dry. Off it goes!",
+      "explorer": "A butterfly has four stages of life: egg, caterpillar, pupa and adult. The pupa of a butterfly is also called a chrysalis. This kind of change is known as complete metamorphosis. Bees, beetles and flies do it too.\n\nPeople often say that the caterpillar turns into soup inside. That is only partly true. Much of the body does break down, muscles for example. But some parts stay and are rebuilt.\n\nIn 2013, scientists put living painted lady chrysalises in an X-ray scanner again and again. The breathing tubes of the adult were already there on the first day. The gut shrank and took on a new shape within a week.\n\nThe wings had a head start. Small groups of cells called imaginal discs wait inside the caterpillar. In the pupa they unfold into wings, legs and feelers.\n\nA monarch comes out after about two weeks. It pumps liquid into its wings to spread them.",
+      "adult": "Why would an animal take itself apart and start again? One good answer is food. A caterpillar chews leaves and a butterfly sips nectar, so parent and child do not compete. The caterpillar is built for eating, the adult for travelling and mating.\n\nThe change is run by hormones. Each time the caterpillar outgrows its skin, a pulse of one hormone, ecdysone, tells it to moult. A second one, juvenile hormone, keeps it young. When the second falls away, the next moult makes a pupa instead of a bigger caterpillar.\n\nWhat follows is often described as melting into soup. Scans tell a more orderly story. In 2013 British researchers followed painted lady pupae with an X-ray scanner. The adult's network of breathing tubes was largely in place on day one, and the long gut of the caterpillar shortened step by step. Muscles do break down, and their material is used again.\n\nThe new outer parts come from imaginal discs, packets of cells set aside during the caterpillar's life. Each has its task: this one a wing, that one a leg.\n\nDoes anything of the caterpillar's experience survive? In a tobacco hornworm, a moth, it can. Caterpillars that had learned to avoid a certain smell still avoided it as adults. Only one species was tested, and they had to learn it late in caterpillar life.\n\nIf you find a chrysalis, leave it hanging. Its new wings will need room to open.",
+      "deep_dive": "The story of melted caterpillars has a true core. Digestive enzymes do dissolve much of the larva, and many of its cells die. The question is what remains, and it is hard to look inside without killing the animal. Cutting open pupae gives one snapshot from each.\n\nX-ray micro-tomography changed this. In the 2013 study, nine painted lady pupae were scanned, some of them daily. Adult-type breathing tubes were visible within hours of pupation, earlier than expected, and mostly grew in volume afterwards. The midgut changed from a sausage shape to a short, complicated one by day seven. The method has blind spots. Muscles and nerves gave too little contrast to be seen, so the scans say nothing about them.\n\nFor the nerves there is other evidence. In 2008, tobacco hornworm caterpillars were given an odour together with a mild electric shock. Of the trained caterpillars, 78 percent chose the arm of a tube without the odour, and as moths 77 percent still did. Washing the pupae made no difference, so the smell had not simply stuck to them. Caterpillars trained two stages earlier forgot. The authors suggest that the memory sits in brain regions that form late and are kept.\n\nFruit flies, easier to study, show how such a brain is rebuilt. Some of the larva's nerve cells die, others withdraw their branches and grow new ones, and a few take up quite different work in the adult.\n\nWhich genes decide the stage? In flies three of them hold each other in check: Chinmo for the larva, Broad for the pupa and E93 for the adult. Removing Chinmo from the fall armyworm, a moth, together with a partner gene made caterpillars start to change too early.\n\nHow this way of life arose is still debated. Older insect groups, such as cockroaches, hatch as small versions of their parents and never pupate."
+    },
+    "vi": {
+      "kids": "Nhai, nhai, nhai! Con sâu ăn lá suốt cả ngày. Nó lớn nhanh đến nỗi lớp da trở nên chật cứng. Thế là nó chui ra, bên dưới đã có lớp da mới.\n\nRồi một ngày, nó ngừng ăn. Nó treo ngược mình và lột da thêm một lần nữa. Bây giờ nó là nhộng.\n\nBên trong, mọi thứ thay đổi rất nhiều. Cái miệng nhai lá biến mất. Những chiếc chân dài mọc ra. Còn cánh thì từ đâu mà có? Chúng bắt đầu từ những mầm tí hon ngay trong mình con sâu!\n\nRồi vỏ nhộng nứt ra. Một con bướm chui ra với đôi cánh mềm và nhăn nhúm. Nó chờ cho cánh khô. Và bay lên!",
+      "explorer": "Đời một con bướm có bốn giai đoạn: trứng, sâu, nhộng và bướm trưởng thành. Kiểu thay đổi này gọi là biến thái hoàn toàn. Ong, bọ cánh cứng và ruồi cũng trải qua như vậy.\n\nNgười ta hay nói rằng ở trong nhộng, con sâu tan thành súp. Điều đó chỉ đúng một phần. Đúng là nhiều phần cơ thể bị phân hủy, chẳng hạn như cơ. Nhưng có những phần vẫn còn và được sửa lại.\n\nNăm 2013, các nhà khoa học đưa những con nhộng sống của loài bướm vẽ vào máy quét tia X hết lần này đến lần khác. Hệ ống thở của bướm trưởng thành đã có ngay từ ngày đầu tiên. Ruột thì co ngắn và đổi hình dạng trong vòng một tuần.\n\nĐôi cánh cũng được chuẩn bị từ sớm. Những nhóm tế bào nhỏ gọi là đĩa mầm nằm chờ sẵn trong mình con sâu. Đến khi hóa nhộng, chúng mở ra thành cánh, chân và râu.\n\nBướm chúa chui ra sau khoảng hai tuần. Nó bơm chất lỏng vào cánh để cánh căng rộng.",
+      "adult": "Vì sao một con vật lại tháo rời chính mình rồi làm lại từ đầu? Một lý do hợp lý là thức ăn. Sâu nhai lá, còn bướm hút mật hoa, nên bố mẹ và con cái không tranh nhau. Con sâu sinh ra để ăn, con bướm sinh ra để đi xa và tìm bạn đời.\n\nQuá trình này do hormone điều khiển. Mỗi lần con sâu lớn quá lớp da của mình, một đợt hormone ecdysone báo cho nó lột xác. Hormone thứ hai, gọi là hormone juvenin, giữ cho nó vẫn là sâu. Khi hormone thứ hai giảm đi, lần lột xác tiếp theo tạo ra nhộng chứ không phải một con sâu to hơn.\n\nChuyện tiếp theo thường được kể là con sâu tan thành súp. Nhưng ảnh quét cho thấy mọi việc có trật tự hơn. Năm 2013, các nhà nghiên cứu ở Anh dùng máy quét tia X theo dõi nhộng bướm vẽ trong nhiều ngày. Mạng ống thở của con trưởng thành phần lớn đã có mặt từ ngày đầu, còn đoạn ruột dài của sâu thì ngắn lại từng bước. Cơ thì đúng là bị phân hủy, và vật liệu của chúng được dùng lại.\n\nNhững bộ phận mới bên ngoài đến từ đĩa mầm, tức là các gói tế bào được để dành từ khi còn là sâu. Mỗi gói có nhiệm vụ riêng: gói này thành cánh, gói kia thành chân.\n\nNhững gì con sâu từng trải qua có còn lại không? Ở loài bướm đêm có sâu hại cây thuốc lá thì có thể. Những con sâu đã học cách tránh một mùi nào đó vẫn tránh mùi ấy khi đã thành bướm. Thí nghiệm chỉ làm trên một loài, và chỉ có kết quả khi con sâu học vào giai đoạn cuối.\n\nNếu bạn thấy một con nhộng, hãy để nó treo nguyên chỗ cũ. Đôi cánh mới sẽ cần chỗ trống để mở ra.",
+      "deep_dive": "Câu chuyện con sâu tan chảy có phần đúng. Enzyme tiêu hóa thật sự hòa tan nhiều phần của ấu trùng, và nhiều tế bào chết đi. Câu hỏi là những gì còn lại, mà nhìn vào bên trong mà không giết con vật thì rất khó. Mổ nhộng ra thì mỗi con chỉ cho được một hình ảnh tại một thời điểm.\n\nKỹ thuật chụp cắt lớp vi tính bằng tia X đã thay đổi điều này. Trong nghiên cứu năm 2013, chín con nhộng bướm vẽ được quét, một số con được quét hằng ngày. Ống thở kiểu trưởng thành hiện rõ chỉ vài giờ sau khi hóa nhộng, sớm hơn dự đoán, và sau đó chủ yếu chỉ tăng thể tích. Ruột giữa đổi từ hình xúc xích sang một dạng ngắn và phức tạp vào ngày thứ bảy. Phương pháp này có điểm mù. Cơ và dây thần kinh không đủ độ tương phản để nhìn thấy, nên ảnh quét không cho biết gì về chúng.\n\nVề hệ thần kinh thì có bằng chứng khác. Năm 2008, sâu hại cây thuốc lá được cho ngửi một mùi kèm theo cú giật điện nhẹ. Trong số sâu đã được luyện, 78 phần trăm chọn nhánh ống không có mùi, và khi thành bướm đêm, 77 phần trăm vẫn chọn như vậy. Rửa sạch vỏ nhộng cũng không làm kết quả thay đổi, tức là không phải mùi còn bám lại. Những con được luyện sớm hơn hai tuổi sâu thì quên. Nhóm tác giả cho rằng ký ức nằm ở những vùng não hình thành muộn và được giữ lại.\n\nRuồi giấm dễ nghiên cứu hơn, và cho thấy bộ não như vậy được xây lại ra sao. Một số tế bào thần kinh của ấu trùng chết đi, số khác rút các nhánh cũ về rồi mọc nhánh mới, và vài tế bào nhận một công việc khác hẳn ở con trưởng thành.\n\nGen nào quyết định giai đoạn? Ở ruồi có ba gen kìm hãm lẫn nhau: Chinmo cho ấu trùng, Broad cho nhộng và E93 cho con trưởng thành. Ở sâu keo mùa thu, một loài bướm đêm, khi loại bỏ Chinmo cùng một gen phối hợp, con sâu bắt đầu biến đổi quá sớm.\n\nLối sống này bắt nguồn thế nào thì vẫn còn tranh luận. Những nhóm côn trùng cổ hơn, như gián, nở ra đã giống bố mẹ thu nhỏ và không bao giờ hóa nhộng."
+    }
+  },
+  "didYouKnow": {
+    "en": "A tobacco hornworm caterpillar can become ten thousand times heavier in less than twenty days. It grows up to be a moth.",
+    "vi": "Sâu hại cây thuốc lá có thể nặng lên gấp mười nghìn lần trong chưa đầy hai mươi ngày. Lớn lên, nó thành bướm đêm."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "chrysalis",
+        "vi": "nhộng"
+      },
+      "meaning": {
+        "en": "The resting stage of a butterfly, between caterpillar and adult.",
+        "vi": "Giai đoạn nằm yên giữa sâu và bướm trưởng thành."
+      }
+    },
+    {
+      "term": {
+        "en": "hormone",
+        "vi": "hormone"
+      },
+      "meaning": {
+        "en": "A chemical message that travels through the body.",
+        "vi": "Chất mang tin nhắn đi khắp cơ thể."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a caterpillar do when its skin gets too tight?",
+        "vi": "Khi lớp da quá chật, con sâu làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It stops growing",
+          "vi": "Ngừng lớn"
+        },
+        {
+          "en": "It bites a hole in it",
+          "vi": "Cắn thủng lớp da"
+        },
+        {
+          "en": "It slips out of it",
+          "vi": "Chui ra khỏi lớp da"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "This is called moulting. Most caterpillars do it four or five times.",
+        "vi": "Việc này gọi là lột xác. Phần lớn các loài sâu lột xác bốn hoặc năm lần."
+      }
+    },
+    {
+      "question": {
+        "en": "What does a new butterfly do before it flies?",
+        "vi": "Bướm mới chui ra làm gì trước khi bay?"
+      },
+      "choices": [
+        {
+          "en": "It eats its first leaf",
+          "vi": "Ăn chiếc lá đầu tiên"
+        },
+        {
+          "en": "It waits for dry wings",
+          "vi": "Chờ cho cánh khô"
+        },
+        {
+          "en": "It digs into the soil",
+          "vi": "Chui xuống đất"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The wings come out soft and folded. They must spread and harden first.",
+        "vi": "Cánh lúc mới ra còn mềm và gấp nếp. Chúng phải căng ra và cứng lại đã."
+      }
+    }
+  ],
+  "related": [
+    "why-butterflies-have-colors",
+    "how-tadpoles-become-frogs",
+    "how-axolotls-regrow-legs"
+  ],
+  "sources": [
+    {
+      "title": "Journal of the Royal Society Interface: Metamorphosis revealed (Lowe and others, 2013)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3673169/"
+    },
+    {
+      "title": "PLOS ONE: Can a moth remember what it learned as a caterpillar? (Blackiston and others, 2008)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18320055/"
+    },
+    {
+      "title": "Developmental Biology: Imaginal discs in Manduca (Koyama and others, 2008)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18845136/"
+    },
+    {
+      "title": "National Geographic: 3-D scans reveal caterpillars turning into butterflies",
+      "url": "https://www.nationalgeographic.com/science/article/3-d-scans-caterpillars-transforming-butterflies-metamorphosis"
+    },
+    {
+      "title": "Australian Museum: Metamorphosis, a remarkable change",
+      "url": "https://australian.museum/learn/animals/insects/metamorphosis-a-remarkable-change/"
+    },
+    {
+      "title": "Wikipedia: Monarch butterfly",
+      "url": "https://en.wikipedia.org/wiki/Monarch_butterfly"
+    }
+  ]
+}
