@@ -41,6 +41,17 @@ describe("family", () => {
     expect(parseFamily(serializeFamily(family), V040, "en")).toEqual(family);
   });
 
+  it("knows a choice about crash reports from none, also after an update of the app", () => {
+    const before = { ...newFamily("vi"), crashReports: undefined };
+    const load = (family: object) => parseFamily(JSON.stringify(family), null, "en");
+    expect(load(before).crashReports).toBeNull();
+    expect(load({ ...before, crashReports: "yes" }).crashReports).toBeNull();
+    for (const on of [true, false]) {
+      const chosen = familyReducer(load(before), { type: "setCrashReports", on });
+      expect(load(chosen).crashReports).toBe(on);
+    }
+  });
+
   it("loads a 1.0 family with the reminder off, and keeps it on once asked for", () => {
     const family = run(newFamily("en"), { type: "welcome", player: an }, { type: "setSound", on: false });
     const { profiles, activeId, welcomed, sound } = family;

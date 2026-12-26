@@ -61,6 +61,8 @@ jobs:
         working-directory: apps/mobile/android
         env:
           NODE_ENV: production
+          # A crash in a test must not be reported as one of a real phone.
+          EXPO_PUBLIC_E2E: "1"
         run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=x86_64
 
       - name: Check the APK embeds the JS bundle

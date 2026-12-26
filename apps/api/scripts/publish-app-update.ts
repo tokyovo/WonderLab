@@ -11,11 +11,14 @@
 // Phones look for an update when the app starts and run it from the next start on.
 // The files go up first and the answer that names them last, so a phone never
 // hears of a file that is not there yet. Nothing is ever deleted.
+//
+// With --remote the source map goes to Sentry, so a crash report of this update
+// names the line of our code. That needs Sentry's command line tool, logged in.
 import { execFileSync, spawnSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { homedir, tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 import { URL, fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { brotliCompressSync, constants } from "node:zlib";
@@ -23,6 +26,7 @@ import { answerKey, fileKey, liveKey } from "../src/app-updates.ts";
 import { ANSWER_TYPE, again, asset, backToApk, launchAsset, pack, sha256InHex, unpack, type Answer, type Asset, type Manifest } from "./app-update.ts";
 
 const BUCKET = "wonderlab-app-updates";
+const SENTRY_PROJECT = "tokyovo/wonderlab";
 const PRIVATE_KEY = join(homedir(), ".wonderlab-keys/private-key.pem");
 const api = fileURLToPath(new URL("..", import.meta.url));
 const repo = join(api, "../..");
@@ -81,6 +85,8 @@ function build(commit: string) {
   // tsx sets this one, and with it Expo finds packages that the app does not have.
   delete env.NODE_PATH;
   if (values.api) env.EXPO_PUBLIC_API_BASE_URL = values.api;
+  // Named in crash reports.
+  env.EXPO_PUBLIC_COMMIT = commit;
   const run = (cwd: string, command: string, ...args: string[]) =>
     execFileSync(command, args, { cwd, env, encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], maxBuffer: 2 ** 28 });
 
@@ -90,7 +96,7 @@ function build(commit: string) {
   const runtimeVersion = run(mobile, "node", "scripts/native-version.mjs").trim();
   console.log("Bundling");
   env.NODE_ENV = "production";
-  run(mobile, "npx", "expo", "export", "--platform", "android", "--output-dir", "dist");
+  run(mobile, "npx", "expo", "export", "--platform", "android", "--source-maps", "--output-dir", "dist");
   const expoClient: unknown = JSON.parse(run(mobile, "npx", "expo", "config", "--type", "public", "--json"));
 
   type Exported = { bundle: string; assets: { path: string; ext: string }[] };
@@ -106,12 +112,21 @@ function build(commit: string) {
     const made = asset(path, ext, readFileSync(file));
     byKey.set(made.key, { asset: made, file });
   }
-  return { runtimeVersion, expoClient, launch, assets: [...byKey.values()], certificate: readFileSync(join(mobile, "certs/certificate.pem"), "utf8") };
+  return { runtimeVersion, expoClient, launch, bundles: dirname(join(mobile, "dist", exported.bundle)), assets: [...byKey.values()], certificate: readFileSync(join(mobile, "certs/certificate.pem"), "utf8") };
+}
+
+// Phones never get the source map. An update is worth more than readable crash
+// reports, so trouble here does not stop it.
+function sendSourceMap(folder: string) {
+  const env = { ...process.env, PATH: `${process.env.PATH}:${join(homedir(), ".local/bin")}`, SENTRY_CLI_NO_TELEMETRY: "1" };
+  const { status, stdout, stderr } = spawnSync("sentry", ["sourcemap", "upload", SENTRY_PROJECT, folder, "--ext", ".hbc", "--no-rewrite", "--wait"], { env, encoding: "utf8" });
+  if (status === 0) return console.log("Source map sent to Sentry");
+  console.warn(`WARNING: Sentry did not get the source map, so crash reports of this update will be hard to read.\n${stdout ?? ""}${stderr ?? "Its command line tool, sentry, is not installed."}`);
 }
 
 function publish(name: string) {
   const commit = execFileSync("git", ["rev-parse", "--verify", `${name}^{commit}`], { cwd: repo, encoding: "utf8" }).trim();
-  const { runtimeVersion, expoClient, launch, assets, certificate } = build(commit);
+  const { runtimeVersion, expoClient, launch, bundles, assets, certificate } = build(commit);
   const live = where === "dry-run" ? null : read(liveKey(runtimeVersion), certificate);
   const old = live?.name === "manifest" ? live.value : null;
   const manifest: Manifest = {
@@ -128,6 +143,8 @@ function publish(name: string) {
   console.log(`Update ${manifest.id} of commit ${commit.slice(0, 8)} for native parts ${runtimeVersion}`);
   console.log(`${kilobytes(readFileSync(launch.file).length)} of JavaScript, ${assets.length} pictures and sounds, ${kilobytes(size)} of list, signed`);
   if (where === "dry-run") return console.log("Dry run: nothing was uploaded.");
+
+  if (where === "remote") sendSourceMap(bundles);
 
   // An answer goes live only after its files, so what it names is there already.
   const there = new Set(old ? [old.launchAsset, ...old.assets].map(sha256InHex) : []);

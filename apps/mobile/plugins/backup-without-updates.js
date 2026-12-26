@@ -1,13 +1,14 @@
 // Android backs up at most 25 MB for an app, and above that it backs up nothing.
 // A downloaded update is several MB and can always be fetched again, so it stays
 // out, and the badges and names of each player keep their place. The random
-// number that expo-updates makes for a phone stays out too.
+// numbers that expo-updates and Sentry make for a phone stay out too.
 const { AndroidConfig, withAndroidManifest, withDangerousMod } = require("expo/config-plugins");
 const { mkdirSync, writeFileSync } = require("node:fs");
 const path = require("node:path");
 
 const LEFT_OUT = [
   ["file", ".expo-internal/"],
+  ["file", "INSTALLATION"],
   ...["", "-wal", "-shm", "-journal"].map((end) => ["database", `updates.db${end}`]),
   ["sharedpref", "dev.expo.EASSharedPreferences.xml"],
 ]

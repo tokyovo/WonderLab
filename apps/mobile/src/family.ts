@@ -30,6 +30,8 @@ export type Family = {
   // A grown-up asked for a reminder when a review is due. The phone still has
   // to allow it: see reminderStatus().
   readonly reminder: boolean;
+  // Null until a grown-up has touched the switch: see crashReportsOn().
+  readonly crashReports: boolean | null;
 };
 
 export type NewPlayer = {
@@ -48,6 +50,7 @@ export type FamilyAction =
   | { readonly type: "removeProfile"; readonly id: ProfileId }
   | { readonly type: "setSound"; readonly on: boolean }
   | { readonly type: "setReminder"; readonly on: boolean }
+  | { readonly type: "setCrashReports"; readonly on: boolean }
   | { readonly type: "hydrate"; readonly family: Family };
 
 const cleanName = (name: string) => name.trim().slice(0, NAME_LIMIT);
@@ -71,6 +74,7 @@ export function newFamily(locale: Locale): Family {
     welcomed: false,
     sound: true,
     reminder: false,
+    crashReports: null,
   };
 }
 
@@ -118,6 +122,8 @@ export function familyReducer(family: Family, action: FamilyAction): Family {
       return { ...family, sound: action.on };
     case "setReminder":
       return { ...family, reminder: action.on };
+    case "setCrashReports":
+      return { ...family, crashReports: action.on };
     default: {
       const active = activeProfile(family);
       const state = reducer(active.state, action);
@@ -161,6 +167,7 @@ export function parseFamily(raw: string | null, legacyRaw: string | null, device
       welcomed: record.welcomed !== false,
       sound: record.sound !== false,
       reminder: record.reminder === true,
+      crashReports: typeof record.crashReports === "boolean" ? record.crashReports : null,
     };
   }
   const fresh = newFamily(deviceLocale);

@@ -81,6 +81,29 @@ backup, where they would push out the badges.
 about a phone: a random number of its own, the last crash and the updates that
 failed. The privacy page says so, and a test compares the two.
 
+## Crash reports
+
+When the app crashes or something in it breaks, it can send a short report to our
+project at Sentry, in the EU. A switch in Settings turns this on or off. Until a
+grown-up touches it, reports are on in our test APKs and off in the version from
+Google Play (`CRASH_REPORTS_DEFAULT` in `src/crash-report.ts`). The app tells the
+two apart by the key that signed it. Google Play signs with a key of its own, and a
+key that the app does not know counts as Google Play.
+
+A report is made new from a short list of fields: what broke, where in the code, and
+which version of the app and of Android. Two places have that list, because crashes
+in Kotlin, Java and C++ never pass through JavaScript: `src/crash-report.ts` and
+`modules/crash-reports`. A new field has to be added there by hand. Change the
+privacy page too when you add one.
+
+Dev servers, builds that ask a server on this computer, and the end-to-end tests
+(`EXPO_PUBLIC_E2E`) send nothing.
+
+`metro.config.js` gives each bundle and its source map the same number, so Sentry can
+show our own code in a report. `pnpm app-update` sends the map to Sentry, for which
+the `sentry` command line tool must be logged in. Maps are never in an APK or an
+update.
+
 ## WonderLab Plus
 
 `src/plus.ts` owns the purchase state and `src/plus-store.ts` connects it

@@ -14,6 +14,7 @@ import {
   type ReactNode,
 } from "react";
 import { AppState as NativeAppState, useWindowDimensions } from "react-native";
+import { crashReportsOn, setCrashReports } from "./crash-report-phone.ts";
 import { createFamilyStore } from "./family-store.ts";
 import {
   activeProfile,
@@ -90,7 +91,11 @@ export function AppProvider({ children }: { children: ReactNode }) {
     void Promise.all([familyStore.load(), plusController.start(), loadFonts()]).then(([loaded, , fontsReady]) => {
       if (cancelled) return;
       setFonts(fontsReady);
-      if (loaded) dispatch({ type: "hydrate", family: loaded });
+      if (loaded) {
+        // Before the first screen is drawn, so an error in it can be reported too.
+        setCrashReports(crashReportsOn(loaded.crashReports));
+        dispatch({ type: "hydrate", family: loaded });
+      }
       setSaved(loaded ? "ready" : "failed");
       void SplashScreen.hideAsync();
     });
@@ -112,6 +117,11 @@ export function AppProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (saved === "ready") familyStore.save(family).catch(() => undefined);
   }, [saved, family]);
+
+  const crashReports = crashReportsOn(family.crashReports);
+  useEffect(() => {
+    if (saved === "ready") setCrashReports(crashReports);
+  }, [saved, crashReports]);
 
   // Every change and every return to the app plans the next reminders again. A
   // family the phone could not read keeps the plan it had.

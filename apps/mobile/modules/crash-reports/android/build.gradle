@@ -1,0 +1,16 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'com.tokyovo.wonderlab'
+version = '1.0.0'
+
+android {
+  namespace "com.tokyovo.wonderlab.crashreports"
+}
+
+dependencies {
+  // Brings Sentry for Android in the version that its React Native part expects.
+  implementation project(':sentry_react-native')
+}

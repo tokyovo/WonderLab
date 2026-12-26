@@ -41,6 +41,13 @@ A new APK or AAB is needed only when the native parts change, and then
 `runtimeVersion` in `app.json` changes too. An APK keeps the server address it
 was built with.
 
+## Crash reports of a build
+
+An APK from this workflow counts as a test APK, so its crash reports start on. See
+"Crash reports" in [the app's README](../apps/mobile/README.md). The workflow does
+not send its source maps to Sentry, so reports of its builds show addresses in the
+bundle in place of our code.
+
 ## Build a release AAB for Google Play
 
 Run the workflow with **build_type** `release-aab`. It needs four repository

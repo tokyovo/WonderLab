@@ -26,3 +26,13 @@ export function parseReportEmail(raw: string | undefined): string | null {
 
 // Null hides the "Report a mistake" button.
 export const REPORT_EMAIL = parseReportEmail(process.env.EXPO_PUBLIC_REPORT_EMAIL);
+
+// Where crash reports go. It names our project at Sentry, in the EU, and lets no
+// one read it, so it may be public.
+const CRASH_REPORTS_TO = "https://49eb68226d0327c4a0546170e3b5a2bd@o4512670381375488.ingest.de.sentry.io/4512670389764176";
+
+// Null for a dev server, for a build that asks a server on this computer, and for
+// the build of the end-to-end tests, which sets EXPO_PUBLIC_E2E. Those report nothing.
+export function crashReportsTo(dev: boolean, apiBaseUrl: string, e2e: string | undefined): string | null {
+  return dev || e2e || !apiBaseUrl.startsWith("https://") ? null : CRASH_REPORTS_TO;
+}

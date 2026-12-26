@@ -5,6 +5,7 @@ import { useApp } from "../app-provider.tsx";
 import { PRIVACY_POLICY_URL } from "../config.ts";
 import { ComfortPanel, DepthSwitcher, ReadingModeToggle } from "../controls.tsx";
 import { ANIMAL_COPY, UI, fill, type UiKey } from "../copy.ts";
+import { CrashReportsCard } from "../crash-reports-card.tsx";
 import { FactsCard } from "../facts-card.tsx";
 import type { Profile } from "../family.ts";
 import { GrownUpScreen } from "../grown-up-gate.tsx";
@@ -74,6 +75,7 @@ function Settings() {
       </Card>
 
       <FactsCard />
+      <CrashReportsCard />
 
       <Button
         testID="settings-privacy"
