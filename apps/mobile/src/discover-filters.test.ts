@@ -259,7 +259,13 @@ describe("filterDiscoveries", () => {
     it("respects accents that were typed, and finds both without them", () => {
       expect(look("màu")).toEqual(["map-colors"]);
       expect(look("mau")).toEqual(["map-colors", "blushing"]);
-      expect(look("mầu")).toEqual([]);
+    });
+
+    it("leaves a wrong accent out when nothing has it", () => {
+      expect(look("mầu")).toEqual(look("mau"));
+      expect(look("viết nam")).toEqual(["old-port"]);
+      expect(look("vì sao mắt đỏ")).toEqual(["blushing"]);
+      expect(look("zzqế")).toEqual([]);
     });
 
     it("does not take a question word for something to find", () => {
