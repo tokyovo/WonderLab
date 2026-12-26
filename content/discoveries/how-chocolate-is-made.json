@@ -45,19 +45,19 @@
     },
     "choices": [
       {
-        "en": "They cook them in milk and sugar",
-        "vi": "Nấu hạt với sữa và đường"
-      },
-      {
         "en": "They leave them in a heap for days",
         "vi": "Ủ hạt thành đống suốt mấy ngày"
+      },
+      {
+        "en": "They cook them in milk and sugar",
+        "vi": "Nấu hạt với sữa và đường"
       },
       {
         "en": "They keep them on ice for a month",
         "vi": "Ướp hạt trong đá lạnh cả tháng"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "why": {
       "en": "In the warm heap, tiny living things feed on the fruit pulp. This starts the chocolate taste.",
       "vi": "Trong đống ủ ấm nóng, những sinh vật bé xíu ăn lớp cùi quả. Nhờ vậy, vị sô cô la bắt đầu hình thành."

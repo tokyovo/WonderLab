@@ -44,19 +44,19 @@
     },
     "choices": [
       {
-        "en": "The strings themselves",
-        "vi": "Chính sáu dây đàn ấy"
+        "en": "The body's thin wooden top",
+        "vi": "Mặt gỗ mỏng của thùng đàn"
       },
       {
-        "en": "The thin wooden top",
-        "vi": "Mặt gỗ mỏng phía trên"
+        "en": "The strings themselves",
+        "vi": "Chính sáu dây đàn ấy"
       },
       {
         "en": "The long neck",
         "vi": "Cần đàn dài"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "why": {
       "en": "Strings are so thin that they slip through the air. The big wooden top pushes much more air.",
       "vi": "Dây đàn quá mảnh nên cứ lách qua không khí. Mặt gỗ rộng đẩy được nhiều không khí hơn hẳn."

@@ -45,19 +45,19 @@
     },
     "choices": [
       {
-        "en": "They melted the lid over a fire",
-        "vi": "Nung chảy nắp trên lửa"
-      },
-      {
         "en": "With a hammer and chisel",
         "vi": "Dùng búa và đục"
+      },
+      {
+        "en": "They melted the lid over a fire",
+        "vi": "Nung chảy nắp trên lửa"
       },
       {
         "en": "They pulled a little ring",
         "vi": "Kéo chiếc khoen nhỏ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "why": {
       "en": "That is what was written on early cans. The first patents for can openers came only in the 1850s.",
       "vi": "Trên hộp hồi đó có ghi như vậy. Mãi đến thập niên 1850 mới có bằng sáng chế đầu tiên cho đồ khui hộp."
