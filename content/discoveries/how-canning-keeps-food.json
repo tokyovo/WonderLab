@@ -1,0 +1,200 @@
+{
+  "slug": "how-canning-keeps-food",
+  "category": "science",
+  "color": "earth",
+  "icon": "🥫",
+  "title": {
+    "en": "How does canning keep food good?",
+    "vi": "Đồ hộp để lâu nhờ đâu?"
+  },
+  "hook": {
+    "en": "A French candy maker packed peas and soup into bottles, and won a big prize for it.",
+    "vi": "Một thợ làm kẹo người Pháp cho đậu và súp vào chai, rồi giành giải thưởng lớn."
+  },
+  "search": {
+    "en": [
+      "tin can",
+      "canned fish",
+      "sealed jar",
+      "germs",
+      "leftovers",
+      "soldiers",
+      "can opener"
+    ],
+    "vi": [
+      "lon thiếc",
+      "cá hộp",
+      "vi khuẩn",
+      "thức ăn",
+      "hũ kín",
+      "binh lính",
+      "tủ lạnh"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: shelves with colorful cans, and a glass bottle full of peas closed with a cork",
+      "vi": "Hình vẽ: kệ xếp nhiều hộp đủ màu và một chai thủy tinh đầy đậu, đóng nút bần"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "For decades, there were cans but no can openers. How did people open them?",
+      "vi": "Suốt mấy chục năm có đồ hộp mà chưa có đồ khui. Người ta mở hộp bằng gì?"
+    },
+    "choices": [
+      {
+        "en": "They melted the lid over a fire",
+        "vi": "Nung chảy nắp trên lửa"
+      },
+      {
+        "en": "With a hammer and chisel",
+        "vi": "Dùng búa và đục"
+      },
+      {
+        "en": "They pulled a little ring",
+        "vi": "Kéo chiếc khoen nhỏ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "That is what was written on early cans. The first patents for can openers came only in the 1850s.",
+      "vi": "Trên hộp hồi đó có ghi như vậy. Mãi đến thập niên 1850 mới có bằng sáng chế đầu tiên cho đồ khui hộp."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Fish in a can can wait on the shelf for years. How does it stay good?\n\nFood goes bad because tiny germs eat it. They are nearly everywhere. In the factory, the full can is closed tight. Then it is made very hot. The heat kills the germs inside. New ones cannot get in, because there is no hole.\n\nA closed can keeps for a long time. Once it is open, it belongs in the fridge.\n\nIf a can is puffed up like a balloon, don't open it!",
+      "explorer": "Two things are needed: heat and a tight lid. Heat alone is not enough. Boiled soup goes bad after a few days if it is left open. New germs fall in from the air. A lid alone does not help either, because then the germs that are already in the food are locked in with it.\n\nThis was discovered by Nicolas Appert, a candy maker and cook in France. In 1795, the government had offered 12,000 francs to anyone who could find a way to keep food fresh for soldiers and sailors. Appert tried for years. He put vegetables, meat and milk into glass bottles, closed them with corks and wax, and placed them in boiling water. In 1810 he received the money, and he had to reveal his method in a book.\n\nHe did not know why it worked. It took another fifty years or so before Louis Pasteur showed that tiny living things are what makes food spoil.",
+      "adult": "Glass breaks easily, and so an idea from England caught on quickly: containers made of iron sheet with a thin coat of tin. Peter Durand received a patent for it in 1810. Three years later, Bryan Donkin's factory was supplying the army and the navy. The tin keeps the iron from rusting.\n\nThe early cans were made one by one by hand, and it could take up to six hours to cook them. Only a few people could afford them. They were also so sturdy that the instructions said to cut them open with a hammer and chisel. Special can openers were patented only in 1855 in England and in 1858 in the United States.\n\nThere was a dark side as well. The seams were closed with solder that contained lead, and lead is poisonous. Today's cans are made without it, and many have a thin protective coating on the inside.\n\nHow hot must it get? That depends on the food. In sour things such as pickles or jam, dangerous bacteria can hardly grow, and boiling water will do. For meat, fish, beans and corn, it is not enough. They are heated under pressure to about 116 to 130 degrees. Anyone who cans food at home must therefore follow tested recipes exactly.",
+      "deep_dive": "The most dangerous opponent is called Clostridium botulinum. This bacterium lives in soil and does not like oxygen. If things get uncomfortable, it forms spores: capsules in which it can wait for a long time. Boiling water does not destroy them reliably. And a sealed can without air, with mild food inside, would be just the place where the spores wake up. The bacteria then produce one of the strongest poisons known. The illness is called botulism.\n\nThis is why canning factories calculate with great care. What counts is not the temperature of the steam outside, but the one in the coldest spot in the middle of the can. That is where the heat arrives last, and more slowly in thick stew than in thin broth. Water boils at 100 degrees, but under pressure it can get hotter. So the cans are put into something like a giant pressure cooker.\n\nThe dividing line is acidity. If the pH is below 4.6, the spores cannot germinate. Above it, the strong heat is required.\n\nA swollen can is a warning sign, because gas from living bacteria may be pushing from inside. But botulism poison does not always give itself away by smell or taste. So the rule is simple: throw it away and do not try it.\n\nAppert did not get rich with his invention. His factory remained unprofitable, and he died poor in 1841. In his honor, the process is sometimes still called \"appertization.\" Pasteurization, by the way, is something else: it is gentler, and does not kill all germs. That is why fresh milk has to stay in the fridge."
+    },
+    "vi": {
+      "kids": "Cá hộp có thể nằm chờ trên kệ mấy năm liền. Sao nó không hỏng?\n\nThức ăn hỏng vì bị vi khuẩn bé xíu ăn mất. Bạn không nhìn thấy chúng, nhưng chúng gần như ở khắp nơi. Trong nhà máy, người ta cho thức ăn vào hộp rồi đóng nắp thật kín. Sau đó hộp được làm rất nóng. Hơi nóng diệt vi khuẩn bên trong. Vi khuẩn mới không vào được, vì chẳng có lỗ nào.\n\nChừng nào hộp còn kín, thức ăn còn tốt. Mở ra rồi thì phải cất tủ lạnh.\n\nHộp nào phồng lên như quả bóng thì đừng mở, đừng nếm!",
+      "explorer": "Cần có hai thứ: nhiệt và nắp kín. Chỉ có nhiệt thì chưa đủ, vì nồi canh vừa nấu sôi mà để hở vài hôm cũng thiu. Vi khuẩn mới từ không khí rơi vào. Chỉ có nắp kín cũng không ăn thua, vì những vi khuẩn sẵn có trong thức ăn bị nhốt luôn ở trong đó.\n\nNgười tìm ra điều này là Nicolas Appert, một thợ làm kẹo kiêm đầu bếp ở Pháp. Năm 1795, chính phủ hứa thưởng 12.000 franc cho ai tìm được cách giữ thức ăn cho binh lính và thủy thủ. Appert thử suốt nhiều năm. Ông cho rau, thịt, sữa vào chai thủy tinh, đóng nút bần, gắn sáp rồi đặt vào nước sôi. Năm 1810, ông nhận được tiền thưởng và phải công bố cách làm trong một cuốn sách.\n\nÔng không biết vì sao cách ấy hiệu nghiệm. Chẳng ai biết cả. Phải khoảng năm mươi năm nữa, Louis Pasteur mới chứng minh rằng chính những sinh vật tí hon làm thức ăn hỏng.",
+      "adult": "Thủy tinh dễ vỡ, nên một ý tưởng ở Anh nhanh chóng được đón nhận: hộp làm bằng sắt tấm tráng một lớp thiếc mỏng. Peter Durand nhận bằng sáng chế năm 1810. Ba năm sau, nhà máy của Bryan Donkin đã cung cấp đồ hộp cho lục quân và hải quân. Lớp thiếc giữ cho sắt khỏi gỉ. Ở Việt Nam, nhiều người vẫn quen gọi vỏ hộp là \"lon thiếc\".\n\nNhững chiếc hộp đầu tiên được làm tay từng cái một, và có khi phải nấu đến sáu tiếng. Rất ít người mua nổi. Hộp lại chắc đến mức hướng dẫn ghi phải mở bằng búa và đục. Mãi đến năm 1855 ở Anh và năm 1858 ở Mỹ mới có bằng sáng chế cho đồ khui hộp.\n\nĐồ hộp cũng có mặt tối. Các mối nối được hàn bằng chất có chì, mà chì thì độc. Hộp ngày nay không dùng chì nữa, và nhiều loại có một lớp phủ bảo vệ mỏng bên trong.\n\nPhải nóng đến mức nào? Tùy thức ăn. Trong những thứ chua như dưa chua hay mứt trái cây, vi khuẩn nguy hiểm khó lớn lên, nên nước sôi là đủ. Với thịt, cá, đậu và ngô thì chưa đủ. Chúng được làm nóng dưới áp suất đến khoảng 116 đến 130 độ C. Vì vậy, ai đóng hộp thức ăn ở nhà phải làm đúng theo công thức đã được kiểm nghiệm.",
+      "deep_dive": "Đối thủ nguy hiểm nhất có tên là Clostridium botulinum. Loài vi khuẩn này sống trong đất và không ưa oxy. Khi gặp điều kiện khó khăn, nó tạo ra bào tử: những chiếc vỏ mà nó có thể nằm chờ trong đó rất lâu. Nước sôi không diệt được bào tử một cách chắc chắn. Mà một chiếc hộp kín không có không khí, bên trong là thức ăn không chua, lại đúng là nơi bào tử có thể thức dậy. Khi ấy vi khuẩn tạo ra một trong những chất độc mạnh nhất từng biết. Bệnh này gọi là ngộ độc botulinum.\n\nVì vậy các nhà máy đồ hộp tính toán rất kỹ. Điều quan trọng không phải là nhiệt độ hơi nước bên ngoài, mà là nhiệt độ ở điểm nguội nhất giữa hộp. Nhiệt đến đó sau cùng, và trong món hầm đặc thì đến chậm hơn trong nước dùng loãng. Nước sôi ở 100 độ C, nhưng dưới áp suất, nó có thể nóng hơn nữa. Thế nên các hộp được đưa vào một thứ giống như nồi áp suất khổng lồ.\n\nRanh giới nằm ở độ chua. Nếu độ pH dưới 4,6, bào tử không nảy mầm được. Cao hơn mức ấy thì bắt buộc phải dùng nhiệt độ cao.\n\nHộp phồng là dấu hiệu cảnh báo, vì có thể khí do vi khuẩn sống sinh ra đang đẩy từ bên trong. Nhưng độc tố botulinum không phải lúc nào cũng lộ ra qua mùi hay vị. Quy tắc vì thế rất đơn giản: bỏ đi, đừng nếm thử.\n\nAppert không giàu lên nhờ phát minh của mình. Nhà máy của ông không có lãi, và ông mất trong cảnh nghèo năm 1841. Để tưởng nhớ ông, cách làm này đôi khi vẫn được gọi theo tên ông là \"appertization\". Còn thanh trùng kiểu Pasteur thì khác: nó nhẹ nhàng hơn và không diệt hết vi khuẩn. Vì vậy sữa thanh trùng phải để tủ lạnh."
+    }
+  },
+  "didYouKnow": {
+    "en": "Nicolas Appert did not know why his method worked. Germs were found to be the cause only decades later.",
+    "vi": "Nicolas Appert không biết vì sao cách của mình hiệu nghiệm. Mấy chục năm sau người ta mới biết là do vi khuẩn."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "germ",
+        "vi": "vi khuẩn"
+      },
+      "meaning": {
+        "en": "A tiny living thing. Some kinds make food go bad.",
+        "vi": "Sinh vật bé xíu. Có loại làm hỏng thức ăn."
+      }
+    },
+    {
+      "term": {
+        "en": "sealed",
+        "vi": "kín"
+      },
+      "meaning": {
+        "en": "Closed so tightly that not even air gets in.",
+        "vi": "Đóng chặt đến mức không khí cũng không lọt vào."
+      }
+    },
+    {
+      "term": {
+        "en": "chisel",
+        "vi": "cái đục"
+      },
+      "meaning": {
+        "en": "A tool with a sharp edge that you hit with a hammer.",
+        "vi": "Dụng cụ có lưỡi sắc, dùng búa gõ vào."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why is the closed can made very hot?",
+        "vi": "Vì sao hộp đóng kín rồi lại được làm rất nóng?"
+      },
+      "choices": [
+        {
+          "en": "To kill the germs",
+          "vi": "Để diệt vi khuẩn"
+        },
+        {
+          "en": "To dry the food",
+          "vi": "Để sấy khô thức ăn"
+        },
+        {
+          "en": "To make it shine",
+          "vi": "Để hộp sáng bóng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Without living germs, the food stays good.",
+        "vi": "Không còn vi khuẩn sống thì thức ăn không hỏng."
+      }
+    },
+    {
+      "question": {
+        "en": "What should you do with a can that is puffed up?",
+        "vi": "Gặp một hộp bị phồng thì nên làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Shake it well",
+          "vi": "Lắc thật kỹ"
+        },
+        {
+          "en": "Taste a tiny bit",
+          "vi": "Nếm thử một chút"
+        },
+        {
+          "en": "Leave it closed",
+          "vi": "Để yên, đừng mở"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Germs may be alive inside. Show it to a grown-up.",
+        "vi": "Có thể bên trong còn vi khuẩn sống. Hãy đưa cho người lớn."
+      }
+    }
+  ],
+  "related": [
+    "why-honey-never-spoils",
+    "how-salt-is-harvested",
+    "why-apples-turn-brown",
+    "how-fruit-ripens"
+  ],
+  "sources": [
+    {
+      "title": "USDA National Agricultural Library: How did we can?",
+      "url": "https://www.nal.usda.gov/exhibits/ipd/canning"
+    },
+    {
+      "title": "National Center for Home Food Preservation: Ensuring safe canned foods",
+      "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/"
+    },
+    {
+      "title": "History.com: A brief history of canned food",
+      "url": "https://www.history.com/articles/what-it-says-on-the-tin-a-brief-history-of-canned-food"
+    },
+    {
+      "title": "Wikipedia: Canning",
+      "url": "https://en.wikipedia.org/wiki/Canning"
+    },
+    {
+      "title": "Wikipedia: Can opener",
+      "url": "https://en.wikipedia.org/wiki/Can_opener"
+    },
+    {
+      "title": "Wikipedia: Nicolas Appert",
+      "url": "https://en.wikipedia.org/wiki/Nicolas_Appert"
+    }
+  ]
+}
