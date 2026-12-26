@@ -32,14 +32,11 @@
     ]
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "PICTURE",
-      "vi": "PICTURE"
-    },
-    "credit": "PICTURE",
-    "license": "CC0 1.0",
-    "sourceUrl": "https://example.org/"
+      "en": "Drawing of an orange-brown centipede seen from above. It walks over soil and dry leaves, and its yellow legs point in different directions.",
+      "vi": "Tranh vẽ một con rết màu nâu cam nhìn từ trên xuống. Nó bò trên đất và lá khô, những chiếc chân vàng chĩa theo các hướng khác nhau."
+    }
   },
   "guess": {
     "question": {

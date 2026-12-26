@@ -32,14 +32,11 @@
     ]
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "PICTURE",
-      "vi": "PICTURE"
-    },
-    "credit": "PICTURE",
-    "license": "CC0 1.0",
-    "sourceUrl": "https://example.org/"
+      "en": "Drawing of a scorpion seen from above at night. In the violet light of a special lamp, its whole body glows blue-green.",
+      "vi": "Tranh vẽ một con bọ cạp nhìn từ trên xuống vào ban đêm. Dưới ánh tím của chiếc đèn đặc biệt, cả thân nó phát sáng màu xanh lam lục."
+    }
   },
   "guess": {
     "question": {
