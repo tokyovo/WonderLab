@@ -24,7 +24,7 @@ describe("one spelling for each word", () => {
   it.each([
     "Họ tỉ mỉ đo 3 kilômét, tức 4,5 tỉ milimét.",
     "Kỳ giông axolotl là loài kỳ giông hay cười.",
-    'Tên lấy từ vở kịch "Giông tố".',
+    'Tên lấy từ vở kịch “Giông tố”.',
     "Lỗ đen ở giữa mắt cho ánh sáng đi vào.",
     "Hệ Mặt Trời rất rộng. Hệ Mặt Trời có tám hành tinh.\n\nHệ Mặt Trời ở trong Ngân Hà.",
   ])("leaves alone: %s", (text) => {
