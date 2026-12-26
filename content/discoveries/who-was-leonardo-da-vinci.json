@@ -43,27 +43,27 @@
   },
   "guess": {
     "question": {
-      "en": "What helps you to read Leonardo's notebooks?",
-      "vi": "Muốn đọc sổ tay của Leonardo thì cần gì?"
+      "en": "In a notebook, Leonardo drew something for walking on water. What was it?",
+      "vi": "Trong sổ tay, Leonardo vẽ một thứ dùng để đi trên mặt nước. Đó là gì?"
     },
     "choices": [
       {
-        "en": "A bright candle",
-        "vi": "Một ngọn nến sáng"
+        "en": "A pair of shoes",
+        "vi": "Một đôi giày"
       },
       {
-        "en": "A mirror",
-        "vi": "Một tấm gương"
+        "en": "A flying carpet",
+        "vi": "Một tấm thảm bay"
       },
       {
-        "en": "A cup of lemon juice",
-        "vi": "Một cốc nước chanh"
+        "en": "A very long ladder",
+        "vi": "Một chiếc thang rất dài"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "why": {
-      "en": "He wrote from right to left, with every letter turned around. In a mirror it looks right.",
-      "vi": "Ông viết từ phải sang trái, chữ nào cũng lật ngược. Soi vào gương thì chữ lại xuôi."
+      "en": "He drew whatever he wanted to know about: birds, swirling water and even a flying machine. The shoes were just an idea.",
+      "vi": "Muốn tìm hiểu gì ông cũng vẽ: chim, nước xoáy, cả một cỗ máy bay. Đôi giày ấy chỉ là một ý tưởng."
     }
   },
   "body": {
@@ -144,27 +144,27 @@
     },
     {
       "question": {
-        "en": "What did he draw for walking on water?",
-        "vi": "Ông vẽ thứ gì để đi trên mặt nước?"
+        "en": "What helps you to read Leonardo's notebooks?",
+        "vi": "Muốn đọc sổ tay của Leonardo thì cần gì?"
       },
       "choices": [
         {
-          "en": "A carpet",
-          "vi": "Tấm thảm"
+          "en": "A bright candle",
+          "vi": "Một ngọn nến sáng"
         },
         {
-          "en": "A ladder",
-          "vi": "Cái thang"
+          "en": "A mirror",
+          "vi": "Một tấm gương"
         },
         {
-          "en": "Shoes",
-          "vi": "Đôi giày"
+          "en": "A cup of lemon juice",
+          "vi": "Một cốc nước chanh"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "The drawing is in one of his notebooks. It was just an idea.",
-        "vi": "Bức vẽ ấy nằm trong một cuốn sổ của ông. Đó chỉ là một ý tưởng."
+        "en": "He wrote from right to left, with every letter turned around. In a mirror it looks right.",
+        "vi": "Ông viết từ phải sang trái, chữ nào cũng lật ngược. Soi vào gương thì chữ lại xuôi."
       }
     }
   ],

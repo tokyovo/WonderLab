@@ -40,27 +40,27 @@
   },
   "guess": {
     "question": {
-      "en": "What made the Bloop?",
-      "vi": "Thứ gì đã tạo ra tiếng Bloop?"
+      "en": "Several underwater microphones caught the same Bloop. How far apart were they?",
+      "vi": "Nhiều chiếc micro dưới biển cùng thu được tiếng Bloop. Chúng cách nhau bao xa?"
     },
     "choices": [
       {
-        "en": "A giant squid",
-        "vi": "Mực khổng lồ"
+        "en": "About as far as two streets",
+        "vi": "Khoảng hai con phố"
       },
       {
-        "en": "Breaking ice",
-        "vi": "Băng nứt vỡ"
+        "en": "Thousands of kilometres",
+        "vi": "Hàng nghìn kilômét"
       },
       {
-        "en": "A sunken ship",
-        "vi": "Con tàu đắm"
+        "en": "From one end of a pool to the other",
+        "vi": "Từ đầu này sang đầu kia bể bơi"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "Scientists later heard the same kind of sound when big icebergs cracked.",
-      "vi": "Về sau các nhà khoa học nghe thấy âm thanh cùng kiểu khi những tảng băng trôi lớn nứt vỡ."
+      "en": "Sound travels very far in water, and the Bloop was mighty loud. It was heard over more than 3,000 kilometres!",
+      "vi": "Trong nước, âm thanh truyền đi rất xa, mà tiếng Bloop lại cực to. Các micro cách nhau hơn 3.000 kilômét đều ghi được!"
     }
   },
   "body": {
@@ -116,27 +116,27 @@
   "quiz": [
     {
       "question": {
-        "en": "How did scientists hear the Bloop?",
-        "vi": "Các nhà khoa học nghe được Bloop bằng cách nào?"
+        "en": "What made the Bloop?",
+        "vi": "Thứ gì đã tạo ra tiếng Bloop?"
       },
       "choices": [
         {
-          "en": "With underwater microphones",
-          "vi": "Nhờ micro đặt dưới nước"
+          "en": "A giant squid",
+          "vi": "Mực khổng lồ"
         },
         {
-          "en": "With a radio on the Moon",
-          "vi": "Nhờ đài radio trên Mặt Trăng"
+          "en": "Breaking ice",
+          "vi": "Băng nứt vỡ"
         },
         {
-          "en": "With a shell held to the ear",
-          "vi": "Nhờ áp vỏ ốc vào tai"
+          "en": "A sunken ship",
+          "vi": "Con tàu đắm"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "why": {
-        "en": "They were listening for volcanoes under the sea.",
-        "vi": "Họ đang nghe tiếng núi lửa dưới biển."
+        "en": "Scientists later heard the same kind of sound when big icebergs cracked.",
+        "vi": "Về sau các nhà khoa học nghe thấy âm thanh cùng kiểu khi những tảng băng trôi lớn nứt vỡ."
       }
     },
     {
