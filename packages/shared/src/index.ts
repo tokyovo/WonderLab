@@ -142,4 +142,5 @@ export {
   type ReviewCard,
 } from "./review.ts";
 export { rightAnswerStandsOut } from "./answer-length.ts";
+export { toAmerican } from "./american.ts";
 export { toOneSpelling } from "./vietnamese.ts";

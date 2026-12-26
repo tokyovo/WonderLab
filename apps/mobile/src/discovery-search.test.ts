@@ -65,6 +65,11 @@ describe("filterDiscoveries", () => {
 
     it("takes both ways to place a tone mark", () => {
       for (const query of ["sao hỏa", "sao hoả"]) expect(look(query)).toEqual(["red-planet"]);
+      // Also when the cards have both.
+      const mixed = ["Sao Hỏa", "Sao Hoả", "Tòa nhà", "Toà nhà", "Hoa sen"].map((vi, i) => discoveryCard(sampleDiscovery(`mixed-${i}`, { title: { en: "Xx", vi } })));
+      const find = (query: string) => filterDiscoveries(mixed, { query, category: "all" }).map((card) => card.slug);
+      for (const query of ["sao hỏa", "sao hoả", "SAO HOẢ"]) expect(find(query)).toEqual(["mixed-0", "mixed-1"]);
+      for (const query of ["tòa nhà", "toà nhà"]) expect(find(query)).toEqual(["mixed-2", "mixed-3"]);
     });
 
     it("puts one search word that says it all before two that say half each", () => {
@@ -194,6 +199,14 @@ describe("filterDiscoveries", () => {
       const find = (query: string) => filterDiscoveries([genes, cars], { query, category: "all" }).map((each) => each.slug);
       expect(find("ADN")).toEqual(["genes"]);
       expect(find("xe hơi")).toEqual(["cars"]);
+    });
+
+    it("knows words that the cards do not have", () => {
+      const stars = discoveryCard(sampleDiscovery("stars", { title: { en: "The color of a tire", vi: "Kính thiên văn trên tàu vũ trụ" } }));
+      const cars = discoveryCard(sampleDiscovery("cars", { title: { en: "Xx", vi: "Ô tô chạy ra sao?" } }));
+      const find = (query: string) => filterDiscoveries([stars, cars], { query, category: "all" }).map((each) => each.slug);
+      for (const query of ["kính viễn vọng", "kinh vien vong", "Phi thuyền", "colour", "tyres"]) expect(find(query)).toEqual(["stars"]);
+      expect(find("xe hoi")).toEqual(["cars"]);
     });
 
     it("keeps small words small when they have their accents", () => {
