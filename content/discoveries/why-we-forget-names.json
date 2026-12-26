@@ -40,27 +40,27 @@
   },
   "guess": {
     "question": {
-      "en": "In English, a baker is someone who bakes bread, but Baker is also a family name. What do people remember better about a stranger?",
-      "vi": "Trong tiếng Anh, \"baker\" là thợ làm bánh, nhưng Baker cũng là một họ. Về một người lạ, ta nhớ điều nào dễ hơn?"
+      "en": "Now think of faces instead. About how many faces does an adult know on average?",
+      "vi": "Giờ hãy nghĩ đến khuôn mặt. Trung bình một người lớn biết khoảng bao nhiêu khuôn mặt?"
     },
     "choices": [
       {
-        "en": "That his name is Baker",
-        "vi": "Ông ấy tên là Baker"
+        "en": "About 50",
+        "vi": "Khoảng 50"
       },
       {
-        "en": "Both equally well",
-        "vi": "Cả hai đều như nhau"
+        "en": "About 500",
+        "vi": "Khoảng 500"
       },
       {
-        "en": "That he is a baker",
-        "vi": "Ông ấy làm bánh"
+        "en": "About 5,000",
+        "vi": "Khoảng 5.000"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "The word is the same! But a job makes you think of bread, an oven, and a good smell.",
-      "vi": "Vẫn là một từ! Nhưng nghề thì gợi ra bánh mì, lò nướng và mùi thơm."
+      "en": "Family, friends, neighbors, people from TV: it adds up! For some it is only 1,000, for others up to 10,000.",
+      "vi": "Gia đình, bạn bè, hàng xóm, người trên ti vi: cộng lại nhiều lắm! Có người chỉ biết 1.000, có người biết tới 10.000."
     }
   },
   "body": {
