@@ -25,7 +25,7 @@ export const howGermsSpread = defineTopic({
   },
   coReadPrompts: {
     en: ["Which things in our home does everyone touch every day?", "How could we cheer up a friend who is at home with a cold?"],
-    vi: ["Trong nhà mình, những món đồ nào ngày nào ai cũng sờ vào?", "Mình có thể làm gì cho một bạn đang bị cảm ở nhà vui lên?"],
+    vi: ["Trong nhà mình, những món đồ nào ngày nào ai cũng sờ vào?", "Mình có thể làm gì để một bạn bị cảm, phải ở nhà, vui lên?"],
   },
   content: {
     en: {

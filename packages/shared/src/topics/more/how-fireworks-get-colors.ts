@@ -219,10 +219,10 @@ export const howFireworksGetColors = defineTopic({
         previewQuestion: "Trong quả pháo hoa có gì mà nó sáng màu đỏ?",
         tryAtHome: {
           title: "Pháo hoa trong cốc nước",
-          materials: ["Một cốc nước cao", "Hai thìa dầu ăn", "Màu thực phẩm", "Một bát nhỏ", "Một chiếc dĩa"],
+          materials: ["Một cốc nước cao", "Hai thìa dầu ăn", "Màu thực phẩm", "Một bát nhỏ", "Một chiếc nĩa"],
           steps: [
             "Cho dầu vào bát. Nhỏ thêm vài giọt màu, hai hoặc ba màu khác nhau.",
-            "Dùng dĩa khuấy nhẹ cho giọt màu vỡ thành hạt li ti.",
+            "Dùng nĩa khuấy nhẹ cho giọt màu vỡ thành hạt li ti.",
             "Đổ từ từ dầu lên mặt nước. Chờ và quan sát.",
             "Hạt màu chìm ra khỏi lớp dầu rồi bung thành những dải màu trong nước. Chẳng cần lửa!",
           ],

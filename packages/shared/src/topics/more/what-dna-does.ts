@@ -26,7 +26,7 @@ export const whatDnaDoes = defineTopic({
   },
   coReadPrompts: {
     en: ["If your body has a recipe book, which recipe would you most like to read?", "What makes you you that has nothing to do with DNA?"],
-    vi: ["Nếu cơ thể có một cuốn sách công thức, bạn muốn đọc công thức nào nhất?", "Điều gì làm nên chính bạn mà không liên quan đến DNA?"],
+    vi: ["Nếu cơ thể có một cuốn sách công thức, con muốn đọc công thức nào nhất?", "Điều gì làm nên chính con mà không liên quan đến DNA?"],
   },
   content: {
     en: {

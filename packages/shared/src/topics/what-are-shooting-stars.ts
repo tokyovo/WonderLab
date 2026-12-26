@@ -51,7 +51,7 @@ export const whatAreShootingStars = defineTopic({
       term: { en: "meteor", vi: "sao băng" },
       explanation: {
         en: "The streak of light you see when a meteoroid plunges into the air and burns up. It is the real name for a shooting star.",
-        vi: "Vệt sáng ta thấy khi một thiên thạch lao vào bầu khí quyển và cháy rụi. Đó chính là tên khoa học của ngôi sao băng.",
+        vi: "Vệt sáng ta thấy khi một thiên thạch lao vào bầu khí quyển và cháy rụi. Dân gian còn gọi là sao đổi ngôi.",
       },
     },
     {
@@ -245,7 +245,7 @@ export const whatAreShootingStars = defineTopic({
       kids: {
         title: "Sao băng là gì?",
         dek: "Sao băng không phải là ngôi sao. Đó là một mẩu bụi nhỏ xíu từ vũ trụ phát sáng khi lao vào bầu trời.",
-        body: "Vào một đêm thật tối, có khi bạn sẽ thấy một vệt sáng vụt qua bầu trời rồi tắt ngấm. Mọi người gọi đó là sao băng. Nhưng thật ra nó chẳng phải ngôi sao đâu! Những ngôi sao thật là những quả cầu khí nóng rực khổng lồ, ở xa ơi là xa. Chúng không bao giờ rơi xuống cả.\n\nSao băng thật ra là một mẩu đá hay hạt bụi nhỏ xíu từ vũ trụ, nhiều khi chỉ bé bằng hạt cát. Trái Đất và mẩu bụi ấy cùng lao vun vút trong không gian rồi đâm sầm vào nhau. Mẩu bụi lao vào lớp không khí trên cao, nhanh hơn tên lửa rất nhiều. Nó húc vào không khí mạnh đến nỗi cả mẩu bụi lẫn không khí xung quanh nóng rực lên và phát sáng. Chỉ chừng một giây, mẩu bụi đã biến mất. Các nhà khoa học gọi vệt sáng ấy là sao băng.\n\nMỗi năm có vài đêm mình thấy được rất nhiều sao băng, gọi là mưa sao băng. Ở Việt Nam, nhiều bạn nhỏ hay chắp tay ước khi thấy sao băng. Muốn ngắm, mình chỉ cần bầu trời tối, có người lớn đi cùng và thật kiên nhẫn.",
+        body: "Vào một đêm thật tối, có khi bạn sẽ thấy một vệt sáng vụt qua bầu trời rồi tắt ngấm. Mọi người gọi đó là sao băng. Nhưng thật ra nó chẳng phải ngôi sao đâu! Những ngôi sao thật là những quả cầu khí nóng rực khổng lồ, ở xa ơi là xa. Chúng không bao giờ rơi xuống cả.\n\nSao băng thật ra là một mẩu đá hay hạt bụi nhỏ xíu từ vũ trụ, nhiều khi chỉ bé bằng hạt cát. Trái Đất và mẩu bụi ấy cùng lao vun vút trong không gian rồi đâm sầm vào nhau. Mẩu bụi lao vào lớp không khí trên cao, nhanh hơn tên lửa rất nhiều. Nó húc vào không khí mạnh đến nỗi cả mẩu bụi lẫn không khí xung quanh nóng rực lên và phát sáng. Chỉ chừng một giây, mẩu bụi đã biến mất. Vệt sáng ngắn ngủi ấy chính là sao băng.\n\nMỗi năm có vài đêm mình thấy được rất nhiều sao băng, gọi là mưa sao băng. Ở Việt Nam, nhiều bạn nhỏ hay chắp tay ước khi thấy sao băng. Muốn ngắm, mình chỉ cần bầu trời tối, có người lớn đi cùng và thật kiên nhẫn.",
         keyTakeaways: [
           "Sao băng là một mẩu đá hay hạt bụi nhỏ từ vũ trụ, không phải ngôi sao.",
           "Nó phát sáng vì lao vào không khí với tốc độ cực kỳ nhanh.",

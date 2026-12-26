@@ -287,7 +287,7 @@ export const whyDoEarthquakesHappen = defineTopic({
           title: "Mô hình gạch và dây thun",
           materials: [
             "Một viên gạch hoặc cuốn sách",
-            "Một dây thun",
+            "Một dây thun (dây chun)",
           ],
           steps: [
             "Quàng dây thun quanh viên gạch rồi kéo chậm trên bàn.",

@@ -96,7 +96,7 @@ export const howMountainsGrow = defineTopic({
       "What else grows too slowly for us to see?",
     ],
     vi: [
-      "Con đã từng đứng ở nơi cao nhất là đâu? Từ đó con nhìn thấy gì?",
+      "Nơi cao nhất con từng đứng là đâu? Từ đó con nhìn thấy gì?",
       "Nếu đẩy tấm thảm từ hai đầu thì chuyện gì xảy ra? Nó giống ngọn núi ở điểm nào?",
       "Còn thứ gì lớn lên chậm đến mức mình không nhìn thấy?",
     ],
