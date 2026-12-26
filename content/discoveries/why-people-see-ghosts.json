@@ -1,0 +1,187 @@
+{
+  "slug": "why-people-see-ghosts",
+  "category": "strange",
+  "color": "night",
+  "icon": "👻",
+  "title": {
+    "en": "Why people see ghosts",
+    "vi": "Vì sao có người thấy ma?"
+  },
+  "hook": {
+    "en": "An engineer saw a gray ghost beside the desk. The culprit was probably a fan!",
+    "vi": "Một kỹ sư thấy bóng ma cạnh bàn mình. Thủ phạm có lẽ là cái quạt!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of the same corner twice: in the dark, a coat and hat on a stand look like a pale ghost; with the lamp on, it is just a coat",
+      "vi": "Hình vẽ cùng một góc phòng hai lần: trong bóng tối, áo khoác và mũ treo trên giá trông như con ma; khi bật đèn, đó chỉ là chiếc áo"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In a dark room, a coat on a hook looks like a ghost. What helps best?",
+      "vi": "Trong phòng tối, chiếc áo treo trông như con ma. Cách nào hay nhất?"
+    },
+    "choices": [
+      {
+        "en": "Turning on the light and looking",
+        "vi": "Bật đèn lên và nhìn cho rõ"
+      },
+      {
+        "en": "Never going into the room again",
+        "vi": "Không bao giờ vào phòng đó nữa"
+      },
+      {
+        "en": "Giving the coat a biscuit",
+        "vi": "Mời chiếc áo ăn bánh quy"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "With light, your brain gets better information. Then the ghost turns back into a coat.",
+      "vi": "Có ánh sáng, não nhận được thông tin rõ hơn. Thế là con ma lại hóa thành chiếc áo."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "It is dark. In the corner stands something pale. Is it a ghost? You switch on the light. It is only your coat!\n\nIn the dark, your eyes see very little. So your brain guesses what is there. Sometimes it guesses wrong. And a creak in the night may be wood, a pipe or the wind.\n\nScientists have looked for ghosts in an old palace. They found no proof. But people who believed in ghosts felt more strange things.\n\nIf you feel scared, call somebody and look together. Being scared happens to grown-ups, too.",
+      "explorer": "Hampton Court is an old palace in England. People say that ghosts walk in one of its galleries. So the psychologist Richard Wiseman and his team asked hundreds of visitors to walk through and mark on a map where something felt strange.\n\nThe visitors did not mark places at random. They often chose the same spots, even if they did not know the ghost stories. Were there ghosts, then? The team repeated the test in old vaults under a bridge in Scotland and measured the rooms. There, the strange spots had to do with the light, for example. Perhaps we notice something like that without being able to say what it is.\n\nAnd there was a second thing. People who believed in ghosts felt more strange things than others, and they more often thought: that was a ghost!\n\nSo a ghost can be made of two parts: a real feeling, such as a dark corner, and a story that we already have in our heads.",
+      "adult": "The engineer Vic Tandy was working in a laboratory in England when he felt uneasy. He was sweating and cold at the same time, and a shape appeared at the edge of his view. When he turned around, it was gone. The next day, he noticed that the blade of his fencing sword was trembling in a clamp, although nobody was touching it. He went looking for the reason and found a new fan. It made a tone too deep for human ears, and it was strongest right next to his desk.\n\nIt is a wonderful detective story, but one case is not proof. In 2026, researchers played such deep tones to volunteers. They did not notice them, yet they were a little more irritable, and their bodies made more of a stress hormone. The study was small, with 36 people.\n\nWhat helps children at night? Do not laugh, and do not say \"there's nothing there\" from the sofa. Go and look together. Where does the sound come from? What does the coat look like with the light on, and with it off? Children who have found the answer themselves take it to bed with them.\n\nIn many families, people light incense for their ancestors or tell stories about them. That is about love and memory. Nobody has to give this up in order to understand how a dark room plays tricks.",
+      "deep_dive": "Can science prove that there are no ghosts? No, for that you would have to search everywhere and at all times. It can do something else: look for places where people reliably experience something, and test what is behind it. So far, no such test has provided evidence of spirits.\n\nThe explanations need testing as well, though. A review from 2020 collected 66 studies on \"haunted\" places. They had looked at light, temperature, air, deep sound and magnetic fields. In most cases, the effects were weak, contradictory or not there at all. It would be wrong to say: \"It's always the magnetic field.\" No single cause explains everything.\n\nExpectation can do a lot, but not everything either. In one experiment, 61 people listened to noisy recordings. Half of them were told that these were supposed to be the voices of ghosts. This group heard voices in the \"ghost recordings\" more often than in ordinary blurred speech. The other group showed no such difference. But when the two groups were compared directly, they were not clearly different.\n\nA common experience comes from sleep. When we dream, the body switches off most of the muscles so that we do not act out the dream. Sometimes a person wakes up before the muscles are switched on again. For a short time, they cannot move, and part of the dream may still be there, often as the feeling that somebody is in the room. In an Italian study with 210 adults, one in four had experienced this. It feels frightening, but it passes by itself. In many countries, people have made stories out of it.\n\nSo anyone who says \"I saw something\" is usually not lying. They did experience something. The interesting question is what the eyes, ears and sleep contributed to it, and what came from the stories we all grow up with."
+    },
+    "vi": {
+      "kids": "Trời tối. Ở góc phòng có cái gì trắng trắng đứng đó. Ma chăng? Bạn bật đèn lên. Chỉ là chiếc áo khoác của bạn!\n\nTrong bóng tối, mắt nhìn được rất ít. Vì thế não phải đoán xem có gì ở đó. Đôi khi nó đoán sai. Còn tiếng cọt kẹt ban đêm có thể là gỗ, ống nước hay gió.\n\nCác nhà khoa học đã đi tìm ma trong một cung điện cổ. Họ không tìm được bằng chứng nào về ma. Nhưng họ biết thêm: ai tin có ma thì hay cảm thấy nhiều điều lạ hơn.\n\nNếu thấy sợ, bạn hãy gọi một người và cùng nhau xem. Người lớn cũng có lúc sợ mà.",
+      "explorer": "Hampton Court là một cung điện cổ ở nước Anh. Người ta kể rằng có ma đi lại trong một hành lang ở đó. Vì vậy nhà tâm lý học Richard Wiseman cùng cộng sự mời hàng trăm du khách đi qua rồi đánh dấu trên bản đồ những chỗ họ thấy là lạ.\n\nCác du khách không đánh dấu lung tung. Họ hay chọn trùng những chỗ giống nhau, dù chưa từng nghe chuyện ma. Vậy là có ma sao? Nhóm nghiên cứu làm lại cuộc thử trong những căn hầm cổ dưới một cây cầu ở Scotland và đo đạc các phòng. Ở đó, những chỗ lạ có liên quan đến ánh sáng, chẳng hạn. Có lẽ ta nhận ra điều đó mà không nói được đó là gì.\n\nCòn điều thứ hai nữa. Những người tin có ma cảm thấy nhiều điều lạ hơn người khác, và họ cũng hay nghĩ: đúng là ma rồi!\n\nVậy một con ma có thể được ghép từ hai phần: một cảm giác có thật, như khi gặp góc tối, và một câu chuyện đã có sẵn trong đầu ta.",
+      "adult": "Kỹ sư Vic Tandy đang làm việc trong một phòng thí nghiệm ở Anh thì bỗng thấy bất an. Ông vừa toát mồ hôi vừa thấy lạnh, và có một bóng hình hiện ra ở rìa tầm mắt. Khi ông quay lại, nó biến mất. Hôm sau, ông để ý thấy lưỡi thanh kiếm tập đấu của mình cứ rung lên trong cái kẹp dù chẳng ai chạm vào. Ông đi tìm nguyên nhân và phát hiện một chiếc quạt mới lắp. Nó phát ra âm trầm đến mức tai người không nghe được, và âm ấy mạnh nhất ngay cạnh bàn ông.\n\nĐó là một câu chuyện trinh thám tuyệt vời, nhưng một trường hợp thì chưa phải là bằng chứng. Năm 2026, các nhà nghiên cứu cho người tình nguyện ở trong những âm trầm như thế. Họ không nhận ra chúng, nhưng dễ bực bội hơn một chút, và cơ thể tiết ra nhiều hoóc môn căng thẳng hơn. Nghiên cứu này nhỏ, chỉ có 36 người.\n\nBan đêm, điều gì giúp được trẻ? Đừng cười, cũng đừng ngồi ở ghế mà bảo \"có gì đâu\". Hãy cùng con đi xem. Tiếng động phát ra từ đâu? Chiếc áo trông thế nào khi bật đèn, và khi tắt đèn? Đứa trẻ tự mình tìm ra câu trả lời sẽ mang nó theo vào giấc ngủ.\n\nTrong nhiều gia đình, người ta thắp hương cho ông bà tổ tiên hay kể chuyện về họ. Đó là tình thương và nỗi nhớ. Chẳng ai phải từ bỏ điều ấy thì mới hiểu được một căn phòng tối đánh lừa ta ra sao.",
+      "deep_dive": "Khoa học có chứng minh được là không có ma không? Không, vì muốn vậy phải tìm ở mọi nơi, mọi lúc. Nhưng khoa học làm được việc khác: tìm những nơi mà nhiều người cùng cảm thấy điều gì đó, rồi kiểm tra xem đằng sau là gì. Đến nay, chưa có cuộc kiểm tra nào đưa ra được bằng chứng về hồn ma.\n\nTuy vậy, chính các lời giải thích cũng phải được kiểm tra. Một bài tổng hợp năm 2020 gom 66 nghiên cứu về những nơi \"có ma\". Người ta đã xem xét ánh sáng, nhiệt độ, không khí, âm trầm và từ trường. Phần lớn các tác động đều yếu, trái ngược nhau hoặc không hề có. Vì thế, nói rằng \"lúc nào cũng do từ trường\" là sai. Không có một nguyên nhân duy nhất giải thích được mọi chuyện.\n\nSự chờ đợi cũng có sức mạnh, nhưng không phải là tất cả. Trong một thí nghiệm, 61 người nghe những đoạn ghi âm đầy tiếng rè. Một nửa được báo rằng đó được cho là giọng của ma. Nhóm này nghe thấy tiếng người trong \"băng ghi âm ma\" nhiều hơn so với trong những câu nói bình thường bị làm nhòe. Nhóm kia không có sự khác biệt ấy. Nhưng khi so sánh trực tiếp hai nhóm với nhau thì không thấy khác rõ rệt.\n\nCó một trải nghiệm thường gặp đến từ giấc ngủ. Khi ta mơ, cơ thể tắt gần hết các cơ bắp để ta không làm theo giấc mơ. Đôi khi có người tỉnh dậy trước khi cơ bắp được bật lại. Trong chốc lát, họ không cử động được, và một phần giấc mơ có thể vẫn còn đó, thường là cảm giác có ai đang ở trong phòng. Người Việt hay gọi là bị \"bóng đè\". Trong một nghiên cứu ở Ý với 210 người lớn, cứ bốn người thì có một người từng gặp. Cảm giác ấy đáng sợ, nhưng nó tự qua đi. Ở nhiều nước, người ta đã dệt nên những câu chuyện từ đó.\n\nVì vậy, người nói \"tôi đã thấy cái gì đó\" thường không nói dối. Họ thật sự đã trải qua một điều gì. Câu hỏi thú vị là mắt, tai và giấc ngủ đã góp gì vào đó, và phần nào đến từ những câu chuyện mà ai trong chúng ta cũng lớn lên cùng."
+    }
+  },
+  "didYouKnow": {
+    "en": "A very deep tone can be too low for us to hear. In one test, people did not notice it but became a bit grumpier.",
+    "vi": "Có những âm trầm đến mức ta không nghe được. Trong một thí nghiệm, người ta không nhận ra nhưng dễ cáu hơn chút."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "ghost",
+        "vi": "con ma"
+      },
+      "meaning": {
+        "en": "A spirit in stories that is said to appear to people.",
+        "vi": "Hồn ma trong truyện, được cho là hiện ra trước mắt người."
+      }
+    },
+    {
+      "term": {
+        "en": "proof",
+        "vi": "bằng chứng"
+      },
+      "meaning": {
+        "en": "Something that shows that a thing is true.",
+        "vi": "Điều cho thấy một việc là đúng."
+      }
+    },
+    {
+      "term": {
+        "en": "creak",
+        "vi": "cọt kẹt"
+      },
+      "meaning": {
+        "en": "The sound of old wood when it moves.",
+        "vi": "Tiếng gỗ cũ kêu khi cử động."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does your brain do when it is dark and you can see very little?",
+        "vi": "Khi trời tối và bạn nhìn được rất ít, não làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It falls asleep at once",
+          "vi": "Nó ngủ ngay lập tức"
+        },
+        {
+          "en": "It guesses what is there",
+          "vi": "Nó đoán xem có gì ở đó"
+        },
+        {
+          "en": "It switches on a lamp",
+          "vi": "Nó bật một ngọn đèn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Sometimes the guess is wrong, and a coat becomes a ghost.",
+        "vi": "Đôi khi nó đoán sai, và chiếc áo hóa thành con ma."
+      }
+    },
+    {
+      "question": {
+        "en": "What did scientists find when they looked for ghosts in an old palace?",
+        "vi": "Các nhà khoa học tìm thấy gì khi đi tìm ma trong một cung điện cổ?"
+      },
+      "choices": [
+        {
+          "en": "A ghost with a hat",
+          "vi": "Một con ma đội mũ"
+        },
+        {
+          "en": "A family of owls",
+          "vi": "Một gia đình cú"
+        },
+        {
+          "en": "No proof of ghosts",
+          "vi": "Không có bằng chứng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "But people who believed in ghosts felt more strange things there.",
+        "vi": "Nhưng ở đó, ai tin có ma thì cảm thấy nhiều điều lạ hơn."
+      }
+    }
+  ],
+  "related": [
+    "why-people-see-faces-in-things",
+    "why-we-feel-watched",
+    "how-ouija-boards-move"
+  ],
+  "sources": [
+    {
+      "title": "Wiseman and others 2003: An investigation into alleged hauntings",
+      "url": "https://uhra.herts.ac.uk/id/eprint/22901/"
+    },
+    {
+      "title": "Wiseman and others 2002: Hampton Court Palace",
+      "url": "https://uhra.herts.ac.uk/id/eprint/2334/"
+    },
+    {
+      "title": "Dagnall and others 2020: An environmental appraisal of haunted houses",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7304295/"
+    },
+    {
+      "title": "Scatterty and others 2026: Infrasound and stress",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13158192/"
+    },
+    {
+      "title": "Williams and Blagrove 2022: Paranormal experiences and priming",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9473424/"
+    },
+    {
+      "title": "Forte and others 2026: Interoception and sleep paralysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13619060/"
+    },
+    {
+      "title": "Wikipedia: Vic Tandy",
+      "url": "https://en.wikipedia.org/wiki/Vic_Tandy"
+    },
+    {
+      "title": "Wikipedia: Ghost",
+      "url": "https://en.wikipedia.org/wiki/Ghost"
+    }
+  ]
+}
