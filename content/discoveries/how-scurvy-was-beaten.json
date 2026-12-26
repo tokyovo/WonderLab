@@ -1,0 +1,175 @@
+{
+  "slug": "how-scurvy-was-beaten",
+  "category": "history",
+  "color": "ember",
+  "icon": "🍋",
+  "title": {
+    "en": "How scurvy was beaten",
+    "vi": "Bệnh scorbut bị đánh bại thế nào?"
+  },
+  "hook": {
+    "en": "One illness was more dangerous to sailors than storms. The cure was in the fruit bowl.",
+    "vi": "Có một căn bệnh khiến thủy thủ sợ hơn cả bão. Thuốc chữa lại nằm trong đĩa trái cây."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Bright slices of oranges, lemons, limes and grapefruit side by side",
+      "vi": "Những lát cam, chanh vàng, chanh xanh và bưởi chùm rực rỡ xếp cạnh nhau"
+    },
+    "credit": "Scott Bauer, USDA",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citrus_fruits.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In 1747 a ship's doctor tried six cures on sick sailors. Which one worked best?",
+      "vi": "Năm 1747, một bác sĩ trên tàu thử sáu cách chữa cho thủy thủ bị bệnh. Cách nào hiệu quả nhất?"
+    },
+    "choices": [
+      {
+        "en": "Sips of seawater",
+        "vi": "Uống vài ngụm nước biển"
+      },
+      {
+        "en": "Spoonfuls of vinegar",
+        "vi": "Uống mấy thìa giấm"
+      },
+      {
+        "en": "Oranges and lemons",
+        "vi": "Ăn cam và chanh vàng"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The two sailors who ate fruit felt much better after only six days. Fruit has vitamin C.",
+      "vi": "Hai thủy thủ được ăn trái cây khỏe hẳn lên chỉ sau sáu ngày. Trái cây có vitamin C."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, many sailors got sick on long trips. They were very tired, and their gums bled. The illness is called scurvy.\n\nIn 1747 a ship's doctor, James Lind, made a test. He took 12 sick sailors and put them in pairs. Each pair got something different. Two of them got oranges and lemons. They soon felt better!\n\nWhy? Fruit has vitamin C, and our body needs it. On the ships there had been no fresh fruit.",
+      "explorer": "For hundreds of years, scurvy was the great fear on long voyages. Sailors grew weak, their gums bled and old wounds opened up again. Whole crews could die.\n\nIn 1747 the ship's doctor James Lind did something clever. He chose 12 men who were equally sick and gave them the same food. Then he tried six cures, each on two men: cider, vinegar, seawater, drops of acid, a spicy paste, or oranges and lemons. After six days there was a clear winner. The pair with the fruit was much better.\n\nSo the problem was solved? Not at all. Doctors held on to other ideas. It took until 1795 for the British navy to hand out lemon juice to its ships. Then scurvy almost vanished there.\n\nToday we know the reason: fresh fruit and vegetables contain vitamin C.",
+      "adult": "Everyone knew the cure, and nobody knew it. That sums up the story of scurvy.\n\nIn 1536, people living by the Saint Lawrence River in Canada showed the Frenchman Jacques Cartier how to save his men with a tea made from tree needles. Later, one ship's doctor after another recommended lemons. But the knowledge got lost again and again among dozens of other tips.\n\nJames Lind therefore made a comparison. On the Salisbury in May 1747 he divided 12 sick sailors into six pairs and gave each pair another remedy. Only oranges and lemons brought real help. It was one of the first controlled trials in medicine.\n\nEven so, little changed. Lind described the test in a few paragraphs of a thick book, and he did not himself believe that there was one single cure. For the navy, a drink of malt was cheaper and easier to store.\n\nThe turning point came after 1793, when ships carrying lemon juice reached India after 19 weeks without scurvy. In 1795 the navy ordered lemon juice for its crews. Two years later, scurvy had almost disappeared from the fleet.",
+      "deep_dive": "A cure can be found, forgotten, found again and lost once more. Scurvy is the best example.\n\nIt breaks out when the body gets no vitamin C for a long time. Without this substance it cannot build sound connective tissue, so gums bleed and wounds do not heal. On one ship of Admiral Anson's voyage in the 1740s, at least 380 of 510 men died of it. For the years 1500 to 1800, researchers estimate at least two million deaths among sailors.\n\nLind's test of 1747 was well planned: patients at the same stage, the same basic diet, six treatments side by side. The numbers were tiny, just two men for each. What was missing was an explanation, and that made it easy to believe other theories.\n\nIt took sea trials, statistics and the persistence of the doctor Gilbert Blane before the British navy ordered lemon juice in 1795.\n\nThen came a strange relapse. In the 19th century the navy changed from Mediterranean lemons to limes from the Caribbean. People thought that the acid did the work, and limes are very sour. In fact they contain less vitamin C, and the juice lost most of the rest through light, air and copper pipes. Steamships were so fast that hardly anyone noticed. But on polar expeditions around 1900, scurvy was back, and doctors looked for its cause in spoiled meat.\n\nThe way out was a lucky choice of animal. In 1907 two Norwegians, Axel Holst and Theodor Frølich, fed guinea pigs only grain. The animals got scurvy. Most animals make their own vitamin C, but guinea pigs, like people, cannot. Now foods could be tested, and by 1932 the substance itself had been identified. Its scientific name still tells the story: ascorbic acid, the acid against scurvy."
+    },
+    "vi": {
+      "kids": "Ngày xưa, nhiều thủy thủ bị ốm trong những chuyến đi dài. Họ rất mệt và bị chảy máu lợi. Bệnh ấy gọi là scorbut.\n\nNăm 1747, bác sĩ trên tàu tên là James Lind làm một phép thử. Ông chọn 12 thủy thủ đang ốm và chia thành từng cặp. Mỗi cặp được một thứ khác nhau. Có hai người được ăn cam và chanh vàng. Họ nhanh chóng khỏe lại!\n\nVì sao nhỉ? Trái cây có vitamin C, thứ mà cơ thể rất cần. Trên tàu lại chẳng có trái cây tươi.",
+      "explorer": "Suốt mấy trăm năm, bệnh scorbut là nỗi khiếp sợ trong những chuyến đi biển dài. Thủy thủ yếu dần, lợi chảy máu, vết thương cũ lại hở ra. Có khi gần như cả tàu cùng chết.\n\nNăm 1747, bác sĩ James Lind nghĩ ra một cách rất hay. Ông chọn 12 người ốm nặng như nhau và cho ăn uống giống nhau. Rồi ông thử sáu cách chữa, mỗi cách cho hai người: rượu táo, giấm, nước biển, vài giọt axit, một thứ thuốc trộn gia vị, hoặc cam và chanh vàng. Sau sáu ngày đã rõ ai thắng. Hai người được ăn trái cây khỏe hơn hẳn.\n\nVậy là xong rồi chứ? Chưa đâu. Các bác sĩ vẫn khư khư giữ những ý kiến khác. Mãi đến năm 1795, hải quân Anh mới phát nước chanh cho các con tàu. Từ đó, bệnh scorbut gần như biến mất ở đấy.\n\nNgày nay ta biết lý do: rau quả tươi có vitamin C.",
+      "adult": "Ai cũng biết cách chữa, mà cũng chẳng ai biết. Câu chuyện về bệnh scorbut là như thế.\n\nNăm 1536, người dân sống bên sông Saint Lawrence ở Canada đã chỉ cho Jacques Cartier, một người Pháp, cách cứu thủy thủ bằng thứ trà nấu từ lá kim. Về sau, hết bác sĩ này đến bác sĩ khác khuyên dùng chanh. Nhưng hiểu biết ấy cứ chìm đi giữa hàng chục lời khuyên khác.\n\nVì thế, James Lind làm một phép so sánh. Tháng 5 năm 1747, trên tàu Salisbury, ông chia 12 thủy thủ ốm thành sáu cặp và cho mỗi cặp dùng một cách chữa. Chỉ cam và chanh vàng thật sự có ích. Đó là một trong những thử nghiệm có đối chứng đầu tiên của y học.\n\nVậy mà gần như chẳng có gì thay đổi. Lind chỉ tả phép thử trong vài đoạn của một cuốn sách dày, và chính ông cũng không tin rằng chỉ có một cách chữa duy nhất. Với hải quân, nước mạch nha rẻ hơn và dễ cất giữ hơn.\n\nBước ngoặt đến sau năm 1793, khi những con tàu chở theo nước chanh tới Ấn Độ sau 19 tuần mà không ai mắc bệnh. Năm 1795, hải quân ra lệnh phát nước chanh cho thủy thủ. Hai năm sau, bệnh scorbut gần như biến khỏi hạm đội.",
+      "deep_dive": "Một cách chữa có thể được tìm ra, bị lãng quên, được tìm lại rồi lại mất lần nữa. Bệnh scorbut là ví dụ rõ nhất.\n\nBệnh xuất hiện khi cơ thể thiếu vitamin C trong thời gian dài. Không có chất này, cơ thể không tạo được mô liên kết tốt, nên lợi chảy máu và vết thương không lành. Trên một con tàu của đô đốc Anson vào những năm 1740, ít nhất 380 trong 510 người đã chết vì nó. Tính từ năm 1500 đến 1800, các nhà nghiên cứu ước tính có ít nhất hai triệu thủy thủ thiệt mạng.\n\nPhép thử năm 1747 của Lind được sắp đặt rất khéo: bệnh nhân ở cùng giai đoạn, ăn uống như nhau, sáu cách chữa đặt cạnh nhau. Nhưng số người quá ít, mỗi cách chỉ có hai người. Cái còn thiếu là một lời giải thích, vì vậy người ta dễ tin vào những thuyết khác.\n\nPhải nhờ đến các chuyến thử trên biển, những con số thống kê và sự kiên trì của bác sĩ Gilbert Blane, hải quân Anh mới ra lệnh dùng nước chanh vào năm 1795.\n\nRồi căn bệnh quay lại một cách kỳ lạ. Thế kỷ 19, hải quân đổi từ chanh vàng Địa Trung Hải sang chanh xanh vùng Caribe. Người ta tưởng chính vị chua có tác dụng, mà chanh xanh thì rất chua. Thật ra nó chứa ít vitamin C hơn, và nước chanh còn mất gần hết phần còn lại vì ánh sáng, không khí và ống đồng. Tàu hơi nước chạy nhanh đến mức hầu như không ai nhận ra. Nhưng trong các chuyến thám hiểm vùng cực khoảng năm 1900, bệnh lại xuất hiện, và giới bác sĩ đi tìm nguyên nhân ở thịt ôi.\n\nLối thoát đến từ việc may mắn chọn đúng con vật. Năm 1907, hai người Na Uy là Axel Holst và Theodor Frølich cho chuột lang chỉ ăn ngũ cốc, và chúng mắc bệnh scorbut. Phần lớn động vật tự tạo được vitamin C, nhưng chuột lang, cũng như con người, thì không. Từ đó người ta thử được từng loại thức ăn, và đến năm 1932 thì xác định được chính chất ấy. Tên khoa học của nó vẫn kể lại câu chuyện này: axit ascorbic, nghĩa là axit chống bệnh scorbut."
+    }
+  },
+  "didYouKnow": {
+    "en": "Most animals make vitamin C inside their own bodies. People and guinea pigs cannot. We have to eat it.",
+    "vi": "Phần lớn động vật tự tạo ra vitamin C trong cơ thể. Con người và chuột lang thì không. Ta phải lấy nó từ thức ăn."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "scurvy",
+        "vi": "bệnh scorbut"
+      },
+      "meaning": {
+        "en": "An illness that comes from getting too little vitamin C for a long time.",
+        "vi": "Căn bệnh do thiếu vitamin C trong thời gian dài."
+      }
+    },
+    {
+      "term": {
+        "en": "vitamin",
+        "vi": "vitamin"
+      },
+      "meaning": {
+        "en": "Something in food that the body needs in small amounts.",
+        "vi": "Chất có trong thức ăn mà cơ thể cần với lượng nhỏ."
+      }
+    },
+    {
+      "term": {
+        "en": "trial",
+        "vi": "thử nghiệm"
+      },
+      "meaning": {
+        "en": "A fair test that compares different things.",
+        "vi": "Phép thử công bằng để so sánh nhiều cách khác nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What was missing on the ships?",
+        "vi": "Trên tàu thiếu thứ gì?"
+      },
+      "choices": [
+        {
+          "en": "Fresh fruit",
+          "vi": "Trái cây tươi"
+        },
+        {
+          "en": "Salt and pepper",
+          "vi": "Muối và tiêu"
+        },
+        {
+          "en": "Loud music",
+          "vi": "Tiếng nhạc to"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Fresh fruit and vegetables have vitamin C. Without it, sailors became ill.",
+        "vi": "Rau quả tươi có vitamin C. Thiếu nó, thủy thủ bị ốm."
+      }
+    },
+    {
+      "question": {
+        "en": "Which animal, like us, cannot make its own vitamin C?",
+        "vi": "Con vật nào giống chúng ta, không tự tạo được vitamin C?"
+      },
+      "choices": [
+        {
+          "en": "The house cat",
+          "vi": "Con mèo nhà"
+        },
+        {
+          "en": "The guinea pig",
+          "vi": "Chuột lang"
+        },
+        {
+          "en": "The dairy cow",
+          "vi": "Con bò sữa"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "So guinea pigs helped scientists to find vitamin C.",
+        "vi": "Nhờ vậy, chuột lang đã giúp các nhà khoa học tìm ra vitamin C."
+      }
+    }
+  ],
+  "related": [
+    "what-vitamins-do",
+    "how-magellans-crew-circled-the-world",
+    "how-longitude-was-solved",
+    "how-cuts-heal"
+  ],
+  "sources": [
+    {
+      "title": "James Lind Library: James Lind and scurvy, 1747 to 1795",
+      "url": "https://www.jameslindlibrary.org/articles/james-lind-and-scurvy-1747-to-1795/"
+    },
+    {
+      "title": "EBSCO: Lind discovers a cure for scurvy",
+      "url": "https://www.ebsco.com/research-starters/history/lind-discovers-cure-scurvy"
+    },
+    {
+      "title": "NHS: Scurvy",
+      "url": "https://www.nhs.uk/conditions/scurvy/"
+    },
+    {
+      "title": "Wikipedia: Scurvy",
+      "url": "https://en.wikipedia.org/wiki/Scurvy"
+    }
+  ]
+}
