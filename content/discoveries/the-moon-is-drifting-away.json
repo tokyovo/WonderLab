@@ -43,27 +43,27 @@
   },
   "guess": {
     "question": {
-      "en": "How do we know that the Moon is moving away from us?",
-      "vi": "Làm sao ta biết Mặt Trăng đang đi xa dần?"
+      "en": "How far does the Moon move away each year?",
+      "vi": "Mỗi năm Mặt Trăng đi xa thêm bao nhiêu?"
     },
     "choices": [
       {
-        "en": "Its light is turning blue",
-        "vi": "Ánh sáng của nó xanh dần"
+        "en": "As wide as two fingers",
+        "vi": "Chừng bề ngang hai ngón tay"
       },
       {
-        "en": "Birds fly there and take longer every year",
-        "vi": "Chim bay lên đó mỗi năm một lâu hơn"
+        "en": "As long as a bus",
+        "vi": "Dài bằng một chiếc xe buýt"
       },
       {
-        "en": "We bounce light off mirrors there",
-        "vi": "Ta chiếu tia sáng vào gương đặt ở đó"
+        "en": "As far as the nearest big city",
+        "vi": "Xa bằng thành phố lớn gần nhất"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "why": {
-      "en": "Astronauts left mirrors on the Moon. Laser light goes there and back in about 2.5 seconds.",
-      "vi": "Phi hành gia đã để gương trên Mặt Trăng. Tia laser đi rồi về mất khoảng 2,5 giây."
+      "en": "It is about 3.8 centimeters.",
+      "vi": "Khoảng 3,8 xentimét."
     }
   },
   "body": {
@@ -119,27 +119,27 @@
   "quiz": [
     {
       "question": {
-        "en": "How far does the Moon move away each year?",
-        "vi": "Mỗi năm Mặt Trăng đi xa thêm bao nhiêu?"
+        "en": "How do we know that the Moon is moving away from us?",
+        "vi": "Làm sao ta biết Mặt Trăng đang đi xa dần?"
       },
       "choices": [
         {
-          "en": "As wide as two fingers",
-          "vi": "Chừng bề ngang hai ngón tay"
+          "en": "Its light is turning blue",
+          "vi": "Ánh sáng của nó xanh dần"
         },
         {
-          "en": "As long as a bus",
-          "vi": "Dài bằng một chiếc xe buýt"
+          "en": "Birds fly there and take longer every year",
+          "vi": "Chim bay lên đó mỗi năm một lâu hơn"
         },
         {
-          "en": "As far as the nearest big city",
-          "vi": "Xa bằng thành phố lớn gần nhất"
+          "en": "We bounce light off mirrors there",
+          "vi": "Ta chiếu tia sáng vào gương đặt ở đó"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "why": {
-        "en": "It is about 3.8 centimeters.",
-        "vi": "Khoảng 3,8 xentimét."
+        "en": "Astronauts left mirrors on the Moon. Laser light goes there and back in about 2.5 seconds.",
+        "vi": "Phi hành gia đã để gương trên Mặt Trăng. Tia laser đi rồi về mất khoảng 2,5 giây."
       }
     },
     {

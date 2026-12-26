@@ -45,27 +45,27 @@
   },
   "guess": {
     "question": {
-      "en": "Which Vietnamese plant did Phạm Tuân take into space?",
-      "vi": "Phạm Tuân mang loài cây nào của Việt Nam lên vũ trụ?"
+      "en": "Where did Phạm Tuân sleep on the station?",
+      "vi": "Trên trạm, Phạm Tuân ngủ ở đâu?"
     },
     "choices": [
       {
-        "en": "A young bamboo tree",
-        "vi": "Một cây tre non"
+        "en": "In a bag tied to the wall",
+        "vi": "Trong túi buộc trên vách"
       },
       {
-        "en": "A tiny water fern",
-        "vi": "Bèo hoa dâu tí hon"
+        "en": "In a soft bed",
+        "vi": "Trên giường êm"
       },
       {
-        "en": "A lotus",
-        "vi": "Hoa sen"
+        "en": "In the pilot's chair with a blanket",
+        "vi": "Trên ghế lái, đắp chăn"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "why": {
-      "en": "It is called azolla. It grows fast and makes oxygen, so scientists wanted to test it.",
-      "vi": "Bèo hoa dâu sinh sôi nhanh và tạo ra oxy, nên các nhà khoa học muốn thử nghiệm nó."
+      "en": "Without the bag he would have floated around.",
+      "vi": "Không có túi thì ông sẽ trôi lung tung."
     }
   },
   "body": {
@@ -121,27 +121,27 @@
   "quiz": [
     {
       "question": {
-        "en": "Where did Phạm Tuân sleep on the station?",
-        "vi": "Trên trạm, Phạm Tuân ngủ ở đâu?"
+        "en": "Which Vietnamese plant did Phạm Tuân take into space?",
+        "vi": "Phạm Tuân mang loài cây nào của Việt Nam lên vũ trụ?"
       },
       "choices": [
         {
-          "en": "In a bag tied to the wall",
-          "vi": "Trong túi buộc trên vách"
+          "en": "A young bamboo tree",
+          "vi": "Một cây tre non"
         },
         {
-          "en": "In a soft bed",
-          "vi": "Trên giường êm"
+          "en": "A tiny water fern",
+          "vi": "Bèo hoa dâu tí hon"
         },
         {
-          "en": "In the pilot's chair with a blanket",
-          "vi": "Trên ghế lái, đắp chăn"
+          "en": "A lotus",
+          "vi": "Hoa sen"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "why": {
-        "en": "Without the bag he would have floated around.",
-        "vi": "Không có túi thì ông sẽ trôi lung tung."
+        "en": "It is called azolla. It grows fast and makes oxygen, so scientists wanted to test it.",
+        "vi": "Bèo hoa dâu sinh sôi nhanh và tạo ra oxy, nên các nhà khoa học muốn thử nghiệm nó."
       }
     },
     {
