@@ -8,7 +8,7 @@
     "vi": "Mặt trăng giống Ngôi sao Chết"
   },
   "hook": {
-    "en": "A real moon looks just like a space station from a film. Who copied whom?",
+    "en": "A real moon looks just like a space station from a movie. Who copied whom?",
     "vi": "Một mặt trăng thật giống hệt trạm vũ trụ trong phim. Ai bắt chước ai?"
   },
   "search": {
@@ -40,12 +40,12 @@
   },
   "guess": {
     "question": {
-      "en": "Saturn's moon Mimas looks like the Death Star, a space station in the film Star Wars. Why?",
+      "en": "Saturn's moon Mimas looks like the Death Star, a space station in the movie Star Wars. Why?",
       "vi": "Mặt trăng Mimas của Sao Thổ trông giống Ngôi sao Chết, trạm vũ trụ trong phim Star Wars. Vì sao?"
     },
     "choices": [
       {
-        "en": "The film makers copied the moon",
+        "en": "The filmmakers copied the moon",
         "vi": "Người làm phim bắt chước mặt trăng này"
       },
       {
@@ -59,7 +59,7 @@
     ],
     "correct": 2,
     "why": {
-      "en": "The film came out in 1977. Nobody saw the giant crater until a spacecraft flew past in 1980!",
+      "en": "The movie came out in 1977. Nobody saw the giant crater until a spacecraft flew past in 1980!",
       "vi": "Phim ra rạp năm 1977. Mãi đến năm 1980, khi một tàu vũ trụ bay ngang qua, con người mới thấy cái hố khổng lồ!"
     }
   },
@@ -67,7 +67,7 @@
     "en": {
       "kids": "Mimas is a small, icy moon of the planet Saturn. It has a giant round dent on one side.\n\nLong ago, a big space rock crashed into it. Bang! It left a hole called a crater. The crash probably almost broke the moon apart.\n\nThe crater is so big that three of them in a row would reach across the whole moon. In the middle stands a mountain.\n\nMimas looks quiet and frozen. But deep under the ice, there may be a hidden sea!",
       "explorer": "Mimas is only about 400 kilometers wide. Its giant crater measures around 130 kilometers from side to side, and the walls are about 5 kilometers high. In the middle rises a peak of 6 kilometers. If the Earth had a crater that big for its size, it would be wider than Australia!\n\nThe crater is called Herschel. William Herschel was the astronomer who first spotted Mimas, in 1789. In those days nobody knew that the crater was there. Through a telescope on the Earth, Mimas is little more than a dot.\n\nThe rock that made it must have come close to smashing the moon to pieces. On the opposite side there are long cracks. They may have been caused by the same crash, as the shaking ran through the whole moon.",
-      "adult": "Mimas is covered in craters, and that tells a story. On a lively world, lava, ice or weather wipes old craters away. Here they have stayed. So scientists long believed that Mimas was frozen right through and had not changed for ages.\n\nThen they looked at how it moves. Mimas always keeps nearly the same face toward Saturn, but it rocks to and fro a little more than a solid ball of ice should. In 2024 a team led by Valéry Lainey went through thousands of images from the spacecraft Cassini and studied its orbit too. They concluded that a sea must lie 20 to 30 kilometers below the surface.\n\nThe biggest surprise is its age. The sea seems to have formed less than 25 million years ago, long after the dinosaurs died out. It would be so young that it has not had time to crack the ice above it. Other scientists call it very likely, though not yet proven.\n\nIf a battered little moon like this one can hide a sea, there may be hidden seas in places where nobody has thought of looking.",
+      "adult": "Mimas is covered in craters, and that tells a story. On a lively world, lava, ice or weather wipes old craters away. Here they have stayed. So scientists long believed that Mimas was frozen all the way through and had not changed for ages.\n\nThen they looked at how it moves. Mimas always keeps nearly the same face toward Saturn, but it rocks back and forth a little more than a solid ball of ice should. In 2024 a team led by Valéry Lainey went through thousands of images from the spacecraft Cassini and studied its orbit too. They concluded that a sea must lie 20 to 30 kilometers below the surface.\n\nThe biggest surprise is its age. The sea seems to have formed less than 25 million years ago, long after the dinosaurs died out. It would be so young that it has not had time to crack the ice above it. Other scientists call it very likely, though not yet proven.\n\nIf a battered little moon like this one can hide a sea, there may be hidden seas in places where nobody has thought of looking.",
       "deep_dive": "Where would the heat for a sea come from? Mimas has a slightly stretched orbit, so Saturn's pull on it grows and shrinks all the time. That kneads the ice and warms it. Something, perhaps a change in the paths of the neighboring moons, seems to have stretched the orbit further at some point in the past 10 to 15 million years. Since then the ice has been melting from below, while the orbit is slowly becoming rounder again. Once it is round enough, the heating will fade and the sea should freeze.\n\nThe evidence comes from two movements. One is the rocking, measured in 2014. It could mean either a sea or a long, egg-shaped core. The other is a tiny drift of the whole orbit, which added up to only about 9 kilometers over 13 years. According to Lainey's team, no solid interior can explain both.\n\nThe giant crater is a witness as well. Computer models show that ice which is too cold and stiff would have given it a different shape. If there had already been a large sea under thin ice, that would not fit either. The best match is an impact just when the ice was warm and about to melt. That would make Herschel quite young, too.\n\nNot everything is settled. A few years earlier, one study argued against a sea because the surface shows so few cracks. Researchers think a future spacecraft in orbit around Mimas could measure the heat flowing out through the ice. That would be a good test, because a sea below should give itself away by its warmth."
     },
     "vi": {
@@ -125,7 +125,7 @@
           "vi": "Một tảng đá vũ trụ lớn đâm vào"
         },
         {
-          "en": "A giant dug it with a spade",
+          "en": "A giant dug it with a shovel",
           "vi": "Một người khổng lồ lấy xẻng đào"
         },
         {
