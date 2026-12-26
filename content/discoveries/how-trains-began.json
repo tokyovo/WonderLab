@@ -1,0 +1,208 @@
+{
+  "slug": "how-trains-began",
+  "category": "history",
+  "color": "forest",
+  "icon": "🚂",
+  "title": {
+    "en": "How Did Trains Begin?",
+    "vi": "Tàu hỏa ra đời như thế nào?"
+  },
+  "hook": {
+    "en": "In 1804 a machine puffed along the rails to win a bet. A person on foot was faster!",
+    "vi": "Năm 1804, một cỗ máy phì phò lăn trên đường ray để thắng cược. Đi bộ còn nhanh hơn!"
+  },
+  "search": {
+    "en": [
+      "railway",
+      "locomotive",
+      "steam",
+      "Rocket",
+      "race",
+      "station",
+      "horse",
+      "rails"
+    ],
+    "vi": [
+      "đường sắt",
+      "đầu máy",
+      "hơi nước",
+      "đường ray",
+      "cuộc đua",
+      "nhà ga",
+      "xe lửa"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A yellow railway coach with small windows and the words Liverpool and Manchester. Behind it stands a copy of the locomotive Rocket with its tall white chimney",
+      "vi": "Toa tàu màu vàng có cửa sổ nhỏ, ghi chữ Liverpool và Manchester. Phía sau là bản sao đầu máy Rocket với ống khói trắng cao"
+    },
+    "credit": "jimd2007",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Replica_Rocket_and_coach.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Rails are older than steam locomotives. What pulled the wagons before that?",
+      "vi": "Đường ray có trước đầu máy hơi nước. Trước đó, cái gì kéo các toa xe?"
+    },
+    "choices": [
+      {
+        "en": "Horses",
+        "vi": "Ngựa"
+      },
+      {
+        "en": "Balloons",
+        "vi": "Khinh khí cầu"
+      },
+      {
+        "en": "Big dogs",
+        "vi": "Những chú chó to"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Horses pulled coal wagons on rails, because wheels roll more easily there than on a muddy road.",
+      "vi": "Ngựa kéo xe than trên đường ray, vì ở đó bánh xe lăn dễ hơn trên con đường lầy lội."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, horses pulled heavy wagons along rails. Then somebody had an idea: could a steam engine do that?\n\nIn 1804 Richard Trevithick tried it in Wales. His machine pulled iron and about seventy men. It was slower than a person walking, but it worked!\n\nTwenty-five years later there was a big contest in England. Five machines came. One of them was moved by a horse that walked on a belt! The winner was called Rocket. It could go as fast as a galloping horse.",
+      "explorer": "Two iron makers in Wales once made a bet. Could a steam engine pull ten tons of iron along the rails for nearly ten miles? On February 21, 1804, Richard Trevithick showed that it could. His locomotive even took some seventy men along. But it moved at only four kilometers an hour, and its weight broke the iron rails.\n\nOthers kept trying. In 1825 a railway for coal opened in the north of England between Stockton and Darlington. A rider with a flag led the first train. For years afterwards, passengers there still sat in coaches pulled by horses.\n\nIn 1829 the builders of a new line from Liverpool to Manchester held a contest. Thousands of people came to watch, and bands played. Three steam engines had a real chance, but two of them broke down. Only Rocket, built by Robert Stephenson and his father George, finished the test. At its fastest it reached 48 kilometers an hour.",
+      "adult": "Rocket is often called the first locomotive. It was neither the first nor full of new inventions. By 1829 steam engines had been creeping along colliery rails for twenty-five years. What Rocket did was bring the best ideas together. Many thin tubes carried hot gas through the boiler and heated the water quickly. The used steam rushed up the chimney and made the fire burn harder. Later steam locomotives kept both ideas.\n\nThe Liverpool and Manchester line opened on September 15, 1830. It ran by timetable, had two tracks all the way and let only steam engines pull its trains. The first day also brought a tragedy. The politician William Huskisson stepped onto the other track during a stop and was fatally hurt by Rocket. People had to learn how fast and how heavy a train is.\n\nThen the railway changed even the clocks. Until that time each town had set its clocks by the sun. When it was noon in London, clocks in Bristol said ten minutes to twelve. That made timetables confusing. In 1840 a railway company began to use London time at its stations. Most of Britain followed, but it became law only in 1880.",
+      "deep_dive": "Rails came long before engines. Near Corinth in Greece, wagons ran in grooves cut into stone some 2,600 years ago. A book printed in 1556 shows miners in Germany pushing carts along wooden planks. In Britain horses later drew coal wagons down to the rivers. On rails one horse could move far more than on a road.\n\nWhy did it take so long for steam to replace the horse? Early engines were as big as houses. Trevithick used steam under high pressure, which allowed a smaller and lighter machine. In 1808 he let people pay to ride behind his locomotive Catch Me Who Can on a circle of track in London. But his engines were too heavy for the brittle iron rails of the time. He turned to other projects, went to South America, and died poor in 1833. The rails had to improve along with the engines.\n\nRailways then spread at astonishing speed, and not everywhere for the same reasons. In Europe they mostly linked mines, factories and harbors. In colonies, foreign rulers often built them to carry away goods and to tighten their control, using the hard work of local people. The first railway in Vietnam is an example. A short section from Saigon to Cho Lon opened in December 1881, and the line to My Tho followed in 1885, built by about 11,000 workers under French rule. At first the bridges were not ready, so the train had to be taken across the rivers by ferry. All the same, the inhabitants soon made the railway their own and traveled to market with fruit and chickens.\n\nSteam ruled the rails for more than a century before diesel and electric engines took over. They are cleaner to run and need less care. Yet one thing has hardly changed since the horse-drawn wagons: a hard, smooth wheel on a hard, smooth rail. Because there is so little friction, a train needs much less energy than trucks to move the same load."
+    },
+    "vi": {
+      "kids": "Ngày xưa, ngựa kéo những toa xe nặng chạy trên đường ray. Rồi có người nghĩ: hay là để máy hơi nước kéo?\n\nNăm 1804, ông Richard Trevithick làm thử ở xứ Wales. Cỗ máy của ông kéo được sắt và khoảng bảy mươi người. Nó chạy chậm hơn người đi bộ, nhưng nó chạy được!\n\nHai mươi lăm năm sau, ở nước Anh có một cuộc thi lớn. Năm cỗ máy đến dự thi. Có cỗ máy chạy nhờ một chú ngựa bước trên băng chuyền! Máy thắng cuộc tên là Rocket. Lúc nhanh nhất, nó chạy nhanh như ngựa phi.",
+      "explorer": "Ở xứ Wales, hai ông chủ lò luyện sắt đánh cược với nhau. Liệu một cỗ máy hơi nước có kéo nổi mười tấn sắt trên đường ray dài gần mười sáu cây số không? Ngày 21 tháng 2 năm 1804, Richard Trevithick chứng minh là được. Đầu máy của ông còn chở thêm khoảng bảy mươi người. Nhưng nó chỉ chạy được bốn cây số một giờ, và nặng đến mức làm gãy cả đường ray bằng gang.\n\nNhiều người khác vẫn tiếp tục thử. Năm 1825, một tuyến đường sắt chở than được mở ở miền bắc nước Anh, nối Stockton với Darlington. Một người cưỡi ngựa cầm cờ đi trước dẫn đường cho chuyến tàu đầu tiên. Nhiều năm sau đó, hành khách ở đây vẫn ngồi trong toa do ngựa kéo.\n\nNăm 1829, những người xây tuyến đường mới từ Liverpool đến Manchester mở một cuộc thi. Hàng nghìn người đến xem, có cả ban nhạc. Ba đầu máy hơi nước có khả năng thắng, nhưng hai chiếc bị hỏng giữa chừng. Chỉ có Rocket, do Robert Stephenson cùng cha là George chế tạo, hoàn thành bài thi. Lúc nhanh nhất, nó đạt 48 cây số một giờ.",
+      "adult": "Rocket hay được gọi là đầu máy xe lửa đầu tiên. Thật ra nó không phải chiếc đầu tiên, cũng không có nhiều phát minh mới. Đến năm 1829, máy hơi nước đã ì ạch chạy trên đường ray ở các mỏ than được hai mươi lăm năm rồi. Điều Rocket làm được là gom những ý tưởng hay nhất vào một cỗ máy. Nhiều ống nhỏ dẫn khí nóng xuyên qua nồi hơi, nhờ vậy nước nóng lên rất nhanh. Hơi nước dùng xong phụt lên ống khói, kéo theo gió làm lửa cháy mạnh hơn. Các đầu máy hơi nước về sau đều giữ hai ý tưởng ấy.\n\nTuyến Liverpool đi Manchester khai trương ngày 15 tháng 9 năm 1830. Tàu chạy theo giờ định sẵn, có đường đôi trên toàn tuyến và chỉ dùng đầu máy hơi nước để kéo. Ngày đầu tiên cũng xảy ra chuyện đau lòng. Trong lúc tàu dừng, chính trị gia William Huskisson bước sang đường ray bên cạnh và bị Rocket đâm phải, sau đó ông qua đời. Người ta phải học để hiểu rằng đoàn tàu nhanh và nặng đến thế nào.\n\nRồi đường sắt làm thay đổi cả đồng hồ. Trước đó, mỗi thành phố chỉnh giờ theo mặt trời ở nơi mình. Khi London là giữa trưa thì đồng hồ ở Bristol mới chỉ mười hai giờ kém mười. Vì thế giờ tàu rất rối. Năm 1840, một công ty đường sắt bắt đầu dùng giờ London ở các ga. Phần lớn nước Anh làm theo, nhưng mãi đến năm 1880 điều đó mới thành luật.",
+      "deep_dive": "Đường ray có trước đầu máy rất lâu. Ở gần thành Corinth của Hy Lạp, cách đây khoảng 2.600 năm, xe đã chạy trong những rãnh khoét vào đá. Một cuốn sách in năm 1556 vẽ cảnh thợ mỏ người Đức đẩy xe trên những tấm ván gỗ. Về sau ở nước Anh, ngựa kéo xe than xuống bến sông. Trên đường ray, một con ngựa kéo được nặng hơn nhiều so với trên đường đất.\n\nVì sao phải lâu đến thế hơi nước mới thay được ngựa? Những cỗ máy đầu tiên to như cái nhà. Trevithick dùng hơi nước có áp suất cao nên làm được máy nhỏ và nhẹ hơn. Năm 1808, ở London, ông bán vé cho mọi người ngồi sau đầu máy tên là \"Ai đuổi kịp tôi\" chạy trên một vòng ray tròn. Nhưng máy của ông vẫn quá nặng so với loại ray gang giòn thời ấy. Ông chuyển sang việc khác, sang Nam Mỹ, rồi mất trong cảnh nghèo năm 1833. Muốn có tàu hỏa, đường ray cũng phải tiến bộ cùng với đầu máy.\n\nSau đó đường sắt lan ra nhanh đáng kinh ngạc, nhưng không phải nơi nào cũng vì cùng một lý do. Ở châu Âu, nó chủ yếu nối hầm mỏ, nhà máy và bến cảng. Ở các thuộc địa, chính quyền cai trị thường xây đường sắt để chở hàng hóa đi và kiểm soát chặt hơn, bằng mồ hôi công sức của người bản xứ.\n\nTuyến đường sắt đầu tiên của Việt Nam cũng ra đời dưới thời Pháp thuộc. Cuối tháng 12 năm 1881, đoạn ngắn Sài Gòn đi Chợ Lớn đón chuyến tàu đầu tiên. Đến năm 1885, tàu chạy tới Mỹ Tho, trên tuyến đường dài khoảng 70 cây số do chừng 11.000 người góp sức xây dựng, phần lớn là người Việt. Lúc đầu cầu Bến Lức và cầu Tân An chưa xong, nên đến sông người ta phải tháo rời đoàn tàu, đưa lên phà rồi mới chạy tiếp. Dần dần, bà con lên tàu mang chuối, rau, gà vịt đi chợ Sài Gòn. Tuyến này ngừng chạy năm 1958, còn đường sắt nối Hà Nội với Thành phố Hồ Chí Minh ngày nay vẫn dùng loại ray cách nhau một mét như thế.\n\nHơi nước làm chủ đường ray hơn một thế kỷ, rồi nhường chỗ cho đầu máy diesel và đầu máy điện, vừa sạch vừa đỡ tốn công chăm sóc. Nhưng có một điều hầu như không đổi từ thời xe ngựa kéo: bánh xe cứng và nhẵn lăn trên thanh ray cứng và nhẵn. Nhờ ma sát rất nhỏ, tàu hỏa tốn ít năng lượng hơn xe tải nhiều khi chở cùng một khối lượng hàng."
+    }
+  },
+  "didYouKnow": {
+    "en": "At the contest of 1829, the horse on the moving belt broke through the floor of its machine. That was the end of the race for them!",
+    "vi": "Trong cuộc thi năm 1829, chú ngựa bước trên băng chuyền giẫm thủng cả sàn máy. Thế là cỗ máy ấy phải bỏ cuộc!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "locomotive",
+        "vi": "đầu máy"
+      },
+      "meaning": {
+        "en": "The engine at the front that pulls the train.",
+        "vi": "Phần máy ở phía trước, kéo cả đoàn tàu."
+      }
+    },
+    {
+      "term": {
+        "en": "rails",
+        "vi": "đường ray"
+      },
+      "meaning": {
+        "en": "Two long metal bars on which a train rolls.",
+        "vi": "Hai thanh kim loại dài cho tàu lăn trên đó."
+      }
+    },
+    {
+      "term": {
+        "en": "timetable",
+        "vi": "bảng giờ tàu"
+      },
+      "meaning": {
+        "en": "A list that shows when trains leave and arrive.",
+        "vi": "Bảng ghi giờ tàu đi và đến."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How fast was the steam locomotive of 1804?",
+        "vi": "Đầu máy hơi nước năm 1804 chạy nhanh thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Faster than an airplane",
+          "vi": "Nhanh hơn máy bay"
+        },
+        {
+          "en": "Slower than a walking person",
+          "vi": "Chậm hơn người đi bộ"
+        },
+        {
+          "en": "As fast as lightning",
+          "vi": "Nhanh như tia chớp"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It moved only about four kilometers in an hour, but it pulled many tons.",
+        "vi": "Mỗi giờ nó chỉ đi được khoảng bốn cây số, nhưng kéo được rất nhiều tấn."
+      }
+    },
+    {
+      "question": {
+        "en": "Why did the horse machine leave the contest of 1829?",
+        "vi": "Vì sao cỗ máy có ngựa phải bỏ cuộc thi năm 1829?"
+      },
+      "choices": [
+        {
+          "en": "The horse ate the timetable",
+          "vi": "Ngựa ăn mất bảng giờ tàu"
+        },
+        {
+          "en": "The horse fell asleep",
+          "vi": "Ngựa ngủ quên mất"
+        },
+        {
+          "en": "The horse broke through the floor",
+          "vi": "Ngựa giẫm thủng sàn máy"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The machine was damaged and had to be taken out of the contest.",
+        "vi": "Cỗ máy bị hỏng nên phải rút khỏi cuộc thi."
+      }
+    }
+  ],
+  "related": [
+    "how-steam-engines-changed-work",
+    "how-magnets-lift-trains",
+    "how-the-telegraph-worked",
+    "how-the-panama-canal-works"
+  ],
+  "sources": [
+    {
+      "title": "National Railway Museum: Stephenson's Rocket, Rainhill and the rise of the locomotive",
+      "url": "https://www.railwaymuseum.org.uk/objects-and-stories/stephensons-rocket-rainhill-and-rise-locomotive"
+    },
+    {
+      "title": "Tuổi Trẻ: Tuyến đường sắt Sài Gòn - Mỹ Tho có từ năm 1885",
+      "url": "https://tuoitre.vn/tuyen-duong-sat-sai-gon-my-tho-co-tu-nam-1885-1353394.htm"
+    },
+    {
+      "title": "Tuoi Tre News: The first railway route in Vietnam",
+      "url": "https://news.tuoitre.vn/the-first-railway-route-in-vietnam-10326191.htm"
+    },
+    {
+      "title": "Wikipedia: Rainhill trials",
+      "url": "https://en.wikipedia.org/wiki/Rainhill_trials"
+    },
+    {
+      "title": "Wikipedia: Stockton and Darlington Railway",
+      "url": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway"
+    },
+    {
+      "title": "Wikipedia: Liverpool and Manchester Railway",
+      "url": "https://en.wikipedia.org/wiki/Liverpool_and_Manchester_Railway"
+    },
+    {
+      "title": "Wikipedia: Railway time",
+      "url": "https://en.wikipedia.org/wiki/Railway_time"
+    }
+  ]
+}
