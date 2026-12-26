@@ -43,27 +43,27 @@
   },
   "guess": {
     "question": {
-      "en": "What is a movie really made of?",
-      "vi": "Thật ra một bộ phim được làm bằng gì?"
+      "en": "In 1895 people in Paris paid to watch some of the very first films. How long was each one?",
+      "vi": "Năm 1895, người ta mua vé xem những bộ phim đầu tiên ở Paris. Mỗi phim dài bao lâu?"
     },
     "choices": [
       {
-        "en": "Many still pictures",
-        "vi": "Rất nhiều ảnh đứng yên"
+        "en": "A whole evening",
+        "vi": "Cả một buổi tối"
       },
       {
-        "en": "Tiny actors in the screen",
-        "vi": "Diễn viên tí hon trong màn"
+        "en": "About an hour",
+        "vi": "Khoảng một tiếng"
       },
       {
-        "en": "Colored shadows of puppets",
-        "vi": "Bóng màu của những con rối"
+        "en": "Under a minute",
+        "vi": "Dưới một phút"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "The pictures follow one another so quickly that your brain sees them as movement.",
-      "vi": "Các ảnh nối nhau nhanh đến mức não bạn thấy thành chuyển động."
+      "en": "They were very short, so ten of them were shown one after another. One just showed workers leaving a factory.",
+      "vi": "Phim rất ngắn nên người ta chiếu liền mười phim. Có phim chỉ quay cảnh công nhân ra khỏi nhà máy."
     }
   },
   "body": {
@@ -144,27 +144,27 @@
     },
     {
       "question": {
-        "en": "How long was one of the first Lumière films?",
-        "vi": "Một phim đầu tiên của anh em Lumière dài bao lâu?"
+        "en": "What is a movie really made of?",
+        "vi": "Thật ra một bộ phim được làm bằng gì?"
       },
       "choices": [
         {
-          "en": "A whole day",
-          "vi": "Cả một ngày"
+          "en": "Many still pictures",
+          "vi": "Rất nhiều ảnh đứng yên"
         },
         {
-          "en": "Three hours",
-          "vi": "Ba tiếng"
+          "en": "Tiny actors in the screen",
+          "vi": "Diễn viên tí hon trong màn"
         },
         {
-          "en": "Under a minute",
-          "vi": "Dưới một phút"
+          "en": "Colored shadows of puppets",
+          "vi": "Bóng màu của những con rối"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "why": {
-        "en": "They were very short, and ten of them were shown one after another.",
-        "vi": "Phim rất ngắn, và mười phim được chiếu lần lượt."
+        "en": "The pictures follow one another so quickly that your brain sees them as movement.",
+        "vi": "Các ảnh nối nhau nhanh đến mức não bạn thấy thành chuyển động."
       }
     }
   ],
