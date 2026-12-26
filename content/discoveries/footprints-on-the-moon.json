@@ -1,0 +1,176 @@
+{
+  "slug": "footprints-on-the-moon",
+  "category": "space",
+  "color": "earth",
+  "icon": "👣",
+  "title": {
+    "en": "Will the Moon footprints last?",
+    "vi": "Dấu chân trên Mặt Trăng còn mãi không?"
+  },
+  "hook": {
+    "en": "There is no wind to blow the Moon footprints away. Something else will erase them.",
+    "vi": "Trên Mặt Trăng không có gió xóa dấu chân. Nhưng có thứ khác sẽ xóa."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Picture pending",
+      "vi": "Đang chờ hình"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What will one day wipe out the footprints on the Moon?",
+      "vi": "Một ngày nào đó, thứ gì sẽ xóa dấu chân trên Mặt Trăng?"
+    },
+    "choices": [
+      {
+        "en": "Strong storms",
+        "vi": "Những cơn bão lớn"
+      },
+      {
+        "en": "The sea coming in at high tide",
+        "vi": "Nước biển dâng lên khi triều cường"
+      },
+      {
+        "en": "A rain of tiny space rocks",
+        "vi": "Cơn mưa đá vũ trụ tí hon"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Small rocks hit the Moon all the time and stir the dust, very slowly.",
+      "vi": "Đá nhỏ đâm vào Mặt Trăng suốt và xới lớp bụi lên, rất từ từ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Twelve people have walked on the Moon. The last ones left in 1972. Their footprints are still there today!\n\nWhy? Think of footprints on a beach. Wind and waves soon wipe them out. The Moon has no wind, no rain and no sea.\n\nThe dust helps too. Its grains are jagged, so they hook together. A boot makes a print with neat, sharp edges.\n\nBut the prints will not stay forever. Tiny rocks from space keep hitting the ground. Very, very slowly they will mix up the dust.",
+      "explorer": "The most famous footprint in the world was a science test. On the first Moon walk in July 1969, Buzz Aldrin photographed smooth dust, stepped on it, and photographed the print. Scientists wanted to see how the soil behaves under pressure.\n\nIt behaved strangely well. Beach sand on Earth has rounded grains that roll away when it is dry. Moon dust has pointed ones that lock together. So every ridge of the boot sole stayed sharp.\n\nHow long can that last? People used to say millions of years. Then a NASA spacecraft compared pictures of the same places, taken years apart. It found many fresh craters and more than 47,000 small new spots where the ground had been stirred. In 2016 the scientists announced that the tracks will be gone in tens of thousands of years.\n\nThat is still a very long time. All of written history is only about 5,000 years old.",
+      "adult": "\"Forever\" is the word most often used for the footprints of Apollo. It is wrong, but by how much?\n\nMark Robinson leads the camera team of NASA's Lunar Reconnaissance Orbiter, which has photographed the landing sites from above. Seen from there, single prints are too small, but the paths the crews wore into the dust show up as thin dark lines. In 2011 he guessed that all traces would be gone in 10 to 100 million years. In 2016, after his team had measured how fast the surface is really churned, he spoke of tens of thousands of years for the tracks. The equipment will last longer.\n\nThe difference came from splashes. A small rock does not only dig its own hole. It throws out debris, which lands around it and stirs the ground again. When those secondary hits were counted, the top two centimeters turned over more than a hundred times faster than older models had said.\n\nPeople may do more damage sooner. The blast of a landing rocket can throw grains across great distances. NASA has advised since 2011 that new landers keep away from the Apollo sites, and at the end of 2020 a United States law made this a condition for companies that work with the agency. The law does not bind other countries, though many have signed an agreement, the Artemis Accords, that speaks of protecting such places.",
+      "deep_dive": "Why does a powder with no water hold the shape of a boot? Wet sand on Earth stands up because films of water pull the grains together. The Moon is far too dry for that. There, the shape of the grains does the work. Small impacts shatter rock and melt some of it, and the melt freezes at once into jagged, glassy bits. Pressed by a boot, these lock like badly cut puzzle pieces. The print stays shallow because the dust packs firmly under the weight.\n\nErosion on the Moon goes at a strange pace. Judging from the samples, bare rock wears away at only about one millimeter per million years. By that measure a footprint might seem safe for ages. But a print is not rock. It is a pattern a few centimeters deep in loose powder, and powder is easy to stir.\n\nTo find the real speed, the team studied pairs of images taken by the same camera at different times. Between 2009 and the study's end they found over 200 new craters, from 3 to 43 meters wide, about 30 percent more than expected. They also saw some 47,000 \"splotches,\" patches where the surface had become brighter or darker. From their number and size they calculated that 99 percent of the ground would be overturned by such marks after about 81,000 years.\n\nThat figure is an average for the whole Moon, and it counts disturbance to a depth of about two centimeters. One trail may survive much longer by luck, and another may be buried tomorrow. The flags face a different enemy. They are nylon, and Robinson expects that decades of harsh ultraviolet light and swings between heat and cold have left them in poor condition, if they still stand at all."
+    },
+    "vi": {
+      "kids": "Mười hai người đã đi bộ trên Mặt Trăng. Những người cuối cùng rời đi năm 1972. Dấu chân của họ đến nay vẫn còn!\n\nVì sao vậy? Em hãy nghĩ đến dấu chân trên bãi biển. Gió và sóng xóa chúng rất nhanh. Mặt Trăng không có gió, không có mưa, không có biển.\n\nBụi ở đó cũng giúp một tay. Các hạt bụi lởm chởm nên móc vào nhau. Chiếc ủng để lại dấu có đường viền gọn và sắc nét.\n\nNhưng dấu chân sẽ không ở đó mãi mãi. Những viên đá tí hon từ vũ trụ cứ rơi xuống. Rất, rất từ từ, chúng sẽ trộn lẫn lớp bụi lên.",
+      "explorer": "Dấu chân nổi tiếng nhất thế giới vốn là một phép thử khoa học. Trong lần đầu con người đi bộ trên Mặt Trăng, tháng 7 năm 1969, Buzz Aldrin chụp lớp bụi phẳng, giẫm lên, rồi chụp dấu ủng. Các nhà khoa học muốn biết đất ở đó phản ứng ra sao khi bị ép.\n\nNó giữ hình tốt lạ lùng. Cát biển trên Trái Đất có hạt tròn, khi khô thì lăn đi. Hạt bụi Mặt Trăng thì nhọn và cài chặt vào nhau. Nhờ thế từng đường gân của đế ủng đều sắc nét.\n\nDấu ấy giữ được bao lâu? Trước đây người ta hay nói hàng triệu năm. Rồi một tàu vũ trụ của NASA so sánh những bức ảnh chụp cùng một chỗ cách nhau nhiều năm. Nó tìm thấy nhiều hố mới và hơn 47.000 vết nhỏ nơi mặt đất vừa bị xới. Năm 2016, các nhà khoa học công bố rằng những dấu vết ấy sẽ biến mất sau vài chục nghìn năm.\n\nNhư vậy vẫn là rất lâu. Toàn bộ lịch sử có chữ viết của loài người mới chỉ khoảng 5.000 năm.",
+      "adult": "\"Mãi mãi\" là từ người ta hay dùng nhất khi nói về dấu chân Apollo. Từ ấy sai, nhưng sai bao nhiêu?\n\nMark Robinson dẫn dắt nhóm máy ảnh trên tàu Lunar Reconnaissance Orbiter của NASA, con tàu đã chụp các nơi hạ cánh từ trên cao. Từ đó nhìn xuống, từng dấu chân thì quá nhỏ, nhưng lối đi mà phi hành đoàn giẫm thành trong bụi hiện ra như những đường mảnh sẫm màu. Năm 2011, ông đoán rằng mọi dấu vết sẽ mất sau 10 đến 100 triệu năm. Năm 2016, sau khi nhóm của ông đo được bề mặt thật sự bị xới nhanh thế nào, ông nói các dấu vết chỉ còn vài chục nghìn năm. Thiết bị thì còn lâu hơn.\n\nKhác biệt nằm ở những cú văng. Một viên đá nhỏ không chỉ đào cái hố của riêng nó. Nó làm mảnh vụn bắn ra, rơi xuống xung quanh và xới mặt đất thêm lần nữa. Khi tính cả những cú va thứ cấp ấy, hai xentimét trên cùng bị đảo nhanh hơn một trăm lần so với các mô hình cũ.\n\nCon người có thể gây hại sớm hơn. Luồng khí từ tên lửa hạ cánh có thể thổi bay các hạt bụi đi rất xa. Từ năm 2011, NASA đã khuyên các tàu đổ bộ mới tránh xa những nơi Apollo hạ cánh, và cuối năm 2020, một đạo luật của Mỹ biến điều đó thành điều kiện với các công ty hợp tác với cơ quan này. Luật ấy không ràng buộc nước khác, dù nhiều nước đã ký Hiệp định Artemis, trong đó có nói đến việc bảo vệ những nơi như vậy.",
+      "deep_dive": "Vì sao một thứ bột không có nước lại giữ được hình chiếc ủng? Cát ướt trên Trái Đất đứng được vì màng nước kéo các hạt lại với nhau. Mặt Trăng thì quá khô. Ở đó, chính hình dạng hạt bụi làm việc này. Những cú va nhỏ đập vỡ đá và làm chảy một phần, rồi phần chảy đông lại tức thì thành những mảnh thủy tinh lởm chởm. Khi bị ủng ép xuống, chúng cài vào nhau như những mảnh ghép cắt vụng. Dấu in khá nông vì bụi nén chặt lại dưới sức nặng.\n\nSự bào mòn trên Mặt Trăng có nhịp điệu lạ lùng. Xét theo các mẫu đá, đá trần chỉ mòn khoảng một milimét sau mỗi triệu năm. Cứ theo đó thì dấu chân tưởng như an toàn mãi. Nhưng dấu chân không phải là đá. Nó là một hình in sâu vài xentimét trong lớp bột tơi, mà bột thì rất dễ bị xới.\n\nĐể tìm tốc độ thật, nhóm nghiên cứu xem từng cặp ảnh do cùng một máy chụp vào những lúc khác nhau. Từ năm 2009 đến khi kết thúc nghiên cứu, họ tìm được hơn 200 hố mới, rộng từ 3 đến 43 mét, nhiều hơn dự đoán khoảng 30 phần trăm. Họ còn thấy chừng 47.000 \"vết loang\", tức những mảng mặt đất sáng lên hoặc sẫm đi. Từ số lượng và kích thước của chúng, họ tính ra rằng sau khoảng 81.000 năm, 99 phần trăm mặt đất sẽ bị những vết như vậy đảo lên.\n\nCon số ấy là trung bình cho cả Mặt Trăng, và chỉ tính việc xáo trộn đến độ sâu khoảng hai xentimét. Có lối đi nhờ may mắn mà còn lâu hơn nhiều, có lối có thể bị vùi ngay ngày mai. Những lá cờ thì có kẻ thù khác. Chúng làm bằng nylon, và Robinson cho rằng mấy chục năm chịu tia cực tím gay gắt cùng những lần nóng lạnh thất thường đã khiến chúng tả tơi, nếu chúng còn đứng được."
+    }
+  },
+  "didYouKnow": {
+    "en": "The most famous boot print was a test. Buzz Aldrin made it so that scientists could see how Moon dust behaves.",
+    "vi": "Dấu ủng nổi tiếng nhất là một phép thử. Buzz Aldrin giẫm lên bụi để các nhà khoa học xem bụi Mặt Trăng phản ứng ra sao."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "crater",
+        "vi": "hố va chạm"
+      },
+      "meaning": {
+        "en": "A round hole made when a rock from space hits the ground.",
+        "vi": "Hố tròn hình thành khi đá từ vũ trụ đâm xuống mặt đất."
+      }
+    },
+    {
+      "term": {
+        "en": "erosion",
+        "vi": "sự bào mòn"
+      },
+      "meaning": {
+        "en": "The slow wearing away of rock or soil.",
+        "vi": "Việc đá hoặc đất bị mòn đi từ từ."
+      }
+    },
+    {
+      "term": {
+        "en": "jagged",
+        "vi": "lởm chởm"
+      },
+      "meaning": {
+        "en": "With rough, sharp points.",
+        "vi": "Có nhiều đầu nhọn, gồ ghề."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why are the footprints still there?",
+        "vi": "Vì sao dấu chân đến nay vẫn còn?"
+      },
+      "choices": [
+        {
+          "en": "Someone paints them every year",
+          "vi": "Có người tô lại mỗi năm"
+        },
+        {
+          "en": "No wind, rain or sea",
+          "vi": "Không có gió, mưa hay biển"
+        },
+        {
+          "en": "They are made of iron",
+          "vi": "Chúng làm bằng sắt"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "On a beach, wind and waves wipe prints away fast.",
+        "vi": "Trên bãi biển, gió và sóng xóa dấu chân rất nhanh."
+      }
+    },
+    {
+      "question": {
+        "en": "How many people have walked on the Moon so far?",
+        "vi": "Đến nay có bao nhiêu người đã đi bộ trên Mặt Trăng?"
+      },
+      "choices": [
+        {
+          "en": "More than a thousand",
+          "vi": "Hơn một nghìn người"
+        },
+        {
+          "en": "None",
+          "vi": "Chưa có ai"
+        },
+        {
+          "en": "Twelve",
+          "vi": "Mười hai người"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They went in six landings between 1969 and 1972.",
+        "vi": "Họ lên đó trong sáu lần hạ cánh từ năm 1969 đến 1972."
+      }
+    }
+  ],
+  "related": [
+    "how-apollo-landed-on-the-moon",
+    "moon-dust-is-sharp",
+    "why-the-moon-has-craters",
+    "how-the-moon-was-made"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Moon hit by surprising number of meteoroids (2016)",
+      "url": "https://www.nasa.gov/press-release/goddard/2016/lro-lunar-cratering"
+    },
+    {
+      "title": "DLR: First footprints of humans on the Moon",
+      "url": "https://www.dlr.de/en/images/2019/3/first-footprints-of-humans-on-the-moon"
+    },
+    {
+      "title": "NASA Space Science Data Archive: Apollo 11 bootprint",
+      "url": "https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/a11_h_40_5878.html"
+    },
+    {
+      "title": "Space.com: Flags and footprints won't last forever",
+      "url": "https://www.space.com/12846-apollo-moon-landing-sites-flags-footprints.html"
+    },
+    {
+      "title": "Space.com: New law protects Apollo sites",
+      "url": "https://www.space.com/one-small-step-space-heritage-act.html"
+    }
+  ]
+}
