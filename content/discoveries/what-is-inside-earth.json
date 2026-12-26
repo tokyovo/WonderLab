@@ -1,0 +1,188 @@
+{
+  "slug": "what-is-inside-earth",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🌍",
+  "title": {
+    "en": "What is inside the Earth?",
+    "vi": "Bên trong Trái Đất có gì?"
+  },
+  "hook": {
+    "en": "A metal ball sits in the middle, hot as the Sun's face.",
+    "vi": "Chính giữa là một quả cầu kim loại, nóng như mặt ngoài Mặt Trời."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: Earth with a piece cut out. Under the thin crust come a red mantle, an orange liquid core and a pale inner core",
+      "vi": "Hình vẽ: Trái Đất bị cắt mất một miếng. Dưới lớp vỏ mỏng là lớp phủ đỏ, lõi lỏng màu cam và lõi trong màu nhạt"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What is in the very middle of the Earth?",
+      "vi": "Chính giữa Trái Đất là gì?"
+    },
+    "choices": [
+      {
+        "en": "A cave with sleeping dragons",
+        "vi": "Cái hang có rồng đang ngủ"
+      },
+      {
+        "en": "A solid ball of metal",
+        "vi": "Quả cầu kim loại rắn"
+      },
+      {
+        "en": "A deep, cold ocean",
+        "vi": "Một đại dương sâu và lạnh"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "It is mostly iron, up to about 5,400 °C hot, and squeezed so hard that it stays solid.",
+      "vi": "Nó chủ yếu là sắt, nóng tới khoảng 5.400 °C, nhưng bị ép mạnh đến mức vẫn rắn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Earth is built a bit like an egg. We live on the shell. It is called the crust, and it is thin.\n\nUnder it comes a very thick layer of hot rock, the mantle. The rock there moves, but only about as fast as your fingernails grow!\n\nThen comes a layer of liquid metal. And right in the middle is a solid metal ball, almost as hot as the surface of the Sun.\n\nNobody has ever been there. The deepest hole people have drilled does not even get through the shell.",
+      "explorer": "If you could ride a lift to the center of the Earth, you would travel nearly 6,400 kilometers. The trip through the crust would be short, only about 5 kilometers under the sea and around 30 under land.\n\nNext come some 2,900 kilometers of mantle. It is rock, but so hot that it can creep. Below it lies the outer core, an ocean of liquid iron and nickel. Its movement makes the Earth's magnetic field, which turns your compass needle.\n\nLast comes the inner core, a ball about 70 percent as wide as the Moon. It is up to 5,400 °C hot. Iron would normally melt at that heat, but the weight of the whole planet presses on it and keeps it solid.\n\nHow do we know? Earthquakes send waves through the Earth, and scientists listen to how they come out on the other side.",
+      "adult": "The deepest hole ever drilled is in the far northwest of Russia. It is only as wide as a dinner plate, and in 1989 it reached 12,262 meters. That is about one five-hundredth of the way to the center. Another branch had to be given up when the rock turned out to be 180 °C hot, much hotter than expected.\n\nSo nearly all we know comes from earthquakes. Their waves bend, bounce and change speed on the way through the planet. One kind, called S waves, cannot travel through liquid. These waves disappear at a depth of about 2,900 kilometers. That is how researchers found out that the outer core is liquid.\n\nIn 1929 a strong earthquake struck New Zealand. The Danish scientist Inge Lehmann noticed waves in places where there should have been none. After years of careful work she published her explanation in 1936. Deep in the liquid there had to be another ball, and the waves were bouncing off it. She was right, and she lived to be 104.\n\nBy volume, the Earth is mostly mantle, about 84 percent. The core makes up 15 percent. The crust, with all the mountains, seas and cities on it, is the remaining one percent.",
+      "deep_dive": "Why is it still so hot down there? Part of the heat is left over from the time when the Earth formed. Another part comes from radioactive elements in the rock that slowly decay. The planet is cooling, but only by about 100 °C in a billion years, according to one estimate.\n\nThis cooling has a strange result. The liquid outer core freezes from the inside, because the pressure is highest at the center. There it reaches more than three million times the pressure of the air around us. Iron crystals settle on the inner core, so it slowly grows. Lighter elements such as oxygen are left behind in the liquid and rise, and that stirs the metal. Together with the turning of the Earth, this stirring drives the magnetic field.\n\nNobody has measured the temperature of the core with a thermometer. Researchers press tiny samples of iron in the laboratory or calculate when it melts under such pressure. The results differ by hundreds of degrees, so 5,400 °C is an estimate and not a reading.\n\nThe inner core also seems to be less rigid than schoolbooks say. In 2025, a team led from the University of Southern California compared earthquakes that had struck the same place years apart. Their waves should have looked the same after passing the core, but some had changed. The researchers think that the surface of the inner core is being deformed, perhaps by the liquid flowing around it.\n\nOne mistake is worth clearing up. The mantle is not a sea of lava. It is almost all solid rock that flows very slowly, a few centimeters a year. Only in a few places does a small part of it melt, and some of that melt feeds volcanoes."
+    },
+    "vi": {
+      "kids": "Trái Đất được cấu tạo hơi giống một quả trứng. Chúng ta sống trên lớp vỏ. Lớp vỏ này mỏng lắm.\n\nBên dưới là một lớp đá nóng rất dày, gọi là lớp phủ. Đá ở đó có di chuyển, nhưng chỉ nhanh cỡ móng tay bạn mọc ra thôi!\n\nTiếp theo là một lớp kim loại lỏng. Và ngay chính giữa là quả cầu kim loại rắn, nóng gần bằng bề mặt Mặt Trời.\n\nChưa ai từng tới đó. Cái hố sâu nhất con người từng khoan còn chưa xuyên qua nổi lớp vỏ.",
+      "explorer": "Nếu có thang máy xuống tâm Trái Đất, bạn sẽ đi gần 6.400 ki-lô-mét. Đoạn qua lớp vỏ thì ngắn thôi, chỉ khoảng 5 ki-lô-mét dưới biển và chừng 30 ki-lô-mét dưới đất liền.\n\nTiếp đến là khoảng 2.900 ki-lô-mét lớp phủ. Đó là đá, nhưng nóng đến mức có thể nhích đi từ từ. Bên dưới là lõi ngoài, một \"đại dương\" sắt và niken lỏng. Chuyển động của nó tạo ra từ trường Trái Đất, thứ làm quay kim la bàn của bạn.\n\nCuối cùng là lõi trong, quả cầu rộng bằng khoảng 70 phần trăm Mặt Trăng. Nó nóng tới 5.400 °C. Ở nhiệt độ ấy sắt đáng lẽ phải chảy, nhưng sức nặng của cả hành tinh đè lên giữ cho nó vẫn rắn.\n\nLàm sao ta biết được? Động đất gửi những đợt sóng xuyên qua Trái Đất, và các nhà khoa học lắng nghe xem chúng đi ra ở phía bên kia thế nào.",
+      "adult": "Cái hố sâu nhất từng được khoan nằm ở vùng cực tây bắc nước Nga. Nó chỉ rộng bằng cái đĩa ăn cơm, và năm 1989 đạt độ sâu 12.262 mét. Chừng ấy mới bằng khoảng một phần năm trăm quãng đường tới tâm Trái Đất. Một nhánh khoan khác phải bỏ dở vì đá nóng tới 180 °C, hơn hẳn dự tính.\n\nVì thế gần như mọi điều ta biết đều nhờ động đất. Trên đường xuyên qua hành tinh, sóng động đất bị bẻ cong, dội lại và đổi tốc độ. Có một loại gọi là sóng S không truyền được qua chất lỏng. Đến độ sâu khoảng 2.900 ki-lô-mét thì loại sóng này biến mất. Nhờ đó các nhà nghiên cứu biết lõi ngoài ở thể lỏng.\n\nNăm 1929, một trận động đất mạnh xảy ra ở New Zealand. Nhà khoa học Đan Mạch Inge Lehmann nhận thấy có sóng ở những nơi đáng lẽ không có gì. Sau nhiều năm làm việc tỉ mỉ, bà công bố lời giải thích vào năm 1936. Sâu trong khối chất lỏng phải có thêm một quả cầu nữa, và sóng đã dội lại từ đó. Bà đã đúng, và bà sống tới 104 tuổi.\n\nTính theo thể tích, Trái Đất chủ yếu là lớp phủ, khoảng 84 phần trăm. Lõi chiếm 15 phần trăm. Lớp vỏ, cùng tất cả núi non, biển cả và thành phố trên đó, là một phần trăm còn lại.",
+      "deep_dive": "Vì sao dưới đó vẫn nóng đến thế? Một phần nhiệt còn sót lại từ thời Trái Đất hình thành. Phần khác đến từ các nguyên tố phóng xạ trong đá đang phân rã từ từ. Hành tinh của chúng ta có nguội đi, nhưng theo một ước tính thì chỉ khoảng 100 °C trong một tỷ năm.\n\nViệc nguội dần ấy dẫn đến một điều kỳ lạ. Lõi ngoài ở thể lỏng lại đông cứng từ trong ra, vì áp suất ở tâm là lớn nhất, gấp hơn ba triệu lần áp suất không khí quanh ta. Tinh thể sắt bám lên lõi trong nên lõi trong lớn dần. Những nguyên tố nhẹ hơn như oxygen bị bỏ lại trong chất lỏng, nổi lên và khuấy động khối kim loại. Cùng với việc Trái Đất tự quay, sự khuấy động ấy duy trì từ trường.\n\nChưa ai đo nhiệt độ của lõi bằng nhiệt kế. Các nhà nghiên cứu ép những mẫu sắt tí hon trong phòng thí nghiệm, hoặc tính xem sắt nóng chảy ở đâu dưới áp suất như vậy. Kết quả chênh nhau hàng trăm độ, nên 5.400 °C là con số ước tính chứ không phải số đo.\n\nLõi trong có vẻ cũng không cứng nhắc như sách giáo khoa viết. Năm 2025, một nhóm do Đại học Nam California dẫn đầu so sánh những trận động đất xảy ra ở cùng một chỗ nhưng cách nhau nhiều năm. Sau khi đi ngang lõi, sóng của chúng đáng lẽ phải giống nhau, vậy mà một số đã thay đổi. Nhóm nghiên cứu cho rằng bề mặt lõi trong đang bị biến dạng, có thể do dòng chất lỏng chảy quanh nó.\n\nCó một hiểu lầm nên nói cho rõ. Lớp phủ không phải là biển dung nham. Gần như toàn bộ là đá rắn chảy rất chậm, mỗi năm vài xăng-ti-mét. Chỉ ở một số nơi, một phần nhỏ của nó nóng chảy, và một phần trong số đó nuôi các núi lửa."
+    }
+  },
+  "didYouKnow": {
+    "en": "The deepest hole people ever drilled goes down 12,262 meters. It is only about as wide as a dinner plate!",
+    "vi": "Cái hố sâu nhất con người từng khoan xuống tới 12.262 mét. Miệng hố chỉ rộng cỡ cái đĩa ăn cơm!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "crust",
+        "vi": "lớp vỏ Trái Đất"
+      },
+      "meaning": {
+        "en": "The thin, hard outside of the Earth that we live on.",
+        "vi": "Phần mỏng và cứng ngoài cùng của Trái Đất, nơi ta sống."
+      }
+    },
+    {
+      "term": {
+        "en": "mantle",
+        "vi": "lớp phủ"
+      },
+      "meaning": {
+        "en": "The thick layer of hot rock under the crust.",
+        "vi": "Lớp đá nóng rất dày nằm dưới lớp vỏ."
+      }
+    },
+    {
+      "term": {
+        "en": "core",
+        "vi": "lõi"
+      },
+      "meaning": {
+        "en": "The metal part in the middle of the Earth.",
+        "vi": "Phần kim loại ở giữa Trái Đất."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which part of the Earth do we live on?",
+        "vi": "Chúng ta sống trên phần nào của Trái Đất?"
+      },
+      "choices": [
+        {
+          "en": "The thin crust",
+          "vi": "Lớp vỏ mỏng"
+        },
+        {
+          "en": "The hot mantle",
+          "vi": "Lớp phủ nóng"
+        },
+        {
+          "en": "The metal core",
+          "vi": "Lõi kim loại"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It is like the shell of an egg, thin and hard.",
+        "vi": "Nó giống vỏ trứng, mỏng và cứng."
+      }
+    },
+    {
+      "question": {
+        "en": "How wide is the deepest hole people ever drilled?",
+        "vi": "Cái hố sâu nhất con người từng khoan rộng chừng nào?"
+      },
+      "choices": [
+        {
+          "en": "As wide as a football field",
+          "vi": "Rộng như sân bóng đá"
+        },
+        {
+          "en": "As wide as a whole city",
+          "vi": "Rộng như cả thành phố"
+        },
+        {
+          "en": "As wide as a dinner plate",
+          "vi": "Rộng như cái đĩa ăn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It is narrow, but it goes down more than 12 kilometers.",
+        "vi": "Nó hẹp thôi, nhưng sâu hơn 12 ki-lô-mét."
+      }
+    }
+  ],
+  "related": [
+    "how-continents-drift",
+    "why-do-earthquakes-happen",
+    "how-volcanoes-erupt",
+    "how-earth-magnetic-shield-works"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Facts about Earth",
+      "url": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "title": "US Geological Survey: Inside the Earth",
+      "url": "https://pubs.usgs.gov/gip/dynamic/inside.html"
+    },
+    {
+      "title": "US Geological Survey: The interior of the Earth",
+      "url": "https://pubs.usgs.gov/gip/interior/"
+    },
+    {
+      "title": "University of Southern California: Earth's inner core is less solid than previously thought",
+      "url": "https://today.usc.edu/earths-inner-core-is-less-solid-than-previously-thought/"
+    },
+    {
+      "title": "NASA: Facts about the Sun",
+      "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+      "title": "Wikipedia: Inge Lehmann",
+      "url": "https://en.wikipedia.org/wiki/Inge_Lehmann"
+    },
+    {
+      "title": "Wikipedia: Kola Superdeep Borehole",
+      "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+    },
+    {
+      "title": "Wikipedia: Earth's inner core",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_inner_core"
+    }
+  ]
+}

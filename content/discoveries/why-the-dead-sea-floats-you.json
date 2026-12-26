@@ -1,0 +1,190 @@
+{
+  "slug": "why-the-dead-sea-floats-you",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🏊",
+  "title": {
+    "en": "Why does the Dead Sea float you?",
+    "vi": "Vì sao Biển Chết nâng bạn nổi lên?"
+  },
+  "hook": {
+    "en": "In this lake, you can lie back and read.",
+    "vi": "Ở hồ này, bạn có thể nằm ngửa mà đọc báo."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "People float on their backs in calm water. Some of them are holding up newspapers to read",
+      "vi": "Nhiều người nằm ngửa nổi trên mặt nước lặng. Vài người còn giơ tờ báo lên đọc"
+    },
+    "credit": "Rob Bye",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dead_Sea_floating_(Unsplash).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Why do people float so high in the Dead Sea?",
+      "vi": "Vì sao người ta nổi cao như thế trên Biển Chết?"
+    },
+    "choices": [
+      {
+        "en": "The water is full of salt",
+        "vi": "Nước chứa đầy muối"
+      },
+      {
+        "en": "Strong fish push them up",
+        "vi": "Những con cá khỏe đẩy họ lên"
+      },
+      {
+        "en": "The lake is only ankle deep",
+        "vi": "Hồ chỉ sâu đến mắt cá chân"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Salt makes water heavier. Heavy water pushes harder, and up you go!",
+      "vi": "Muối làm nước nặng hơn. Nước nặng đẩy mạnh hơn, thế là bạn nổi lên!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Dead Sea is really a lake. It is about eight times saltier than the ocean.\n\nAll that salt makes the water heavy. Heavy water is good at holding things up. So when people lie back in it, their feet and heads stick out, as if they were sitting in an invisible chair!\n\nFish cannot live there. It is much too salty. That is how the lake got its name.\n\nYou still have to be careful. It is hard to turn over, so nobody should ever swim there without a grown-up.",
+      "explorer": "When you get into water, you push some of it aside. The water pushes back. If the water you push aside weighs as much as you do, you float.\n\nSalt water is heavier than fresh water. One liter of the Dead Sea weighs about 1.24 kilograms, while a liter of fresh water weighs about one. So you only need to push a little water aside before it carries you. The rest of you stays in the air.\n\nReal swimming is hard there, because your legs keep popping up. It can also be dangerous. A person who tips onto their front may find it hard to turn back over.\n\nWhy so much salt? Rivers bring it in, and no river leaves the lake. The hot sun takes only the water.",
+      "adult": "The shore of the Dead Sea is the lowest dry land on Earth, about 440 meters below the level of the ocean. Water that arrives there has nowhere left to run. It evaporates in the desert heat and leaves its minerals behind.\n\nThe rest is simple weighing. A body that is just as heavy as the same amount of fresh water would float there almost fully covered. In the Dead Sea, about a fifth of it stays above the surface. The Greek thinker Aristotle had already heard of a lake where a man could be tied up and thrown in and would not sink.\n\nThe name is only partly right. Fish and water plants are missing, but certain bacteria and other microbes can live in the brine.\n\nThe lake itself is in trouble. Much of the water of the Jordan River is now used for fields and towns before it arrives. The surface has been dropping by about a meter a year. In 1930 the lake covered about 1,050 square kilometers, and today only around 600. Where the water has gone, fresh groundwater dissolves old layers of salt under the shore, and the ground can suddenly cave in. Beaches have had to be closed because of such holes.",
+      "deep_dive": "The salt of the Dead Sea is not what is on your table. In the ocean, about 85 percent of the salt is sodium chloride, the ordinary kitchen kind. In the Dead Sea it is only about a third, and about half is magnesium chloride. The lake is not the saltiest water on Earth, although people often say so. Some ponds in Antarctica beat it, and so do a few lakes elsewhere.\n\nSomething odd happens in the deep. The lake holds more salt than it can keep dissolved, so crystals form and drift down like snow. Researchers noticed it in 1979. Since then, the layer of salt on the bottom has grown by about 10 centimeters a year. In winter this is easy to explain, since cooling water can hold less salt. But it also snows in summer, when the warm surface should be able to keep its salt.\n\nEngineers at the University of California in Santa Barbara worked out an answer with colleagues. Warm, very salty water lies on top of cooler water. Small waves make thin fingers of it dip downward. A finger loses its heat quickly but its salt only slowly. So it becomes cold, heavy and overfull, and the salt falls out as crystals.\n\nThis matters far beyond one lake. Under the Mediterranean and in other places lie salt layers that can be more than a kilometer thick, laid down long ago. The Dead Sea is where people can watch such a layer being built.\n\nHow long will that be possible? In December 2026, the surface stood at about 441.6 meters below sea level, compared with 392 meters in 1900. Rivers bring too little, and factories also pump water out to get its minerals. Israelis, Jordanians and Palestinians all share its shores, and any plan to save it needs them all."
+    },
+    "vi": {
+      "kids": "Biển Chết thật ra là một cái hồ. Nước ở đó mặn gấp khoảng tám lần nước đại dương.\n\nBao nhiêu muối ấy làm nước nặng thêm. Mà nước nặng thì nâng đồ vật rất giỏi. Vì thế khi người ta ngả lưng xuống, đầu và chân cứ nhô lên, như đang ngồi trên chiếc ghế vô hình!\n\nCá không sống được ở đó vì quá mặn. Hồ có tên như vậy cũng là vì thế.\n\nNhưng vẫn phải cẩn thận nhé. Ở đó rất khó lật người lại, nên không ai được xuống nước mà không có người lớn đi cùng.",
+      "explorer": "Khi xuống nước, bạn đẩy một phần nước sang bên. Nước liền đẩy lại bạn. Nếu phần nước bị đẩy đi nặng bằng bạn, bạn sẽ nổi.\n\nNước mặn nặng hơn nước ngọt. Một lít nước Biển Chết nặng khoảng 1,24 ki-lô-gam, còn một lít nước ngọt nặng khoảng một ki-lô-gam. Vì thế bạn chỉ cần đẩy đi một ít nước là nó đã đỡ được bạn rồi. Phần còn lại của cơ thể vẫn ở trên không.\n\nBơi thật sự ở đây lại khó, vì chân cứ bật lên khỏi mặt nước. Và có thể nguy hiểm nữa. Ai bị lật úp xuống sẽ rất khó tự lật ngửa trở lại.\n\nSao lại nhiều muối đến thế? Sông mang muối vào, mà không con sông nào chảy ra khỏi hồ. Mặt Trời nóng gắt chỉ lấy đi phần nước.",
+      "adult": "Bờ Biển Chết là vùng đất khô thấp nhất Trái Đất, thấp hơn mực nước đại dương khoảng 440 mét. Nước đến đây là hết đường chảy. Nó bốc hơi trong cái nóng sa mạc và để lại khoáng chất.\n\nPhần còn lại chỉ là chuyện cân nặng. Một cơ thể nặng đúng bằng lượng nước ngọt cùng thể tích sẽ nổi trong nước ngọt mà gần như ngập hết. Ở Biển Chết, khoảng một phần năm cơ thể ấy nhô lên khỏi mặt nước. Nhà tư tưởng Hy Lạp Aristotle từng nghe kể về một cái hồ mà người bị trói ném xuống cũng không chìm.\n\nCái tên chỉ đúng một phần. Cá và cây thủy sinh thì không có, nhưng một số vi khuẩn và vi sinh vật khác vẫn sống được trong thứ nước mặn đậm đặc ấy.\n\nBản thân hồ đang gặp nguy. Phần lớn nước sông Jordan nay bị lấy cho đồng ruộng và thành phố trước khi kịp tới hồ. Mặt nước hạ xuống khoảng một mét mỗi năm. Năm 1930, hồ rộng khoảng 1.050 ki-lô-mét vuông, nay chỉ còn chừng 600. Ở nơi nước đã rút, nước ngầm ngọt hòa tan những lớp muối cổ dưới bờ hồ, và mặt đất có thể bất ngờ sụp xuống. Có bãi tắm đã phải đóng cửa vì những hố sụt như vậy.",
+      "deep_dive": "Muối của Biển Chết không giống muối trên bàn ăn. Trong đại dương, khoảng 85 phần trăm lượng muối là natri clorua, chính là muối ăn thông thường. Ở Biển Chết, tỷ lệ ấy chỉ khoảng một phần ba, còn chừng một nửa là magie clorua. Người ta hay nói đây là vùng nước mặn nhất Trái Đất, nhưng không phải. Vài hồ nhỏ ở Nam Cực và một số hồ ở nơi khác còn mặn hơn.\n\nDưới sâu có chuyện lạ. Hồ chứa nhiều muối hơn mức nước có thể hòa tan, nên tinh thể hình thành và rơi xuống như tuyết. Các nhà nghiên cứu nhận ra điều này vào năm 1979. Từ đó, lớp muối dưới đáy dày thêm khoảng 10 xăng-ti-mét mỗi năm. Vào mùa đông thì dễ hiểu, vì nước lạnh đi sẽ giữ được ít muối hơn. Nhưng \"tuyết muối\" vẫn rơi cả trong mùa hè, khi lớp nước mặt ấm áp đáng lẽ phải giữ được muối.\n\nCác kỹ sư ở Đại học California tại Santa Barbara cùng đồng nghiệp đã tìm ra một lời giải. Nước ấm và rất mặn nằm trên lớp nước mát hơn. Những gợn sóng nhỏ khiến nước ấy thò xuống thành từng \"ngón tay\" mảnh. Ngón tay nước mất nhiệt rất nhanh nhưng mất muối rất chậm. Vì thế nó trở nên lạnh, nặng và chứa quá nhiều muối, rồi muối tách ra thành tinh thể rơi xuống.\n\nChuyện này quan trọng vượt ra ngoài một cái hồ. Dưới Địa Trung Hải và nhiều nơi khác có những lớp muối dày có khi hơn một ki-lô-mét, lắng xuống từ xa xưa. Biển Chết là nơi con người có thể tận mắt xem một lớp muối như thế đang được tạo nên.\n\nCòn xem được bao lâu nữa? Tháng 12 năm 2026, mặt hồ thấp hơn mực nước biển khoảng 441,6 mét, trong khi năm 1900 là 392 mét. Sông mang nước về quá ít, các nhà máy lại còn bơm nước hồ lên để lấy khoáng chất. Người Israel, người Jordan và người Palestine cùng chung bờ hồ này, và kế hoạch cứu hồ nào cũng cần đến tất cả họ."
+    }
+  },
+  "didYouKnow": {
+    "en": "Salt crystals fall like snow inside the Dead Sea. The salt on the bottom grows about 10 centimeters thicker every year!",
+    "vi": "Trong lòng Biển Chết, tinh thể muối rơi như tuyết. Lớp muối dưới đáy dày thêm khoảng 10 xăng-ti-mét mỗi năm!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "float",
+        "vi": "nổi"
+      },
+      "meaning": {
+        "en": "To stay on top of the water without sinking.",
+        "vi": "Ở trên mặt nước mà không chìm."
+      }
+    },
+    {
+      "term": {
+        "en": "density",
+        "vi": "khối lượng riêng"
+      },
+      "meaning": {
+        "en": "How heavy something is for its size.",
+        "vi": "Cho biết một vật nặng bao nhiêu so với kích thước của nó."
+      }
+    },
+    {
+      "term": {
+        "en": "evaporate",
+        "vi": "bay hơi"
+      },
+      "meaning": {
+        "en": "To turn from liquid water into invisible vapor in the air.",
+        "vi": "Biến từ nước lỏng thành hơi nước không nhìn thấy trong không khí."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do no fish live in the Dead Sea?",
+        "vi": "Vì sao không có cá sống ở Biển Chết?"
+      },
+      "choices": [
+        {
+          "en": "People ate all of them",
+          "vi": "Người ta đã ăn hết cá"
+        },
+        {
+          "en": "The water is too salty",
+          "vi": "Nước quá mặn"
+        },
+        {
+          "en": "It is always frozen",
+          "vi": "Hồ lúc nào cũng đóng băng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The lake is about eight times saltier than the ocean.",
+        "vi": "Hồ mặn gấp khoảng tám lần đại dương."
+      }
+    },
+    {
+      "question": {
+        "en": "What falls like snow inside the lake?",
+        "vi": "Thứ gì rơi như tuyết trong lòng hồ?"
+      },
+      "choices": [
+        {
+          "en": "Bird feathers",
+          "vi": "Lông chim"
+        },
+        {
+          "en": "Pieces of cloud",
+          "vi": "Những mẩu mây"
+        },
+        {
+          "en": "Salt crystals",
+          "vi": "Tinh thể muối"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The water cannot hold all its salt, so some of it turns into crystals and sinks.",
+        "vi": "Nước không giữ nổi hết muối, nên một phần biến thành tinh thể và chìm xuống."
+      }
+    }
+  ],
+  "related": [
+    "how-salt-lakes-form",
+    "why-the-sea-is-salty",
+    "how-icebergs-float"
+  ],
+  "sources": [
+    {
+      "title": "University of Illinois, Physics Van: Floating in the Dead Sea",
+      "url": "https://van.physics.illinois.edu/ask/listing/2159"
+    },
+    {
+      "title": "University of Hawaii: Weird science, salty lakes",
+      "url": "https://manoa.hawaii.edu/exploringourfluidearth/physical/density-effects/measuring-salinity/weird-science-salty-lakes"
+    },
+    {
+      "title": "US Geological Survey: Floating high in highly saline water",
+      "url": "https://water.usgs.gov/edu/gallery/dead-sea-floating.html"
+    },
+    {
+      "title": "American Geophysical Union: The mystery of salt on the bottom of the Dead Sea",
+      "url": "https://news.agu.org/press-release/new-study-solves-mystery-of-salt-buildup-on-bottom-of-dead-sea/"
+    },
+    {
+      "title": "University of California, Santa Barbara: The Dead Sea's salt giants",
+      "url": "https://news.ucsb.edu/2025/021963/dead-seas-salt-giants-offer-rare-glimpse-earths-geological-past"
+    },
+    {
+      "title": "ScienceDaily: The pulse of the Dead Sea",
+      "url": "https://sciencedaily.com/releases/2021/07/210727171711.htm"
+    },
+    {
+      "title": "Dead Sea water level, readings of the Israel Water Authority",
+      "url": "https://deadsea.com/dead-sea-water-level/"
+    },
+    {
+      "title": "Wikipedia: Dead Sea",
+      "url": "https://en.wikipedia.org/wiki/Dead_Sea"
+    }
+  ]
+}
