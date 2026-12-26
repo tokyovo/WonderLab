@@ -28,11 +28,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A gray-brown cottontail rabbit sits in short grass with both ears up.",
+      "vi": "Một chú thỏ đuôi bông màu nâu xám ngồi trên cỏ thấp, hai tai dựng đứng."
+    },
+    "credit": "NPS",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_cottontail_sits_patiently_in_the_Cabin_District,_ready_to_hop_away_if_any_humans_come_too_close._(5d491443-5f86-4d15-9ebc-e92d1f60e68c).JPG"
   },
   "guess": {
     "question": {

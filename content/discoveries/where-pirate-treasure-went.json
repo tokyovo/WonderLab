@@ -28,11 +28,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "An 1887 picture of pirates burying a chest by lantern light. The artist imagined the scene.",
+      "vi": "Bức tranh năm 1887 vẽ cướp biển chôn rương dưới ánh đèn. Đây là cảnh do họa sĩ tưởng tượng."
+    },
+    "credit": "Howard Pyle",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyle_pirates_burying.jpg"
   },
   "guess": {
     "question": {

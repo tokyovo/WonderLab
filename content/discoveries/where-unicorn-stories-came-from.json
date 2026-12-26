@@ -29,11 +29,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A white unicorn rests inside a round fence among hundreds of flowers. This wall hanging was woven around 1500.",
+      "vi": "Con kỳ lân một sừng màu trắng nằm trong hàng rào tròn, giữa hàng trăm bông hoa. Tấm thảm treo tường này được dệt vào khoảng năm 1500."
+    },
+    "credit": "The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Unicorn_in_Captivity_(from_the_Unicorn_Tapestries)_MET_DP118993.jpg"
   },
   "guess": {
     "question": {

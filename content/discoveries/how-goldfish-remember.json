@@ -28,11 +28,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "Three golden-orange goldfish with long, thin tails swim in a green tank.",
+      "vi": "Ba con cá vàng màu vàng cam, đuôi dài và mỏng, bơi trong bể nước xanh."
+    },
+    "credit": "Kateryna Martyniuk",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carassiusauratus.jpg"
   },
   "guess": {
     "question": {

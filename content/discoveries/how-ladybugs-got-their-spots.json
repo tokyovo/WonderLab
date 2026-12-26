@@ -28,11 +28,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A red ladybug with black spots sits in the middle of a white daisy.",
+      "vi": "Một con bọ rùa đỏ chấm đen đậu giữa bông cúc trắng."
+    },
+    "credit": "Romzig",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marienkäfer_(März_2026)_2.jpg"
   },
   "guess": {
     "question": {
@@ -50,7 +53,7 @@
       },
       {
         "en": "I taste horrible",
-        "vi": "Tôi dở lắm"
+        "vi": "Thịt tôi dở lắm"
       }
     ],
     "correct": 2,
