@@ -1,0 +1,210 @@
+{
+  "slug": "what-does-space-smell-like",
+  "category": "space",
+  "color": "berry",
+  "icon": "👃",
+  "title": {
+    "en": "What Does Space Smell Like?",
+    "vi": "Vũ trụ có mùi gì?"
+  },
+  "hook": {
+    "en": "There is no air outside a spaceship, so nobody can sniff there. Yet a smell comes back in.",
+    "vi": "Ngoài tàu không có không khí nên chẳng ai ngửi được gì. Vậy mà vẫn có mùi theo vào trong."
+  },
+  "search": {
+    "en": [
+      "nose",
+      "odor",
+      "spacewalk",
+      "rotten eggs",
+      "raspberries",
+      "perfume",
+      "airlock"
+    ],
+    "vi": [
+      "cái mũi",
+      "ngửi",
+      "trứng thối",
+      "quả mâm xôi",
+      "nước hoa",
+      "khoang đệm"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two empty white spacesuits with cloth covers over their helmets hang in a small room and seem to be hugging a big white bag together",
+      "vi": "Hai bộ đồ vũ trụ trắng không có người, mũ trùm vải, treo trong căn phòng nhỏ và trông như đang cùng ôm một chiếc túi trắng to"
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss040e086600"
+  },
+  "guess": {
+    "question": {
+      "en": "Astronauts come in from a spacewalk and take off their helmets. What do their suits smell like?",
+      "vi": "Các phi hành gia đi bộ ngoài không gian về và cởi mũ ra. Bộ đồ của họ có mùi gì?"
+    },
+    "choices": [
+      {
+        "en": "Like fresh snow",
+        "vi": "Mùi tuyết mới rơi"
+      },
+      {
+        "en": "Like wet dogs",
+        "vi": "Mùi chó bị ướt"
+      },
+      {
+        "en": "Like burnt meat",
+        "vi": "Mùi thịt cháy"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Many astronauts say so. Others think of hot metal or gunpowder.",
+      "vi": "Nhiều phi hành gia kể như vậy. Người khác lại nghĩ tới kim loại nóng hay thuốc súng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Nobody can stick their nose out into space. There is no air there!\n\nBut when astronauts come back in from outside, something comes in with them. Their suits, gloves and tools have a smell! Like burnt meat, some say. Like hot metal, say others.\n\nWhere does it come from? Nobody knows for sure yet.\n\nThere are smells in other places, too. Moon dust smelled like gunpowder to the astronauts. And in the clouds of the planet Uranus there is a gas that stinks of rotten eggs. Yuck!",
+      "explorer": "During the spacewalk itself, astronauts do not notice any of this. Inside their suits, it just smells a bit like plastic. Only when they are back, the air has streamed in and the helmets are off does the smell rise to their noses.\n\nAstronaut Don Pettit rather liked it. It reminded him of the summers when he was a student and repaired heavy machines with a welding torch. He called it sweet and metallic.\n\nNASA even wanted to have the smell on the Earth, so that new astronauts could get used to it. In 2008, it asked Steve Pearce, a man who makes scents for a living. He had never sniffed a spacesuit! He read what astronauts had said and mixed the smell from that. Later, he helped to turn it into a perfume. But there are very few people who can judge whether it is right.",
+      "adult": "What is it that smells there? There are two ideas, and neither has been properly tested.\n\nThe first begins right outside the door. At the height of the space station, there is still a trace of oxygen. Sunlight splits its molecules into single atoms, and these are keen to react with something. They could stick to suits and tools. When air flows into the airlock, they find partners, and ozone might form, among other things. That is the sharp smell you may know from old photocopiers.\n\nThe second idea is more romantic. Dying stars throw out molecules that also form when coal, oil or a steak burns. Perhaps a little of this clings to the suits. A flight controller at NASA called it the more fun theory, but she stressed that there is no data for either.\n\nOn board, smells are a serious matter, because nobody can open a window. A strong odor could cover up the smell of a fire or a leak. So before things fly to the station, NASA lets people sniff them. At least five volunteers with tested noses put on masks and rate how strong and how pleasant the smell is. To qualify, they have to recognize seven basic smells, and also notice when a sample does not smell of anything.\n\nSo the most reliable instrument for this job is not a machine. It is a healthy human nose.",
+      "deep_dive": "A nose is really a detector for molecules. Whatever smells has sent out tiny samples of itself. If you know which molecules are drifting somewhere, you can therefore work out what it would smell like there, even if nobody will ever sniff it.\n\nAstronomers recognize molecules by their light. Each kind swallows or sends out very particular colors, or radio waves of particular lengths. In 2018, a team proved in this way that hydrogen sulfide floats above the clouds of Uranus. This gas gives rotten eggs their stink, and people can notice even tiny amounts of it. You would not have time to complain, though. The air there is about 200 degrees below zero and has no oxygen that you could breathe.\n\nAt the comet 67P, a probe was even able to \"sniff\" on the spot. In 2014, Rosetta's instruments found hydrogen sulfide, ammonia, which smells of horse stables, and a little hydrogen cyanide, which smells of bitter almonds and is very poisonous. The gas around the comet was extremely thin, however. A human nose would hardly have noticed it.\n\nThe prettiest example lies near the center of the Milky Way. In a giant cloud called Sagittarius B2, researchers discovered ethyl formate. It smells of rum and is part of the flavor of raspberries. That is why you can read that the Milky Way tastes of raspberries. But that is exaggerated. The cloud contains at least 50 kinds of molecules, among them plenty of alcohol, and raspberries need many more substances than this one. What really excited the researchers was something else. They were looking for amino acids, the building blocks of life, and ethyl formate is similarly complicated.\n\nSo the question of the smell leads to a bigger one. Which molecules can form by themselves between the stars, in the cold and in the dark? The list is getting longer year by year, and many of the substances on it are familiar to us from the kitchen."
+    },
+    "vi": {
+      "kids": "Chẳng ai thò mũi ra ngoài vũ trụ được. Ở đó làm gì có không khí!\n\nNhưng khi phi hành gia từ bên ngoài trở vào, có thứ gì đó theo họ vào cùng. Bộ đồ, găng tay và dụng cụ của họ có mùi! Người thì bảo giống thịt cháy. Người lại bảo giống kim loại nóng.\n\nMùi ấy từ đâu ra? Đến giờ vẫn chưa ai biết chắc.\n\nNhững nơi khác cũng có mùi. Các phi hành gia thấy bụi Mặt Trăng có mùi như thuốc súng. Còn trong mây của Sao Thiên Vương có một chất khí hôi như trứng thối. Eo ôi!",
+      "explorer": "Lúc đang ở ngoài, các phi hành gia không hề nhận ra chuyện này. Trong bộ đồ chỉ thoang thoảng mùi nhựa. Phải đến khi họ quay vào, không khí tràn đầy phòng và mũ được cởi ra thì mùi mới bốc lên mũi.\n\nPhi hành gia Don Pettit lại khá thích mùi ấy. Nó gợi cho ông nhớ những mùa hè thời sinh viên, khi ông cầm mỏ hàn sửa các cỗ máy hạng nặng. Ông gọi đó là mùi kim loại ngòn ngọt.\n\nNASA còn muốn có mùi này ngay trên Trái Đất để các phi hành gia mới làm quen dần. Năm 2008, họ nhờ Steve Pearce, một người chuyên pha chế mùi hương. Ông chưa từng ngửi bộ đồ vũ trụ nào! Ông đọc lại những gì phi hành gia đã kể rồi dựa vào đó mà pha. Về sau, ông còn góp phần biến nó thành nước hoa. Có điều, rất ít người đủ tư cách để nói mùi ấy có đúng hay không.",
+      "adult": "Vậy thứ gì tạo ra mùi? Có hai giả thuyết, và cả hai đều chưa được kiểm chứng đàng hoàng.\n\nGiả thuyết thứ nhất bắt đầu ngay ngoài cửa. Ở độ cao của trạm vũ trụ vẫn còn một chút oxy. Ánh nắng tách phân tử oxy thành từng nguyên tử riêng lẻ, và chúng rất háo hức phản ứng với thứ gì đó. Có thể chúng bám vào bộ đồ và dụng cụ. Khi không khí tràn vào khoang đệm, chúng tìm được bạn ghép đôi, và có lẽ ozon được sinh ra cùng vài chất khác. Đó là mùi hăng hắc mà có thể bạn từng ngửi thấy ở máy photocopy đời cũ.\n\nGiả thuyết thứ hai lãng mạn hơn. Những ngôi sao đang chết phun ra các phân tử giống loại sinh ra khi đốt than, dầu hay làm cháy miếng thịt nướng. Biết đâu một chút trong số đó bám vào bộ đồ. Một chuyên viên điều khiển bay của NASA gọi đây là giả thuyết thú vị hơn, nhưng bà nhấn mạnh rằng cả hai đều chưa có số liệu.\n\nTrên trạm, mùi là chuyện nghiêm túc, vì chẳng ai mở cửa sổ ra được. Một mùi nồng có thể át mất mùi cháy hay mùi khí rò rỉ. Vì thế, trước khi đồ đạc bay lên trạm, NASA cho người ngửi thử. Ít nhất năm tình nguyện viên có mũi đã được khám sẽ đeo mặt nạ rồi chấm xem mùi mạnh cỡ nào, dễ chịu hay không. Muốn được nhận, họ phải nhận ra bảy mùi cơ bản, và biết cả khi mẫu thử chẳng có mùi gì.\n\nVậy là trong việc này, dụng cụ đáng tin nhất không phải là máy móc. Đó là một chiếc mũi người khỏe mạnh.",
+      "deep_dive": "Mũi thực ra là một máy dò phân tử. Thứ gì có mùi tức là nó đã gửi đi những mẩu tí hon của chính mình. Vì vậy, nếu biết ở một nơi có những phân tử nào trôi nổi, ta có thể suy ra nơi ấy có mùi gì, dù sẽ chẳng bao giờ có ai tới ngửi.\n\nCác nhà thiên văn nhận ra phân tử nhờ ánh sáng. Mỗi loại hấp thụ hoặc phát ra những màu rất riêng, hay những sóng vô tuyến có bước sóng riêng. Năm 2018, một nhóm nghiên cứu dùng cách đó để chứng minh rằng có hydro sunfua lơ lửng phía trên mây của Sao Thiên Vương. Chính khí này làm trứng thối bốc mùi, và con người ngửi được dù chỉ có một lượng rất nhỏ. Nhưng bạn sẽ chẳng kịp than phiền đâu. Ở đó lạnh khoảng âm 200 độ và không có oxy để thở.\n\nỞ sao chổi 67P, một tàu thăm dò thậm chí đã \"ngửi\" được tận nơi. Năm 2014, các thiết bị của tàu Rosetta tìm thấy hydro sunfua, amoniac có mùi chuồng ngựa, và một ít hydro xyanua, chất có mùi hạnh nhân đắng và cực độc. Tuy nhiên, lớp khí quanh sao chổi loãng vô cùng. Mũi người khó mà nhận ra.\n\nVí dụ xinh xắn nhất nằm gần tâm dải Ngân Hà. Trong một đám mây khổng lồ tên là Sagittarius B2, các nhà nghiên cứu phát hiện ra etyl fomat. Chất này có mùi rượu rum và góp phần tạo nên vị quả mâm xôi. Vì thế, đôi khi bạn đọc thấy người ta viết rằng dải Ngân Hà có vị mâm xôi. Nhưng nói vậy là hơi quá. Đám mây ấy chứa ít nhất 50 loại phân tử, trong đó có rất nhiều cồn, còn quả mâm xôi thì cần nhiều chất khác nữa chứ không chỉ một chất này. Điều thật sự làm các nhà nghiên cứu hào hứng lại là chuyện khác. Họ đang tìm axit amin, những viên gạch của sự sống, và etyl fomat có cấu tạo phức tạp gần như thế.\n\nThế là câu hỏi về mùi dẫn ta tới một câu hỏi lớn hơn. Giữa các vì sao lạnh lẽo và tối tăm, những phân tử nào có thể tự hình thành? Danh sách ấy mỗi năm một dài thêm, và nhiều chất trong đó vốn quen thuộc với ta từ trong bếp."
+    }
+  },
+  "didYouKnow": {
+    "en": "Before things fly to the space station, people sniff them. Whatever stinks too much has to stay on the Earth!",
+    "vi": "Trước khi đồ đạc bay lên trạm vũ trụ, có người ngửi thử từng món. Món nào hôi quá thì phải ở lại Trái Đất!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "molecule",
+        "vi": "phân tử"
+      },
+      "meaning": {
+        "en": "A tiny group of atoms that hold on to each other.",
+        "vi": "Một nhóm nguyên tử tí hon bám chặt vào nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "ozone",
+        "vi": "ozon"
+      },
+      "meaning": {
+        "en": "A gas made of three oxygen atoms, with a sharp smell.",
+        "vi": "Chất khí gồm ba nguyên tử oxy, có mùi hăng."
+      }
+    },
+    {
+      "term": {
+        "en": "spacewalk",
+        "vi": "đi bộ ngoài không gian"
+      },
+      "meaning": {
+        "en": "When astronauts leave their spacecraft in a spacesuit.",
+        "vi": "Khi phi hành gia mặc bộ đồ vũ trụ và ra khỏi tàu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did Moon dust smell like to the astronauts?",
+        "vi": "Các phi hành gia thấy bụi Mặt Trăng có mùi gì?"
+      },
+      "choices": [
+        {
+          "en": "Like gunpowder",
+          "vi": "Mùi thuốc súng"
+        },
+        {
+          "en": "Like cheese",
+          "vi": "Mùi phô mai"
+        },
+        {
+          "en": "Like flowers",
+          "vi": "Mùi hoa hồng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "They noticed it back in the lander, when they had taken off their helmets.",
+        "vi": "Họ nhận ra khi đã vào lại trong tàu và cởi mũ."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens to things before they fly to the space station?",
+        "vi": "Trước khi bay lên trạm vũ trụ, đồ đạc được làm gì?"
+      },
+      "choices": [
+        {
+          "en": "They are painted green",
+          "vi": "Được sơn màu xanh"
+        },
+        {
+          "en": "People sniff them",
+          "vi": "Được ngửi thử"
+        },
+        {
+          "en": "They are put in the freezer",
+          "vi": "Được cất vào tủ đông"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "On board, nobody can open a window to let a bad smell out.",
+        "vi": "Trên trạm, chẳng ai mở cửa sổ cho bay mùi hôi được."
+      }
+    }
+  ],
+  "related": [
+    "how-you-smell",
+    "moon-dust-is-sharp",
+    "how-spacesuits-work",
+    "rosetta-lands-on-a-comet"
+  ],
+  "sources": [
+    {
+      "title": "What does space smell like?, Live Science",
+      "url": "https://www.livescience.com/space/what-does-space-smell-like"
+    },
+    {
+      "title": "What Does Space Smell Like?, Space.com",
+      "url": "https://www.space.com/16688-what-does-space-smell-like.html"
+    },
+    {
+      "title": "Odor Evaluation, NASA White Sands",
+      "url": "https://www.nasa.gov/centers-and-facilities/white-sands/odor-evaluation"
+    },
+    {
+      "title": "What Do Uranus' Cloud Tops Have in Common With Rotten Eggs?, NASA",
+      "url": "https://science.nasa.gov/solar-system/what-uranus-cloud-tops-have-in-common-with-rotten-eggs/"
+    },
+    {
+      "title": "Comet Emits Cosmic Stench, Space.com",
+      "url": "https://www.space.com/27607-comet-has-awful-stench-rosetta-spacecraft.html"
+    },
+    {
+      "title": "What does space smell like?, Australian National University",
+      "url": "https://reporter.anu.edu.au/all-stories/what-does-space-smell-like"
+    },
+    {
+      "title": "Ethyl formate, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ethyl_formate"
+    },
+    {
+      "title": "Sagittarius B2, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sagittarius_B2"
+    }
+  ]
+}
