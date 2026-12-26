@@ -1,0 +1,204 @@
+{
+  "slug": "how-fans-cool-you",
+  "category": "science",
+  "color": "ocean",
+  "icon": "🌀",
+  "title": {
+    "en": "How Does a Fan Cool You?",
+    "vi": "Vì sao quạt làm bạn thấy mát?"
+  },
+  "hook": {
+    "en": "You wear a thin coat of warm air, and a fan blows it right off you!",
+    "vi": "Quanh người bạn có một lớp không khí ấm như chiếc áo, và quạt thổi nó bay mất!"
+  },
+  "search": {
+    "en": [
+      "wind",
+      "breeze",
+      "sweat",
+      "hot day",
+      "summer",
+      "ceiling fan",
+      "heat wave"
+    ],
+    "vi": [
+      "quạt điện",
+      "quạt trần",
+      "gió",
+      "mồ hôi",
+      "trời nóng",
+      "mùa hè",
+      "nắng nóng"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of an electric fan blowing at a smiling child with drops of sweat on the face. The child's hair streams back in the wind",
+      "vi": "Hình vẽ chiếc quạt điện thổi vào một bạn nhỏ đang cười, trên mặt có những giọt mồ hôi. Tóc bạn ấy bay ra sau trong gió"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A fan runs in a closed, empty room. What happens to the air there?",
+      "vi": "Quạt chạy trong căn phòng đóng kín, không có ai. Không khí trong phòng sẽ ra sao?"
+    },
+    "choices": [
+      {
+        "en": "It gets a tiny bit warmer",
+        "vi": "Nó ấm lên một chút xíu"
+      },
+      {
+        "en": "It gets as cold as in a fridge",
+        "vi": "Nó lạnh như trong tủ lạnh"
+      },
+      {
+        "en": "It stays in one corner",
+        "vi": "Nó dồn vào một góc"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The motor gives off a little heat. The fan cools people, not rooms.",
+      "vi": "Động cơ tỏa ra một chút nhiệt. Quạt làm mát người, chứ không làm mát căn phòng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Whoosh! The fan blows, and you feel cool. But the air is just as warm as before!\n\nSo what happens? On a hot day your skin sweats. Tiny drops sit on it. The wind helps them dry, and when they dry, they take heat from your skin with them.\n\nThe wind does something else too. Around your body lies a thin coat of warm air. Whoosh, it is blown away!\n\nA teddy bear does not sweat. The fan does not help it at all.\n\nNever put your fingers or toys into a fan!",
+      "explorer": "Hold a thermometer in front of a fan. The wind blows and blows, but the number does not go down. Yet your face feels cooler. How can that be?\n\nYour body makes heat all the time. It warms the air right next to your skin, and this warm air clings to you like a thin blanket. The fan blows the blanket away, and fresh air takes its place.\n\nThe second trick is sweat. When water dries, it needs heat, and it takes it from your skin. In still air this goes slowly. In the wind it goes much faster.\n\nSo a fan only cools somebody who is there. In an empty room it just runs its motor, and that even adds a little heat. Switch it off when you go out!\n\nIn very great heat a fan is not enough. Then you need water to drink, shade, and a cooler place.",
+      "adult": "People were fanning themselves with leaves in ancient Egypt and India. In colonial India, servants pulled large swinging fans that hung from the ceiling. Electric fans arrived in the 1880s: the American Schuyler Wheeler built one, and Philip Diehl hung one from the ceiling.\n\nThey all do the same thing. They do not lower the temperature of the air, they help the body to get rid of its heat. Moving air carries warmth away from the skin and makes sweat evaporate faster.\n\nThere is a limit, though. Skin is at around 35 degrees Celsius. If the air is hotter than that, the wind brings heat to the body instead of taking it away, and only the sweat still cools. Experts do not agree on when a fan stops being useful. Britain's health service says fans can help below 35 degrees. The World Health Organization advises using them only below 40. Australian researchers wrote in 2025 that the limit is about 39 for healthy young adults and lower for older people.\n\nFans are very economical. According to the same researchers, they can use as little as 3 percent of the energy an air conditioner needs. The two also work well together: with the air conditioner set to 27 degrees and a fan running, the World Health Organization says, the room feels about 4 degrees cooler.",
+      "deep_dive": "A resting body gives off heat without pause, and it has to go somewhere. Some of it warms the air at the skin, some leaves as infrared radiation, and some goes into evaporating sweat. A fan speeds up the first and the last.\n\nClose to the skin lies a boundary layer, a thin zone of air that hardly moves and insulates well. The faster the wind, the thinner this layer becomes, and the more easily heat passes through. This is also why the same winter day feels colder in a storm. It is the principle of wind chill, only that in summer we are glad of it.\n\nWhether the flow of heat goes outward depends on the difference in temperature. At 25 degrees Celsius the air takes heat from skin that is at around 35. At 35 degrees the two are equal, and this path is closed. Above that, the moving air heats the body, just as a convection oven heats food faster than still air. Everything then depends on sweat.\n\nSweat only cools if it evaporates. In damp heat it drips off unused, and here a fan can help, because it blows the moist air away from the skin. In very dry heat, sweat evaporates quickly even without wind. A fan then mostly adds heat. At 45 degrees and very low humidity, according to a 2025 article in the Medical Journal of Australia, it can make the strain on the body worse.\n\nThat explains why there is no single limit. It depends on humidity, age, health, and medicines, since older people often sweat less. The authors suggest 39 degrees indoors for healthy young adults, 38 for older ones, and 37 for older people who take certain medicines.\n\nBy the way, it pays to choose a lower setting at night. The noise of a fan rises roughly with the fifth power of its speed. At half the speed it is about 15 decibels quieter."
+    },
+    "vi": {
+      "kids": "Vù vù! Quạt thổi, và bạn thấy mát. Nhưng không khí vẫn ấm y như lúc trước!\n\nVậy chuyện gì xảy ra? Ngày nóng, da bạn đổ mồ hôi. Những giọt nhỏ xíu đọng trên da. Gió giúp chúng khô đi, và khi khô, chúng mang theo hơi nóng từ da bạn.\n\nGió còn làm một việc nữa. Quanh người bạn có một lớp không khí ấm mỏng như chiếc áo. Vù, nó bị thổi bay mất!\n\nGấu bông thì không đổ mồ hôi. Quạt chẳng giúp gì được cho nó.\n\nĐừng bao giờ thò ngón tay hay đồ chơi vào quạt nhé!",
+      "explorer": "Hãy giơ một chiếc nhiệt kế trước quạt. Gió cứ thổi mãi, nhưng con số không hề giảm. Vậy mà mặt bạn lại thấy mát hơn. Sao lại thế?\n\nCơ thể bạn lúc nào cũng tạo ra nhiệt. Nó làm ấm lớp không khí ngay sát da, và lớp khí ấm này bám lấy bạn như một tấm chăn mỏng. Quạt thổi tấm chăn ấy đi, và không khí mới tràn vào thế chỗ.\n\nMẹo thứ hai là mồ hôi. Khi nước bay hơi, nó cần nhiệt, và nó lấy nhiệt từ da bạn. Trong không khí đứng yên, việc này diễn ra chậm. Có gió thì nhanh hơn nhiều.\n\nVì vậy quạt chỉ làm mát khi có người ở đó. Trong phòng trống, nó chỉ chạy động cơ, mà động cơ còn tỏa thêm chút nhiệt. Ra khỏi phòng thì bạn nhớ tắt quạt!\n\nKhi trời nóng dữ dội, chỉ có quạt là không đủ. Lúc đó bạn cần uống nước, tìm bóng râm và một nơi mát hơn.",
+      "adult": "Ở Ai Cập và Ấn Độ cổ đại, người ta đã phe phẩy những chiếc quạt bằng lá. Ở Ấn Độ thời thuộc địa, người hầu kéo những tấm quạt lớn đung đưa dưới trần nhà. Quạt điện xuất hiện vào thập niên 1880: Schuyler Wheeler, một người Mỹ, làm chiếc quạt chạy điện, còn Philip Diehl treo quạt lên trần nhà.\n\nTất cả đều làm cùng một việc. Chúng không hạ nhiệt độ không khí mà giúp cơ thể thải nhiệt. Không khí chuyển động mang hơi ấm khỏi da và làm mồ hôi bay hơi nhanh hơn.\n\nTuy vậy, vẫn có một giới hạn. Da người ở khoảng 35 độ C. Nếu không khí nóng hơn mức đó, gió sẽ mang nhiệt đến cho cơ thể thay vì lấy đi, và chỉ còn mồ hôi làm mát. Các chuyên gia không thống nhất khi nào quạt hết tác dụng. Cơ quan y tế Anh cho rằng quạt có ích khi dưới 35 độ. Tổ chức Y tế Thế giới khuyên chỉ dùng quạt khi dưới 40 độ. Năm 2025, các nhà nghiên cứu Úc viết rằng giới hạn là khoảng 39 độ với người trẻ khỏe mạnh, và thấp hơn với người lớn tuổi.\n\nQuạt rất tiết kiệm. Cũng theo các nhà nghiên cứu ấy, có khi quạt chỉ dùng 3 phần trăm năng lượng mà máy lạnh cần. Hai thứ còn phối hợp rất tốt: theo Tổ chức Y tế Thế giới, nếu đặt máy lạnh ở 27 độ và bật thêm quạt, căn phòng sẽ cho cảm giác mát hơn khoảng 4 độ.",
+      "deep_dive": "Cơ thể lúc nghỉ ngơi vẫn không ngừng tỏa nhiệt, và nhiệt ấy phải đi đâu đó. Một phần làm ấm lớp không khí sát da, một phần thoát ra dưới dạng bức xạ hồng ngoại, một phần dùng để làm mồ hôi bay hơi. Chiếc quạt đẩy nhanh phần đầu và phần cuối.\n\nSát da có một lớp biên, tức là vùng không khí mỏng gần như đứng yên và cách nhiệt tốt. Gió càng mạnh, lớp này càng mỏng và nhiệt càng dễ đi qua. Đó cũng là lí do cùng một ngày mùa đông mà lúc gió to ta thấy lạnh hơn. Hiện tượng này gọi là phong hàn, chỉ khác là mùa hè thì ta lại mừng vì có nó.\n\nNhiệt có chảy ra ngoài hay không là tùy vào chênh lệch nhiệt độ. Ở 25 độ C, không khí lấy nhiệt từ làn da khoảng 35 độ. Khi không khí cũng 35 độ, hai bên bằng nhau và con đường này khép lại. Trên mức đó, luồng khí làm cơ thể nóng thêm, giống như lò nướng đối lưu làm chín thức ăn nhanh hơn không khí đứng yên. Khi ấy, mọi việc trông cả vào mồ hôi.\n\nMồ hôi chỉ làm mát nếu nó bay hơi. Khi trời nóng ẩm, nó nhỏ giọt xuống một cách vô ích, và ở đây quạt có thể giúp vì thổi lớp khí ẩm khỏi da. Khi trời nóng mà rất khô, mồ hôi vẫn bay hơi nhanh dù không có gió. Lúc đó quạt chủ yếu đưa thêm nhiệt vào. Theo một bài báo năm 2025 trên Tạp chí Y khoa Úc, ở 45 độ và độ ẩm rất thấp, quạt có thể khiến cơ thể càng thêm quá tải.\n\nĐiều đó giải thích vì sao không có một giới hạn duy nhất. Nó tùy vào độ ẩm, tuổi tác, sức khỏe và thuốc men, vì người lớn tuổi thường ít đổ mồ hôi hơn. Nhóm tác giả đề xuất mức 39 độ trong nhà cho người trẻ khỏe mạnh, 38 độ cho người lớn tuổi, và 37 độ cho người lớn tuổi đang dùng một số loại thuốc.\n\nNhân tiện, ban đêm nên chọn số nhỏ. Tiếng ồn của quạt tăng xấp xỉ theo lũy thừa bậc năm của tốc độ. Khi tốc độ giảm một nửa, quạt êm hơn khoảng 15 decibel."
+    }
+  },
+  "didYouKnow": {
+    "en": "Dogs hardly sweat. They pant instead, and water drying in their mouths cools them!",
+    "vi": "Chó hầu như không đổ mồ hôi. Chúng thở hổn hển, và nước bay hơi trong miệng làm chúng mát!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "sweat",
+        "vi": "mồ hôi"
+      },
+      "meaning": {
+        "en": "Salty water that comes out of your skin.",
+        "vi": "Nước mặn tiết ra từ da bạn."
+      }
+    },
+    {
+      "term": {
+        "en": "fan",
+        "vi": "quạt"
+      },
+      "meaning": {
+        "en": "A machine with blades that makes wind.",
+        "vi": "Máy có cánh quay để tạo ra gió."
+      }
+    },
+    {
+      "term": {
+        "en": "skin",
+        "vi": "da"
+      },
+      "meaning": {
+        "en": "The outside cover of your body.",
+        "vi": "Lớp bọc bên ngoài cơ thể bạn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does the fan not help a teddy bear?",
+        "vi": "Vì sao quạt chẳng giúp gì được cho gấu bông?"
+      },
+      "choices": [
+        {
+          "en": "It is afraid of the wind",
+          "vi": "Nó sợ gió"
+        },
+        {
+          "en": "It likes the heat",
+          "vi": "Nó thích trời nóng"
+        },
+        {
+          "en": "It does not sweat",
+          "vi": "Nó không đổ mồ hôi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A fan helps by drying sweat and blowing off body heat. A teddy bear has neither.",
+        "vi": "Quạt giúp làm khô mồ hôi và thổi bay hơi ấm của cơ thể. Gấu bông không có cả hai."
+      }
+    },
+    {
+      "question": {
+        "en": "What do drops of sweat do when they dry?",
+        "vi": "Khi khô đi, những giọt mồ hôi làm gì?"
+      },
+      "choices": [
+        {
+          "en": "They turn into tiny bits of ice",
+          "vi": "Chúng biến thành những mẩu băng tí hon"
+        },
+        {
+          "en": "They take heat from your skin",
+          "vi": "Chúng lấy hơi nóng từ da bạn"
+        },
+        {
+          "en": "They crawl back into your skin",
+          "vi": "Chúng chui trở lại vào da bạn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Water needs heat to dry, and it takes that heat from you.",
+        "vi": "Nước cần nhiệt để bay hơi, và nó lấy nhiệt đó từ bạn."
+      }
+    }
+  ],
+  "related": [
+    "how-evaporation-cools",
+    "how-air-conditioners-work",
+    "how-electric-motors-turn",
+    "how-fevers-help"
+  ],
+  "sources": [
+    {
+      "title": "World Health Organization: Heatwaves, how to stay cool",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/heatwaves-how-to-stay-cool"
+    },
+    {
+      "title": "NHS: Heatwave, how to cope in hot weather",
+      "url": "https://www.nhs.uk/live-well/seasonal-health/heatwave-how-to-cope-in-hot-weather/"
+    },
+    {
+      "title": "Medical Journal of Australia: Fan-first heat-health protection",
+      "url": "https://www.mja.com.au/journal/2025/222/11/fan-first-heat-health-protection"
+    },
+    {
+      "title": "Wikipedia: Fan (machine)",
+      "url": "https://en.wikipedia.org/wiki/Fan_(machine)"
+    },
+    {
+      "title": "Wikipedia: Ceiling fan",
+      "url": "https://en.wikipedia.org/wiki/Ceiling_fan"
+    },
+    {
+      "title": "Wikipedia: Wind chill",
+      "url": "https://en.wikipedia.org/wiki/Wind_chill"
+    },
+    {
+      "title": "Wikipedia: Perspiration",
+      "url": "https://en.wikipedia.org/wiki/Perspiration"
+    }
+  ]
+}

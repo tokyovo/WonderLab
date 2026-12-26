@@ -1,0 +1,210 @@
+{
+  "slug": "how-the-water-cycle-works",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "💧",
+  "title": {
+    "en": "How does the water cycle work?",
+    "vi": "Vòng tuần hoàn nước diễn ra thế nào?"
+  },
+  "hook": {
+    "en": "Rain comes from the sea. But where does most of it fall?",
+    "vi": "Mưa đến từ biển. Nhưng phần lớn mưa rơi xuống đâu?"
+  },
+  "search": {
+    "en": [
+      "rain",
+      "evaporation",
+      "groundwater",
+      "river",
+      "dinosaur water",
+      "clouds"
+    ],
+    "vi": [
+      "mưa",
+      "bay hơi",
+      "nước ngầm",
+      "sông",
+      "nước khủng long uống",
+      "mây",
+      "ngưng tụ"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Rain falls from a dark cloud onto the open sea while the low Sun shines on the water, near Sochi",
+      "vi": "Mưa trút từ đám mây đen xuống mặt biển, bên cạnh là nắng chiều lấp lánh trên nước, gần Sochi"
+    },
+    "credit": "Dmitry Karyshev",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rain_over_the_sea_-_Sochi.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "If all the water in the air rained down at once over the whole Earth, how deep would it be?",
+      "vi": "Nếu tất cả nước trong không khí cùng rơi xuống khắp Trái Đất, lớp nước sẽ sâu bao nhiêu?"
+    },
+    "choices": [
+      {
+        "en": "As deep as a big swimming pool",
+        "vi": "Bằng độ sâu của một bể bơi lớn"
+      },
+      {
+        "en": "As high as a very tall tree",
+        "vi": "Bằng một cái cây thật cao"
+      },
+      {
+        "en": "As deep as two fingers are wide",
+        "vi": "Bằng bề ngang hai ngón tay"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "It would be only 2.5 centimeters. Almost all the water on Earth is in the sea.",
+      "vi": "Chỉ 2,5 xentimét thôi. Hầu hết nước trên Trái Đất nằm ở biển."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Water is always on a journey. The Sun warms the sea. Tiny, unseen bits of water rise into the air.\n\nHigh up it is cold. There they turn into droplets, and a cloud grows. Then it rains!\n\nOf ten parts of water that rise from the sea, about nine fall right back into it. Only one part reaches the land.\n\nThere it makes puddles, helps plants grow and flows in rivers back to the sea.\n\nThe air holds little water. Spread out, it would be only as deep as two fingers are wide.",
+      "explorer": "The water cycle has no beginning and no end. Water evaporates, which means that it turns into an invisible gas. In the cold air it becomes droplets again, falls as rain or snow, seeps into the ground or flows away.\n\nPlants join in too. They drink with their roots and let water out through their leaves. About a tenth of the moisture in the air comes from them. The rest rises mainly from seas, lakes and rivers.\n\nHow long does each part of the trip take? In the air, water stays only about nine or ten days. In the sea, it takes over 3,000 years on average. In the ice of Antarctica it can be 20,000 years!\n\nThere is surprisingly little water in the air. If all of it rained down at once, evenly over the whole Earth, it would only be 2.5 centimeters deep. It would not even reach your ankles.",
+      "adult": "For a long time, people puzzled over rivers. How can they flow day and night, even when it has not rained for weeks? For many centuries, most scholars thought that rain could never be enough. So where was the water supposed to come from?\n\nIn Paris, Pierre Perrault wanted to know exactly. Perrault had been a tax official and had gone bankrupt. After that came research. Perrault estimated how much rain falls in the area that feeds the Seine and compared it with the water in the river. The result was published in 1674: the rain was easily enough. Later, Edme Mariotte confirmed it with more exact measurements.\n\nThe rest of the rain does not flow away at once. Part of it evaporates again, part is drunk by plants, part seeps deep into the ground. This groundwater moves slowly. It feeds springs and rivers even in dry weeks.\n\nDrawings of the water cycle often leave something out: us. In 2019, researchers looked at more than 450 such pictures from books and from the internet. In 85 percent of them, no human action could be seen at all. Yet we dam rivers, water fields and pump up groundwater. The new drawing by the American geological survey shows cities, fields, reservoirs and wells.",
+      "deep_dive": "All the water on Earth would make a ball about 1,385 kilometers across. That is less than you might expect on a blue planet. About 96.5 percent of it is in the oceans. Of the fresh water, more than two thirds is frozen in ice sheets and glaciers. At any moment, the air holds only about 0.001 percent of all water.\n\nAnd yet this tiny share moves huge amounts, because it is replaced again and again. About 505,000 cubic kilometers of rain and snow fall each year, 78 percent of it over the sea. Over the oceans, more water evaporates than comes back as rain. Over the land it is the other way round. The balance is kept by the rivers and by groundwater flowing into the sea. Without them, the oceans would slowly empty.\n\nYou often hear that we drink the same water as the dinosaurs. There is something in it. Water has been circling for billions of years, and very little is lost into space. A science column at Washington State University thinks it very likely that dinosaurs once drank the water in your glass. But a chemist would add something. Water molecules do not last forever. When plants make sugar with light, they split water. When animals and plants use up this sugar, new water forms. So the atoms are ancient, but many a molecule in your glass is younger.\n\nThe cycle is changing. Because the Earth is warming, rain is shifting: when it falls, how hard and where. Extreme weather is becoming more frequent. At the same time, some groundwater that we pump up today fell as rain more than 10,000 years ago. Such water comes back only very slowly. The water cycle never stops, but it does not deliver to every place, or at the speed we would like."
+    },
+    "vi": {
+      "kids": "Nước luôn luôn đi du lịch. Mặt Trời sưởi ấm biển. Những phần nước bé xíu bay lên không trung. Mắt mình không nhìn thấy đâu.\n\nLên cao trời lạnh. Ở đó, chúng biến thành giọt nước li ti, rồi mây hình thành. Thế là mưa!\n\nNhưng mưa rơi xuống đâu nhỉ? Cứ mười phần nước bay lên từ biển thì khoảng chín phần rơi ngay xuống biển. Chỉ một phần tới được đất liền.\n\nỞ đó, nước tạo thành vũng, giúp cây lớn lên và theo sông chảy về biển. Rồi chuyến đi lại bắt đầu.\n\nKhông khí chứa ít nước lắm. Nếu trải đều ra khắp Trái Đất, lớp nước ấy chỉ sâu bằng bề ngang hai ngón tay.",
+      "explorer": "Vòng tuần hoàn nước chẳng bắt đầu ở đâu, cũng chẳng kết thúc ở đâu. Nước bay hơi, nghĩa là biến thành một chất khí không nhìn thấy được. Gặp không khí lạnh, nó ngưng tụ thành giọt, rơi xuống thành mưa hay tuyết, rồi ngấm vào đất hoặc chảy đi.\n\nCây cối cũng tham gia. Chúng hút nước bằng rễ và thoát hơi nước qua lá. Khoảng một phần mười hơi ẩm trong không khí đến từ cây. Phần còn lại chủ yếu bay lên từ biển, hồ và sông.\n\nMỗi chặng kéo dài bao lâu? Trong không khí, nước chỉ ở lại khoảng chín hay mười ngày. Trong biển, trung bình là hơn 3.000 năm. Trong băng ở châu Nam Cực có thể tới 20.000 năm!\n\nTrong không khí có ít nước đến bất ngờ. Nếu tất cả cùng rơi xuống một lúc và trải đều khắp Trái Đất, lớp nước chỉ sâu 2,5 xentimét. Chừng ấy còn chưa tới mắt cá chân của bạn.",
+      "adult": "Suốt một thời gian dài, người ta đau đầu vì những con sông. Sao chúng chảy được cả ngày lẫn đêm, kể cả khi nhiều tuần liền không mưa? Qua nhiều thế kỷ, phần lớn học giả cho rằng nước mưa không bao giờ đủ. Vậy nước từ đâu ra?\n\nỞ Paris, Pierre Perrault muốn biết cho chính xác. Perrault từng làm quan thu thuế rồi phá sản. Sau đó, Perrault chuyển sang nghiên cứu. Perrault ước tính lượng mưa rơi xuống vùng đất cấp nước cho sông Seine rồi so với lượng nước trong sông. Kết quả công bố năm 1674: nước mưa thừa đủ. Về sau, Edme Mariotte đo kỹ hơn và cũng thấy như vậy.\n\nPhần mưa còn lại không chảy đi ngay. Một phần bay hơi trở lại, một phần được cây hút, một phần ngấm sâu vào lòng đất. Nước ngầm ấy di chuyển chậm. Nhờ nó, suối và sông vẫn có nước cả trong những tuần khô hạn.\n\nCác hình vẽ vòng tuần hoàn nước thường thiếu một thứ: chính chúng ta. Năm 2019, các nhà nghiên cứu xem hơn 450 hình như thế trong sách và trên mạng. Ở 85 phần trăm số hình, không hề thấy hoạt động nào của con người. Thế mà ta đắp đập ngăn sông, tưới ruộng và bơm nước ngầm. Hình vẽ mới của Cục Khảo sát Địa chất Hoa Kỳ đã có thành phố, ruộng đồng, hồ chứa và giếng.",
+      "deep_dive": "Nếu gom tất cả nước trên Trái Đất thành một quả cầu, nó sẽ rộng khoảng 1.385 kilômét. Có lẽ bạn không ngờ hành tinh xanh lại chỉ có chừng ấy nước. Khoảng 96,5 phần trăm số nước đó nằm trong đại dương. Trong phần nước ngọt, hơn hai phần ba đang đóng băng ở các khối băng và sông băng. Ở mỗi thời điểm, không khí chỉ chứa khoảng 0,001 phần trăm tổng lượng nước.\n\nVậy mà phần bé xíu này lại vận chuyển những lượng nước khổng lồ, vì nó được thay mới liên tục. Mỗi năm có khoảng 505.000 kilômét khối mưa và tuyết rơi xuống, 78 phần trăm trong đó rơi trên biển. Trên đại dương, nước bay hơi nhiều hơn nước mưa rơi xuống. Trên đất liền thì ngược lại. Sông ngòi và nước ngầm chảy ra biển giữ cho mọi thứ cân bằng. Không có chúng, đại dương sẽ cạn dần.\n\nTa hay nghe nói rằng mình đang uống đúng thứ nước mà khủng long từng uống. Câu ấy có phần đúng. Nước đã tuần hoàn hàng tỉ năm và rất ít nước thoát ra vũ trụ. Một chuyên mục khoa học của Đại học Bang Washington cho rằng rất có khả năng khủng long đã từng uống nước trong cốc của bạn. Nhưng một nhà hóa học sẽ nói thêm. Phân tử nước không tồn tại mãi. Khi cây dùng ánh sáng để tạo ra đường, chúng tách nước ra. Khi động vật và cây cối dùng đường ấy, nước mới lại hình thành. Vì vậy các nguyên tử thì rất cổ xưa, còn nhiều phân tử trong cốc của bạn trẻ hơn thế.\n\nVòng tuần hoàn này đang thay đổi. Vì Trái Đất ấm lên, mưa cũng thay đổi: mưa lúc nào, mạnh ra sao và ở đâu. Thời tiết cực đoan xảy ra thường xuyên hơn. Trong khi đó, có những nguồn nước ngầm ta bơm lên hôm nay là mưa rơi từ hơn 10.000 năm trước. Nước như thế hồi phục rất chậm. Vòng tuần hoàn nước không bao giờ ngừng, nhưng nó không mang nước đến mọi nơi, cũng không nhanh như ta mong muốn."
+    }
+  },
+  "didYouKnow": {
+    "en": "If all the water in the air rained down at once, evenly over the whole Earth, it would be only 2.5 centimeters deep!",
+    "vi": "Nếu tất cả nước trong không khí cùng rơi xuống một lúc và trải đều khắp Trái Đất, lớp nước chỉ sâu 2,5 xentimét!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "evaporate",
+        "vi": "bay hơi"
+      },
+      "meaning": {
+        "en": "To turn from liquid water into an invisible gas.",
+        "vi": "Từ nước lỏng biến thành chất khí không nhìn thấy được."
+      }
+    },
+    {
+      "term": {
+        "en": "groundwater",
+        "vi": "nước ngầm"
+      },
+      "meaning": {
+        "en": "Water that has seeped deep into the ground.",
+        "vi": "Nước đã ngấm sâu vào trong lòng đất."
+      }
+    },
+    {
+      "term": {
+        "en": "cycle",
+        "vi": "vòng tuần hoàn"
+      },
+      "meaning": {
+        "en": "A path that always leads back to its start.",
+        "vi": "Đường đi luôn quay trở lại chỗ ban đầu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What makes water rise from the sea into the air?",
+        "vi": "Điều gì làm nước từ biển bay lên không trung?"
+      },
+      "choices": [
+        {
+          "en": "The warmth of the Sun",
+          "vi": "Hơi ấm của Mặt Trời"
+        },
+        {
+          "en": "Fish that splash with their tails",
+          "vi": "Đàn cá quẫy đuôi thật mạnh"
+        },
+        {
+          "en": "The light of the Moon",
+          "vi": "Ánh trăng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The Sun warms the water, and tiny bits of it rise unseen.",
+        "vi": "Mặt Trời sưởi ấm nước, và những phần rất nhỏ bay lên mà ta không thấy."
+      }
+    },
+    {
+      "question": {
+        "en": "Where does most of the water that rises from the sea come down again?",
+        "vi": "Phần lớn nước bay lên từ biển rơi trở lại ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "On high mountains",
+          "vi": "Trên núi cao"
+        },
+        {
+          "en": "Right back into the sea",
+          "vi": "Rơi ngay lại xuống biển"
+        },
+        {
+          "en": "On fields and forests",
+          "vi": "Trên đồng ruộng và rừng cây"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Only about one part in ten reaches the land as rain or snow. The rest falls back into the sea.",
+        "vi": "Chỉ khoảng một phần mười tới được đất liền thành mưa hay tuyết. Phần còn lại rơi xuống biển."
+      }
+    }
+  ],
+  "related": [
+    "how-clouds-form",
+    "how-rain-forms",
+    "how-forests-make-rain",
+    "how-ocean-currents-flow"
+  ],
+  "sources": [
+    {
+      "title": "USGS Water Science School: Evaporation and the water cycle",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/evaporation-and-water-cycle"
+    },
+    {
+      "title": "USGS Water Science School: The atmosphere and the water cycle",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/atmosphere-and-water-cycle"
+    },
+    {
+      "title": "USGS Water Science School: How much water is there on Earth?",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth"
+    },
+    {
+      "title": "University of Birmingham: Our water cycle diagrams give a false sense of water security",
+      "url": "https://www.birmingham.ac.uk/news-archive/2019/our-water-cycle-diagrams-give-a-false-sense-of-water-security"
+    },
+    {
+      "title": "ChemEd X: Drinking dinosaur pee",
+      "url": "https://chemedx.org/blog/drinking-dinosaur-pee"
+    },
+    {
+      "title": "Ask Dr. Universe, Washington State University: Do we drink the same water dinosaurs drank?",
+      "url": "https://askdruniverse.wsu.edu/2016/04/10/drink-water-dinosaur-days/"
+    },
+    {
+      "title": "Wikipedia: Water cycle",
+      "url": "https://en.wikipedia.org/wiki/Water_cycle"
+    },
+    {
+      "title": "Wikipedia: Pierre Perrault",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Perrault_(scientist)"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "slug": "how-scales-weigh",
+  "category": "science",
+  "color": "sky",
+  "icon": "⚖️",
+  "title": {
+    "en": "How Do Scales Weigh?",
+    "vi": "Cái cân hoạt động ra sao?"
+  },
+  "hook": {
+    "en": "When you step on a digital scale, a piece of metal inside bends a tiny bit!",
+    "vi": "Khi bạn bước lên cân điện tử, một miếng kim loại bên trong cong đi một chút xíu!"
+  },
+  "search": {
+    "en": [
+      "weight",
+      "heavy",
+      "kilogram",
+      "bathroom scale",
+      "astronaut",
+      "gravity"
+    ],
+    "vi": [
+      "cân nặng",
+      "nặng nhẹ",
+      "kilôgam",
+      "cân sức khỏe",
+      "phi hành gia",
+      "trọng lực"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of two digital scales seen from the side. Under a watermelon the metal bar bends down, drawn much stronger than it really is",
+      "vi": "Hình vẽ hai chiếc cân điện tử nhìn từ bên hông. Dưới quả dưa hấu, thanh kim loại cong xuống, được vẽ phóng đại lên nhiều"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In a space station everything floats. How do astronauts find out how heavy they are?",
+      "vi": "Trong trạm vũ trụ, mọi thứ đều trôi lơ lửng. Phi hành gia làm sao biết mình nặng bao nhiêu?"
+    },
+    "choices": [
+      {
+        "en": "They let a spring push or rock them",
+        "vi": "Họ để lò xo đẩy hoặc đung đưa mình"
+      },
+      {
+        "en": "They stand very still on a normal scale",
+        "vi": "Họ đứng thật yên trên cái cân thường"
+      },
+      {
+        "en": "They count how many sandwiches they eat",
+        "vi": "Họ đếm xem mình ăn bao nhiêu bánh mì"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "A spring moves a light person quickly and a heavy person slowly. That can be timed.",
+      "vi": "Lò xo làm người nhẹ chuyển động nhanh, người nặng chuyển động chậm. Người ta đo điều đó."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Step on the scale! The Earth pulls you down, so your feet press on it.\n\nIn a digital scale there is a strong piece of metal. When you press, it bends. Only a tiny bit, you cannot see it! But the scale notices and shows a number.\n\nIn a space station that does not work. Everybody floats, and nobody presses on anything. So astronauts climb onto a machine with a spring. It rocks them up and down. The heavier they are, the slower they rock.\n\nThat is how you weigh somebody who floats!",
+      "explorer": "Hold a heavy book on your flat hand. You feel it pressing down. A scale feels just that: how hard something presses.\n\nOld bathroom scales have springs inside. A digital scale has a metal body with a very thin zigzag of metal foil stuck to it. When the metal bends, the foil gets stretched. It becomes a little longer and thinner, and electricity passes through it less easily. The scale measures this and works out the kilograms.\n\nBut pressing can fool you. In an elevator that is just starting to go up, a scale would show a bit more, although you have not grown. On the Moon it would show only about a sixth, because the Moon pulls less.\n\nIn the space station the scale would show nothing at all. There, springs give the astronauts a push. The more stuff a person is made of, the harder it is to get them moving. From that a computer finds the kilograms, correct to about 200 grams.",
+      "adult": "Weighing is much older than the digital display. The oldest known proof of scales comes from Egypt: weights from the time of King Sneferu, around 2600 BC. People had probably been comparing things on a beam with two pans for a long time before that.\n\nA beam balance does something different from a bathroom scale. It compares two things. If a bag of rice balances a one-kilogram weight, it will do so on the Moon as well, because both are pulled less there. A spring scale or a digital scale, on the other hand, measures a force. It only turns it into kilograms because it assumes that the Earth is pulling as usual.\n\nThe heart of most digital scales is the strain gauge, a wafer-thin pattern of metal foil. Two Americans, Edward Simmons and Arthur Ruge, invented it independently of each other in 1938. If the metal beneath it bends by an amount no eye could see, its electrical resistance changes slightly, and the electronics turn that into a number.\n\nWhat if there is no weight at all? On the International Space Station, crew members check regularly whether they are losing mass. A spring pushes them with a known force, and the device measures how quickly they pick up speed. A Russian device lets them bounce as if on a pogo stick and times the rhythm.",
+      "deep_dive": "Mass and weight are not the same. Mass says how much matter something contains and how hard it is to set in motion. Weight is the force with which gravity pulls on it. In everyday life we mix the two up, because on Earth they almost always go together.\n\nA digital scale measures force. The metal foil in the strain gauge changes its resistance by only a tiny fraction. To catch this, four gauges are usually joined in a circuit known as a Wheatstone bridge. As long as nothing presses on the scale, it is balanced, and the output is zero. If two strips are stretched and two are squeezed, it tips out of balance, and a small voltage appears. This arrangement has another advantage: if the room gets warmer, all four strips change in the same way, and the error largely cancels out.\n\nIn orbit only the other property of mass helps, its inertia. According to Newton, force equals mass times acceleration. If the force of the spring is known and the acceleration is measured, the mass follows by simple division.\n\nBut what is a kilogram anyway? From 1889 to 2019 it was a metal cylinder of platinum and iridium in a vault near Paris. Copies were kept in many countries. When they were compared, they had drifted apart by around 50 millionths of a gram over the decades. Nobody could say which one had changed.\n\nSince 2019 the kilogram has been defined through the Planck constant, a fixed number of nature. The bridge between the two is the Kibble balance. In it, the weight of a test mass is held by the magnetic force of a coil, and current and voltage can be measured extremely accurately. In principle, any laboratory with such a balance can now find out for itself what a kilogram is."
+    },
+    "vi": {
+      "kids": "Bước lên cân nào! Trái Đất kéo bạn xuống, nên bàn chân bạn đè lên cân.\n\nTrong cân điện tử có một miếng kim loại rất chắc. Khi bạn đè, nó cong đi. Chỉ một chút xíu thôi, bạn không nhìn thấy đâu! Nhưng cái cân nhận ra và hiện lên một con số.\n\nTrong trạm vũ trụ thì không làm thế được. Ai cũng trôi lơ lửng, chẳng ai đè lên cái gì cả. Vì vậy phi hành gia trèo lên một cỗ máy có lò xo. Nó đung đưa họ lên xuống. Người càng nặng thì đung đưa càng chậm.\n\nĐó là cách cân một người đang bay lơ lửng!",
+      "explorer": "Hãy đặt một quyển sách nặng lên lòng bàn tay. Bạn cảm thấy nó đè xuống. Cái cân cảm nhận đúng điều đó: một vật đè mạnh đến mức nào.\n\nCân sức khỏe kiểu cũ có lò xo bên trong. Cân điện tử thì có một thân kim loại, trên đó dán một lá kim loại rất mỏng uốn hình chữ chi. Khi thân kim loại cong đi, lá mỏng bị kéo căng. Nó dài ra và mảnh đi một chút, nên dòng điện đi qua khó hơn. Cái cân đo điều này rồi tính ra số kilôgam.\n\nNhưng sức đè có thể đánh lừa bạn. Trong thang máy vừa bắt đầu đi lên, cân sẽ chỉ nhiều hơn một chút, dù bạn chẳng hề lớn thêm. Trên Mặt Trăng, nó chỉ hiện khoảng một phần sáu, vì Mặt Trăng kéo yếu hơn.\n\nTrong trạm vũ trụ, cân sẽ chẳng hiện gì cả. Ở đó, lò xo đẩy các phi hành gia một cái. Cơ thể càng có nhiều vật chất thì càng khó làm cho chuyển động. Từ đó máy tính tìm ra số kilôgam, sai lệch chỉ khoảng 200 gam.",
+      "adult": "Việc cân đo có từ rất lâu trước màn hình điện tử. Bằng chứng cổ nhất được biết về cái cân đến từ Ai Cập: những quả cân thời vua Sneferu, khoảng năm 2600 trước Công nguyên. Có lẽ từ rất lâu trước đó, con người đã so sánh đồ vật trên một đòn cân có hai đĩa.\n\nCân đòn làm một việc khác với cân sức khỏe. Nó so sánh hai vật. Nếu một túi gạo thăng bằng với quả cân một kilôgam thì trên Mặt Trăng cũng vậy, vì ở đó cả hai đều bị kéo yếu đi. Còn cân lò xo hay cân điện tử thì đo lực. Chúng đổi được lực ra kilôgam chỉ vì ngầm cho rằng Trái Đất đang kéo như thường lệ.\n\nTrái tim của phần lớn cân điện tử là cảm biến biến dạng, một hoa văn bằng lá kim loại mỏng dính. Hai người Mỹ, Edward Simmons và Arthur Ruge, đã phát minh ra nó độc lập với nhau vào năm 1938. Khi miếng kim loại bên dưới cong đi một mức mà mắt không thể thấy, điện trở của nó thay đổi chút ít, và mạch điện tử biến điều đó thành con số.\n\nThế nếu hoàn toàn không có trọng lượng thì sao? Trên Trạm Vũ trụ Quốc tế, phi hành đoàn thường xuyên kiểm tra xem khối lượng của mình có giảm không. Một lò xo đẩy họ bằng một lực đã biết, và thiết bị đo xem họ tăng tốc nhanh thế nào. Một thiết bị của Nga thì cho họ nhún như trên chiếc gậy nhún lò xo và đo nhịp nhún.",
+      "deep_dive": "Khối lượng và trọng lượng không phải là một. Khối lượng cho biết một vật chứa bao nhiêu vật chất và khó làm cho nó chuyển động đến mức nào. Trọng lượng là lực mà trọng trường kéo lên vật ấy. Trong đời sống, ta hay lẫn lộn hai thứ, vì trên Trái Đất chúng gần như luôn đi cùng nhau.\n\nCân điện tử đo lực. Lá kim loại trong cảm biến biến dạng chỉ thay đổi điện trở một phần cực nhỏ. Để bắt được thay đổi ấy, người ta thường nối bốn cảm biến thành một mạch gọi là cầu Wheatstone. Chừng nào chưa có gì đè lên cân, cầu ở trạng thái cân bằng và tín hiệu ra bằng không. Nếu hai lá bị kéo căng còn hai lá bị nén lại, cầu mất cân bằng và xuất hiện một điện áp nhỏ. Cách mắc này còn có một lợi thế: khi căn phòng ấm lên, cả bốn lá thay đổi như nhau, nên phần lớn sai số tự triệt tiêu.\n\nTrên quỹ đạo, chỉ có tính chất kia của khối lượng là giúp được, đó là quán tính. Theo Newton, lực bằng khối lượng nhân với gia tốc. Nếu biết lực của lò xo và đo được gia tốc, chỉ cần một phép chia là ra khối lượng.\n\nNhưng rốt cuộc một kilôgam là gì? Từ năm 1889 đến 2019, đó là một khối trụ bằng hợp kim platin và iridi nằm trong hầm chứa gần Paris. Nhiều nước giữ các bản sao. Khi đem so sánh, người ta thấy qua nhiều thập niên chúng đã lệch nhau khoảng 50 phần triệu gam. Không ai nói được chiếc nào đã thay đổi.\n\nTừ năm 2019, kilôgam được định nghĩa qua hằng số Planck, một con số cố định của tự nhiên. Cây cầu nối hai thứ là cân Kibble. Trong đó, trọng lượng của vật thử được giữ lại bằng lực từ của một cuộn dây, mà dòng điện và điện áp thì đo được cực kì chính xác. Về nguyên tắc, giờ đây phòng thí nghiệm nào có chiếc cân như vậy cũng tự tìm ra được một kilôgam là bao nhiêu."
+    }
+  },
+  "didYouKnow": {
+    "en": "On the Moon, a bathroom scale would show only about a sixth of your usual number!",
+    "vi": "Trên Mặt Trăng, cân sức khỏe chỉ hiện khoảng một phần sáu con số thường ngày của bạn!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "scale",
+        "vi": "cái cân"
+      },
+      "meaning": {
+        "en": "A thing that shows how heavy something is.",
+        "vi": "Đồ vật cho biết một thứ nặng bao nhiêu."
+      }
+    },
+    {
+      "term": {
+        "en": "spring",
+        "vi": "lò xo"
+      },
+      "meaning": {
+        "en": "A coil that goes back to its old shape.",
+        "vi": "Cuộn dây xoắn luôn trở về hình dạng cũ."
+      }
+    },
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "trọng lực"
+      },
+      "meaning": {
+        "en": "The pull that keeps you on the ground.",
+        "vi": "Lực kéo giữ bạn đứng trên mặt đất."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens in a digital scale when you step on it?",
+        "vi": "Điều gì xảy ra trong cân điện tử khi bạn bước lên?"
+      },
+      "choices": [
+        {
+          "en": "A tiny person reads the number aloud",
+          "vi": "Một người tí hon đọc to con số"
+        },
+        {
+          "en": "A piece of metal bends a little",
+          "vi": "Một miếng kim loại cong đi một chút"
+        },
+        {
+          "en": "The floor below it gets warm",
+          "vi": "Sàn nhà bên dưới ấm lên"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "You cannot see it, but the scale can measure how much the metal bends.",
+        "vi": "Bạn không nhìn thấy, nhưng cân đo được miếng kim loại cong bao nhiêu."
+      }
+    },
+    {
+      "question": {
+        "en": "Two astronauts rock on the spring machine. Who rocks more slowly?",
+        "vi": "Hai phi hành gia đung đưa trên máy lò xo. Ai đung đưa chậm hơn?"
+      },
+      "choices": [
+        {
+          "en": "The one who sings the loudest song",
+          "vi": "Người hát bài to nhất"
+        },
+        {
+          "en": "The lighter one",
+          "vi": "Người nhẹ hơn"
+        },
+        {
+          "en": "The heavier one",
+          "vi": "Người nặng hơn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A heavy body is harder to get moving, so each swing takes longer.",
+        "vi": "Cơ thể nặng khó làm cho chuyển động hơn, nên mỗi nhịp lâu hơn."
+      }
+    }
+  ],
+  "related": [
+    "what-is-inertia",
+    "how-thermometers-work",
+    "how-robots-sense",
+    "how-gears-work"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Suni Williams measures her mass",
+      "url": "https://www.nasa.gov/?p=822161"
+    },
+    {
+      "title": "Space.com: How do astronauts weigh themselves in space?",
+      "url": "https://www.space.com/space-exploration/human-spaceflight/how-do-astronauts-weigh-themselves-in-space"
+    },
+    {
+      "title": "NIST: Kilogram, the Kibble balance",
+      "url": "https://www.nist.gov/si-redefinition/kilogram-kibble-balance"
+    },
+    {
+      "title": "NIST: SI units, mass",
+      "url": "https://www.nist.gov/pml/owm/si-units-mass"
+    },
+    {
+      "title": "Wikipedia: Weighing scale",
+      "url": "https://en.wikipedia.org/wiki/Weighing_scale"
+    },
+    {
+      "title": "Wikipedia: Load cell",
+      "url": "https://en.wikipedia.org/wiki/Load_cell"
+    },
+    {
+      "title": "Wikipedia: Strain gauge",
+      "url": "https://en.wikipedia.org/wiki/Strain_gauge"
+    },
+    {
+      "title": "Wikipedia: Kilogram",
+      "url": "https://en.wikipedia.org/wiki/Kilogram"
+    }
+  ]
+}

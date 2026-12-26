@@ -1,0 +1,208 @@
+{
+  "slug": "how-bricks-are-fired",
+  "category": "science",
+  "color": "berry",
+  "icon": "🧱",
+  "title": {
+    "en": "How Are Bricks Fired?",
+    "vi": "Gạch được nung như thế nào?"
+  },
+  "hook": {
+    "en": "People built with bricks for thousands of years before they learned to fire them!",
+    "vi": "Con người xây nhà bằng gạch hàng nghìn năm rồi mới biết nung gạch!"
+  },
+  "search": {
+    "en": [
+      "clay",
+      "kiln",
+      "wall",
+      "house",
+      "building",
+      "red",
+      "Champa towers"
+    ],
+    "vi": [
+      "đất sét",
+      "lò gạch",
+      "xây tường",
+      "xây nhà",
+      "gạch đỏ",
+      "tháp Chăm",
+      "Mỹ Sơn"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of gray clay bricks drying in the sun, then glowing in a kiln full of flames, then a wall of finished red bricks",
+      "vi": "Hình vẽ những viên gạch mộc màu xám phơi nắng, rồi rực sáng trong lò đầy lửa, rồi thành bức tường gạch đỏ"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A clay brick was only dried, not fired. What happens in heavy rain?",
+      "vi": "Một viên gạch đất chỉ được phơi khô, chưa nung. Gặp mưa to thì sao?"
+    },
+    "choices": [
+      {
+        "en": "It turns soft again",
+        "vi": "Nó mềm ra trở lại"
+      },
+      {
+        "en": "It turns bright red",
+        "vi": "Nó hóa đỏ tươi"
+      },
+      {
+        "en": "It turns into glass",
+        "vi": "Nó hóa thành thủy tinh"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Dried clay takes up water and gets muddy again. Only fire changes it for good.",
+      "vi": "Đất sét khô hút nước rồi lại thành bùn. Chỉ có lửa mới làm nó thay đổi mãi mãi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A brick begins as soft clay. You can squash clay, roll it, and press it into a box.\n\nFirst the wet bricks have to dry. Now they feel hard. But rain would make them soft and muddy again!\n\nSo they go into a kiln. That is a giant oven, much hotter than the one in your kitchen. In there the bricks glow. The heat changes the clay forever. Now rain can no longer turn it into mud.\n\nMany bricks turn red because there is iron in the clay.",
+      "explorer": "Clay is made of tiny mineral grains with water in between. That is why it is so easy to shape. When it dries, the water between the grains disappears and the brick shrinks a little. But it is still just dry mud.\n\nThe real change comes in the kiln, a huge oven at 900 to 1,000 °C. At about 500 °C, water leaves that was locked up inside the clay minerals themselves. After that there is no way back. Hotter still, a small part melts and glues the grains together.\n\nAnd the color? Clay with iron in it turns red. With more lime, the bricks come out yellow or whitish. If the kiln gets very hot, they turn purple, brown, or gray.\n\nToo much heat is bad, though. Then the bricks can go out of shape or even melt!\n\nKilns are for trained people only. A campfire or an oven at home cannot replace one.",
+      "adult": "People built with bricks long before they fired them. Around 9000 BCE, they were already shaping blocks from mud, often with straw, and letting them dry in the sun. In dry regions such houses can stand for a long time. Rain is their enemy.\n\nFired bricks are much younger, but still more than 6,000 years old. The oldest known ones come from a settlement in China, where they covered the floors of houses.\n\nThe basic steps have stayed the same. The clay is mixed with sand and water, shaped, dried, and fired at about 900 to 1,000 °C. In a modern factory, a machine presses out an endless strip of clay, and wires cut it into bricks. They dry for one or two days and then travel slowly on cars through a long tunnel kiln.\n\nIn Vietnam, brick towers of the Champa kingdom stand at Mỹ Sơn. Their builders carved figures straight into the brick. How they joined the bricks so tightly is still being argued about. Some researchers think of tree resin, others of a thin layer of clay. It is not even settled whether the bricks were fired beforehand or whether the finished tower was heated once more.\n\nA fired brick, by the way, is not waterproof. It soaks up water, but it no longer turns to mud.",
+      "deep_dive": "What does fire do that the sun cannot? The answer lies in the structure of the clay. The mineral kaolinite, for example, consists of tiny plates with oxygen and hydrogen built firmly into them. The sun only drives out the loose water between the plates. If water comes back, they slide past each other again, and the clay is soft.\n\nIn the kiln, at roughly 450 to 650 °C, the built-in oxygen and hydrogen escape as water vapor. Pure kaolinite loses about 14 percent of its weight in this way. Its crystal structure collapses, and the change cannot be undone by adding water. This step alone turns mud into ceramic.\n\nAbove that, vitrification begins. A small part of the material melts and turns into glass when it cools. The glass sticks the remaining grains together and closes part of the pores. For building bricks people stop early, so they stay porous. If the fire goes on, more and more glass forms. The brick gets denser, but in the end it becomes brittle or slumps.\n\nThe heat also has to rise with care. Quartz, the main mineral in most sand, suddenly swells a little between about 550 and 600 °C. So the bricks must not be packed too tightly.\n\nFired clay even has a kind of memory. It contains tiny magnetic grains of iron minerals. When they cool, they fix the direction in which Earth's magnetic field is pointing at that moment. This field changes over time. If an old kiln or hearth has never been moved, researchers can compare its direction with known data and estimate when it was last hot.\n\nFor a brick from a wall, that is harder, since it was moved after firing. But it too has carried a trace of its last cooling with it ever since."
+    },
+    "vi": {
+      "kids": "Viên gạch bắt đầu từ đất sét mềm. Đất sét thì có thể bóp, lăn và ấn vào khuôn.\n\nTrước tiên, gạch ướt phải được phơi khô. Lúc này sờ vào đã thấy cứng. Nhưng mưa xuống là nó lại mềm và nhão ra!\n\nVì vậy gạch được đưa vào lò nung. Đó là chiếc lò khổng lồ, nóng hơn lò nướng trong bếp nhiều. Trong lò, gạch rực sáng lên. Sức nóng làm đất sét thay đổi mãi mãi. Giờ thì mưa không thể biến nó thành bùn được nữa.\n\nNhiều viên gạch có màu đỏ vì trong đất sét có sắt.",
+      "explorer": "Đất sét gồm những hạt khoáng li ti, ở giữa là nước. Vì vậy nó rất dễ nặn. Khi khô, nước giữa các hạt biến mất và viên gạch co lại một chút. Nhưng nó vẫn chỉ là bùn khô thôi.\n\nSự thay đổi thật sự diễn ra trong lò nung, chiếc lò khổng lồ nóng 900 đến 1.000 °C. Ở khoảng 500 °C, phần nước bị khóa ngay trong khoáng vật của đất sét thoát ra. Sau đó thì không còn đường quay lại. Nóng hơn nữa, một phần nhỏ chảy ra và dán các hạt vào nhau.\n\nCòn màu sắc thì sao? Đất sét có sắt sẽ hóa đỏ. Nhiều vôi hơn thì gạch ra lò có màu vàng hoặc trắng nhạt. Nếu lò rất nóng, gạch ngả tím, nâu hoặc xám.\n\nNhưng nóng quá cũng không tốt. Khi ấy gạch có thể méo mó, thậm chí chảy ra!\n\nLò nung chỉ dành cho người được đào tạo. Lửa trại hay lò nướng ở nhà không thay thế được đâu.",
+      "adult": "Con người đã xây nhà bằng gạch từ rất lâu trước khi biết nung gạch. Khoảng năm 9000 trước Công nguyên, họ đã nặn những khối bùn, thường trộn thêm rơm, rồi phơi nắng cho khô. Ở vùng khô ráo, những ngôi nhà như thế có thể đứng vững rất lâu. Mưa mới là kẻ thù của chúng.\n\nGạch nung trẻ hơn nhiều, nhưng cũng đã hơn 6.000 năm tuổi. Những viên cổ nhất được biết đến là ở một khu cư trú tại Trung Quốc, nơi chúng được dùng để lát nền nhà.\n\nCác bước cơ bản vẫn như xưa. Đất sét được trộn với cát và nước, tạo hình, phơi khô rồi nung ở khoảng 900 đến 1.000 °C. Trong nhà máy hiện đại, máy đùn ra một dải đất sét dài vô tận và những sợi dây thép cắt nó thành từng viên. Gạch được sấy một, hai ngày rồi nằm trên xe goòng đi chậm rãi qua một lò dài như đường hầm.\n\nỞ Việt Nam, những tháp gạch của vương quốc Chăm Pa vẫn đứng ở Mỹ Sơn. Người thợ xưa chạm hình thẳng lên gạch. Họ gắn gạch khít đến vậy bằng cách nào thì đến nay vẫn còn tranh luận. Có nhà nghiên cứu nghĩ đến dầu rái, một loại nhựa cây, có người lại cho là một lớp đất sét mỏng. Ngay cả việc gạch được nung trước hay cả tòa tháp được nung lại sau khi xây cũng chưa ngã ngũ.\n\nNhân tiện, gạch nung không hề chống thấm. Nó vẫn hút nước, chỉ là không còn hóa thành bùn nữa.",
+      "deep_dive": "Lửa làm được điều gì mà nắng không làm được? Câu trả lời nằm trong cấu trúc của đất sét. Chẳng hạn, khoáng vật kaolinit gồm những phiến li ti, trong đó oxy và hiđro được gắn chặt. Nắng chỉ đuổi được phần nước tự do nằm giữa các phiến. Nếu nước quay lại, các phiến lại trượt lên nhau và đất sét mềm ra.\n\nTrong lò, ở khoảng 450 đến 650 °C, phần oxy và hiđro gắn chặt ấy thoát ra dưới dạng hơi nước. Kaolinit nguyên chất mất khoảng 14% khối lượng theo cách này. Cấu trúc tinh thể của nó sụp đổ, và có thêm nước cũng không thể đảo ngược được nữa. Chỉ riêng bước này đã biến bùn thành gốm.\n\nNóng hơn nữa thì bắt đầu quá trình thủy tinh hóa. Một phần nhỏ vật liệu chảy ra và khi nguội thì thành thủy tinh. Thủy tinh dán những hạt còn lại với nhau và bịt bớt các lỗ rỗng. Với gạch xây, người ta dừng lại sớm nên gạch vẫn xốp. Nếu cứ đốt tiếp, thủy tinh hình thành ngày càng nhiều. Viên gạch đặc hơn, nhưng cuối cùng sẽ giòn hoặc chảy sụp xuống.\n\nNhiệt cũng phải tăng một cách cẩn thận. Thạch anh, khoáng vật chính trong phần lớn các loại cát, đột ngột nở ra một chút ở khoảng 550 đến 600 °C. Vì thế không được xếp gạch quá sát nhau.\n\nĐất nung thậm chí còn có một kiểu trí nhớ. Trong nó có những hạt khoáng vật sắt li ti mang từ tính. Khi nguội đi, chúng ghi lại hướng của từ trường Trái Đất vào đúng lúc ấy. Từ trường này thay đổi theo thời gian. Nếu một lò nung hay bếp lửa cổ chưa từng bị dời chỗ, các nhà nghiên cứu có thể so hướng ấy với số liệu đã biết và ước tính lần cuối nó còn nóng là khi nào.\n\nVới một viên gạch trong tường thì khó hơn, vì nó đã bị chuyển đi sau khi nung. Nhưng từ đó đến nay, nó vẫn mang theo dấu vết của lần nguội cuối cùng."
+    }
+  },
+  "didYouKnow": {
+    "en": "As fired clay cools, tiny magnetic grains in it record which way Earth's magnetic field is pointing!",
+    "vi": "Khi đất nung nguội đi, những hạt từ tính li ti trong đó ghi lại hướng của từ trường Trái Đất lúc ấy!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "clay",
+        "vi": "đất sét"
+      },
+      "meaning": {
+        "en": "Soft, sticky earth that you can shape.",
+        "vi": "Loại đất mềm, dính, nặn được thành hình."
+      }
+    },
+    {
+      "term": {
+        "en": "kiln",
+        "vi": "lò nung"
+      },
+      "meaning": {
+        "en": "A very hot oven for bricks and pots.",
+        "vi": "Chiếc lò rất nóng để nung gạch và đồ gốm."
+      }
+    },
+    {
+      "term": {
+        "en": "to fire",
+        "vi": "nung"
+      },
+      "meaning": {
+        "en": "To heat clay until it stays hard.",
+        "vi": "Đốt nóng đất sét cho đến khi nó cứng hẳn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do you call the giant oven for bricks?",
+        "vi": "Chiếc lò khổng lồ để làm gạch gọi là gì?"
+      },
+      "choices": [
+        {
+          "en": "A tunnel slide",
+          "vi": "Cầu trượt ống"
+        },
+        {
+          "en": "A lighthouse",
+          "vi": "Ngọn hải đăng"
+        },
+        {
+          "en": "A kiln",
+          "vi": "Lò nung"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A kiln gets much hotter than a kitchen oven.",
+        "vi": "Lò nung nóng hơn lò nướng trong bếp rất nhiều."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are many bricks red?",
+        "vi": "Vì sao nhiều viên gạch có màu đỏ?"
+      },
+      "choices": [
+        {
+          "en": "They are painted with juice",
+          "vi": "Chúng được quét nước ép"
+        },
+        {
+          "en": "There is iron in the clay",
+          "vi": "Trong đất sét có sắt"
+        },
+        {
+          "en": "The sun has burned them",
+          "vi": "Chúng bị cháy nắng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "In the heat of the kiln, the iron in the clay turns red.",
+        "vi": "Trong sức nóng của lò, sắt trong đất sét hóa đỏ."
+      }
+    }
+  ],
+  "related": [
+    "how-bat-trang-pottery-is-made",
+    "how-porcelain-is-made",
+    "how-concrete-hardens",
+    "why-iron-rusts"
+  ],
+  "sources": [
+    {
+      "title": "University of Melbourne: Firing clay",
+      "url": "https://ms-kb.msd.unimelb.edu.au/msd-robotics-lab/additional-knowledge/clay/firing"
+    },
+    {
+      "title": "Digitalfire: Decomposition during ceramic firing",
+      "url": "https://digitalfire.com/glossary/decomposition+during+ceramic+firing"
+    },
+    {
+      "title": "Wikipedia: Brick",
+      "url": "https://en.wikipedia.org/wiki/Brick"
+    },
+    {
+      "title": "Wikipedia: Mudbrick",
+      "url": "https://en.wikipedia.org/wiki/Mudbrick"
+    },
+    {
+      "title": "Wikipedia: Vitrification",
+      "url": "https://en.wikipedia.org/wiki/Vitrification"
+    },
+    {
+      "title": "Wikipedia: Mỹ Sơn Sanctuary",
+      "url": "https://en.wikipedia.org/wiki/M%E1%BB%B9_S%C6%A1n_Sanctuary"
+    },
+    {
+      "title": "Báo Tiền Phong: Viết lại chuyện ngàn năm",
+      "url": "https://tienphong.vn/Van-Hoa/521917/Viet-lai-chuyen-ngan-nam-tpp.html"
+    },
+    {
+      "title": "Wikipedia: Archaeomagnetic dating",
+      "url": "https://en.wikipedia.org/wiki/Archaeomagnetic_dating"
+    }
+  ]
+}

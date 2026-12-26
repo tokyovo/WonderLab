@@ -1,0 +1,204 @@
+{
+  "slug": "how-tape-sticks",
+  "category": "science",
+  "color": "night",
+  "icon": "🩹",
+  "title": {
+    "en": "How Does Sticky Tape Stick?",
+    "vi": "Vì sao băng dính lại dính?"
+  },
+  "hook": {
+    "en": "Pull tape off its roll in a dark room, and you may see it glow!",
+    "vi": "Kéo băng dính khỏi cuộn trong phòng tối, bạn có thể thấy nó phát sáng!"
+  },
+  "search": {
+    "en": [
+      "adhesive tape",
+      "glue",
+      "sticky note",
+      "masking tape",
+      "graphene",
+      "gift wrap",
+      "label"
+    ],
+    "vi": [
+      "băng keo",
+      "keo dán",
+      "giấy nhớ",
+      "cuộn băng",
+      "gói quà",
+      "graphen",
+      "nhãn dán"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a tape roll in the dark with a blue glow where the strip peels off. A close-up shows the soft sticky layer filling bumps",
+      "vi": "Hình vẽ cuộn băng dính trong bóng tối, phát sáng xanh ở chỗ bóc ra. Hình phóng to cho thấy lớp keo mềm lấp đầy chỗ gồ ghề"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In 1925, Richard Drew invented a new paper tape. Who was it for?",
+      "vi": "Năm 1925, Richard Drew phát minh loại băng dính giấy mới. Nó dành cho ai?"
+    },
+    "choices": [
+      {
+        "en": "Car painters",
+        "vi": "Thợ sơn ô tô"
+      },
+      {
+        "en": "School teachers",
+        "vi": "Thầy cô giáo"
+      },
+      {
+        "en": "Ship captains",
+        "vi": "Thuyền trưởng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "They painted cars in two colors. The tape gave them a clean edge.",
+      "vi": "Họ sơn ô tô hai màu. Băng dính giúp đường ranh giữa hai màu thật gọn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Glue has to dry. Tape does not! You press it on, and it sticks at once. How does it do that?\n\nOn one side of the tape is a soft, sticky layer. It is a bit like very thick honey. When you press, it creeps into the tiny bumps of the paper. There it holds on.\n\nDust is bad for tape. Then the sticky layer grabs the dust and not the paper.\n\nTry it: pull tape off the roll in a dark room. Can you see a faint light?",
+      "explorer": "The sticky layer on tape is strange. It is not quite a liquid and not quite a solid. It is soft enough to flow into the tiny bumps of a surface when you press on it. But it is firm enough not to run away when something pulls at it.\n\nIt never has to dry. That is why you can stick tape on and often pull it off again.\n\nBut why does a whole roll not stick together forever? The back of the tape usually has a very thin coat that glue does not like. So the next layer comes off easily.\n\nTape does not like cold, because then the sticky layer gets too hard to flow. It does not like dust or grease either.\n\nAnd here is a trick for the dark: where the tape comes off the roll, a faint line of light can appear!",
+      "adult": "In the early 1920s, cars painted in two colors were in fashion in the United States. For the painters they were a nuisance. The tapes they used to cover one half either leaked or took the fresh paint off with them. Richard Drew, a young man who delivered sandpaper samples for the company 3M, saw this and began to experiment. In 1925, his masking tape came out: paper with a glue that sealed well and still came off cleanly.\n\nIn 1930, he followed it up with clear tape made of cellophane. It was meant for sealing food packages. But the economic crisis had begun, and people used it to mend whatever they could not afford to replace.\n\nExperts speak of pressure-sensitive glue. It needs no water, no heat, and no waiting, only a little pressure. Its secret is balance. If it is too soft, it stays behind as a smear. If it is too hard, it does not make contact. Weak forces between the molecules do the rest.\n\nSometimes a failure is useful too. In 1968, the 3M chemist Spencer Silver wanted to make a very strong glue and got a very weak one. Years later, his colleague Arthur Fry was looking for bookmarks that would not fall out. That is how the sticky note came about.\n\nTo remove tape without damage, pull it slowly and keep it close to the surface.",
+      "deep_dive": "Pressing tape down and pulling it off seem to be opposites. But the glue has to be good at both. When you press slowly, it behaves like a thick liquid and spreads over the surface. When something tugs at it, it resists like rubber. Materials that can do both are called viscoelastic. How they react depends on speed and temperature. In the cold the glue loses its stickiness, and in the heat it slides more easily.\n\nPeeling costs energy, and part of it can turn into light. Along the line where the tape separates, a faint glow appears. Researchers call this triboluminescence. It is thought to have to do with electric charges that are separated and come together again. In 1953, Soviet scientists observed that tape unrolled in a vacuum even gives off X-rays. In 2008, the effect was studied more closely. In a normal room there is no need to worry: the X-rays were seen in a vacuum.\n\nTape has also made its way into the history of physics. Graphite, the gray material in pencils, consists of layers of carbon that hold together only weakly. A millimeter of it contains about three million of them. Andre Geim and Konstantin Novoselov at the University of Manchester pressed adhesive tape onto graphite and pulled off thin flakes. They repeated this ten to twenty times, and the flakes got thinner and thinner. Among them they found some that were just a single layer of atoms thick.\n\nThis material is called graphene. They published their work in 2004, and in 2010 the two received the Nobel Prize in Physics.\n\nSo a roll of tape is a small lesson in what sticking means. It is not enough to be strong. What counts is how well the glue touches the surface, how it moves, and how you pull."
+    },
+    "vi": {
+      "kids": "Keo thì phải chờ khô. Băng dính thì không! Ấn xuống là nó dính ngay. Làm sao được thế?\n\nMột mặt của băng có một lớp mềm và dính. Nó hơi giống mật ong rất đặc. Khi bạn ấn, lớp ấy len vào những chỗ gồ ghề li ti trên giấy. Ở đó nó bám chặt.\n\nBụi làm hỏng băng dính đấy. Khi ấy lớp dính bám vào bụi chứ không bám vào giấy.\n\nThử xem nhé: vào phòng tối, kéo băng dính ra khỏi cuộn. Bạn có thấy một ánh sáng mờ mờ không?",
+      "explorer": "Lớp dính trên băng là một thứ rất lạ. Nó không hẳn là chất lỏng, cũng không hẳn là chất rắn. Nó đủ mềm để chảy vào những chỗ gồ ghề li ti khi bạn ấn xuống. Nhưng nó cũng đủ chắc để không chảy đi mất khi có thứ gì kéo.\n\nNó không bao giờ cần phải khô. Vì vậy bạn có thể dán băng lên rồi nhiều khi lại bóc ra được.\n\nNhưng sao cả cuộn băng không dính chết vào nhau? Mặt lưng của băng thường có một lớp phủ cực mỏng mà keo khó bám. Nhờ thế lớp tiếp theo bóc ra dễ dàng.\n\nBăng dính không thích lạnh, vì khi ấy lớp keo quá cứng, không chảy được. Nó cũng chẳng thích bụi và dầu mỡ.\n\nCòn đây là trò vui trong bóng tối: ở chỗ băng rời khỏi cuộn, một vệt sáng mờ có thể hiện ra!",
+      "adult": "Đầu những năm 1920, ô tô sơn hai màu là mốt ở Hoa Kỳ. Với thợ sơn, đó là nỗi khổ. Loại băng họ dùng để che một nửa xe thì hoặc bị sơn lọt qua, hoặc bóc luôn cả lớp sơn mới. Richard Drew, chàng trai đi giao giấy nhám dùng thử cho hãng 3M, thấy vậy liền bắt tay thử nghiệm. Năm 1925, băng che sơn của anh ra đời: một dải giấy có lớp keo bám kín mà vẫn bóc ra sạch sẽ.\n\nNăm 1930, anh làm tiếp loại băng trong suốt bằng giấy bóng kính. Nó vốn dùng để dán kín gói thực phẩm. Nhưng khủng hoảng kinh tế đã bắt đầu, và người ta dùng nó để vá víu mọi thứ mà họ không đủ tiền mua mới.\n\nGiới chuyên môn gọi đây là keo nhạy áp lực. Nó không cần nước, không cần nhiệt, không phải chờ, chỉ cần ấn nhẹ. Bí quyết nằm ở sự cân bằng. Mềm quá thì keo ở lại thành vết nhoe. Cứng quá thì nó không tiếp xúc được. Phần còn lại là nhờ những lực yếu giữa các phân tử.\n\nĐôi khi thất bại cũng có ích. Năm 1968, nhà hóa học Spencer Silver của 3M muốn làm loại keo thật khỏe nhưng lại được một loại rất yếu. Nhiều năm sau, đồng nghiệp Arthur Fry tìm cách làm thẻ đánh dấu trang sách không bị rơi. Thế là giấy nhớ ra đời.\n\nMuốn bóc băng dính mà không làm hỏng đồ, hãy kéo chậm và giữ băng sát bề mặt.",
+      "deep_dive": "Ấn băng dính xuống và bóc nó ra có vẻ là hai việc trái ngược. Nhưng lớp keo phải giỏi cả hai. Khi bạn ấn từ từ, nó xử sự như chất lỏng đặc và loang ra trên bề mặt. Khi có gì giật mạnh, nó chống lại như cao su. Vật liệu làm được cả hai điều ấy gọi là vật liệu nhớt đàn hồi. Chúng phản ứng ra sao còn tùy tốc độ và nhiệt độ. Gặp lạnh, keo mất độ dính, còn gặp nóng thì nó dễ trượt hơn.\n\nBóc băng dính tốn năng lượng, và một phần năng lượng ấy có thể biến thành ánh sáng. Dọc theo đường băng tách ra, một vệt sáng mờ xuất hiện. Các nhà nghiên cứu gọi đó là hiện tượng phát quang do ma sát. Người ta cho rằng nó liên quan đến các điện tích bị tách ra rồi gặp lại nhau. Năm 1953, các nhà khoa học Liên Xô nhận thấy băng dính được kéo ra trong chân không thậm chí còn phát tia X. Năm 2008, hiệu ứng này được nghiên cứu kĩ hơn. Trong phòng bình thường thì không phải lo: tia X ấy được thấy trong chân không.\n\nBăng dính còn đi vào lịch sử vật lí. Than chì, chất màu xám trong ruột bút chì, gồm những lớp cacbon chỉ giữ nhau rất yếu. Một milimét than chì có khoảng ba triệu lớp như vậy. Andre Geim và Konstantin Novoselov ở Đại học Manchester ấn băng dính lên than chì rồi bóc ra những vảy mỏng. Họ lặp lại mười đến hai mươi lần, các vảy ngày càng mỏng đi. Trong số đó, họ tìm thấy những vảy chỉ dày đúng một lớp nguyên tử.\n\nVật liệu ấy gọi là graphen. Công trình được công bố năm 2004, và đến năm 2010 hai người nhận giải Nobel Vật lí.\n\nVậy là một cuộn băng dính cũng dạy ta đôi điều về chuyện dính. Khỏe thôi thì chưa đủ. Điều quan trọng là keo chạm vào bề mặt tốt đến đâu, nó chuyển động thế nào và bạn kéo ra sao."
+    }
+  },
+  "didYouKnow": {
+    "en": "Two physicists used sticky tape to peel carbon down to a layer one atom thick, and won a Nobel Prize!",
+    "vi": "Hai nhà vật lí dùng băng dính bóc than chì đến khi chỉ còn một lớp nguyên tử, và được giải Nobel!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "sticky",
+        "vi": "dính"
+      },
+      "meaning": {
+        "en": "Holding on to things that touch it.",
+        "vi": "Bám vào những thứ chạm vào nó."
+      }
+    },
+    {
+      "term": {
+        "en": "surface",
+        "vi": "bề mặt"
+      },
+      "meaning": {
+        "en": "The outside of a thing, the part you can touch.",
+        "vi": "Phần ngoài cùng của vật mà bạn chạm vào được."
+      }
+    },
+    {
+      "term": {
+        "en": "to peel off",
+        "vi": "bóc ra"
+      },
+      "meaning": {
+        "en": "To pull a thin layer away from something.",
+        "vi": "Kéo một lớp mỏng rời khỏi vật."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do you have to do so that tape sticks well?",
+        "vi": "Bạn phải làm gì để băng dính bám chắc?"
+      },
+      "choices": [
+        {
+          "en": "Make it wet first",
+          "vi": "Làm ướt nó trước"
+        },
+        {
+          "en": "Press it on",
+          "vi": "Ấn nó xuống"
+        },
+        {
+          "en": "Wait for a day",
+          "vi": "Chờ một ngày"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Pressing pushes the soft layer into the tiny bumps.",
+        "vi": "Khi ấn, lớp mềm được đẩy vào những chỗ gồ ghề li ti."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does tape stick badly to a dusty table?",
+        "vi": "Vì sao băng dính bám kém trên bàn đầy bụi?"
+      },
+      "choices": [
+        {
+          "en": "The dust is too loud",
+          "vi": "Bụi ồn ào quá"
+        },
+        {
+          "en": "The table is too old",
+          "vi": "Cái bàn quá cũ"
+        },
+        {
+          "en": "It sticks to the dust",
+          "vi": "Nó dính vào bụi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The sticky layer grabs the dust and hardly touches the table.",
+        "vi": "Lớp dính bám vào bụi nên hầu như không chạm được vào bàn."
+      }
+    }
+  ],
+  "related": [
+    "how-glue-sticks",
+    "how-geckos-climb-walls",
+    "how-paint-sticks",
+    "what-is-friction"
+  ],
+  "sources": [
+    {
+      "title": "Lemelson-MIT: Richard G. Drew",
+      "url": "https://lemelson.mit.edu/resources/richard-g-drew"
+    },
+    {
+      "title": "Minnesota Historical Society: Scotch tape",
+      "url": "https://www.mnhs.org/mnopedia/search/index/thing/scotch-tape"
+    },
+    {
+      "title": "Nobel Prize: Physics 2010, graphene",
+      "url": "https://www.nobelprize.org/prizes/physics/2010/popular-information/"
+    },
+    {
+      "title": "Wikipedia: Pressure-sensitive adhesive",
+      "url": "https://en.wikipedia.org/wiki/Pressure-sensitive_adhesive"
+    },
+    {
+      "title": "Wikipedia: Adhesive tape",
+      "url": "https://en.wikipedia.org/wiki/Adhesive_tape"
+    },
+    {
+      "title": "Wikipedia: Triboluminescence",
+      "url": "https://en.wikipedia.org/wiki/Triboluminescence"
+    },
+    {
+      "title": "Wikipedia: Post-it note",
+      "url": "https://en.wikipedia.org/wiki/Post-it_note"
+    }
+  ]
+}

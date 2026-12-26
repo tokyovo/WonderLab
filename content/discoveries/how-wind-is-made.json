@@ -1,0 +1,207 @@
+{
+  "slug": "how-wind-is-made",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🍃",
+  "title": {
+    "en": "How is wind made?",
+    "vi": "Gió được tạo ra như thế nào?"
+  },
+  "hook": {
+    "en": "Nobody blows. Yet the air sets off, again and again.",
+    "vi": "Chẳng có ai thổi cả. Thế mà không khí vẫn cứ lên đường."
+  },
+  "search": {
+    "en": [
+      "breeze",
+      "blow",
+      "air",
+      "gale",
+      "sea breeze",
+      "balloon",
+      "Beaufort"
+    ],
+    "vi": [
+      "gió biển",
+      "gió đất",
+      "gió giật",
+      "không khí",
+      "bóng bay",
+      "cấp gió",
+      "áp suất"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A bare hawthorn tree behind a stone wall in Ireland, bent to one side by years of wind",
+      "vi": "Một cây táo gai trụi lá sau bức tường đá ở Ireland, bị gió nhiều năm thổi nghiêng hẳn về một phía"
+    },
+    "credit": "Eoin Gardiner",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Windswept_tree_in_Ireland.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What gives the wind its power?",
+      "vi": "Điều gì cho gió sức mạnh?"
+    },
+    "choices": [
+      {
+        "en": "The heat of the Sun",
+        "vi": "Sức nóng của Mặt Trời"
+      },
+      {
+        "en": "Trees that wave their branches",
+        "vi": "Cây cối vẫy cành"
+      },
+      {
+        "en": "Giant fans at the North Pole",
+        "vi": "Quạt khổng lồ ở Bắc Cực"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The Sun warms some places more than others. That sets the air moving.",
+      "vi": "Mặt Trời sưởi nơi này ấm hơn nơi kia. Vì thế không khí chuyển động."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Wind is air that moves. But who gives it a push?\n\nThe Sun does! It warms some places more than others. Warm air rises. Now there is a little less air down there. Air from next door rushes in to fill the space. You feel that on your face: wind!\n\nYou can make a tiny wind yourself. Blow up a balloon and let the air out. Inside, the air is squeezed together. It rushes out to where there is more room.",
+      "explorer": "Go to the beach on a sunny day. In the morning, the sand gets warm quickly, but the sea stays cool. Over the land, warm air rises, and cooler air flows in from the sea. This is the sea breeze. At night, the sand cools down faster than the water. Then the wind often turns around and blows from the land out to the sea.\n\nAir always tries to get from places where it is packed tightly to places where there is less of it. Weather people speak of high pressure and low pressure. The bigger the difference, the harder the wind blows.\n\nA wind is named after the place it comes from. A west wind comes from the west and blows toward the east.\n\nAnd how strong is it? The Beaufort scale goes from 0 to 12. At 0, smoke rises straight up. At 12, there is a hurricane.",
+      "adult": "In 1805, sailors only had vague words for the wind. What one officer called a stiff breeze, another called a soft one. So Francis Beaufort of the British navy described the wind by what it did to a sailing ship: from a breath that is just enough to steer the ship up to a storm that no sail can withstand. Later, sea and land were added, with smoke, leaves and trees. Anyone can use the scale without an instrument. Vietnam's storm bulletins use it too, stretched up to 17.\n\nThe strongest gust ever measured outside a tornado needed an instrument, however. On April 10, 1996, tropical cyclone Olivia passed over Barrow Island off Australia. For three seconds, the device showed 408 kilometers an hour. At first the experts did not trust the number. Only years later was the record officially recognized.\n\nIn some places you can see the wind even on a calm day. Where it nearly always comes from the same side, trees grow as if they were permanently bowing. Their crowns lean the way the wind is going.\n\nFor centuries, sailors relied on such steady winds. The trade winds took them west near the equator, and the westerlies farther north or south took them back.",
+      "deep_dive": "If wind only flowed from high to low pressure, weather maps would be boring. The air would take the shortest way, and the difference would soon be gone. But the Earth turns under the moving air. Seen from the ground, the wind is therefore turned aside, to the right in the northern half of the world and to the left in the southern half. This is called the Coriolis effect. So the air does not run straight into a low, but circles around it.\n\nIn 1857, the Dutch meteorologist Buys Ballot turned this into a handy rule. Turn your back to the wind, north of the equator, and the low pressure is on your left.\n\nYou may have heard that water swirls down a bathtub or toilet in one direction in Europe and in the other in Australia. That is a legend. In such a small basin, the effect is far too weak. The shape of the bowl and the last movement of the water decide.\n\nBut can one make it visible at all? In 1962, Ascher Shapiro at MIT, a university in the United States, tried it with a basin two meters wide. The water had to stand still, covered, for at least 24 hours. Then the plug was pulled. A small wooden cross above the drain began to turn, against the clock, just as the theory says for the northern half of the world. Later, a team in Sydney, Australia, let its water rest for 18 hours or more. There it turned the other way in all five tests.\n\nFor storms it is different. They cover hundreds of kilometers and last for days. That gives the turning Earth time to act."
+    },
+    "vi": {
+      "kids": "Gió là không khí chuyển động. Nhưng ai đẩy nó đi?\n\nChính là Mặt Trời! Mặt Trời sưởi nơi này ấm hơn nơi kia. Không khí ấm bốc lên cao. Thế là ở bên dưới còn ít không khí hơn một chút. Không khí bên cạnh liền ùa vào lấp chỗ. Bạn cảm thấy điều đó trên má mình: gió đấy!\n\nBạn cũng tự tạo được một cơn gió nhỏ. Hãy thổi một quả bóng bay rồi để hơi xì ra. Trong bóng, không khí bị nén chặt. Nó ùa ra chỗ rộng rãi hơn.",
+      "explorer": "Bạn hãy thử ra bãi biển vào một ngày nắng. Buổi sáng, cát nóng lên nhanh, còn biển vẫn mát. Trên đất liền, không khí nóng bốc lên, và không khí mát hơn từ biển tràn vào. Đó là gió biển. Ban đêm, cát nguội nhanh hơn nước. Khi đó gió thường đổi chiều, thổi từ đất liền ra biển. Người ta gọi là gió đất.\n\nKhông khí luôn tìm cách đi từ nơi bị dồn chặt đến nơi thưa hơn. Người làm khí tượng gọi đó là áp suất cao và áp suất thấp. Chênh lệch càng lớn, gió càng mạnh.\n\nTên gió được đặt theo nơi nó thổi đến. Gió tây thổi từ phía tây sang phía đông.\n\nGió mạnh đến mức nào? Thang Beaufort đi từ cấp 0 đến cấp 12. Ở cấp 0, khói bay thẳng lên. Ở cấp 12 thì đã là gió của bão rất mạnh.",
+      "adult": "Năm 1805, người đi biển chỉ có những từ mơ hồ để nói về gió. Cùng một cơn gió, sĩ quan này bảo là mạnh, sĩ quan kia lại bảo là nhẹ. Francis Beaufort của hải quân Anh bèn mô tả gió bằng những gì nó làm với con tàu buồm: từ làn gió vừa đủ để lái tàu cho đến cơn bão không cánh buồm nào chịu nổi. Về sau, người ta thêm vào cả mặt biển và đất liền, với khói, lá và cây. Ai cũng dùng được thang này mà không cần máy đo. Bản tin bão ở nước ta cũng dùng thang này, kéo dài đến cấp 17.\n\nCòn cơn gió giật mạnh nhất từng đo được, không kể vòi rồng, thì phải nhờ đến máy. Ngày 10 tháng 4 năm 1996, bão Olivia đi qua đảo Barrow ngoài khơi nước Úc. Trong ba giây, máy chỉ 408 kilômét một giờ. Lúc đầu các chuyên gia không tin con số ấy. Nhiều năm sau, kỷ lục mới được chính thức công nhận.\n\nCó những nơi bạn nhìn thấy gió ngay cả trong ngày lặng. Ở nơi gió hầu như luôn thổi từ một phía, cây mọc như đang cúi chào mãi mãi. Tán của chúng ngả theo hướng gió đi.\n\nSuốt nhiều thế kỷ, thủy thủ đã nhờ vào những luồng gió đều đặn như vậy. Gần xích đạo, gió tín phong đưa họ sang phía tây. Ở xa xích đạo hơn, gió tây ôn đới lại đưa họ trở về.",
+      "deep_dive": "Nếu gió chỉ chảy từ nơi áp suất cao đến nơi áp suất thấp thì bản đồ thời tiết sẽ rất buồn tẻ. Không khí sẽ đi đường ngắn nhất và chênh lệch chẳng mấy chốc biến mất. Nhưng Trái Đất quay bên dưới khối không khí đang di chuyển. Vì vậy, nhìn từ mặt đất, gió bị lệch đi: sang phải ở bán cầu Bắc và sang trái ở bán cầu Nam. Đó là hiệu ứng Coriolis. Thế nên không khí không chạy thẳng vào vùng áp thấp mà xoáy vòng quanh nó.\n\nNăm 1857, nhà khí tượng Hà Lan Buys Ballot rút ra một quy tắc dễ nhớ. Ở bán cầu Bắc, nếu bạn đứng quay lưng về phía gió thổi tới, vùng áp thấp nằm bên trái bạn.\n\nCó thể bạn từng nghe rằng nước trong bồn tắm hay bồn cầu xoáy một chiều ở châu Âu và chiều ngược lại ở Úc. Đó là chuyện truyền miệng. Trong một cái bồn nhỏ như thế, hiệu ứng này quá yếu. Hình dạng cái bồn và chuyển động còn sót lại của nước mới quyết định.\n\nNhưng có cách nào làm cho nó hiện ra không? Năm 1962, Ascher Shapiro ở MIT, một trường đại học của Mỹ, thử với một cái bể rộng hai mét. Nước phải được đậy kín và để yên ít nhất 24 giờ. Sau đó người ta rút nút. Một chữ thập nhỏ bằng gỗ phía trên lỗ thoát bắt đầu quay ngược chiều kim đồng hồ, đúng như lý thuyết nói về bán cầu Bắc. Về sau, một nhóm ở Sydney, nước Úc, để nước yên từ 18 giờ trở lên. Ở đó, cả năm lần thử nước đều quay theo chiều kia.\n\nVới bão thì khác. Bão rộng hàng trăm kilômét và kéo dài nhiều ngày. Nhờ vậy Trái Đất đang quay có đủ thời gian để tác động."
+    }
+  },
+  "didYouKnow": {
+    "en": "Water in a toilet does not swirl one way in Europe and the other way in Australia. The bowl is much too small!",
+    "vi": "Nước trong bồn cầu không hề xoáy một chiều ở châu Âu và chiều ngược lại ở Úc. Cái bồn quá nhỏ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "air pressure",
+        "vi": "áp suất không khí"
+      },
+      "meaning": {
+        "en": "How strongly air pushes on everything around it.",
+        "vi": "Mức độ không khí đè lên mọi vật quanh nó."
+      }
+    },
+    {
+      "term": {
+        "en": "sea breeze",
+        "vi": "gió biển"
+      },
+      "meaning": {
+        "en": "Wind that blows from the sea to the land by day.",
+        "vi": "Gió ban ngày thổi từ biển vào đất liền."
+      }
+    },
+    {
+      "term": {
+        "en": "gust",
+        "vi": "gió giật"
+      },
+      "meaning": {
+        "en": "A short, strong push of wind.",
+        "vi": "Luồng gió mạnh lên trong chốc lát."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does warm air do?",
+        "vi": "Không khí ấm làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It turns into stone",
+          "vi": "Nó hóa thành đá"
+        },
+        {
+          "en": "It rises",
+          "vi": "Nó bốc lên cao"
+        },
+        {
+          "en": "It falls asleep",
+          "vi": "Nó ngủ thiếp đi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "When warm air rises, other air flows in below. That is wind.",
+        "vi": "Khi không khí ấm bốc lên, không khí khác tràn vào bên dưới. Đó là gió."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does air rush out of a balloon?",
+        "vi": "Vì sao không khí ùa ra khỏi quả bóng bay?"
+      },
+      "choices": [
+        {
+          "en": "It is afraid of the dark",
+          "vi": "Nó sợ bóng tối bên trong"
+        },
+        {
+          "en": "The balloon is too colorful",
+          "vi": "Bóng quá sặc sỡ"
+        },
+        {
+          "en": "It is squeezed inside",
+          "vi": "Nó bị nén ở bên trong"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Air moves from where it is packed tightly to where there is more room.",
+        "vi": "Không khí đi từ nơi bị nén chặt đến nơi rộng rãi hơn."
+      }
+    }
+  ],
+  "related": [
+    "how-monsoons-work",
+    "what-is-the-jet-stream",
+    "how-wind-turbines-work",
+    "how-typhoons-form"
+  ],
+  "sources": [
+    {
+      "title": "UCAR Center for Science Education: Wind",
+      "url": "https://scied.ucar.edu/learning-zone/how-weather-works/wind"
+    },
+    {
+      "title": "National Geographic Education: Wind",
+      "url": "https://education.nationalgeographic.org/resource/wind/"
+    },
+    {
+      "title": "UCAR Center for Science Education: Monsoons and the Coriolis effect",
+      "url": "https://scied.ucar.edu/learning-zone/storms/monsoons"
+    },
+    {
+      "title": "Wikipedia: Beaufort scale",
+      "url": "https://en.wikipedia.org/wiki/Beaufort_scale"
+    },
+    {
+      "title": "Wikipedia: Cyclone Olivia",
+      "url": "https://en.wikipedia.org/wiki/Cyclone_Olivia"
+    },
+    {
+      "title": "Wikipedia: Coriolis force",
+      "url": "https://en.wikipedia.org/wiki/Coriolis_force"
+    },
+    {
+      "title": "Wikipedia: Sea breeze",
+      "url": "https://en.wikipedia.org/wiki/Sea_breeze"
+    }
+  ]
+}
