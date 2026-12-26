@@ -1,4 +1,4 @@
-const CACHE = "wonderlab-v13";
+const CACHE = "wonderlab-v14";
 const SHELL = ["/", "/index.html", "/manifest.webmanifest", "/favicon.svg", "/icon-192.png", "/icon-512.png"];
 
 self.addEventListener("install", (event) => {

@@ -12,7 +12,9 @@
       "versionCode": 3,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#243E73"
+        "backgroundImage": "./assets/adaptive-background.png",
+        "monochromeImage": "./assets/adaptive-mono.png",
+        "backgroundColor": "#5438B8"
       },
       "permissions": [],
       "blockedPermissions": [
