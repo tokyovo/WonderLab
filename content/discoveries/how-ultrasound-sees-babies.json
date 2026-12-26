@@ -40,27 +40,27 @@
   },
   "guess": {
     "question": {
-      "en": "Why does the helper put gel on the mother's tummy?",
-      "vi": "Vì sao cô chú siêu âm bôi gel lên bụng mẹ?"
+      "en": "The first machines of this kind did not look for babies. What did they look for?",
+      "vi": "Những chiếc máy đầu tiên thuộc loại này không tìm em bé. Chúng tìm gì?"
     },
     "choices": [
       {
-        "en": "To make the skin smell nice",
-        "vi": "Để da có mùi thơm"
+        "en": "Cracks in metal",
+        "vi": "Vết nứt trong kim loại"
       },
       {
-        "en": "To keep the baby warm",
-        "vi": "Để giữ ấm cho em bé"
+        "en": "Treasure under the sea",
+        "vi": "Kho báu dưới đáy biển"
       },
       {
-        "en": "To let the sound get in",
-        "vi": "Để âm thanh vào được"
+        "en": "Lost pets",
+        "vi": "Thú cưng đi lạc"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "why": {
-      "en": "Air would stop the sound. The gel fills the little gaps, so the sound slips into the body.",
-      "vi": "Không khí sẽ chặn âm thanh. Gel lấp đầy các khe nhỏ, nhờ vậy âm thanh đi vào cơ thể."
+      "en": "Sound echoes from a crack too. Later, doctors borrowed the idea.",
+      "vi": "Âm thanh cũng dội lại từ vết nứt. Về sau các bác sĩ mượn ý tưởng này."
     }
   },
   "body": {
@@ -141,27 +141,27 @@
     },
     {
       "question": {
-        "en": "What did the first machines of this kind look for?",
-        "vi": "Những chiếc máy đầu tiên thuộc loại này tìm gì?"
+        "en": "Why does the helper put gel on the mother's tummy?",
+        "vi": "Vì sao cô chú siêu âm bôi gel lên bụng mẹ?"
       },
       "choices": [
         {
-          "en": "Cracks in metal",
-          "vi": "Vết nứt trong kim loại"
+          "en": "To make the skin smell nice",
+          "vi": "Để da có mùi thơm"
         },
         {
-          "en": "Treasure under the sea",
-          "vi": "Kho báu dưới đáy biển"
+          "en": "To keep the baby warm",
+          "vi": "Để giữ ấm cho em bé"
         },
         {
-          "en": "Lost pets",
-          "vi": "Thú cưng đi lạc"
+          "en": "To let the sound get in",
+          "vi": "Để âm thanh vào được"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "why": {
-        "en": "Sound echoes from a crack too. Later, doctors borrowed the idea.",
-        "vi": "Âm thanh cũng dội lại từ vết nứt. Về sau các bác sĩ mượn ý tưởng này."
+        "en": "Air would stop the sound. The gel fills the little gaps, so the sound slips into the body.",
+        "vi": "Không khí sẽ chặn âm thanh. Gel lấp đầy các khe nhỏ, nhờ vậy âm thanh đi vào cơ thể."
       }
     }
   ],

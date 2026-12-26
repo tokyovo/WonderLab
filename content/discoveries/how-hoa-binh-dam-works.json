@@ -43,27 +43,27 @@
   },
   "guess": {
     "question": {
-      "en": "Where are the eight giant machines of the Hòa Bình power station?",
-      "vi": "Tám cỗ máy khổng lồ của thủy điện Hòa Bình nằm ở đâu?"
+      "en": "The Hòa Bình dam is as tall as a building with about 40 floors. What is it mostly made of?",
+      "vi": "Đập Hòa Bình cao bằng tòa nhà khoảng 40 tầng. Nó được đắp chủ yếu bằng gì?"
     },
     "choices": [
       {
-        "en": "On boats on the lake",
-        "vi": "Trên thuyền giữa hồ"
+        "en": "Concrete and steel",
+        "vi": "Bê tông và thép"
       },
       {
-        "en": "Deep inside a hill",
-        "vi": "Sâu trong lòng núi"
+        "en": "Bricks and mortar",
+        "vi": "Gạch và vữa"
       },
       {
-        "en": "On top of the dam",
-        "vi": "Trên đỉnh con đập"
+        "en": "Rocks and clay",
+        "vi": "Đá và đất sét"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "why": {
-      "en": "Workers dug tunnels and huge rooms in the rock beside the dam. Visitors walk through a tunnel to see the machines.",
-      "vi": "Công nhân đã đào hầm và những gian phòng khổng lồ trong khối đá cạnh đập. Khách tham quan đi qua một đường hầm để xem máy."
+      "en": "Rocks make the big body of the dam. The clay in the middle keeps the water from leaking through.",
+      "vi": "Đá làm nên thân đập to lớn. Đất sét ở giữa giữ cho nước không thấm qua."
     }
   },
   "body": {
@@ -71,7 +71,7 @@
       "kids": "Hòa Bình dam stands across the Đà River in the north of Vietnam. It is as tall as a building with about 40 floors!\n\nThe dam is a huge pile of rocks. In the middle is clay, which keeps the water in.\n\nWater from the lake spins eight giant machines that make electricity. But you can't see them from outside. They are hidden inside a hill! Visitors walk through a tunnel to reach them.\n\nThe dam also holds back some of the water when big floods come.",
       "explorer": "The Hòa Bình dam crosses the Đà River, about 75 kilometers west of Hanoi. It is 128 meters high. Most of it is a great heap of rock, with a core of clay in the middle to stop water from leaking through.\n\nThe river bed was a problem. Under the water lay a layer of pebbles and gravel tens of meters thick, and water can slip through gravel. So the builders made a watertight wall below the dam too.\n\nThe power station itself is hidden. Its eight big generators stand in a hall dug inside a hill, and people enter through a tunnel.\n\nWork began in 1979 with help from the Soviet Union. The first machines started in 1988 and the last in 1994. It was hard and dangerous: 168 people died during the building.\n\nThe dam also protects the land downstream, because its lake can hold back part of a flood.",
       "adult": "For almost two decades, from 1994 to 2012, Hòa Bình was the largest hydropower plant in Southeast Asia. Yet its most important part cannot be seen from outside. The eight generators, 240 megawatts each, stand in a hall cut into a hill beside the Đà River. Working underground helped the plant start in stages: the first units ran in December 1988, while construction went on until 1994.\n\nThe dam is 128 meters high, made of rock with a core of clay. It rests on a river bed of cobbles and gravel tens of meters deep, so engineers also had to build a watertight barrier below it.\n\nElectricity was only one of its jobs. In August 1971 a terrible flood hit the Red River Delta, and holding back such floods was a main aim of the dam. In 1996, when up to 22,650 cubic meters of water a second poured into the lake, only about 13,000 a second were let out.\n\nThe price was high. The building work cost 168 lives. About 58,000 people, most of them Mường or from other minority groups, had to leave their homes, according to one widely used estimate.\n\nIn December 2025 two more units were opened. They bring the total to 2,400 megawatts.",
-      "deep_dive": "Hòa Bình is a rockfill dam, 128 meters high, with a core of clay. The rock gives it bulk, and the clay keeps the water in. The harder problem lay below. The bed of the Đà River here is a mass of cobbles and gravel tens of meters thick, so the builders injected material into it to form a watertight barrier.\n\nThe power station was dug into a hill beside the dam. It holds eight generators of 240 megawatts, 1,920 in all. In the early years they made about 35 to 40% of Vietnam's electricity. Two new units, opened in December 2025, add 480 megawatts. They do not add much energy, about 488 million kilowatt-hours a year next to roughly 10 billion from the older ones. Their main value is extra power at busy hours, and the use of flood water that would otherwise be released.\n\nThe lake can store about 9.45 billion cubic meters. One computer model found that it could lower a flood like that of 1971 by about 1.5 meters at Hanoi. In the dry season the river below now carries more water than before, which helps farms and boats.\n\nThe dam changed the river in other ways. A study of 50 years of measurements found that the mud carried past Sơn Tây, near Hanoi, fell by 61% on average, from 119 to 46 million tonnes a year. Less new mud now settles along the coast of the delta.\n\nMany people paid for the project. During construction, 168 workers and experts died. Counts of those who had to move differ: a journal article gives about 58,000, while another source gives almost 90,000. Researchers have described how many of them became poorer, because at the time there was hardly any policy to help them rebuild their lives."
+      "deep_dive": "Hòa Bình is a rockfill dam, 128 meters high, with a core of clay. The rock gives it bulk, and the clay keeps the water in. The harder problem lay below. The bed of the Đà River here is a mass of cobbles and gravel tens of meters thick, so the builders injected material into it to form a watertight barrier.\n\nThe power station was dug into a hill beside the dam. It holds eight generators of 240 megawatts, 1,920 in all. In the early years they made about 35 to 40% of Vietnam's electricity. Two new units, opened in December 2025, add 480 megawatts. They do not add much energy, about 488 million kilowatt-hours a year next to roughly 10 billion from the older ones. Their main value is extra power at busy hours, and the use of flood water that would otherwise be released.\n\nThe lake can store about 9.45 billion cubic meters. One computer model found that it could lower a flood like that of 1971 by about 1.5 meters at Hanoi. In the dry season the river below now carries more water than before, which helps farms and boats.\n\nThe dam changed the river in other ways. A study of 50 years of measurements found that the mud carried past Sơn Tây, near Hanoi, fell by 61% on average, from 119 to 46 million metric tons a year. Less new mud now settles along the coast of the delta.\n\nMany people paid for the project. During construction, 168 workers and experts died. Counts of those who had to move differ: a journal article gives about 58,000, while another source gives almost 90,000. Researchers have described how many of them became poorer, because at the time there was hardly any policy to help them rebuild their lives."
     },
     "vi": {
       "kids": "Đập Hòa Bình chắn ngang sông Đà ở miền Bắc nước ta. Đập cao bằng một tòa nhà khoảng 40 tầng!\n\nCon đập là một đống đá khổng lồ. Ở giữa có đất sét để giữ nước lại.\n\nNước từ hồ làm quay tám cỗ máy khổng lồ tạo ra điện. Nhưng đứng bên ngoài thì không nhìn thấy máy đâu. Chúng trốn trong lòng núi! Khách tham quan phải đi qua một đường hầm mới tới nơi.\n\nKhi có lũ lớn, đập còn giữ bớt nước lại cho vùng phía dưới.",
@@ -144,27 +144,27 @@
     },
     {
       "question": {
-        "en": "What is the Hòa Bình dam mostly made of?",
-        "vi": "Đập Hòa Bình được đắp chủ yếu bằng gì?"
+        "en": "Where are the eight giant machines of the Hòa Bình power station?",
+        "vi": "Tám cỗ máy khổng lồ của thủy điện Hòa Bình nằm ở đâu?"
       },
       "choices": [
         {
-          "en": "Bamboo and rope",
-          "vi": "Tre và dây thừng"
+          "en": "On boats on the lake",
+          "vi": "Trên thuyền giữa hồ"
         },
         {
-          "en": "Shiny steel",
-          "vi": "Thép sáng bóng"
+          "en": "Deep inside a hill",
+          "vi": "Sâu trong lòng núi"
         },
         {
-          "en": "Rocks and clay",
-          "vi": "Đá và đất sét"
+          "en": "On top of the dam",
+          "vi": "Trên đỉnh con đập"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "Rocks make the big body of the dam. The clay in the middle keeps the water from leaking through.",
-        "vi": "Đá làm nên thân đập to lớn. Đất sét ở giữa giữ cho nước không thấm qua."
+        "en": "Workers dug tunnels and huge rooms in the rock beside the dam. Visitors walk through a tunnel to see the machines.",
+        "vi": "Công nhân đã đào hầm và những gian phòng khổng lồ trong khối đá cạnh đập. Khách tham quan đi qua một đường hầm để xem máy."
       }
     }
   ],

@@ -1,0 +1,207 @@
+{
+  "slug": "why-eggs-are-egg-shaped",
+  "category": "nature",
+  "color": "earth",
+  "icon": "🥚",
+  "title": {
+    "en": "Why Are Eggs Egg-Shaped?",
+    "vi": "Vì sao trứng có hình quả trứng?"
+  },
+  "hook": {
+    "en": "Owls lay round eggs, sandpipers lay pointy ones. Why aren't all eggs the same?",
+    "vi": "Trứng cú tròn, trứng chim choắt nhọn. Vì sao trứng không giống nhau hết?"
+  },
+  "search": {
+    "en": [
+      "round",
+      "pointed",
+      "bird",
+      "owl",
+      "shell",
+      "nest",
+      "oval"
+    ],
+    "vi": [
+      "tròn",
+      "nhọn",
+      "chim",
+      "cú",
+      "vỏ trứng",
+      "hình bầu dục"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of four eggs on a table: a round white one, a brown hen's egg, a speckled pointy one and a long pale blue one.",
+      "vi": "Tranh vẽ bốn quả trứng trên bàn: một quả tròn màu trắng, một quả trứng gà màu nâu, một quả nhọn lốm đốm và một quả dài màu xanh nhạt."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In a big study, which birds often laid long or pointy eggs?",
+      "vi": "Trong một nghiên cứu lớn, loài chim nào thường đẻ trứng dài hoặc nhọn?"
+    },
+    "choices": [
+      {
+        "en": "Birds that fly very well",
+        "vi": "Những loài bay rất giỏi"
+      },
+      {
+        "en": "Birds with the longest beaks",
+        "vi": "Những loài có mỏ dài nhất"
+      },
+      {
+        "en": "Birds that live alone",
+        "vi": "Những loài sống một mình"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Scientists compared almost 50,000 eggs. Strong fliers have slim bodies, and a slim egg may fit better inside.",
+      "vi": "Các nhà khoa học so sánh gần 50.000 quả trứng. Chim bay giỏi có thân thon, nên có lẽ trứng thon dễ nằm vừa bên trong hơn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Not every egg looks like a hen's egg. An owl's egg is round like a ball. A sandpiper's egg is pointy at one end. Some eggs are long, a bit like a potato!\n\nWhy? Scientists measured almost 50,000 eggs. They found a surprise. Birds that fly very well often lay long or pointy eggs.\n\nA good flier needs a slim body. There is not much room inside for a fat, round egg. Maybe that is why the egg is longer instead. But scientists are still arguing about it.",
+      "explorer": "People have wondered about egg shapes for a very long time. Do pointy eggs roll away less easily? Do they fit better into a nest?\n\nIn 2017, a team led by Mary Caswell Stoddard published a huge comparison. They looked at almost 50,000 eggs from 1,400 kinds of birds. Then they checked what went together with the shape: the nest, the food, the number of eggs or the way the bird flies.\n\nThe best match was flying. Good fliers tend to have eggs that are longer or more pointed. A possible reason is their slim body. The tube for the egg is narrow. A longer egg can hold just as much as a round one without being so wide. Not everyone agrees. Others think a pointed end has more to do with where the eggs are kept warm.\n\nPenguins do not fly at all, but they have pointy eggs, too. Perhaps that is because they \"fly\" under water and need a slim body for it.",
+      "adult": "What gives an egg its shape? Not the hard shell, as you might think. If you dissolve the shell in vinegar, the soft egg inside keeps its form. The thin membrane under the shell is what counts. The researchers compare it to a balloon. If the skin is equally thick everywhere, the balloon becomes a ball. If it is thicker in some places than in others, all sorts of shapes appear.\n\nSo birds can make many shapes. But why does each kind have its own? The large study from 2017 found a link with flight. Birds built for strong flight have light, narrow bodies, and longer or more pointed eggs may be a way to fit enough egg into little space. The study found no support for the old idea that nests or dangerous cliffs explain the differences among birds as a whole.\n\nThis is a link, though, and not proof of a cause. Other egg researchers disagree. They worked out that flight explains only about 4 percent of the differences. In 2021 they published their own comparison of 955 species. Long eggs, they concluded, do have to do with the mother's body. Pointed eggs have more to do with how many eggs are laid and where they are kept warm.\n\nOne thing is certain: Aristotle was wrong. He thought that long, pointed eggs would become females and round ones males.",
+      "deep_dive": "The best-known argument about egg shape concerns the common murre, a seabird of northern cliffs. It builds no nest. It lays a single egg on bare rock, often in a dense crowd of other murres. The egg is shaped like a pear, and for a long time people gave this explanation: when it is pushed, it rolls in a tight circle and does not fall off the ledge.\n\nTim Birkhead and his colleagues in Sheffield tested this. The egg does roll in an arc, but that has little influence on whether it falls. So they looked for other explanations. One is that a pear-shaped egg touches the rock along a longer line, which could spread the force when a neighbor bumps into it. Another is dirt. On a crowded ledge the pointed end lies in the muck, while the blunt end stays cleaner. That matters because the blunt end has the most pores, and the chick breathes through them. A third is that such an egg simply lies more steadily on sloping rock. In later work, this last idea came out as the one with the best support.\n\nHow does this fit with the study about flight? The two teams do not agree on how much flight matters. Still, they ask different questions. The big comparison looks for a broad trend across all birds. The work on murres asks what helps one species in one special place. Both can be true at the same time, and it is a common mistake to look for one reason that explains everything.\n\nPointed eggs are rare in the animal world. Among animals with backbones, only birds lay them, along with some of the two-legged dinosaurs from which birds descended. Lizards and fish do not. Stoddard finds it intriguing that pointed eggs and powered flight may have appeared at around the same time. To find out more, researchers would like to watch how an egg gets its form inside a living bird. That happens in the oviduct, before the hard shell is added."
+    },
+    "vi": {
+      "kids": "Không phải quả trứng nào cũng giống trứng gà. Trứng cú tròn như quả bóng. Trứng chim choắt nhọn ở một đầu. Có loại trứng lại dài, hơi giống củ khoai tây!\n\nVì sao thế? Các nhà khoa học đo gần 50.000 quả trứng và tìm ra một điều bất ngờ. Những loài chim bay rất giỏi thường đẻ trứng dài hoặc nhọn.\n\nChim bay giỏi cần thân hình thon gọn. Bên trong không có nhiều chỗ cho quả trứng tròn và mập. Có lẽ vì thế mà quả trứng dài ra. Nhưng các nhà khoa học vẫn còn tranh luận.",
+      "explorer": "Từ rất lâu, con người đã thắc mắc về hình dạng của trứng. Trứng nhọn có khó lăn đi hơn không? Có nằm vừa trong tổ hơn không?\n\nNăm 2017, một nhóm do Mary Caswell Stoddard dẫn đầu công bố một cuộc so sánh khổng lồ. Họ xem xét gần 50.000 quả trứng của 1.400 loài chim. Sau đó họ kiểm tra xem hình dạng trứng đi cùng với điều gì: kiểu tổ, thức ăn, số trứng hay cách bay.\n\nĐiều khớp nhất chính là khả năng bay. Chim bay giỏi thường có trứng dài hơn hoặc nhọn hơn. Lý do có thể là thân hình thon của chúng. Ống mà quả trứng đi qua rất hẹp. Trứng dài có thể chứa nhiều bằng trứng tròn mà không cần rộng bằng. Tuy nhiên, không phải ai cũng đồng ý. Có những nhà nghiên cứu cho rằng đầu nhọn liên quan nhiều hơn đến nơi trứng được ấp.\n\nChim cánh cụt không hề bay, vậy mà trứng của chúng cũng nhọn. Có lẽ vì chúng \"bay\" dưới nước, và muốn thế cũng cần thân hình thon gọn.",
+      "adult": "Điều gì tạo nên hình dạng của quả trứng? Không phải lớp vỏ cứng như bạn có thể nghĩ. Nếu dùng giấm làm tan lớp vỏ, quả trứng mềm bên trong vẫn giữ nguyên hình. Chính lớp màng mỏng dưới vỏ mới quyết định. Các nhà nghiên cứu so sánh nó với quả bóng bay. Nếu lớp cao su dày đều khắp nơi, quả bóng sẽ tròn. Nếu chỗ dày chỗ mỏng, đủ loại hình dạng sẽ xuất hiện.\n\nVậy là chim có thể tạo ra nhiều hình dạng. Nhưng vì sao mỗi loài lại có một kiểu riêng? Nghiên cứu lớn năm 2017 tìm thấy mối liên hệ với việc bay. Những loài chim bay khỏe có thân nhẹ và hẹp, nên trứng dài hơn hoặc nhọn hơn có thể là cách để chứa đủ trong khoảng không gian nhỏ. Nghiên cứu này không thấy bằng chứng cho ý kiến cũ, rằng tổ chim hay vách đá nguy hiểm giải thích được sự khác nhau giữa các loài chim nói chung.\n\nTuy nhiên, đây chỉ là mối liên hệ, chưa phải bằng chứng về nguyên nhân. Một nhóm nghiên cứu trứng khác không đồng ý. Họ tính ra rằng khả năng bay chỉ giải thích được khoảng 4% sự khác nhau. Năm 2021, họ công bố cuộc so sánh của riêng mình với 955 loài. Theo họ, trứng dài đúng là có liên quan đến cơ thể chim mẹ. Còn trứng nhọn thì liên quan nhiều hơn đến số trứng mỗi lứa và nơi trứng được ấp.\n\nCó một điều chắc chắn: Aristotle đã sai. Ông cho rằng trứng dài và nhọn sẽ nở ra con mái, còn trứng tròn nở ra con trống.",
+      "deep_dive": "Cuộc tranh luận nổi tiếng nhất về hình dạng trứng xoay quanh một loài chim biển sống trên vách đá phương bắc, tên tiếng Anh là murre. Nó không làm tổ. Nó đẻ một quả trứng duy nhất trên đá trần, thường ở giữa đám đông đồng loại chen chúc. Quả trứng có hình quả lê, và suốt thời gian dài người ta giải thích thế này: khi bị đẩy, nó lăn theo vòng tròn hẹp nên không rơi khỏi gờ đá.\n\nTim Birkhead và đồng nghiệp ở Sheffield đã kiểm tra điều đó. Đúng là quả trứng lăn theo vòng cung, nhưng việc ấy ít ảnh hưởng đến chuyện nó có rơi hay không. Vì vậy họ tìm cách giải thích khác. Một là trứng hình quả lê chạm vào đá trên một đường dài hơn, nhờ đó có thể phân tán lực khi con chim bên cạnh va phải. Hai là chất bẩn. Trên gờ đá đông đúc, đầu nhọn nằm trong chỗ bẩn, còn đầu tù sạch hơn. Điều này quan trọng vì đầu tù có nhiều lỗ khí nhất, và chim non thở qua đó. Ba là quả trứng như vậy đơn giản là nằm vững hơn trên mặt đá dốc. Trong những nghiên cứu về sau, ý cuối cùng này có nhiều bằng chứng ủng hộ nhất.\n\nĐiều đó có khớp với nghiên cứu về việc bay không? Hai nhóm không đồng ý với nhau về việc khả năng bay quan trọng đến đâu. Dù vậy, họ đặt ra những câu hỏi khác nhau. Cuộc so sánh lớn tìm xu hướng chung của mọi loài chim. Nghiên cứu về loài chim biển kia thì hỏi điều gì có lợi cho một loài ở một nơi đặc biệt. Cả hai có thể cùng đúng, và người ta hay mắc sai lầm khi đi tìm một lý do duy nhất cho mọi thứ.\n\nTrứng nhọn rất hiếm trong thế giới động vật. Trong các loài có xương sống, chỉ có chim đẻ trứng như vậy, cùng với một số khủng long đi bằng hai chân, tổ tiên của loài chim. Thằn lằn và cá thì không. Stoddard thấy thú vị khi trứng nhọn và khả năng vỗ cánh bay có thể đã xuất hiện vào khoảng cùng một thời gian. Để biết thêm, các nhà nghiên cứu muốn quan sát quả trứng thành hình ra sao bên trong một con chim đang sống. Việc đó diễn ra trong ống dẫn trứng, trước khi lớp vỏ cứng được thêm vào."
+    }
+  },
+  "didYouKnow": {
+    "en": "The hard shell does not make the shape. A thin skin under the shell does. Without its shell, an egg still looks like an egg!",
+    "vi": "Lớp vỏ cứng không tạo ra hình dạng. Lớp màng mỏng dưới vỏ mới làm việc đó. Mất vỏ rồi, quả trứng vẫn giữ hình quả trứng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "oviduct",
+        "vi": "ống dẫn trứng"
+      },
+      "meaning": {
+        "en": "The tube inside a bird where the egg forms.",
+        "vi": "Ống bên trong con chim, nơi quả trứng hình thành."
+      }
+    },
+    {
+      "term": {
+        "en": "species",
+        "vi": "loài"
+      },
+      "meaning": {
+        "en": "One kind of living thing.",
+        "vi": "Một loại sinh vật riêng biệt."
+      }
+    },
+    {
+      "term": {
+        "en": "ledge",
+        "vi": "gờ đá"
+      },
+      "meaning": {
+        "en": "A narrow flat place on a cliff.",
+        "vi": "Chỗ bằng và hẹp trên vách đá."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does an owl's egg look like?",
+        "vi": "Trứng cú trông thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Pointy like a pencil",
+          "vi": "Nhọn như cây bút chì"
+        },
+        {
+          "en": "Square like a little box",
+          "vi": "Vuông như chiếc hộp nhỏ"
+        },
+        {
+          "en": "Round like a ball",
+          "vi": "Tròn như quả bóng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Owls lay round eggs, while sandpipers lay pointy ones.",
+        "vi": "Cú đẻ trứng tròn, còn chim choắt đẻ trứng nhọn."
+      }
+    },
+    {
+      "question": {
+        "en": "What gives an egg its shape?",
+        "vi": "Điều gì tạo nên hình dạng quả trứng?"
+      },
+      "choices": [
+        {
+          "en": "The hard shell on the outside",
+          "vi": "Lớp vỏ cứng ở bên ngoài"
+        },
+        {
+          "en": "A thin skin",
+          "vi": "Một lớp màng mỏng"
+        },
+        {
+          "en": "The yellow yolk",
+          "vi": "Lòng đỏ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The skin under the shell is what counts, a bit like a balloon.",
+        "vi": "Lớp màng dưới vỏ mới quyết định, hơi giống quả bóng bay."
+      }
+    }
+  ],
+  "related": [
+    "how-chicks-breathe-in-eggs",
+    "how-hummingbirds-hover",
+    "how-evolution-works",
+    "why-some-birds-cannot-fly"
+  ],
+  "sources": [
+    {
+      "title": "Harvard SEAS: How eggs got their shapes",
+      "url": "https://seas.harvard.edu/news/how-eggs-got-their-shapes"
+    },
+    {
+      "title": "Imperial College London: How birds fly determines the shape of their eggs",
+      "url": "https://imperial.ac.uk/news/179909/how-birds-determines-shape-their-eggs"
+    },
+    {
+      "title": "National Geographic: Bird egg shapes and flight",
+      "url": "https://www.nationalgeographic.com/animals/article/bird-eggs-shapes-flight-evolution"
+    },
+    {
+      "title": "Birkhead and others: The point of a Guillemot's egg",
+      "url": "https://eprints.whiterose.ac.uk/113128/"
+    },
+    {
+      "title": "Thompson: Egg shape in birds, thesis, University of Sheffield",
+      "url": "https://etheses.whiterose.ac.uk/27131/"
+    },
+    {
+      "title": "British Ornithologists' Union: Does selection during the incubation period influence egg shape?",
+      "url": "https://bou.org.uk/blog-birkhead-et-al-egg-shape/"
+    },
+    {
+      "title": "Montgomerie and others: The shapes of birds' eggs",
+      "url": "https://eprints.whiterose.ac.uk/186835/"
+    },
+    {
+      "title": "Wikipedia: Common murre",
+      "url": "https://en.wikipedia.org/wiki/Common_murre"
+    }
+  ]
+}

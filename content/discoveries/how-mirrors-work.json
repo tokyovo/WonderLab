@@ -36,27 +36,27 @@
   },
   "guess": {
     "question": {
-      "en": "You stand in front of a mirror. The window is on your right, and you point at it. Where does your reflection point?",
-      "vi": "Bạn đứng trước gương. Cửa sổ ở bên phải bạn, và bạn chỉ tay về phía đó. Hình trong gương chỉ về phía nào?"
+      "en": "A wall sends light back, just like a mirror. So why can't you see yourself in it?",
+      "vi": "Tường cũng làm ánh sáng bật lại như gương. Vậy sao bạn không soi được mình trên tường?"
     },
     "choices": [
       {
-        "en": "To the other side of the room",
-        "vi": "Về phía bên kia căn phòng"
+        "en": "It is much too thick",
+        "vi": "Vì nó quá dày"
       },
       {
-        "en": "Straight up at the ceiling",
-        "vi": "Thẳng lên trần nhà"
+        "en": "It is too rough",
+        "vi": "Vì nó quá gồ ghề"
       },
       {
-        "en": "To the side with the window",
-        "vi": "Về phía có cửa sổ"
+        "en": "It stands too far from the window",
+        "vi": "Vì nó đứng xa cửa sổ quá"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "Your right stays on the right! A mirror only swaps front and back: it looks at you while you look at it.",
-      "vi": "Bên phải vẫn là bên phải! Gương chỉ đổi trước thành sau: bạn nhìn vào gương, còn hình nhìn ra bạn."
+      "en": "Light bounces off a rough wall in all directions. A mirror is very smooth and sends it back in perfect order.",
+      "vi": "Tường gồ ghề nên ánh sáng bật ra khắp mọi phía. Gương nhẵn vô cùng nên gửi ánh sáng trở lại theo đúng trật tự."
     }
   },
   "body": {
@@ -112,27 +112,27 @@
   "quiz": [
     {
       "question": {
-        "en": "Why can't you see yourself in a wall?",
-        "vi": "Vì sao bạn không soi được mình trên bức tường?"
+        "en": "Where did astronauts leave a mirror in 1969?",
+        "vi": "Năm 1969, các phi hành gia để lại một chiếc gương ở đâu?"
       },
       "choices": [
         {
-          "en": "Walls are rough",
-          "vi": "Tường gồ ghề"
+          "en": "At the bottom of the sea",
+          "vi": "Dưới đáy biển"
         },
         {
-          "en": "Walls are asleep",
-          "vi": "Tường đang ngủ"
+          "en": "On the planet Mars",
+          "vi": "Trên Sao Hỏa"
         },
         {
-          "en": "Walls are too tall",
-          "vi": "Tường cao quá"
+          "en": "On the Moon",
+          "vi": "Trên Mặt Trăng"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "why": {
-        "en": "Light bounces off it in all directions, so there is no clear picture.",
-        "vi": "Ánh sáng bật ra khắp mọi phía nên không tạo thành hình rõ ràng."
+        "en": "It is still there, and scientists aim lasers at it.",
+        "vi": "Nó vẫn còn ở đó, và các nhà khoa học vẫn chiếu laser vào nó."
       }
     },
     {

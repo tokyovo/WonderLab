@@ -1,12 +1,14 @@
 // Checks Discoveries in content/discoveries:
 //   npx tsx scripts/check-discovery.mts [--sources] [<slug> ...]
 // With no slug it checks all of them, and that every related slug exists.
+// A "look" line is no failure. It says where the title, the hook or a photo's
+// text may give the guess away; it misses hooks that say it in other words.
 // --sources also opens every source and lists runs of eight English words that
 // match it, so copied text shows up. It needs the network. Set PAGE_TOOL to a
 // command that prints a page's text to fetch through a shared cache instead.
 import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { DEPTH_LEVELS, WONDERS, discoveryIssues, parseDiscovery, type Discovery } from "../packages/shared/src/index.ts";
+import { DEPTH_LEVELS, WONDERS, discoveryIssues, guessHints, parseDiscovery, type Discovery } from "../packages/shared/src/index.ts";
 
 const dir = new URL("../content/discoveries/", import.meta.url);
 const MAX_PICTURE_BYTES = 120_000;
@@ -70,7 +72,8 @@ for (const slug of named.length ? named : files) {
       if (wonders.has(slug)) issues.push("a wonder already has this slug");
       issues.push(...discoveryIssues(item));
       if (!named.length) for (const other of item.related) if (!known.has(other)) issues.push(`related ${other} does not exist`);
-      if (online) notes = await copied(item);
+      notes = guessHints(item).map(({ locale, place, words }) => `the ${place} has a word of the guess's right answer (${locale}): ${words.join(", ")}`);
+      if (online) notes.push(...(await copied(item)));
     }
     const picture = new URL(`${slug}.jpg`, dir);
     if (!existsSync(picture)) issues.push("no picture file");

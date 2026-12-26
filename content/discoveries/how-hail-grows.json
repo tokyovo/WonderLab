@@ -1,0 +1,202 @@
+{
+  "slug": "how-hail-grows",
+  "category": "nature",
+  "color": "night",
+  "icon": "🧊",
+  "title": {
+    "en": "How does hail grow?",
+    "vi": "Mưa đá lớn lên như thế nào?"
+  },
+  "hook": {
+    "en": "The biggest hailstone ever measured was 20 centimeters wide.",
+    "vi": "Hạt mưa đá lớn nhất từng đo được rộng 20 xentimét."
+  },
+  "search": {
+    "en": [
+      "ice",
+      "storm",
+      "thunderstorm",
+      "hailstone",
+      "ice ball",
+      "Lào Cai",
+      "Bắc Hà"
+    ],
+    "vi": [
+      "băng",
+      "cục đá",
+      "dông",
+      "bão",
+      "Lào Cai",
+      "Bắc Hà",
+      "trời lạnh"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The record hailstone from Vivian, South Dakota, a white lump of ice with many knobs, lying on a towel with a measuring tape",
+      "vi": "Hạt mưa đá kỷ lục ở Vivian, bang South Dakota, một cục băng trắng nhiều u bướu, nằm trên khăn cùng thước dây"
+    },
+    "credit": "US National Weather Service",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Record_hailstone_Vivian,_SD.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What holds a heavy ball of ice up in a storm cloud?",
+      "vi": "Thứ gì giữ một cục băng nặng ở lại trong đám mây dông?"
+    },
+    "choices": [
+      {
+        "en": "A thick cushion of rain",
+        "vi": "Một tấm đệm mưa dày"
+      },
+      {
+        "en": "Wind blowing upward",
+        "vi": "Gió thổi ngược lên trên"
+      },
+      {
+        "en": "A very small parachute",
+        "vi": "Một chiếc dù rất nhỏ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "In a thunderstorm, air shoots upward. As long as it is strong enough, the ice stays up and grows.",
+      "vi": "Trong cơn dông, không khí phóng lên cao. Chừng nào nó còn đủ mạnh, cục băng còn ở trên đó và lớn lên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Hail is made of balls of ice that fall from the sky. They grow in thunderstorm clouds.\n\nIn such a cloud, strong wind blows upward. It carries raindrops up to where it is freezing cold. The drops turn to ice. More water sticks to the ice and freezes too. The ball grows and grows!\n\nAt last it is too heavy, and it falls down.\n\nThe biggest hailstone ever measured was 20 centimeters wide. When hail falls, stay inside a strong house and wait until it is over.",
+      "explorer": "If you cut a large hailstone in half, you may see rings: clear ice, then white ice, then clear again. How do they form?\n\nWhen water freezes slowly, air bubbles have time to escape. The ice becomes clear. When it freezes at once, the bubbles are caught inside, and the ice looks white. So each ring tells what the cloud was like at that spot.\n\nMany books say that a hailstone goes up and down again and again, like a yo-yo, and gets one ring each time. Storm researchers in the United States say it is not that simple. The wind also carries hailstones sideways, through wetter and drier, colder and warmer parts of the cloud.\n\nIn Vietnam, hail falls more often in the mountains. If hail comes, go into a solid house. If you cannot reach one in time, protect your head with something hard.",
+      "adult": "On April 16, 2026, at about half past one in the night, people in Bắc Hà in the mountains of Lào Cai were woken by a terrible noise. For 15 to 30 minutes, ice came down on their roofs, some of it five to seven centimeters across. That is unusual. Most hailstones are far smaller.\n\nA stone that size needs a powerful updraft. The larger it gets, the harder the rising air must push to hold it. When the air weakens or the stone becomes too heavy, it drops. NOAA's storm laboratory estimates that stones of 5 to 10 centimeters fall at about 70 to 115 kilometers an hour. That is as fast as a car on a highway.\n\nThe largest one ever measured fell in Vivian, South Dakota, in July 2010. It was 20 centimeters across and weighed 0.88 kilograms. It had been even larger, but the power failed at the finder's home and part of it melted before it was measured.\n\nThe disaster agency in Vietnam names the warning signs: very dark, thick clouds, sudden gusts, sometimes a quick drop in temperature. Then it is time to go into a sturdy building, and to stay there. The agency also advises against using the melted ice as water.",
+      "deep_dive": "How can one find out where a hailstone has been, if nobody can fly along with it? Researchers at Peking University asked the public to save hailstones for them, and over the years collected more than 3,000. They cut 27 of them, from nine storms, into layers. Then they measured heavy and light kinds of hydrogen and oxygen in each one. Ice that forms lower down tends to contain more of the heavy kinds. So every layer keeps a trace of its height.\n\nThe result, published in 2025, fits badly with the yo-yo in the textbooks. Sixteen stones had simply risen or simply sunk while they grew. Eight had gone up once and then come down. These eight were clearly larger than the rest, probably because they spent more time in the zone between -10 and -30 °C, where most of the growth happens.\n\nThe method has limits. Updrafts mix air from different heights, and that can blur the traces. Also, 27 stones from eastern China cannot speak for every storm on Earth. But the finding agrees with computer models that show many hailstones flying in a simple arc.\n\nEven so, hail remains hard to forecast. Scientists can say which storms are likely to produce it, but not on which village large stones will fall. One reason is the shape. Models often treat hailstones as smooth balls, while real ones are lumpy, tumble through the air and melt in part. To learn more, a team that includes researchers from Penn State is sending foam balls with sensors into storm clouds."
+    },
+    "vi": {
+      "kids": "Mưa đá là những cục băng rơi từ trên trời xuống. Chúng lớn lên trong mây dông.\n\nTrong đám mây ấy có gió rất mạnh thổi ngược lên trên. Gió cuốn các giọt mưa lên nơi lạnh cóng. Giọt mưa hóa thành băng. Nước lại bám thêm vào và cũng đóng băng. Cục băng cứ thế to dần, to dần!\n\nCuối cùng nó nặng quá và rơi xuống.\n\nHạt mưa đá lớn nhất từng đo được rộng 20 xentimét. Khi có mưa đá, bạn hãy ở trong nhà chắc chắn và chờ đến khi tạnh nhé.",
+      "explorer": "Nếu cắt đôi một hạt mưa đá lớn, bạn có thể thấy những vòng: băng trong, rồi băng trắng đục, rồi lại băng trong. Chúng hình thành thế nào?\n\nKhi nước đóng băng chậm, bọt khí kịp thoát ra. Băng sẽ trong. Khi nước đóng băng ngay tức khắc, bọt khí bị nhốt lại và băng trông trắng đục. Vậy nên mỗi vòng kể lại đám mây ở chỗ đó ra sao.\n\nNhiều cuốn sách nói rằng hạt mưa đá cứ lên rồi xuống nhiều lần như con quay yo-yo, mỗi lần thêm một vòng. Các nhà nghiên cứu dông bão ở Mỹ cho biết chuyện không đơn giản như thế. Gió còn đưa hạt mưa đá đi ngang, qua những phần mây ẩm hơn, khô hơn, lạnh hơn hay ấm hơn.\n\nỞ Việt Nam, mưa đá hay xảy ra hơn ở vùng núi. Khi có mưa đá, hãy vào nhà kiên cố. Nếu không kịp, hãy lấy vật cứng che đầu.",
+      "adult": "Khoảng một giờ rưỡi sáng ngày 16 tháng 4 năm 2026, người dân Bắc Hà, vùng núi Lào Cai, bị đánh thức bởi tiếng động kinh hoàng. Suốt 15 đến 30 phút, băng trút xuống mái nhà, có viên rộng từ 5 đến 7 xentimét. Chuyện này hiếm gặp. Phần lớn hạt mưa đá nhỏ hơn nhiều.\n\nHạt đá cỡ ấy cần một luồng khí bốc lên rất mạnh. Hạt càng to, không khí càng phải đẩy mạnh mới giữ nổi. Khi luồng khí yếu đi hoặc hạt đá quá nặng, nó rơi. Phòng thí nghiệm dông bão của NOAA ước tính những hạt rộng 5 đến 10 xentimét rơi với tốc độ khoảng 70 đến 115 kilômét một giờ. Nhanh như ô tô chạy trên đường cao tốc.\n\nHạt lớn nhất từng đo được rơi xuống Vivian, bang South Dakota, Mỹ, vào tháng 7 năm 2010. Nó rộng 20 xentimét và nặng 0,88 kilôgam. Ban đầu nó còn to hơn, nhưng nhà người nhặt được bị mất điện và nó tan mất một phần trước khi được đo.\n\nCơ quan phòng chống thiên tai của Việt Nam nêu các dấu hiệu báo trước: mây đen dày bất thường, gió giật đột ngột, đôi khi trời lạnh đi rất nhanh. Khi đó cần vào nhà kiên cố và ở yên trong đó. Cơ quan này cũng khuyên không dùng nước tan ra từ mưa đá.",
+      "deep_dive": "Làm sao biết một hạt mưa đá đã đi qua những đâu, khi chẳng ai bay theo nó được? Các nhà nghiên cứu ở Đại học Bắc Kinh nhờ người dân giữ lại hạt mưa đá cho họ, và qua nhiều năm gom được hơn 3.000 hạt. Họ cắt 27 hạt, từ chín cơn dông, thành từng lớp. Rồi họ đo các loại hydro và oxygen nặng, nhẹ trong mỗi lớp. Băng hình thành ở thấp thường chứa nhiều loại nặng hơn. Vì vậy, lớp nào cũng giữ dấu vết về độ cao của mình.\n\nKết quả công bố năm 2025 không hợp lắm với hình ảnh yo-yo trong sách giáo khoa. Mười sáu hạt chỉ đi lên hoặc chỉ hạ xuống trong lúc lớn dần. Tám hạt đi lên một lần rồi rơi xuống. Tám hạt này to hơn hẳn những hạt khác, có lẽ vì chúng ở lâu hơn trong vùng từ -10 đến -30 °C, nơi hạt mưa đá lớn lên nhiều nhất.\n\nPhương pháp này có giới hạn. Luồng khí bốc lên trộn lẫn không khí ở nhiều độ cao, có thể làm nhòe dấu vết. Hơn nữa, 27 hạt ở miền đông Trung Quốc không thể đại diện cho mọi cơn dông trên Trái Đất. Nhưng phát hiện này khớp với các mô hình máy tính, trong đó nhiều hạt mưa đá bay theo một đường cong đơn giản.\n\nDù vậy, mưa đá vẫn khó dự báo. Các nhà khoa học nói được cơn dông nào dễ sinh mưa đá, nhưng không biết hạt to sẽ rơi xuống làng nào. Một lý do là hình dạng. Mô hình thường coi hạt mưa đá là quả cầu nhẵn, còn hạt thật thì sần sùi, lộn nhào trong không khí và tan chảy một phần. Để hiểu rõ hơn, một nhóm có các nhà nghiên cứu của Đại học bang Pennsylvania đang thả những quả cầu xốp gắn cảm biến vào mây dông."
+    }
+  },
+  "didYouKnow": {
+    "en": "The biggest hailstone ever measured was 20 centimeters wide and weighed almost 900 grams!",
+    "vi": "Hạt mưa đá lớn nhất từng đo được rộng 20 xentimét và nặng gần 900 gam!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "hailstone",
+        "vi": "hạt mưa đá"
+      },
+      "meaning": {
+        "en": "A lump of ice that grows in a storm cloud.",
+        "vi": "Cục băng lớn lên trong đám mây dông."
+      }
+    },
+    {
+      "term": {
+        "en": "updraft",
+        "vi": "luồng khí bốc lên"
+      },
+      "meaning": {
+        "en": "Wind that blows upward inside a cloud.",
+        "vi": "Gió thổi ngược lên trên bên trong đám mây."
+      }
+    },
+    {
+      "term": {
+        "en": "thunderstorm",
+        "vi": "cơn dông"
+      },
+      "meaning": {
+        "en": "A storm with thunder and lightning.",
+        "vi": "Trận mưa gió có sấm và chớp."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is the right thing to do when hail falls?",
+        "vi": "Khi có mưa đá, nên làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Stay inside a strong house",
+          "vi": "Ở trong nhà chắc chắn"
+        },
+        {
+          "en": "Run out and catch the ice",
+          "vi": "Chạy ra ngoài hứng cục băng"
+        },
+        {
+          "en": "Climb a tree to see it better",
+          "vi": "Trèo lên cây để xem cho rõ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Falling ice can hurt people. In a solid house you are protected.",
+        "vi": "Băng rơi có thể làm người ta bị thương. Ở trong nhà kiên cố thì được che chở."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does a hailstone fall in the end?",
+        "vi": "Vì sao cuối cùng hạt mưa đá rơi xuống?"
+      },
+      "choices": [
+        {
+          "en": "It wants to go home",
+          "vi": "Nó muốn về nhà"
+        },
+        {
+          "en": "The Sun pushes it down",
+          "vi": "Mặt Trời đẩy nó xuống"
+        },
+        {
+          "en": "It gets too heavy",
+          "vi": "Nó trở nên quá nặng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Then the wind in the cloud can no longer hold it up.",
+        "vi": "Khi đó, gió trong mây không giữ nổi nó nữa."
+      }
+    }
+  ],
+  "related": [
+    "how-rain-forms",
+    "how-lightning-forms",
+    "what-are-mammatus-clouds"
+  ],
+  "sources": [
+    {
+      "title": "NOAA National Severe Storms Laboratory: Hail basics",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/hail/"
+    },
+    {
+      "title": "Eos: Isotopes map hailstones' paths through clouds",
+      "url": "https://eos.org/articles/isotopes-map-hailstones-paths-through-clouds"
+    },
+    {
+      "title": "SGGP: Tài liệu hướng dẫn nhận biết dấu hiệu sắp mưa đá",
+      "url": "https://www.sggp.org.vn/phat-hanh-tai-lieu-huong-dan-nhan-biet-dau-hieu-sap-mua-da-post848426.html"
+    },
+    {
+      "title": "VnExpress: Mưa đá trút xuống Bắc Hà",
+      "url": "https://vnexpress.net/mua-da-hat-to-nhu-nam-tay-trut-xuong-bac-ha-5062955.html"
+    },
+    {
+      "title": "Sioux Falls Live: South Dakota's world record stands",
+      "url": "https://www.siouxfallslive.com/news/south-dakota/state-hailstone-record-set-in-illinois-as-south-dakotas-world-record-stands"
+    },
+    {
+      "title": "Wikipedia: Vivian, South Dakota",
+      "url": "https://en.wikipedia.org/wiki/Vivian,_South_Dakota"
+    }
+  ]
+}

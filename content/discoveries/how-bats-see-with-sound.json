@@ -4,12 +4,12 @@
   "color": "night",
   "icon": "🦇",
   "title": {
-    "en": "Shouting in the Dark",
-    "vi": "Tiếng hét giữa đêm đen"
+    "en": "How Bats Hunt in the Dark",
+    "vi": "Dơi săn mồi trong đêm thế nào?"
   },
   "hook": {
-    "en": "A bat can catch a mosquito in total darkness. Its secret is a very loud voice.",
-    "vi": "Dơi bắt được muỗi trong bóng tối mịt mùng. Bí quyết là một giọng hét rất to."
+    "en": "A bat can catch a mosquito in total darkness. How does it find it?",
+    "vi": "Dơi bắt được muỗi trong bóng tối mịt mùng. Nó tìm ra muỗi bằng cách nào?"
   },
   "search": {
     "en": [
@@ -19,7 +19,8 @@
       "ultrasound",
       "hearing",
       "moth",
-      "night animal"
+      "night animal",
+      "sound"
     ],
     "vi": [
       "dơi",
@@ -28,7 +29,8 @@
       "định vị",
       "muỗi",
       "bướm đêm",
-      "ban đêm"
+      "ban đêm",
+      "âm thanh"
     ]
   },
   "picture": {

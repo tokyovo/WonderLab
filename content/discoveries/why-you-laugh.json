@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "When do people laugh the most?",
-      "vi": "Khi nào người ta cười nhiều nhất?"
+      "en": "People laugh when they play. How many kinds of animals make special sounds when they play?",
+      "vi": "Con người cười khi vui đùa. Bao nhiêu loài động vật cũng phát ra âm thanh đặc biệt khi chơi?"
     },
     "choices": [
       {
-        "en": "When they are alone",
-        "vi": "Khi ở một mình"
+        "en": "None, only people do that",
+        "vi": "Không loài nào, chỉ có người"
       },
       {
-        "en": "When they are with other people",
-        "vi": "Khi ở cùng người khác"
+        "en": "At least 65 kinds",
+        "vi": "Ít nhất 65 loài"
       },
       {
-        "en": "When they read a joke book",
-        "vi": "Khi đọc truyện cười"
+        "en": "Exactly three kinds",
+        "vi": "Đúng ba loài"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "Laughing is something we do together. In one study, it happened about 30 times more often with others than alone.",
-      "vi": "Cười là việc ta làm cùng nhau. Trong một nghiên cứu, khi ở cùng người khác, người ta cười nhiều hơn khoảng 30 lần so với lúc một mình."
+      "en": "Dogs, seals and even some birds do it. The sound tells the other one: we are having fun!",
+      "vi": "Chó, hải cẩu và cả vài loài chim cũng thế. Âm thanh ấy báo cho bạn chơi biết: tụi mình đang vui!"
     }
   },
   "body": {

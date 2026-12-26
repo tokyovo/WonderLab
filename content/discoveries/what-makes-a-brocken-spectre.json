@@ -31,41 +31,41 @@
   "picture": {
     "kind": "drawing",
     "alt": {
-      "en": "A drawing of a child on a mountain top, waving. In the fog ahead a giant grey shadow waves too, with rainbow rings around its head.",
+      "en": "A drawing of a child on a mountain top, waving. In the fog ahead a giant gray shadow waves too, with rainbow rings around its head.",
       "vi": "Hình vẽ một bạn nhỏ trên đỉnh núi đang vẫy tay. Trong màn sương phía trước, cái bóng xám khổng lồ cũng vẫy, quanh đầu có vòng cầu vồng."
     }
   },
   "guess": {
     "question": {
-      "en": "Who is the giant in the fog?",
-      "vi": "Gã khổng lồ trong sương là ai?"
+      "en": "Two friends stand side by side and look into the fog. Around whose head does each one see a rainbow ring?",
+      "vi": "Hai người bạn đứng cạnh nhau nhìn vào màn sương. Mỗi người thấy vòng cầu vồng quanh đầu ai?"
     },
     "choices": [
       {
-        "en": "Your own shadow",
-        "vi": "Chính cái bóng của bạn"
+        "en": "Around both of their heads",
+        "vi": "Quanh đầu của cả hai bạn"
       },
       {
-        "en": "A very tall climber",
-        "vi": "Một nhà leo núi rất cao"
+        "en": "Only around their own",
+        "vi": "Chỉ quanh đầu mình"
       },
       {
-        "en": "A bear standing up",
-        "vi": "Một con gấu đứng thẳng"
+        "en": "Only around their friend's",
+        "vi": "Chỉ quanh đầu bạn kia"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "why": {
-      "en": "The Sun behind you throws your shadow onto the fog in front. Wave, and the giant waves back!",
-      "vi": "Mặt Trời sau lưng in bóng bạn lên màn sương phía trước. Bạn vẫy tay, gã khổng lồ cũng vẫy lại!"
+      "en": "The drops send the light back to your own eyes, so everyone gets their own ring.",
+      "vi": "Giọt nước hắt ánh sáng về đúng mắt bạn, nên mỗi người có một vòng riêng."
     }
   },
   "body": {
     "en": {
-      "kids": "You are high on a mountain with a grown-up. The Sun is low behind you. In front of you there is fog.\n\nEek! A giant is standing in the fog! It has a rainbow ring around its head.\n\nYou wave. The giant waves too! It is only your shadow.\n\nThe fog is full of tiny water drops, and your shadow falls on them. It looks huge because fog plays tricks on your eyes. The little drops send coloured light back to you. That makes the ring.",
-      "explorer": "The Brocken is a mountain in Germany that is wrapped in fog on more than 300 days a year. An old legend grew up there about a ghostly figure in the mist. It is called the Brocken spectre, and it is nothing but the walker's own shadow.\n\nYou need three things in a line: a low Sun behind you, yourself, and fog or cloud in front or below. The shadow then falls through the fog instead of onto flat ground. In fog there is nothing to compare it with, so your brain guesses that it is far away and enormous. When the fog drifts, the giant seems to move by itself.\n\nOften there are coloured rings around the head, called a glory. Tiny water drops send some sunlight back towards you and split it into colours.\n\nNow the strangest part. If you stand with friends, each of you sees the rings only around your own head!",
-      "adult": "In the 1730s a French and Spanish expedition was on a mountain in what is now Ecuador when the Sun broke through behind the group. Each person saw a shadow on the cloud with bright rings around its head. Then they compared notes and were amazed: everybody had seen the rings around their own head and nobody else's.\n\nTwo separate effects are at work. The first is the giant, called the Brocken spectre after a foggy German mountain. It is simply your shadow, stretching away through the mist. With nothing nearby to judge it by, the eye takes it for something distant and therefore huge.\n\nThe second is the glory, the set of coloured rings. Tiny droplets send sunlight back almost the way it came. That light is only strong close to the line that runs from the Sun through your eyes and onwards, which is exactly where the shadow of your head falls. Your friend's eyes are on a different line, so your friend gets a different set of rings.\n\nYou don't have to climb a mountain to see one. From a plane, sit on the side away from the Sun and look for the plane's shadow on the clouds below. If the clouds are made of small, even droplets, a small round rainbow may be travelling along with it.",
-      "deep_dive": "The spectre itself is simple geometry and psychology. A shadow in fog is not a flat picture but a dark tunnel running away from you, so its sides seem to draw together in the distance and give it an odd, triangular shape. Drops at many different distances carry pieces of it, which confuses the eye's sense of depth.\n\nThe glory is much harder. It is not a small rainbow. A rainbow is far wider and can be explained with rays that bend and bounce inside raindrops. A glory is only about 5 to 20 degrees across, red on the outside and blue on the inside, and simple rays cannot explain it. Light has to be treated as a wave.\n\nThe size of the rings depends on the droplets: the bigger the drops, the smaller the rings. Droplets with a radius of roughly 4 to 25 thousandths of a millimetre make most glories, and they look best when all the drops are nearly the same size. So the rings can tell a trained observer something about a cloud without touching it.\n\nPhysicists have been able to calculate a glory for about a century, using exact equations published by Gustav Mie. But a calculation is not the same as an explanation. In 1947 Hendrik van de Hulst proposed that light travels a short way along the surface of each drop. Later Moysés Nussenzveig and colleagues argued that most of the light comes from rays that pass just outside the drop and \"tunnel\" in, a strange trick that waves can do. He considered the problem solved in 2003. Others are more careful. The Hong Kong Observatory, for example, describes the mechanism as complicated and not yet fully understood.\n\nThe glory also changed physics by accident. Charles Wilson built a chamber to make clouds in the laboratory because he wanted to copy what he had seen on a mountain. It turned out to show the tracks of invisible particles, and it brought him a Nobel Prize."
+      "kids": "You are high on a mountain with a grown-up. The Sun is low behind you. In front of you there is fog.\n\nEek! A giant is standing in the fog! It has a rainbow ring around its head.\n\nYou wave. The giant waves too! It is only your shadow.\n\nThe fog is full of tiny water drops, and your shadow falls on them. It looks huge because fog plays tricks on your eyes. The little drops send colored light back to you. That makes the ring.",
+      "explorer": "The Brocken is a mountain in Germany that is wrapped in fog on more than 300 days a year. An old legend grew up there about a ghostly figure in the mist. It is called the Brocken spectre, and it is nothing but the walker's own shadow.\n\nYou need three things in a line: a low Sun behind you, yourself, and fog or cloud in front or below. The shadow then falls through the fog instead of onto flat ground. In fog there is nothing to compare it with, so your brain guesses that it is far away and enormous. When the fog drifts, the giant seems to move by itself.\n\nOften there are colored rings around the head, called a glory. Tiny water drops send some sunlight back toward you and split it into colors.\n\nNow the strangest part. If you stand with friends, each of you sees the rings only around your own head!",
+      "adult": "In the 1730s a French and Spanish expedition was on a mountain in what is now Ecuador when the Sun broke through behind the group. Each person saw a shadow on the cloud with bright rings around its head. Then they compared notes and were amazed: everybody had seen the rings around their own head and nobody else's.\n\nTwo separate effects are at work. The first is the giant, called the Brocken spectre after a foggy German mountain. It is simply your shadow, stretching away through the mist. With nothing nearby to judge it by, the eye takes it for something distant and therefore huge.\n\nThe second is the glory, the set of colored rings. Tiny droplets send sunlight back almost the way it came. That light is only strong close to the line that runs from the Sun through your eyes and onwards, which is exactly where the shadow of your head falls. Your friend's eyes are on a different line, so your friend gets a different set of rings.\n\nYou don't have to climb a mountain to see one. From a plane, sit on the side away from the Sun and look for the plane's shadow on the clouds below. If the clouds are made of small, even droplets, a small round rainbow may be traveling along with it.",
+      "deep_dive": "The spectre itself is simple geometry and psychology. A shadow in fog is not a flat picture but a dark tunnel running away from you, so its sides seem to draw together in the distance and give it an odd, triangular shape. Drops at many different distances carry pieces of it, which confuses the eye's sense of depth.\n\nThe glory is much harder. It is not a small rainbow. A rainbow is far wider and can be explained with rays that bend and bounce inside raindrops. A glory is only about 5 to 20 degrees across, red on the outside and blue on the inside, and simple rays cannot explain it. Light has to be treated as a wave.\n\nThe size of the rings depends on the droplets: the bigger the drops, the smaller the rings. Droplets with a radius of roughly 4 to 25 thousandths of a millimeter make most glories, and they look best when all the drops are nearly the same size. So the rings can tell a trained observer something about a cloud without touching it.\n\nPhysicists have been able to calculate a glory for about a century, using exact equations published by Gustav Mie. But a calculation is not the same as an explanation. In 1947 Hendrik van de Hulst proposed that light travels a short way along the surface of each drop. Later Moysés Nussenzveig and colleagues argued that most of the light comes from rays that pass just outside the drop and \"tunnel\" in, a strange trick that waves can do. He considered the problem solved in 2003. Others are more careful. The Hong Kong Observatory, for example, describes the mechanism as complicated and not yet fully understood.\n\nThe glory also changed physics by accident. Charles Wilson built a chamber to make clouds in the laboratory because he wanted to copy what he had seen on a mountain. It turned out to show the tracks of invisible particles, and it brought him a Nobel Prize."
     },
     "vi": {
       "kids": "Bạn cùng người lớn lên một ngọn núi cao. Mặt Trời ở thấp, ngay sau lưng bạn. Trước mặt là màn sương.\n\nỐi! Có một gã khổng lồ đứng trong sương! Quanh đầu gã có một vòng sáng như cầu vồng.\n\nBạn vẫy tay. Gã cũng vẫy tay! Hóa ra đó chỉ là cái bóng của bạn.\n\nSương gồm rất nhiều giọt nước tí hon, và bóng của bạn in lên đó. Cái bóng trông to đùng vì sương đánh lừa mắt ta. Còn những giọt nước nhỏ hắt ánh sáng nhiều màu về phía bạn, tạo thành vòng sáng.",
@@ -95,7 +95,7 @@
         "vi": "vầng hào quang"
       },
       "meaning": {
-        "en": "Coloured rings around the shadow of your head on fog or cloud.",
+        "en": "Colored rings around the shadow of your head on fog or cloud.",
         "vi": "Những vòng màu quanh bóng của đầu bạn trên sương hoặc mây."
       }
     },
@@ -138,27 +138,27 @@
     },
     {
       "question": {
-        "en": "Two friends stand side by side. Where does each one see the ring?",
-        "vi": "Hai người bạn đứng cạnh nhau. Mỗi người thấy vòng sáng ở đâu?"
+        "en": "Who is the giant in the fog?",
+        "vi": "Gã khổng lồ trong sương là ai?"
       },
       "choices": [
         {
-          "en": "Around both of their heads",
-          "vi": "Quanh đầu của cả hai bạn"
+          "en": "Your own shadow",
+          "vi": "Chính cái bóng của bạn"
         },
         {
-          "en": "Around their own head",
-          "vi": "Quanh đầu của chính mình"
+          "en": "A very tall climber",
+          "vi": "Một nhà leo núi rất cao"
         },
         {
-          "en": "Around the Sun",
-          "vi": "Quanh Mặt Trời"
+          "en": "A bear standing up",
+          "vi": "Một con gấu đứng thẳng"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "why": {
-        "en": "The drops send the light back to your own eyes, so everyone gets their own ring.",
-        "vi": "Giọt nước hắt ánh sáng về đúng mắt bạn, nên mỗi người có một vòng riêng."
+        "en": "The Sun behind you throws your shadow onto the fog in front. Wave, and the giant waves back!",
+        "vi": "Mặt Trời sau lưng in bóng bạn lên màn sương phía trước. Bạn vẫy tay, gã khổng lồ cũng vẫy lại!"
       }
     }
   ],

@@ -11,6 +11,22 @@
     "en": "Left or right? For dogs the direction of a wag makes a difference.",
     "vi": "Trái hay phải? Với chó, hướng vẫy đuôi cũng có khác biệt."
   },
+  "search": {
+    "en": [
+      "happy",
+      "left and right",
+      "strange dog",
+      "robot dog",
+      "petting a dog"
+    ],
+    "vi": [
+      "vui",
+      "trái phải",
+      "chó lạ",
+      "vuốt ve chó",
+      "chó robot"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {
@@ -48,7 +64,7 @@
       "kids": "You come home. The dog runs to the door, and its tail goes swish, swish, swish! Hello, hello!\n\nA dog talks with its body, and the tail helps.\n\nA loose, wide wag often means: I am glad! But a dog may also wag when it is scared or cross. Then its body looks stiff, or the tail hangs low.\n\nSo look at the whole dog, not only the tail. Before you pet a dog you do not know, ask its person first. If you may, move slowly and gently.",
       "explorer": "A dog hardly ever wags its tail when it is alone. A wag is a message to somebody.\n\nWhat does it say? That depends. A loose tail at middle height usually goes with a friendly mood. A tail held high can mean: I am important. A low tail, or one between the legs, shows fear. A wag can even be a warning before a bite. That is why you should look at the ears, mouth and body as well.\n\nEven the side matters. Italian researchers filmed dogs. When a dog saw its owner, the tail swung a little more to its right. When it saw a threatening dog, it swung more to the left. The two halves of the brain steer the two sides.\n\nDogs also wag much more than their wild relatives. Perhaps people liked waggers best and kept them. Perhaps wagging simply came along when dogs grew tame. Scientists are still puzzling over that.",
       "adult": "We think we understand a wagging tail. In fact it has been studied surprisingly little.\n\nOne thing is well established: it is a social signal. Dogs seldom wag when nobody is there. The mood behind it varies, though. Joy is one possibility, uncertainty, fear and threat are others. Height, speed and the rest of the body tell more than the wag alone.\n\nA group around Giorgio Vallortigara discovered something odd in 2007. Dogs that saw their owner wagged more strongly to the right. At the sight of a dog in a threatening pose, the swing shifted to the left. In 2013 the researchers showed 43 dogs videos of others wagging. With tails swinging left, the watching dogs' hearts beat faster and they seemed more anxious. Whether the wagging dog wants to say anything with this is a different question. It may simply be a by-product of the way the brain is divided.\n\nAnd why do dogs wag more than their wild relatives? A review from 2024 offers two ideas. Either wagging came along when people chose the tamest animals, or people liked the rhythm and preferred dogs that wagged a lot. Both are hypotheses, and the authors ask for tests.\n\nFor everyday life a simple rule follows. A wag is an invitation to look more closely, not a promise. Anyone who wants to stroke a strange dog should ask first.",
-      "deep_dive": "In a Siberian experiment foxes were bred for one quality alone: they had to be tame. After 40 generations the animals came up to people, and their bodies had changed as well. The foxes had more curled tails and wagged them, although no one had selected for that.\n\nThis is one of two paths described by Silvia Leonetti, Andrea Ravignani and colleagues in 2024. Genes that make an animal gentle might also influence how the tail develops. Wagging would then be a passenger. The second path runs through our own ears and eyes. Human brains enjoy even, repeated beats. Early dog keepers may have favoured animals with a lively, regular wag, perhaps without noticing. Nobody has yet tested either idea properly, and they do not exclude each other.\n\nWhat happens at the other end, in the dog that is watching? The Italian studies on the left and right halves of the brain are elegant, but they are not the last word. In a Canadian experiment a life-size robot dog wagged in a park. Many more dogs walked up to it without stopping when its tail swung to the left. That seems to be the opposite of the Italian result. The methods differ so much that the two are hard to compare: one measured heartbeats, the other only whether dogs stopped.\n\nNew technology may help. In 2022 a team followed the tip of the tail by computer while dogs spent time with people on three days. Each dog had its own style, as steady as handwriting. From day to day the wag shifted to the right. Perhaps this is how growing trust looks.\n\nOne practical point comes from the same field. A dog with a very short tail is harder to read. Other dogs approach a long wagging tail more readily than a short one. Whoever removes part of a tail, says one of the researchers, takes away part of the dog's language."
+      "deep_dive": "In a Siberian experiment foxes were bred for one quality alone: they had to be tame. After 40 generations the animals came up to people, and their bodies had changed as well. The foxes had more curled tails and wagged them, although no one had selected for that.\n\nThis is one of two paths described by Silvia Leonetti, Andrea Ravignani and colleagues in 2024. Genes that make an animal gentle might also influence how the tail develops. Wagging would then be a passenger. The second path runs through our own ears and eyes. Human brains enjoy even, repeated beats. Early dog keepers may have favored animals with a lively, regular wag, perhaps without noticing. Nobody has yet tested either idea properly, and they do not exclude each other.\n\nWhat happens at the other end, in the dog that is watching? The Italian studies on the left and right halves of the brain are elegant, but they are not the last word. In a Canadian experiment a life-size robot dog wagged in a park. Many more dogs walked up to it without stopping when its tail swung to the left. That seems to be the opposite of the Italian result. The methods differ so much that the two are hard to compare: one measured heartbeats, the other only whether dogs stopped.\n\nNew technology may help. In 2022 a team followed the tip of the tail by computer while dogs spent time with people on three days. Each dog had its own style, as steady as handwriting. From day to day the wag shifted to the right. Perhaps this is how growing trust looks.\n\nOne practical point comes from the same field. A dog with a very short tail is harder to read. Other dogs approach a long wagging tail more readily than a short one. Whoever removes part of a tail, says one of the researchers, takes away part of the dog's language."
     },
     "vi": {
       "kids": "Bạn về đến nhà. Chú chó chạy ra cửa, cái đuôi phe phẩy, phe phẩy! Xin chào, xin chào!\n\nChó không biết nói, nên nó nói bằng cơ thể. Cái đuôi là một phần trong đó.\n\nĐuôi vẫy rộng và mềm thường có nghĩa: tớ vui lắm! Nhưng chó cũng có thể vẫy đuôi khi sợ hoặc bực. Lúc đó người nó trông cứng đờ, hoặc đuôi cụp xuống.\n\nVậy hãy nhìn cả chú chó, đừng chỉ nhìn cái đuôi. Muốn vuốt ve chú chó lạ, bạn phải hỏi chủ của nó trước. Nếu được, hãy làm chậm và nhẹ nhàng.",
@@ -134,7 +150,7 @@
           "vi": "Hỏi chủ của nó"
         },
         {
-          "en": "Run towards it",
+          "en": "Run toward it",
           "vi": "Chạy ùa tới"
         }
       ],

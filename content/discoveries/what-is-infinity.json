@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "A hotel has endless rooms, and every room is full. One more guest arrives. What can the hotel do?",
-      "vi": "Một khách sạn có vô số phòng, và phòng nào cũng có người. Thêm một người khách tới. Làm thế nào bây giờ?"
+      "en": "1, 2, 3, 4... and 2, 4, 6, 8... Both rows of numbers go on forever. Which row has more numbers in it?",
+      "vi": "Dãy 1, 2, 3, 4... và dãy 2, 4, 6, 8... đều dài mãi mãi. Dãy nào có nhiều số hơn?"
     },
     "choices": [
       {
-        "en": "Everyone moves up one room",
-        "vi": "Mọi người chuyển sang phòng kế tiếp"
+        "en": "Neither, they are equal",
+        "vi": "Hai dãy nhiều bằng nhau"
       },
       {
-        "en": "Nothing, the guest must leave",
-        "vi": "Đành chịu, người khách phải đi"
+        "en": "The first, it has twice as many",
+        "vi": "Dãy đầu, nhiều gấp đôi"
       },
       {
-        "en": "Send the guest to the last room",
-        "vi": "Mời khách vào phòng cuối cùng"
+        "en": "The second, it gets bigger faster",
+        "vi": "Dãy sau, vì số lớn nhanh hơn"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "Room 1 goes to 2, room 2 goes to 3, and so on. Room 1 is now free! There is no last room, so nobody is left out.",
-      "vi": "Khách phòng 1 sang phòng 2, phòng 2 sang phòng 3, cứ thế mãi. Phòng 1 trống rồi! Không có phòng cuối cùng nên chẳng ai bị thiếu chỗ."
+      "en": "Pair 1 with 2, 2 with 4, 3 with 6. Every number finds a partner, and you never run out. Infinity breaks our usual rules!",
+      "vi": "Hãy ghép 1 với 2, 2 với 4, 3 với 6. Số nào cũng có bạn ghép đôi, chẳng bao giờ thiếu. Vô cực không theo những quy tắc ta vẫn quen!"
     }
   },
   "body": {

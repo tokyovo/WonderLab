@@ -11,44 +11,63 @@
     "en": "Two green lights in the dark, and nobody has switched them on.",
     "vi": "Hai đốm sáng xanh trong đêm, mà chẳng ai bật đèn cả."
   },
+  "search": {
+    "en": [
+      "dark",
+      "night",
+      "green",
+      "torch",
+      "flash photo",
+      "reindeer",
+      "crocodile"
+    ],
+    "vi": [
+      "bóng tối",
+      "ban đêm",
+      "đèn pin",
+      "đèn flash",
+      "tuần lộc",
+      "cá sấu"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {
-      "en": "A dark cat on a garden fence at night. Its eyes shine bright green in the beam of a torch",
+      "en": "A dark cat on a garden fence at night. Its eyes shine bright green in the beam of a flashlight",
       "vi": "Con mèo sẫm màu ngồi trên hàng rào ban đêm. Mắt nó sáng xanh lục trong luồng sáng đèn pin"
     }
   },
   "guess": {
     "question": {
-      "en": "Where does the light in a cat's shining eyes come from?",
-      "vi": "Ánh sáng trong mắt mèo từ đâu mà có?"
+      "en": "Reindeer have a mirror at the back of their eyes, just as cats do. What happens to it in the dark winter?",
+      "vi": "Đáy mắt tuần lộc cũng có một tấm gương như mắt mèo. Mùa đông tối tăm, tấm gương ấy ra sao?"
     },
     "choices": [
       {
-        "en": "From a small fire that burns in the eye",
-        "vi": "Từ một ngọn lửa nhỏ cháy ở trong mắt"
+        "en": "It goes dull and stops working",
+        "vi": "Mờ đi và không dùng được nữa"
       },
       {
-        "en": "From milk the cat drank",
-        "vi": "Từ sữa mèo đã uống"
+        "en": "It turns from gold to blue",
+        "vi": "Đổi từ vàng sang xanh lam"
       },
       {
-        "en": "From outside, and it bounces back",
-        "vi": "Từ bên ngoài, rồi dội ngược lại"
+        "en": "It grows to twice its size",
+        "vi": "To lên gấp đôi"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "There is a kind of mirror at the back of the eye.",
-      "vi": "Ở đáy mắt có một thứ giống như tấm gương."
+      "en": "In summer the mirror is gold, and in the dark winter it is blue. A mirror like this throws light back, and that is why a cat's eyes shine.",
+      "vi": "Mùa hè tấm gương màu vàng óng, mùa đông màu xanh lam. Tấm gương như thế hắt ánh sáng trở lại, nên mắt mèo mới sáng lên."
     }
   },
   "body": {
     "en": {
-      "kids": "The garden is dark. You switch on a torch. Ooh! Two bright eyes! It is only the cat.\n\nDo cats have lamps in their eyes? No. In a room with no light at all, their eyes do not shine.\n\nBut at the back is a shiny layer, like a little mirror. The light of your torch goes in, hits the mirror and comes back out.\n\nThe mirror helps the cat. It gets to use the light twice. So a cat can see well when we only see black shapes.",
+      "kids": "The garden is dark. You switch on a flashlight. Ooh! Two bright eyes! It is only the cat.\n\nDo cats have lamps in their eyes? No. In a room with no light at all, their eyes do not shine.\n\nBut at the back is a shiny layer, like a little mirror. The light of your flashlight goes in, hits the mirror and comes back out.\n\nThe mirror helps the cat. It gets to use the light twice. So a cat can see well when we only see black shapes.",
       "explorer": "A cat's eyes do not make light. They send it back.\n\nAt the back of every eye lies the retina. Its cells catch light and report to the brain. In our eyes, light that slips past them is mostly lost. In a cat, a shiny layer waits behind the retina. It is called the tapetum lucidum, which is Latin for something like \"bright tapestry\". It throws the light back, and the cells get a second chance.\n\nSome of the light misses again and leaves the eye through the pupil. That is the glow we see.\n\nThe mirror has a price. The picture becomes a little blurred. That matters less at night than finding a mouse at all.\n\nDogs, cows and crocodiles have such mirrors too. We do not. The red eyes in some photos have another cause: there the flash lights up the blood vessels at the back of the eye.",
-      "adult": "In ancient Egypt people are said to have believed that a cat's eyes store the light of the evening sun. The truth is hardly less charming. Behind the retina, cats have a mirror.\n\nIt consists of 15 to 20 layers of flat cells, filled with tiny rods in neat rows. The rods contain zinc and riboflavin, a B vitamin. Because they lie so evenly, light waves thrown back by different layers strengthen each other, much as they do in a soap bubble. The colour changes with angle and age: kittens' eyes often shine blue, those of adult cats yellow, orange or green.\n\nFor the cat this is a gain. Light that was not caught on the way in passes the sensory cells a second time. How much this improves vision is hard to measure. Doubling is often mentioned, but the biologist Nathan Lents says plainly that such experiments are very difficult and that we do not know exactly.\n\nThere is a cost too. The returning light does not land on precisely the same spot, so the image loses sharpness. Animals that live by day usually do without the mirror, and humans are among them. In flash photos our pupils sometimes look red, but that is the colour of blood vessels.\n\nA mirror needs light. In complete darkness a cat sees nothing, and its eyes do not glow either.",
-      "deep_dive": "Look into the eye of a cow, a crocodile, a spider and a cat by torchlight, and all of them shine. You might think they inherited the mirror from a common ancestor. The materials say otherwise. Cats use rods with zinc and riboflavin, cows have layers of collagen fibres, crocodiles have crystals of guanine, and some fish use fats. The mirror has been invented many times, and lost many times as well.\n\nThis makes sense if you look at how the vertebrate eye is built. Its light-sensitive cells point backwards, away from the incoming light. A part of the light passes through without being caught. Whoever hunts at night can put a reflector behind them. Whoever is active by day has light enough and gains sharpness without one. Nathan Lents puts it like this: when a line of animals lives by night for a long time, the layer often evolves, and when it lives by day, it tends to disappear.\n\nA remarkable case lives in the Arctic. In summer the mirror of a reindeer is golden, in the dark winter it is blue. The blue version reflects less light out of the eye and scatters more of it inside. That makes the picture blurry but uses the dim light better. In 2013 a team that included Glen Jeffery described this change. Later the researchers found reindeer near street lamps whose eyes had got stuck in between, at green. They blame the artificial light.\n\nBack to the cat. Reflected light shows up best when the lamp is close to your own eyes, because the mirror sends much of it back to where it came from. This is why headlights and a torch held at your forehead work so well, and why somebody standing to one side sees little. People use it to find animals at night. The colour gives a first hint of the species, but only a hint, because it changes with the angle."
+      "adult": "In ancient Egypt people are said to have believed that a cat's eyes store the light of the evening sun. The truth is hardly less charming. Behind the retina, cats have a mirror.\n\nIt consists of 15 to 20 layers of flat cells, filled with tiny rods in neat rows. The rods contain zinc and riboflavin, a B vitamin. Because they lie so evenly, light waves thrown back by different layers strengthen each other, much as they do in a soap bubble. The color changes with angle and age: kittens' eyes often shine blue, those of adult cats yellow, orange or green.\n\nFor the cat this is a gain. Light that was not caught on the way in passes the sensory cells a second time. How much this improves vision is hard to measure. Doubling is often mentioned, but the biologist Nathan Lents says plainly that such experiments are very difficult and that we do not know exactly.\n\nThere is a cost too. The returning light does not land on precisely the same spot, so the image loses sharpness. Animals that live by day usually do without the mirror, and humans are among them. In flash photos our pupils sometimes look red, but that is the color of blood vessels.\n\nA mirror needs light. In complete darkness a cat sees nothing, and its eyes do not glow either.",
+      "deep_dive": "Look into the eye of a cow, a crocodile, a spider and a cat by torchlight, and all of them shine. You might think they inherited the mirror from a common ancestor. The materials say otherwise. Cats use rods with zinc and riboflavin, cows have layers of collagen fibers, crocodiles have crystals of guanine, and some fish use fats. The mirror has been invented many times, and lost many times as well.\n\nThis makes sense if you look at how the vertebrate eye is built. Its light-sensitive cells point backwards, away from the incoming light. A part of the light passes through without being caught. Whoever hunts at night can put a reflector behind them. Whoever is active by day has light enough and gains sharpness without one. Nathan Lents puts it like this: when a line of animals lives by night for a long time, the layer often evolves, and when it lives by day, it tends to disappear.\n\nA remarkable case lives in the Arctic. In summer the mirror of a reindeer is golden, in the dark winter it is blue. The blue version reflects less light out of the eye and scatters more of it inside. That makes the picture blurry but uses the dim light better. In 2013 a team that included Glen Jeffery described this change. Later the researchers found reindeer near street lamps whose eyes had got stuck in between, at green. They blame the artificial light.\n\nBack to the cat. Reflected light shows up best when the lamp is close to your own eyes, because the mirror sends much of it back to where it came from. This is why headlights and a flashlight held at your forehead work so well, and why somebody standing to one side sees little. People use it to find animals at night. The color gives a first hint of the species, but only a hint, because it changes with the angle."
     },
     "vi": {
       "kids": "Trong vườn tối om. Bạn bật đèn pin. Ồ! Hai con mắt sáng rực nhìn lại bạn. Chỉ là con mèo thôi!\n\nMắt mèo có đèn sao? Không đâu. Trong căn phòng không có chút ánh sáng nào, mắt mèo cũng không sáng.\n\nNhưng ở đáy mắt có một lớp bóng loáng, giống tấm gương nhỏ. Ánh đèn pin của bạn đi vào, gặp gương rồi dội trở ra.\n\nTấm gương ấy giúp mèo. Nó được dùng ánh sáng hai lần. Vì vậy mèo nhìn rõ trong khi ta chỉ thấy những bóng đen.",
@@ -58,7 +77,7 @@
     }
   },
   "didYouKnow": {
-    "en": "A reindeer's eye mirror changes colour. In summer it is gold, and in the dark winter it is blue.",
+    "en": "A reindeer's eye mirror changes color. In summer it is gold, and in the dark winter it is blue.",
     "vi": "Tấm gương trong mắt tuần lộc biết đổi màu. Mùa hè màu vàng óng, mùa đông tối tăm màu xanh lam."
   },
   "words": [
@@ -121,27 +140,27 @@
     },
     {
       "question": {
-        "en": "What does a reindeer's eye mirror do in winter?",
-        "vi": "Mùa đông, tấm gương trong mắt tuần lộc thế nào?"
+        "en": "How does the mirror in its eyes help a cat?",
+        "vi": "Tấm gương trong mắt giúp gì cho mèo?"
       },
       "choices": [
         {
-          "en": "It falls out",
-          "vi": "Rụng mất"
+          "en": "It can look at itself",
+          "vi": "Giúp mèo soi được mặt mình"
         },
         {
-          "en": "It turns blue",
-          "vi": "Chuyển màu xanh lam"
+          "en": "It keeps the eyes warm",
+          "vi": "Giữ ấm cho đôi mắt"
         },
         {
-          "en": "It freezes hard",
-          "vi": "Đóng băng cứng ngắc"
+          "en": "It can use the light twice",
+          "vi": "Dùng ánh sáng được hai lần"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "why": {
-        "en": "Blue helps it to use the weak winter light.",
-        "vi": "Màu xanh giúp nó tận dụng ánh sáng yếu của mùa đông."
+        "en": "Light goes in, hits the mirror and comes back. So a cat sees well when we only see black shapes.",
+        "vi": "Ánh sáng đi vào, gặp gương rồi dội lại. Vì vậy mèo nhìn rõ trong khi ta chỉ thấy những bóng đen."
       }
     }
   ],

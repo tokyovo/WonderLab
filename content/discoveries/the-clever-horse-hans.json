@@ -1,0 +1,191 @@
+{
+  "slug": "the-clever-horse-hans",
+  "category": "strange",
+  "color": "berry",
+  "icon": "🐴",
+  "title": {
+    "en": "The clever horse Hans",
+    "vi": "Chú ngựa Hans thông minh"
+  },
+  "hook": {
+    "en": "A horse in Berlin does sums with its hoof. How does it really know the answer?",
+    "vi": "Ở Berlin có chú ngựa làm toán bằng móng. Thật ra làm sao chú biết đáp án?"
+  },
+  "search": {
+    "en": [
+      "math",
+      "counting",
+      "smart animals",
+      "Berlin",
+      "Germany",
+      "trick"
+    ],
+    "vi": [
+      "làm toán",
+      "đếm số",
+      "động vật",
+      "Berlin",
+      "nước Đức"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An old black-and-white photo: a big dark horse stands in a yard while a man in a hat holds up a small card in front of it",
+      "vi": "Bức ảnh đen trắng ngày xưa: một con ngựa lớn sẫm màu đứng trong sân, trước mặt nó là một người đàn ông đội mũ đang giơ tấm thẻ nhỏ"
+    },
+    "credit": "From Karl Krall, Denkende Tiere (1912)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hans_mit_Photographien.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "How did the horse Hans find the right answer?",
+      "vi": "Chú ngựa Hans tìm ra đáp án đúng bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "He did the sum",
+        "vi": "Chú tự làm tính"
+      },
+      {
+        "en": "Someone whispered it to him",
+        "vi": "Có người thì thầm cho chú"
+      },
+      {
+        "en": "He watched the people",
+        "vi": "Chú quan sát con người"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Hans saw tiny movements that people did not know they were making.",
+      "vi": "Hans thấy những cử động nhỏ xíu mà chính người ta không biết mình đang làm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "\"Hans, what is two plus three?\" The horse taps with his hoof: one, two, three, four, five. Then he stops. Right! People are amazed.\n\nBut then a researcher asks something that nobody there knows. Now Hans keeps getting it wrong.\n\nHans could not do sums. He looked closely at the people. When he reached the right number, they moved their heads a tiny bit. For Hans, that meant: stop! Then he got a carrot.\n\nNobody had cheated. Nobody had noticed the sign. Only Hans had!",
+      "explorer": "Hans belonged to Wilhelm von Osten, a retired teacher in Berlin. For years, he taught the horse like a schoolchild, with a board, numbers and patience. There were bread and carrots as a reward, and never a whip. People could watch for free. In 1904, thirteen experts looked for a trick and did not find one.\n\nThen the researcher Oskar Pfungst tested Hans. He showed the horse number cards. When the people knew the number, 98 out of 100 answers were right. When nobody could see the card, it was only 8 out of 100.\n\nNext, Hans was given large blinders beside his eyes. As soon as he could no longer see the person asking, he was lost. So the answer did not come from his head. It came from the people!\n\nWhoever asked bent forward a little and looked at the hoof. At the right number, the head went up slightly. Hans was a master at watching.",
+      "adult": "The movement was hard to believe. According to Pfungst's calculations, von Osten's head moved by a fifth of a millimeter at most. That is about as thick as two sheets of paper. Hans saw it anyway.\n\nPfungst then played the horse himself. Twenty-five people stood next to him and thought of a number, and he tapped with his hand until he believed he saw the sign. It often worked, even with small children. And when he told people the secret, many could hardly hold the movement back. Our bodies talk along, whether we want them to or not.\n\nFor von Osten, it was bitter. He had truly believed in his pupil. When the first tests failed, he was astonished and furious with the horse. He never accepted the explanation. You can feel for him: he had been wrong, but he had not lied.\n\nAt home, you can try it as a game. One person thinks of a number from one to ten. Another taps slowly on the table and watches the face. Do the eyebrows move? Does the person breathe out? Afterward, ask your child, \"Was Hans stupid, then?\" Many children find a good answer on their own. He could not do sums, but he could read people better than people can.",
+      "deep_dive": "Why is an old horse still in textbooks today? Because he showed how easily a test can fool the tester. The person asking knows the answer, gives it away without wanting to, and is then amazed at how clever the other one is. Researchers call this the Clever Hans effect.\n\nIt turns up in many places. In a study published in 2011, eighteen dogs that search for drugs or explosives went through rooms with their handlers. Nothing was hidden there, not in a single room. But some of the handlers' instructions said that a paper mark showed where a scent was. Altogether, the teams reported a find 225 times. In the rooms with marks, they did so more often at the mark than elsewhere. The dogs may have reacted to their people, or the people may have seen what they expected.\n\nThat is why there are blind tests. The person asking must not know the right answer. With medicines, it is best if neither the patients nor the doctors know who is getting the real pill. With animals, a screen often helps, or a computer that asks the questions.\n\nPfungst's work was careful, but it was not perfect either. Critics say that he should also have led Hans to wrong answers on purpose, with the help of the sign. That would have been an even stronger proof. And one horse is only one horse. The experiments do not say that animals cannot understand numbers at all. Other researchers have tested that since, with better methods and with many kinds of animals.\n\nVon Osten died in 1909. Hans went to new owners and was later taken as an army horse in the First World War. What exactly became of him is not certain. It is a sad end for an animal that had been so attentive.\n\nPerhaps the best thing about the story is a change of view. The experts had asked, \"Can this horse think like a person?\" The better question was, \"What can this horse do that we cannot?\""
+    },
+    "vi": {
+      "kids": "\"Hans ơi, hai cộng ba là mấy?\" Chú ngựa gõ móng: một, hai, ba, bốn, năm. Rồi chú dừng lại. Đúng rồi! Ai cũng kinh ngạc.\n\nNhưng rồi một nhà nghiên cứu hỏi một điều mà không ai ở đó biết. Lần này Hans cứ trả lời sai.\n\nHans không biết làm toán. Chú nhìn người ta rất kỹ. Khi chú gõ đến con số đúng, đầu họ nhúc nhích một chút xíu. Với Hans, thế nghĩa là: dừng lại! Rồi chú được thưởng cà rốt.\n\nKhông ai gian lận cả. Chẳng ai nhận ra dấu hiệu ấy. Chỉ có Hans thấy!",
+      "explorer": "Hans là ngựa của ông Wilhelm von Osten, một thầy giáo về hưu ở Berlin. Suốt nhiều năm, ông dạy chú như dạy học trò, có bảng, có số và rất kiên nhẫn. Phần thưởng là bánh mì và cà rốt, không bao giờ dùng roi. Ai cũng được xem miễn phí. Năm 1904, mười ba chuyên gia tìm xem có mánh khóe gì không, nhưng chẳng thấy gì.\n\nSau đó nhà nghiên cứu Oskar Pfungst kiểm tra Hans. Ông cho chú xem những tấm thẻ có số. Khi người ta biết con số, 98 trên 100 câu trả lời là đúng. Khi không ai nhìn thấy thẻ, chỉ còn 8 trên 100.\n\nTiếp theo, Hans được đeo hai miếng che lớn bên mắt. Hễ không còn thấy người hỏi là chú chịu thua. Vậy đáp án không đến từ đầu chú. Nó đến từ con người!\n\nNgười hỏi hơi cúi về phía trước để nhìn móng ngựa. Đến đúng con số, đầu họ khẽ ngẩng lên. Hans là bậc thầy quan sát.",
+      "adult": "Cử động ấy nhỏ đến khó tin. Theo tính toán của Pfungst, đầu ông von Osten chỉ nhúc nhích nhiều nhất một phần năm milimét. Chừng đó chỉ bằng độ dày của hai tờ giấy. Vậy mà Hans vẫn thấy.\n\nRồi Pfungst tự mình đóng vai con ngựa. Hai mươi lăm người lần lượt đứng cạnh ông và nghĩ đến một con số, còn ông gõ tay cho đến khi tin rằng mình thấy dấu hiệu. Cách này thường thành công, ngay cả với trẻ nhỏ. Và khi ông tiết lộ bí mật, nhiều người vẫn khó mà kìm được cử động ấy. Cơ thể chúng ta cứ nói chen vào, dù ta có muốn hay không.\n\nVới ông von Osten, đó là điều cay đắng. Ông thật lòng tin vào học trò của mình. Khi những lần thử đầu tiên thất bại, ông sửng sốt và nổi giận với chú ngựa. Ông không bao giờ chấp nhận lời giải thích ấy. Ta có thể thông cảm với ông: ông đã nhầm, nhưng ông không nói dối.\n\nỞ nhà, bạn có thể thử như một trò chơi. Một người nghĩ đến một số từ một đến mười. Người kia gõ chậm rãi lên bàn và quan sát nét mặt. Lông mày có nhúc nhích không? Người ấy có thở phào không? Sau đó hãy hỏi con: \"Vậy Hans có ngốc không?\" Nhiều trẻ tự tìm được câu trả lời hay. Chú không biết làm toán, nhưng chú đọc được con người giỏi hơn chính con người.",
+      "deep_dive": "Vì sao một chú ngựa ngày xưa đến nay vẫn có mặt trong sách giáo khoa? Vì chú cho thấy một cuộc thử dễ đánh lừa chính người thử đến mức nào. Người hỏi biết đáp án, vô tình để lộ ra, rồi lại kinh ngạc vì đối phương thông minh quá. Các nhà nghiên cứu gọi đó là hiệu ứng Hans thông minh.\n\nHiệu ứng này xuất hiện ở nhiều nơi. Trong một nghiên cứu công bố năm 2011, mười tám chú chó chuyên tìm ma túy hoặc chất nổ cùng người dắt đi qua các căn phòng. Ở đó không giấu gì cả, không một phòng nào. Nhưng với một số phòng, người dắt được dặn rằng có một mảnh giấy đánh dấu chỗ có mùi. Tổng cộng, các đội báo tìm thấy 225 lần. Ở những phòng có đánh dấu, họ báo ngay tại mảnh giấy nhiều hơn ở chỗ khác. Có thể chó đã phản ứng theo người của mình, cũng có thể người dắt đã thấy điều mà họ chờ đợi.\n\nVì thế mới có những cuộc thử \"mù\". Người hỏi không được biết đáp án đúng. Với thuốc men, tốt nhất là cả bệnh nhân lẫn bác sĩ đều không biết ai được uống thuốc thật. Với động vật, một tấm màn che thường có ích, hoặc một chiếc máy tính đặt câu hỏi thay người.\n\nCông trình của Pfungst rất cẩn thận, nhưng cũng chưa hoàn hảo. Những người phê bình nói rằng đáng lẽ ông nên dùng chính dấu hiệu ấy để cố ý dẫn Hans đến câu trả lời sai. Đó sẽ là bằng chứng mạnh hơn nữa. Hơn nữa, một con ngựa cũng chỉ là một con ngựa. Những thí nghiệm này không nói rằng động vật hoàn toàn không hiểu con số. Từ đó đến nay, các nhà nghiên cứu khác đã kiểm tra điều ấy bằng phương pháp tốt hơn, với nhiều loài vật.\n\nÔng von Osten mất năm 1909. Hans về tay những chủ mới, rồi bị đưa vào quân đội làm ngựa chiến trong Chiến tranh thế giới thứ nhất. Số phận chú sau đó ra sao thì không ai biết chắc. Đó là cái kết buồn cho một con vật chăm chú đến thế.\n\nCó lẽ điều đẹp nhất trong câu chuyện này là sự thay đổi cách nhìn. Các chuyên gia đã hỏi: \"Con ngựa này có biết suy nghĩ như con người không?\" Câu hỏi hay hơn là: \"Con ngựa này làm được điều gì mà chúng ta không làm được?\""
+    }
+  },
+  "didYouKnow": {
+    "en": "The researcher Oskar Pfungst played the horse himself. He tapped with his hand and watched people. It often worked!",
+    "vi": "Nhà nghiên cứu Oskar Pfungst đã tự mình đóng vai con ngựa. Ông gõ tay và quan sát mọi người. Cách này thường thành công!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "hoof",
+        "vi": "móng guốc"
+      },
+      "meaning": {
+        "en": "The hard foot of a horse.",
+        "vi": "Phần cứng ở bàn chân ngựa."
+      }
+    },
+    {
+      "term": {
+        "en": "signal",
+        "vi": "dấu hiệu"
+      },
+      "meaning": {
+        "en": "Something that tells you what to do.",
+        "vi": "Điều cho bạn biết phải làm gì."
+      }
+    },
+    {
+      "term": {
+        "en": "expert",
+        "vi": "chuyên gia"
+      },
+      "meaning": {
+        "en": "Someone who knows a lot about one subject.",
+        "vi": "Người biết rất nhiều về một lĩnh vực."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "When did Hans keep getting it wrong?",
+        "vi": "Khi nào Hans cứ trả lời sai?"
+      },
+      "choices": [
+        {
+          "en": "When nobody knew the answer",
+          "vi": "Khi không ai biết đáp án"
+        },
+        {
+          "en": "When it was raining outside",
+          "vi": "Khi ngoài trời đổ mưa"
+        },
+        {
+          "en": "When he was given a carrot",
+          "vi": "Khi chú được cho cà rốt"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Then nobody could give him the sign.",
+        "vi": "Khi ấy không ai cho chú dấu hiệu được."
+      }
+    },
+    {
+      "question": {
+        "en": "What did the researcher Pfungst do himself?",
+        "vi": "Nhà nghiên cứu Pfungst đã tự mình làm gì?"
+      },
+      "choices": [
+        {
+          "en": "He rode Hans to school",
+          "vi": "Cưỡi Hans đến trường"
+        },
+        {
+          "en": "He played the horse",
+          "vi": "Đóng vai con ngựa"
+        },
+        {
+          "en": "He hid all the carrots",
+          "vi": "Giấu hết cà rốt"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "He tapped with his hand until he saw the sign.",
+        "vi": "Ông gõ tay cho đến khi thấy dấu hiệu."
+      }
+    }
+  ],
+  "related": [
+    "how-dowsing-fools-us",
+    "how-ouija-boards-move",
+    "why-we-feel-watched"
+  ],
+  "sources": [
+    {
+      "title": "Oskar Pfungst: Clever Hans (1911), Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33936/pg33936-images.html"
+    },
+    {
+      "title": "Lit and others 2011: Handler beliefs affect scent detection dog outcomes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3078300/"
+    },
+    {
+      "title": "Wikipedia: Clever Hans",
+      "url": "https://en.wikipedia.org/wiki/Clever_Hans"
+    },
+    {
+      "title": "Wikipedia: Oskar Pfungst",
+      "url": "https://en.wikipedia.org/wiki/Oskar_Pfungst"
+    }
+  ]
+}

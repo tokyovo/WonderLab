@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "An elephant's trunk is really two body parts grown together. Which two?",
-      "vi": "Vòi voi thật ra là hai bộ phận cơ thể nhập làm một. Đó là gì?"
+      "en": "How many bones are in an elephant's trunk?",
+      "vi": "Trong vòi voi có bao nhiêu cái xương?"
     },
     "choices": [
       {
-        "en": "Its nose and its upper lip",
-        "vi": "Mũi và môi trên"
+        "en": "About a hundred",
+        "vi": "Khoảng một trăm"
       },
       {
-        "en": "Its tongue and its lower chin",
-        "vi": "Lưỡi và cằm dưới"
+        "en": "Exactly two",
+        "vi": "Đúng hai cái"
       },
       {
-        "en": "Its neck and one extra arm",
-        "vi": "Cổ và một cánh tay thừa"
+        "en": "None at all",
+        "vi": "Không có cái nào"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "Nose and lip join long before the elephant is born. There is not a single bone inside.",
-      "vi": "Mũi và môi dính liền từ rất lâu trước khi voi chào đời. Bên trong không có cái xương nào."
+      "en": "The trunk is full of muscles, so it can bend every way.",
+      "vi": "Vòi toàn là cơ, nên uốn được về mọi phía."
     }
   },
   "body": {
@@ -117,27 +117,27 @@
   "quiz": [
     {
       "question": {
-        "en": "How many bones are in an elephant's trunk?",
-        "vi": "Trong vòi voi có bao nhiêu cái xương?"
+        "en": "An elephant's trunk is really two body parts grown together. Which two?",
+        "vi": "Vòi voi thật ra là hai bộ phận cơ thể nhập làm một. Đó là gì?"
       },
       "choices": [
         {
-          "en": "About a hundred",
-          "vi": "Khoảng một trăm"
+          "en": "Its nose and its upper lip",
+          "vi": "Mũi và môi trên"
         },
         {
-          "en": "Exactly two",
-          "vi": "Đúng hai cái"
+          "en": "Its tongue and its lower chin",
+          "vi": "Lưỡi và cằm dưới"
         },
         {
-          "en": "None",
-          "vi": "Không có cái nào"
+          "en": "Its neck and one extra arm",
+          "vi": "Cổ và một cánh tay thừa"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "why": {
-        "en": "The trunk is full of muscles, so it can bend every way.",
-        "vi": "Vòi toàn là cơ, nên uốn được về mọi phía."
+        "en": "Nose and lip join long before the elephant is born. There is not a single bone inside.",
+        "vi": "Mũi và môi dính liền từ rất lâu trước khi voi chào đời. Bên trong không có cái xương nào."
       }
     },
     {

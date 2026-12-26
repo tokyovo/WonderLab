@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "Which lid can never fall through its own hole, whichever way you turn it?",
-      "vi": "Nắp nào không bao giờ rơi lọt qua hố của nó, dù xoay kiểu gì?"
+      "en": "A British coin has seven curved sides. You measure its width in every direction. What do you find?",
+      "vi": "Có một đồng xu của Anh với bảy cạnh cong. Bạn đo bề rộng của nó theo mọi hướng. Kết quả thế nào?"
     },
     "choices": [
       {
-        "en": "A square one",
-        "vi": "Nắp hình vuông"
+        "en": "It is widest from corner to corner",
+        "vi": "Rộng nhất khi đo từ góc sang góc"
       },
       {
-        "en": "A round one",
-        "vi": "Nắp hình tròn"
+        "en": "It is equally wide every way",
+        "vi": "Hướng nào cũng rộng như nhau"
       },
       {
-        "en": "A long rectangle",
-        "vi": "Nắp hình chữ nhật dài"
+        "en": "It has seven different widths",
+        "vi": "Bảy hướng, bảy số khác nhau"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "A circle is equally wide in every direction. A square hole is wider from corner to corner, so a square lid can slip in.",
-      "vi": "Hình tròn rộng bằng nhau theo mọi hướng. Hố vuông thì rộng hơn theo đường chéo, nên nắp vuông có thể lọt xuống."
+      "en": "In this, the 50 pence coin is just like a circle. A round lid is equally wide every way too, so it cannot slip into its hole.",
+      "vi": "Về điểm này, đồng 50 xu giống hệt hình tròn. Nắp tròn cũng rộng như nhau theo mọi hướng, nên không lọt xuống hố của nó được."
     }
   },
   "body": {

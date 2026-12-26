@@ -11,6 +11,24 @@
     "en": "A loudspeaker once tricked beavers into building on dry ground.",
     "vi": "Từng có chiếc loa lừa được hải ly đắp đập ngay trên nền khô."
   },
+  "search": {
+    "en": [
+      "wood",
+      "branches",
+      "pond",
+      "lodge",
+      "teeth",
+      "Canada"
+    ],
+    "vi": [
+      "cành cây",
+      "ao",
+      "gặm gỗ",
+      "răng",
+      "bùn",
+      "Canada"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -50,7 +68,7 @@
     "en": {
       "kids": "Splash! A stream runs through the forest. A beaver hears the water rushing. Time to work!\n\nIts orange front teeth are as sharp as chisels. Gnaw, gnaw, crash! Down comes a tree. The beaver pulls branches to the stream and piles them up. It adds stones and mud.\n\nNow the water cannot rush away. It spreads out and becomes a pond.\n\nWhy does the beaver want a pond? It builds its house there, and the door is under water. A wolf cannot get in!",
       "explorer": "A beaver is slow on land but a fine swimmer. Deep water is its safest place. If a stream is too shallow, it makes its own pond.\n\nFirst it lays branches and logs across the stream and pushes them into the mud. Stones hold them down. Then it fills the gaps with twigs, grass and mud, which it carries in its front paws. Most of the work is done at night.\n\nIts tools are four long front teeth. Iron makes the enamel strong and orange. The teeth keep growing all its life, and gnawing keeps them sharp.\n\nBehind the dam the water rises. In the pond the beaver family builds a lodge, a hill of sticks with a dry room inside. The entrances are under water. In cold countries the family stores branches at the bottom of the pond and eats them under the ice all winter.\n\nAnd if the dam leaks? The beavers hear it and repair the hole.",
-      "adult": "In the 1960s the Swedish biologist Lars Wilsson raised young beavers that had never seen a dam. When he let them into running water, they built one anyway, much as their parents did. Building is inborn.\n\nThen he played them a recording of running water. The beavers piled their material on the loudspeaker, even on a dry floor. A silent pipe through which water visibly escaped was ignored. For a beaver, it seems, a leak is something you hear.\n\nIn a real stream this rule serves them well. They lay logs and branches across the current, weigh them down with stones and seal the gaps with mud and plants. In slow water the dam runs straight. In a fast current it often has a curve, which makes it more stable. Most are a few metres long, some about a hundred. The longest known one, in Wood Buffalo National Park in Canada, measures 775 metres and was found on satellite images.\n\nThe reason for all this work is safety. A pond hides the entrances of the lodge under water and keeps them free of ice.\n\nThe pond changes the valley. Water stays longer, plants and frogs move in, floods become weaker. It can also drown a field or a road. Then people use the beaver's weakness and lay a pipe through the dam so quietly that the builders do not notice.",
+      "adult": "In the 1960s the Swedish biologist Lars Wilsson raised young beavers that had never seen a dam. When he let them into running water, they built one anyway, much as their parents did. Building is inborn.\n\nThen he played them a recording of running water. The beavers piled their material on the loudspeaker, even on a dry floor. A silent pipe through which water visibly escaped was ignored. For a beaver, it seems, a leak is something you hear.\n\nIn a real stream this rule serves them well. They lay logs and branches across the current, weigh them down with stones and seal the gaps with mud and plants. In slow water the dam runs straight. In a fast current it often has a curve, which makes it more stable. Most are a few meters long, some about a hundred. The longest known one, in Wood Buffalo National Park in Canada, measures 775 meters and was found on satellite images.\n\nThe reason for all this work is safety. A pond hides the entrances of the lodge under water and keeps them free of ice.\n\nThe pond changes the valley. Water stays longer, plants and frogs move in, floods become weaker. It can also drown a field or a road. Then people use the beaver's weakness and lay a pipe through the dam so quietly that the builders do not notice.",
       "deep_dive": "Few animals reshape a landscape as thoroughly as beavers do, and no beaver has a plan of the finished pond in its head, as far as anybody can tell. So how does a heap of sticks become a working dam?\n\nLars Wilsson's experiments suggest a set of simple reactions. The sound of running water is a strong trigger. Whatever makes the noise gets covered. When the noise stops, so does the building. Repeat this night after night, and the lowest and loudest spot is always closed first. A level dam appears without anybody measuring it.\n\nThe rule can be fooled, as his loudspeakers showed. It cannot be the whole story, however. Engineers who design pipes for beaver ponds must hide not only the sound but also the feel of flowing water. Beavers also choose: in deep rivers and lakes many build no dam and live in burrows in the bank.\n\nThe effects reach far. In a mountain valley in Colorado, a team compared a beaver dam with the swings between dry and wet years. The dam pushed water sideways into the ground much more strongly than any season did, and in the soil 44 percent more nitrate was removed. A review of 267 studies found that the changes to the shape and flow of streams are similar in many regions. Effects on water quality and wildlife vary more.\n\nFish are the usual point of dispute. In a Californian experiment most young salmon moved upstream past copies of beaver dams within 36 hours. A Scottish study of trout found that dams can hold fish back, above all when little water flows.\n\nAnd where beavers do not belong, their talent does harm. People once brought them to Tierra del Fuego, at the far south of America. The trees there do not sprout again after being cut, as willows do, and whole forests died in the flooded valleys.\n\nA dam does not last for ever. When its builders leave, it rots, the pond drains, and a meadow grows on the mud."
     },
     "vi": {
@@ -118,7 +136,7 @@
       ],
       "correct": 0,
       "why": {
-        "en": "Iron colours the teeth and makes them strong enough for wood.",
+        "en": "Iron colors the teeth and makes them strong enough for wood.",
         "vi": "Sắt làm răng có màu cam và đủ chắc để gặm gỗ."
       }
     },
