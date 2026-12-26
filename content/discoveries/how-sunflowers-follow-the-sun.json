@@ -1,0 +1,195 @@
+{
+  "slug": "how-sunflowers-follow-the-sun",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🌻",
+  "title": {
+    "en": "How Sunflowers Follow the Sun",
+    "vi": "Hướng dương ngóng Mặt Trời thế nào?"
+  },
+  "hook": {
+    "en": "It has no eyes and no muscles. So how does a plant turn its head?",
+    "vi": "Không có mắt, cũng chẳng có cơ bắp. Vậy cái cây quay đầu bằng cách nào?"
+  },
+  "search": {
+    "en": [
+      "flower",
+      "seeds",
+      "bee",
+      "clock",
+      "east",
+      "stem",
+      "field"
+    ],
+    "vi": [
+      "hoa hướng dương",
+      "hoa mặt trời",
+      "hạt hướng dương",
+      "con ong",
+      "đồng hồ sinh học",
+      "Nghệ An",
+      "phía đông"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "PICTURE",
+      "vi": "PICTURE"
+    },
+    "credit": "PICTURE",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://example.org/"
+  },
+  "guess": {
+    "question": {
+      "en": "What does a sunflower do when it is fully grown and wide open?",
+      "vi": "Khi đã lớn hẳn và nở to, bông hướng dương làm gì?"
+    },
+    "choices": [
+      {
+        "en": "It stays still and faces east",
+        "vi": "Đứng yên, nhìn về hướng đông"
+      },
+      {
+        "en": "It turns faster than before",
+        "vi": "Quay nhanh hơn lúc trước"
+      },
+      {
+        "en": "It always looks down at noon",
+        "vi": "Trưa nào cũng cúi đầu"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Only young plants follow the Sun. The grown flower looks east, where the morning Sun warms it. Bees like that!",
+      "vi": "Chỉ cây non mới xoay theo Mặt Trời. Hoa đã lớn thì nhìn về hướng đông để được nắng sớm sưởi ấm. Ong thích lắm!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A young sunflower looks east in the morning. All day long it slowly turns with the Sun. In the evening it looks west. At night, while you sleep, it turns back again!\n\nHow does it do that? Its stem grows a little more on one side. That pushes the head to the other side.\n\nWhen the sunflower is big and its flower is open, it stops. Now it always looks east. The morning Sun makes it warm, and many bees come to visit.",
+      "explorer": "Many people think that all sunflowers turn with the Sun. In fact, only the young ones do, while they are still growing.\n\nThe secret is in the stem. During the day, the side facing east grows a bit faster. The head tips to the west, just like the Sun. At night the west side grows faster, and the head swings back. When the Sun comes up, the plant is already waiting for it.\n\nHow can it know in the dark where morning will come from? It has an inner clock, as we do. Researchers put sunflowers in a room where the lamp never moved. For a few days, the plants kept swinging from side to side.\n\nA grown flower stays facing east. It warms up quickly in the morning, and in one test, five times as many insects visited it as visited flowers turned to the west.",
+      "adult": "Fields of sunflowers all looking the same way have led to a stubborn mistake: that the flowers follow the Sun across the sky. It is the growing plant that does this, mostly before the flower opens. The big golden heads in the field have already stopped, and nearly all of them face east.\n\nA team led by Stacey Harmer at the University of California, Davis, put dots of ink on the stems and filmed them. During the day, the east side of the stem stretched faster than the west side. At night it was the other way around. So the plant does not bend like an arm. It grows its way back and forth.\n\nAn inner clock is involved. Under a fixed lamp indoors, plants went on swinging for days. When the researchers moved the light in a 24-hour rhythm, the plants kept up. With a \"day\" of 30 hours, they lost the beat.\n\nIt is worth the effort. Plants tied to a stick so that they could not turn ended up smaller, with less leaf area.\n\nAnd why east in the end? Flowers facing the sunrise warm up faster. The team turned some pots to the west, and those received only a fifth as many insect visits. A small heater brought more bees back.",
+      "deep_dive": "Turning with the Sun is called heliotropism. Botanists described it in sunflowers as long ago as 1898, but the machinery behind it is still not fully understood.\n\nOne part is the clock. Many living things have a daily rhythm of about 24 hours that runs on without outside help. In the sunflower it is linked to auxin, a hormone that makes stems grow. Some growth genes are more active on one side of the stem by day and on the other side at night. The clock also explains the final direction. As growth slows, the plant reacts more strongly to light in the early morning than later on. So it follows the Sun less and less toward the west, until it stops facing east.\n\nThe other part is the \"eye\". Most plants bend toward light with the help of phototropin, a protein that detects blue light. Everyone assumed that sunflowers did the same. In 2023, Harmer's group compared plants in the laboratory with plants outdoors. Indoors, growing toward a lamp, they switched on the genes expected for phototropin. Outdoors, following the real Sun, they showed a completely different pattern. Shading out blue, ultraviolet or red light did not stop them. The plant probably uses several routes at once, and the genes in charge have not been found.\n\nThe head itself is worth a closer look too. What we call a flower is a crowd of small ones. Those at the edge look like petals, and those in the middle become seeds. They are arranged in spirals, often 34 in one direction and 55 in the other.\n\nSunflowers come from North America. Today they are grown in many countries. In Nghệ An in Vietnam, they are harvested twice a year. If you stand there around noon, you can test the story: are the open flowers looking up at the Sun, or are they still facing the place where it rose?"
+    },
+    "vi": {
+      "kids": "Buổi sáng, cây hướng dương non nhìn về hướng đông. Suốt cả ngày, nó từ từ xoay theo Mặt Trời. Chiều đến, nó nhìn về hướng tây. Ban đêm, khi bạn đang ngủ, nó lại quay về!\n\nNó làm thế nào vậy? Thân cây lớn nhanh hơn một chút ở một bên. Thế là cái đầu bị đẩy nghiêng sang bên kia.\n\nKhi cây đã lớn và hoa đã nở, nó dừng lại. Từ đó, nó luôn nhìn về hướng đông. Nắng sớm sưởi ấm bông hoa, và rất nhiều ong ghé thăm.",
+      "explorer": "Nhiều người nghĩ bông hướng dương nào cũng xoay theo Mặt Trời. Thật ra chỉ cây non, khi còn đang lớn, mới làm vậy.\n\nBí quyết nằm ở thân cây. Ban ngày, phía thân hướng đông lớn nhanh hơn một chút. Đầu cây nghiêng dần sang tây, giống như Mặt Trời. Ban đêm, phía tây lớn nhanh hơn và đầu cây quay lại. Khi Mặt Trời mọc, cây đã chờ sẵn ở đó.\n\nTrong bóng tối, làm sao nó biết bình minh sẽ đến từ đâu? Nó có đồng hồ bên trong cơ thể, giống như chúng ta. Các nhà nghiên cứu đặt hướng dương vào căn phòng có chiếc đèn đứng yên. Suốt mấy ngày, cây vẫn cứ nghiêng qua nghiêng lại.\n\nHoa đã nở to thì đứng yên nhìn về hướng đông. Buổi sáng nó ấm lên nhanh. Trong một thí nghiệm, số côn trùng ghé thăm nó nhiều gấp năm lần so với những bông bị xoay về hướng tây.",
+      "adult": "Những cánh đồng hướng dương cùng nhìn về một phía đã tạo ra một hiểu lầm dai dẳng: rằng hoa xoay theo Mặt Trời suốt ngày. Thật ra cây đang lớn mới làm thế, chủ yếu là trước khi hoa nở. Những bông hoa vàng to trên cánh đồng đã dừng lại rồi, và gần như tất cả đều nhìn về hướng đông.\n\nNhóm của Stacey Harmer ở Đại học California, Davis, chấm những chấm mực lên thân cây rồi quay phim. Ban ngày, phía đông của thân dài ra nhanh hơn phía tây. Ban đêm thì ngược lại. Như vậy cây không gập lại như cánh tay. Nó vừa lớn vừa nghiêng qua nghiêng lại.\n\nCó một chiếc đồng hồ sinh học tham gia vào việc này. Dưới ngọn đèn cố định trong phòng, cây vẫn đung đưa thêm nhiều ngày. Khi người ta cho ánh sáng di chuyển theo nhịp 24 giờ, cây theo kịp. Với một \"ngày\" dài 30 giờ, nó lỡ nhịp.\n\nCông sức ấy không uổng. Những cây bị buộc vào cọc, không xoay được, rốt cuộc nhỏ hơn và có ít lá hơn.\n\nCòn vì sao cuối cùng lại là hướng đông? Hoa nhìn về phía Mặt Trời mọc thì ấm lên nhanh hơn. Nhóm xoay một số chậu về hướng tây, và những bông ấy chỉ đón được một phần năm lượt côn trùng. Đặt thêm máy sưởi nhỏ, ong lại đến nhiều hơn.",
+      "deep_dive": "Việc xoay theo Mặt Trời gọi là tính hướng nhật. Các nhà thực vật học đã mô tả nó ở cây hướng dương từ năm 1898, nhưng đến nay cơ chế bên trong vẫn chưa được hiểu hết.\n\nMột phần là chiếc đồng hồ. Nhiều sinh vật có nhịp ngày đêm dài khoảng 24 giờ, tự chạy mà không cần nhắc. Ở hướng dương, nhịp này gắn với auxin, một hoóc-môn làm thân cây dài ra. Một số gen tăng trưởng hoạt động mạnh hơn ở bên này thân vào ban ngày và ở bên kia vào ban đêm. Đồng hồ cũng giải thích hướng nhìn cuối cùng. Khi cây lớn chậm lại, nó phản ứng với ánh sáng lúc sáng sớm mạnh hơn lúc muộn. Vì thế nó nghiêng về hướng tây ngày một ít, cho đến khi dừng hẳn ở hướng đông.\n\nPhần còn lại là \"con mắt\". Hầu hết các loài cây nghiêng về phía ánh sáng nhờ phototropin, một protein cảm nhận ánh sáng xanh lam. Ai cũng tưởng hướng dương làm giống vậy. Năm 2023, nhóm của Harmer so sánh cây trong phòng thí nghiệm với cây ngoài trời. Trong phòng, khi vươn về phía ngọn đèn, cây bật đúng những gen liên quan đến phototropin. Ngoài trời, khi theo Mặt Trời thật, nó cho thấy một kiểu hoạt động khác hẳn. Che bớt ánh sáng xanh lam, tử ngoại hay đỏ cũng không làm nó dừng lại. Có lẽ cây dùng nhiều con đường cùng lúc, còn những gen điều khiển thì chưa tìm ra.\n\nBông hoa cũng đáng để nhìn kỹ. Thứ ta gọi là một bông thật ra là cả đám hoa nhỏ. Hoa ở rìa trông như cánh hoa, hoa ở giữa thì kết thành hạt. Chúng xếp theo những đường xoắn ốc, thường là 34 đường theo chiều này và 55 đường theo chiều kia.\n\nHướng dương có quê gốc ở Bắc Mỹ và nay được trồng ở nhiều nước. Ở Nghệ An, mỗi năm hướng dương có hai vụ thu hoạch. Nếu có dịp đến đó vào buổi trưa, bạn hãy tự kiểm tra: những bông đã nở đang ngước nhìn Mặt Trời, hay vẫn nhìn về nơi Mặt Trời mọc?"
+    }
+  },
+  "didYouKnow": {
+    "en": "One sunflower is really a crowd! The big round \"flower\" is made of many tiny flowers, and those in the middle turn into seeds.",
+    "vi": "Một bông hướng dương thật ra là cả một đám đông! \"Bông hoa\" to tròn gồm rất nhiều hoa tí hon, và hoa ở giữa sẽ thành hạt."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "stem",
+        "vi": "thân cây"
+      },
+      "meaning": {
+        "en": "The long part of a plant that carries the leaves and flowers.",
+        "vi": "Phần dài của cây, mang lá và hoa."
+      }
+    },
+    {
+      "term": {
+        "en": "inner clock",
+        "vi": "đồng hồ sinh học"
+      },
+      "meaning": {
+        "en": "A rhythm inside a living thing that tells it the time of day.",
+        "vi": "Nhịp điệu bên trong sinh vật, báo cho nó biết giờ giấc trong ngày."
+      }
+    },
+    {
+      "term": {
+        "en": "pollinator",
+        "vi": "loài thụ phấn"
+      },
+      "meaning": {
+        "en": "An animal, such as a bee, that carries pollen from flower to flower.",
+        "vi": "Con vật mang phấn từ hoa này sang hoa khác, chẳng hạn con ong."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a young sunflower do at night?",
+        "vi": "Ban đêm, cây hướng dương non làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It closes and falls asleep",
+          "vi": "Khép lại và ngủ"
+        },
+        {
+          "en": "It looks for the Moon",
+          "vi": "Ngóng tìm Mặt Trăng"
+        },
+        {
+          "en": "It turns back to the east",
+          "vi": "Quay lại hướng đông"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "At sunrise it is already facing the right way.",
+        "vi": "Khi Mặt Trời mọc, nó đã nhìn đúng hướng rồi."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the big round head of a sunflower made of?",
+        "vi": "Bông hướng dương to tròn gồm những gì?"
+      },
+      "choices": [
+        {
+          "en": "One single flower",
+          "vi": "Chỉ một bông hoa"
+        },
+        {
+          "en": "Many tiny flowers",
+          "vi": "Rất nhiều hoa tí hon"
+        },
+        {
+          "en": "Rolled-up leaves",
+          "vi": "Những chiếc lá cuộn tròn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The small flowers in the middle turn into seeds.",
+        "vi": "Những hoa nhỏ ở giữa sẽ thành hạt."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-body-clock",
+    "how-fibonacci-shows-in-flowers",
+    "how-plants-eat-sunlight",
+    "how-the-shy-plant-folds"
+  ],
+  "sources": [
+    {
+      "title": "UC Davis, 2016: Sunflowers move by the clock",
+      "url": "https://www.ucdavis.edu/news/sunflowers-move-clock"
+    },
+    {
+      "title": "UC Davis, 2023: How sunflowers see the sun",
+      "url": "https://www.ucdavis.edu/news/how-sunflowers-see-sun"
+    },
+    {
+      "title": "Wikipedia: Common sunflower",
+      "url": "https://en.wikipedia.org/wiki/Common_sunflower"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Hướng dương",
+      "url": "https://vi.wikipedia.org/wiki/H%C6%B0%E1%BB%9Bng_d%C6%B0%C6%A1ng"
+    }
+  ]
+}
