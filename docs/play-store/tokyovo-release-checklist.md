@@ -130,9 +130,9 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
 
 ### 4c. App content (Policy > App content)
 
-- [ ] **Privacy policy**: `https://wonderlab.mr-nhatvo.workers.dev/privacy`.
+- [ ] **Privacy policy**: `https://wonderlab.tokyovo.workers.dev/privacy`.
       Check that it is live first with
-      `curl -sI https://wonderlab.mr-nhatvo.workers.dev/privacy`, which
+      `curl -sI https://wonderlab.tokyovo.workers.dev/privacy`, which
       should return `200` and `content-type: text/html`.
 - [ ] **App access**: part of the app is restricted. No login exists, but
       some topics need the `wonderlab_plus` purchase. The wording is in the
@@ -146,9 +146,8 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
       doc.
 - [ ] **Request logs are off**, before you send the Data safety form. Deploy
       the Worker. In the Cloudflare dashboard, open the Worker that answers at
-      `wonderlab.mr-nhatvo.workers.dev`. `wrangler.jsonc` calls it
-      `wonderlab-api`, so check that you have the right one. Its
-      Observability settings must show logs, traces and issues off, and no
+      `wonderlab.tokyovo.workers.dev`. `wrangler.jsonc` calls it
+      `wonderlab`, in the tokyovo.assistant account. Its Observability settings must show logs, traces and issues off, and no
       Logpush or Tail Worker. Logs stored before that stay for up to 7 days.
 - [ ] **Data safety**: "No" to collecting or sharing any user data. The
       answers and what our server keeps are in the listing doc.

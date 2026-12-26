@@ -24,8 +24,8 @@ from the last edit.
 | Category | Education |
 | Tags (pick up to 5 in Console) | Education, Science, Reference, Kids, Learning |
 | Contact email | mr.nhatvo@gmail.com |
-| Website (optional) | https://wonderlab.mr-nhatvo.workers.dev |
-| Privacy policy URL | https://wonderlab.mr-nhatvo.workers.dev/privacy |
+| Website (optional) | https://wonderlab.tokyovo.workers.dev |
+| Privacy policy URL | https://wonderlab.tokyovo.workers.dev/privacy |
 
 en-AU uses the same text as en-US. The copy avoids spellings that
 differ between the two, such as "color" and "colour".

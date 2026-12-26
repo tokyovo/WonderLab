@@ -28,7 +28,7 @@ jobs:
     env:
       # The app defaults to this API; set explicitly so a build never picks up
       # a stray override.
-      EXPO_PUBLIC_API_BASE_URL: https://wonderlab.mr-nhatvo.workers.dev/api
+      EXPO_PUBLIC_API_BASE_URL: https://wonderlab.tokyovo.workers.dev/api
     steps:
       - name: Determine build type
         id: type

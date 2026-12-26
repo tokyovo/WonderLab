@@ -123,7 +123,7 @@ describe("config", () => {
     expect(resolveApiBaseUrl("  ")).toBe(DEFAULT_API_BASE_URL);
     expect(resolveApiBaseUrl("not a url")).toBe(DEFAULT_API_BASE_URL);
     expect(resolveApiBaseUrl("http://10.0.2.2:8787/api//")).toBe("http://10.0.2.2:8787/api");
-    expect(DEFAULT_API_BASE_URL).toBe("https://wonderlab.mr-nhatvo.workers.dev/api");
+    expect(DEFAULT_API_BASE_URL).toBe("https://wonderlab.tokyovo.workers.dev/api");
   });
 
   it("finds the privacy policy next to the API", () => {

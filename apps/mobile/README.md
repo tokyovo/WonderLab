@@ -14,7 +14,7 @@ pnpm --filter @wonderlab/mobile test        # pure logic: player, progress, prof
 ```
 
 The app looks up topics it does not have, and finds the privacy policy, at
-`https://wonderlab.mr-nhatvo.workers.dev` by default. To point
+`https://wonderlab.tokyovo.workers.dev` by default. To point
 it at a local Worker from the Android emulator, set:
 
 ```sh

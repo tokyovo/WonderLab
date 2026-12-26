@@ -1,7 +1,18 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "wonderlab-api",
+  // The name is the first part of the address that the app asks. Another name
+  // would make a second server that no phone knows.
+  "name": "wonderlab",
   "main": "src/index.ts",
+  "workers_dev": true,
+  "preview_urls": false,
+  // The website goes out with the server, so neither can remove the other.
+  // Build apps/web first. Every other address shows the site itself.
+  "assets": {
+    "directory": "../web/dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/privacy", "/privacy/"]
+  },
   "compatibility_date": "2026-12-20",
   "compatibility_flags": ["nodejs_compat"],
   // The privacy page says that we keep no log of requests. A stored log, trace or
@@ -20,14 +31,14 @@
     {
       "binding": "DB",
       "database_name": "wonderlab-db",
-      "database_id": "caada167-023e-43de-a16a-f41a11163cce",
+      "database_id": "4cc3d2c6-ebf3-4e1e-8e27-732d4fe90cf1",
       "migrations_dir": "migrations"
     }
   ],
   "r2_buckets": [
     {
       "binding": "PICTURES",
-      "bucket_name": "wonderlab-pictures"
+      "bucket_name": "wonderlab-discoveries"
     }
   ]
 }

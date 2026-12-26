@@ -12,7 +12,7 @@ Gradle, so it needs no EAS account.
 
 `<version>` comes from `expo.version` in `apps/mobile/app.json`. Both builds
 embed the JS bundle and call the live API at
-`https://wonderlab.mr-nhatvo.workers.dev/api`.
+`https://wonderlab.tokyovo.workers.dev/api`.
 
 ## Build and install a preview APK
 

@@ -1,4 +1,4 @@
-export const DEFAULT_API_BASE_URL = "https://wonderlab.mr-nhatvo.workers.dev/api";
+export const DEFAULT_API_BASE_URL = "https://wonderlab.tokyovo.workers.dev/api";
 
 // EXPO_PUBLIC_* values are inlined at bundle time, so a typo only shows up on
 // device. Anything that is not an http(s) URL falls back to the live API.
