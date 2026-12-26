@@ -1,0 +1,205 @@
+{
+  "slug": "how-video-games-draw-worlds",
+  "category": "science",
+  "color": "forest",
+  "icon": "🎮",
+  "title": {
+    "en": "How Do Games Draw Their Worlds?",
+    "vi": "Trò chơi vẽ thế giới ra sao?"
+  },
+  "hook": {
+    "en": "In a game you run through forests and over mountains. Where do they all come from?",
+    "vi": "Trong trò chơi, bạn chạy qua rừng và leo qua núi. Tất cả những thứ ấy từ đâu mà có?"
+  },
+  "search": {
+    "en": [
+      "computer game",
+      "3D",
+      "graphics",
+      "pixel",
+      "gaming"
+    ],
+    "vi": [
+      "game",
+      "trò chơi điện tử",
+      "đồ họa",
+      "3D",
+      "máy tính",
+      "điểm ảnh"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a mountain with trees. On the left you see only the lines of many triangles, on the right the same world filled with color",
+      "vi": "Hình vẽ ngọn núi có cây. Bên trái chỉ thấy đường nét của nhiều hình tam giác, bên phải là cùng thế giới ấy đã tô màu"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What are mountains and heroes in many 3D games built from?",
+      "vi": "Núi non và nhân vật trong nhiều trò chơi 3D được ghép từ gì?"
+    },
+    "choices": [
+      {
+        "en": "From lots of little triangles",
+        "vi": "Từ rất nhiều tam giác nhỏ"
+      },
+      {
+        "en": "From building bricks",
+        "vi": "Từ những viên gạch"
+      },
+      {
+        "en": "From photos glued together",
+        "vi": "Từ những tấm ảnh dán lại với nhau"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Triangles are easy to calculate with. Enough of them make any shape you like.",
+      "vi": "Hình tam giác rất dễ tính toán. Đủ nhiều tam giác thì tạo được mọi hình dạng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In a game you run through forests and over mountains. Where do they come from?\n\nThe computer builds them from triangles! A few make a pointed mountain. Very many make a round face. Then it sticks colorful pictures on them, a bit like wrapping paper: bark, stone or fur.\n\nIt also saves work. It draws only what you can see right now. Behind your back there is no picture at all!\n\nIf you turn around, it quickly draws a new one. It does this many times every second. That is why you do not notice.",
+      "explorer": "Imagine an animal made of folded paper. From close up you see flat pieces with edges. The more pieces you take, the rounder it looks. In just this way, many games build trees, cars and faces from triangles.\n\nThen the surfaces get a skin. A picture of bark is wrapped around the trunk, just as you wrap a present. The computer also works out where the light comes from: one side gets brighter, the other darker.\n\nAll this has to happen very fast. At 60 pictures a second, there is less than two hundredths of a second for each one. So games use tricks. What lies behind a wall is left out. A tree far away gets only a few triangles, and only when you come closer does it get more.\n\nSome worlds are not even drawn by people. The computer invents hills and caves by fixed rules.",
+      "adult": "In October 1958, hundreds of visitors lined up at a research laboratory near New York. On a small round screen, a dot of light flew over a net. The physicist William Higinbotham had built the tennis game to liven up the open day. The laboratory calls it a forerunner of modern video games.\n\nSuch dots and lines had little to do with a world in three dimensions. The basics for that were developed largely at universities. In 1975 Martin Newell, at the University of Utah, looked for a good object to practice on and chose a teapot. He worked out its points by hand on graph paper. For about twenty years, others tried out light, shadow and color on that very pot.\n\nA game world today is still a list of points, joined into triangles. For each picture the computer works out where they land on the flat screen, which are hidden, and how bright each dot should be. A common screen has about two million dots. At 60 pictures a second, that means more than 120 million dots every second.\n\nOrdinary processors would struggle with this. So there are graphics chips, which carry out a great many simple calculations at the same time. The same chips later proved very useful for training artificial intelligence.",
+      "deep_dive": "The way from the list of points to the picture has several stages. First the world is turned and shifted so that the player's eye is at the center. Then the points are projected onto the screen: whatever is twice as far away appears half as large. Next, for each triangle, the computer finds the dots it covers.\n\nMany triangles fall on the same dot. Which one is in front? For this there is a simple method from 1974, described by Wolfgang Straßer and by Edwin Catmull. For each dot the computer notes not only the color but also the distance. If a new triangle is nearer, it replaces the old one. If it is farther away, it is ignored. The order in which things are drawn hardly matters then.\n\nLight is harder. In nature it bounces from wall to wall until even the corners are bright. For a long time, games only imitated this with tricks. A more honest method follows single rays from the eye back into the scene, including mirrors and glass. Films could take their time over it. In games it has become common only since 2018, with chips made for the purpose, and even now it is usually mixed with the triangle method.\n\nLarge worlds also raise the question of memory. A space game from 1984 offered 2,048 planets, though the computers of the time could store very little. It did not save them. It calculated them, from a starting number and a fixed rule. The same number always gives the same planets. Modern games create whole landscapes in this way, and players pass especially beautiful starting numbers on to each other.\n\nYet a world is not good simply because it is big or because its water glitters. The drawing tells you only what can be seen. Rules, story and surprise still have to be thought up by somebody."
+    },
+    "vi": {
+      "kids": "Trong trò chơi, bạn chạy qua rừng và leo qua núi. Chúng từ đâu mà có?\n\nMáy tính ghép chúng từ những hình tam giác! Vài hình thì thành ngọn núi nhọn. Thật nhiều hình thì thành khuôn mặt tròn. Rồi nó dán lên những bức hình đủ màu, hơi giống giấy gói quà: vỏ cây, đá hay lông thú.\n\nNó còn biết tiết kiệm sức. Nó chỉ vẽ những gì bạn đang nhìn thấy. Sau lưng bạn chẳng có hình nào cả!\n\nKhi bạn quay lại, nó vẽ thật nhanh một hình mới. Mỗi giây nó làm vậy rất nhiều lần. Vì thế bạn không nhận ra.",
+      "explorer": "Hãy tưởng tượng một con thú gấp bằng giấy. Nhìn gần, bạn thấy những mảnh phẳng có cạnh. Càng dùng nhiều mảnh, nó trông càng tròn. Nhiều trò chơi cũng ghép cây cối, xe cộ và khuôn mặt từ hình tam giác y như thế.\n\nSau đó các bề mặt được khoác thêm lớp da. Hình vỏ cây được quấn quanh thân cây, giống như khi bạn gói quà. Máy tính còn tính xem ánh sáng từ đâu tới: một bên sáng hơn, bên kia tối hơn.\n\nMọi thứ phải diễn ra rất nhanh. Với 60 hình mỗi giây, mỗi hình chỉ có chưa đến hai phần trăm giây. Vì vậy trò chơi dùng nhiều mẹo. Thứ gì nằm sau bức tường thì bỏ qua. Cái cây ở xa chỉ có vài tam giác, khi bạn đến gần nó mới có thêm.\n\nCó những thế giới còn chẳng do người vẽ. Máy tính tự nghĩ ra đồi núi và hang động theo những quy tắc có sẵn.",
+      "adult": "Tháng 10 năm 1958, hàng trăm khách tham quan xếp hàng ở một phòng thí nghiệm gần New York. Trên màn hình tròn nhỏ, một chấm sáng bay qua lưới. Nhà vật lý William Higinbotham làm ra trò quần vợt này để ngày mở cửa thêm sinh động. Phòng thí nghiệm gọi nó là tiền thân của trò chơi điện tử hiện đại.\n\nNhững chấm và đường ấy chưa liên quan mấy đến một thế giới ba chiều. Nền tảng cho điều đó phần lớn được phát triển ở các trường đại học. Năm 1975, Martin Newell ở Đại học Utah tìm một vật phù hợp để luyện tập và chọn một ấm trà. Ông tự tay xác định các điểm của nó trên giấy kẻ ô. Suốt khoảng hai mươi năm, những người khác thử ánh sáng, bóng đổ và màu sắc trên chính chiếc ấm ấy.\n\nThế giới trò chơi ngày nay vẫn là một danh sách các điểm, nối với nhau thành tam giác. Với mỗi hình, máy tính tính xem chúng rơi vào đâu trên màn hình phẳng, cái nào bị che khuất và mỗi điểm ảnh sáng chừng nào. Một màn hình thông dụng có khoảng hai triệu điểm ảnh. Với 60 hình mỗi giây, tức là hơn 120 triệu điểm ảnh mỗi giây.\n\nBộ xử lý thông thường sẽ rất vất vả với việc này. Vì vậy mới có chip đồ họa, thực hiện rất nhiều phép tính đơn giản cùng một lúc. Về sau, chính những con chip ấy tỏ ra rất hữu ích cho việc huấn luyện trí tuệ nhân tạo.",
+      "deep_dive": "Đường đi từ danh sách các điểm đến bức hình có nhiều chặng. Trước hết, thế giới được xoay và dịch chuyển sao cho mắt người chơi nằm ở trung tâm. Rồi các điểm được chiếu lên màn hình: thứ gì xa gấp đôi thì trông nhỏ đi một nửa. Tiếp theo, với mỗi tam giác, máy tính tìm những điểm ảnh mà nó phủ lên.\n\nNhiều tam giác cùng rơi vào một điểm ảnh. Cái nào ở phía trước? Có một phương pháp đơn giản từ năm 1974 cho việc này, do Wolfgang Straßer và Edwin Catmull mô tả. Với mỗi điểm ảnh, máy tính ghi lại không chỉ màu mà cả khoảng cách. Nếu tam giác mới ở gần hơn, nó thay thế cái cũ. Nếu ở xa hơn, nó bị bỏ qua. Khi ấy thứ tự vẽ hầu như không còn quan trọng.\n\nÁnh sáng thì khó hơn. Trong tự nhiên, nó dội từ tường này sang tường kia cho đến khi cả các góc cũng sáng. Suốt thời gian dài, trò chơi chỉ bắt chước điều đó bằng mẹo. Có một cách trung thực hơn: lần theo từng tia sáng từ mắt ngược vào khung cảnh, qua cả gương và kính. Phim ảnh có thể thong thả làm việc này. Trong trò chơi, nó chỉ phổ biến từ năm 2018, nhờ những con chip làm riêng, và đến nay vẫn thường được dùng xen với phương pháp tam giác.\n\nNhững thế giới lớn còn đặt ra câu hỏi về bộ nhớ. Một trò chơi không gian năm 1984 có tới 2.048 hành tinh, dù máy tính thời ấy lưu được rất ít. Nó không lưu chúng. Nó tính ra chúng, từ một con số khởi đầu và một quy tắc cố định. Cùng một con số thì luôn cho ra cùng những hành tinh ấy. Trò chơi hiện đại tạo ra cả những vùng đất rộng lớn theo cách này, và người chơi truyền cho nhau những con số khởi đầu đặc biệt đẹp.\n\nNhưng một thế giới không hay chỉ vì nó rộng hay vì mặt nước lấp lánh. Hình vẽ chỉ cho biết những gì nhìn thấy được. Luật chơi, câu chuyện và sự bất ngờ vẫn phải có ai đó nghĩ ra."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1958, hundreds of people lined up to play tennis with a dot of light on a small round screen!",
+    "vi": "Năm 1958, hàng trăm người xếp hàng để chơi quần vợt với một chấm sáng trên màn hình tròn nhỏ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "triangle",
+        "vi": "hình tam giác"
+      },
+      "meaning": {
+        "en": "A shape with three corners.",
+        "vi": "Hình có ba góc."
+      }
+    },
+    {
+      "term": {
+        "en": "screen",
+        "vi": "màn hình"
+      },
+      "meaning": {
+        "en": "The part of a device that shows pictures.",
+        "vi": "Phần của thiết bị hiện ra hình ảnh."
+      }
+    },
+    {
+      "term": {
+        "en": "bark",
+        "vi": "vỏ cây"
+      },
+      "meaning": {
+        "en": "The rough skin of a tree.",
+        "vi": "Lớp da sần sùi của cây."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does a round face appear in a game?",
+        "vi": "Khuôn mặt tròn trong trò chơi được tạo ra thế nào?"
+      },
+      "choices": [
+        {
+          "en": "With one single big circle",
+          "vi": "Bằng đúng một hình tròn lớn"
+        },
+        {
+          "en": "With a round screen",
+          "vi": "Bằng một màn hình tròn"
+        },
+        {
+          "en": "With very many triangles",
+          "vi": "Bằng thật nhiều hình tam giác"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The more small triangles there are, the rounder the shape looks.",
+        "vi": "Càng nhiều tam giác nhỏ thì hình trông càng tròn."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the computer draw behind your back?",
+        "vi": "Máy tính vẽ gì ở sau lưng bạn?"
+      },
+      "choices": [
+        {
+          "en": "A secret treasure",
+          "vi": "Một kho báu bí mật"
+        },
+        {
+          "en": "Nothing at all",
+          "vi": "Chẳng vẽ gì cả"
+        },
+        {
+          "en": "The same as in front",
+          "vi": "Giống hệt phía trước"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "You cannot see it anyway. When you turn around, it quickly draws a new picture.",
+        "vi": "Đằng nào bạn cũng không nhìn thấy. Khi bạn quay lại, nó vẽ nhanh hình mới."
+      }
+    }
+  ],
+  "related": [
+    "how-computer-chips-are-made",
+    "how-color-screens-mix-color",
+    "how-3d-vision-works",
+    "how-computers-learn"
+  ],
+  "sources": [
+    {
+      "title": "Computer History Museum: The Utah Teapot",
+      "url": "https://www.computerhistory.org/revolution/computer-graphics-music-and-art/15/206"
+    },
+    {
+      "title": "Brookhaven National Laboratory: The first video game?",
+      "url": "https://www.bnl.gov/about/history/firstvideo.php"
+    },
+    {
+      "title": "Wikipedia: Rasterisation",
+      "url": "https://en.wikipedia.org/wiki/Rasterisation"
+    },
+    {
+      "title": "Wikipedia: Hidden-surface determination",
+      "url": "https://en.wikipedia.org/wiki/Hidden-surface_determination"
+    },
+    {
+      "title": "Wikipedia: Z-buffering",
+      "url": "https://en.wikipedia.org/wiki/Z-buffering"
+    },
+    {
+      "title": "Wikipedia: Texture mapping",
+      "url": "https://en.wikipedia.org/wiki/Texture_mapping"
+    },
+    {
+      "title": "Wikipedia: Procedural generation",
+      "url": "https://en.wikipedia.org/wiki/Procedural_generation"
+    },
+    {
+      "title": "Wikipedia: Ray tracing (graphics)",
+      "url": "https://en.wikipedia.org/wiki/Ray_tracing_(graphics)"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "slug": "what-is-ferrofluid",
+  "category": "strange",
+  "color": "night",
+  "icon": "🧲",
+  "title": {
+    "en": "What is ferrofluid?",
+    "vi": "Chất lỏng từ là gì?"
+  },
+  "hook": {
+    "en": "Bring a magnet near this black puddle, and it grows spikes.",
+    "vi": "Đưa nam châm lại gần vũng đen này, nó mọc gai tua tủa."
+  },
+  "search": {
+    "en": [
+      "magnet",
+      "magnetic liquid",
+      "black liquid",
+      "iron",
+      "spikes",
+      "nanoparticles",
+      "loudspeaker"
+    ],
+    "vi": [
+      "nam châm",
+      "từ trường",
+      "chất lỏng đen",
+      "sắt",
+      "hạt nano",
+      "loa",
+      "ferrofluid"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A dish of shiny black liquid standing up in rows of sharp spikes above a red horseshoe magnet.",
+      "vi": "Một đĩa chất lỏng đen bóng dựng lên thành nhiều hàng gai nhọn, bên dưới là thanh nam châm chữ U màu đỏ."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A NASA engineer made this liquid in the early 1960s. What was it meant to help with?",
+      "vi": "Một kỹ sư NASA làm ra chất lỏng này đầu thập niên 1960. Ông muốn dùng nó vào việc gì?"
+    },
+    "choices": [
+      {
+        "en": "Painting rockets black",
+        "vi": "Sơn đen tên lửa"
+      },
+      {
+        "en": "Moving fuel in space",
+        "vi": "Dẫn nhiên liệu tàu vũ trụ"
+      },
+      {
+        "en": "Cleaning astronaut suits",
+        "vi": "Giặt đồ phi hành gia"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Liquid fuel can float around in its tank when it is weightless. A magnet could have pulled magnetic fuel toward the engine.",
+      "vi": "Khi không trọng lượng, nhiên liệu lỏng có thể trôi nổi trong bình. Nam châm có thể hút nhiên liệu có từ tính về phía động cơ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "This liquid is black like ink. NASA first made it for rocket fuel! And it can do a trick that ink cannot.\n\nHold a strong magnet under the dish. Spikes pop up! The liquid looks like a tiny hedgehog. Move the magnet, and the hedgehog follows. Take the magnet away, and it is flat again.\n\nHow? The liquid is full of iron bits, too small to see. The magnet pulls the bits, and they drag the liquid along.\n\nIt leaves bad stains, so people keep it in closed bottles. Strong magnets are for grown-ups only.",
+      "explorer": "Ferrofluid is a liquid that a magnet can pull. It is usually oil with tiny grains of an iron mineral floating in it. The grains are only about ten millionths of a millimeter wide. Each one wears a soapy coat, which stops it from sticking to the others.\n\nWithout a magnet, it looks like dark oil. When a strong magnet comes near, the surface breaks into neat rows of spikes. The magnet pulls the liquid up. Its weight and its own skin pull it back down. The spikes are where the two sides come to a draw.\n\nNASA engineer Steve Papell made it for rocket fuel. In the end, rockets managed without it, but the invention found other jobs. A few drops help to cool many loudspeakers.\n\nFerrofluid stains almost everything, so the best way to enjoy it is in a sealed bottle.",
+      "adult": "In orbit, fuel has no reason to stay at the bottom of its tank. In the early 1960s that worried NASA, because engines had to restart in space. Steve Papell, an engineer in Cleveland, suggested making the fuel itself magnetic. He ground iron oxide extremely fine, mixed it into rocket fuel, and showed that an electromagnet could pull the liquid where it was needed.\n\nThe idea never flew. Simpler devices, such as baffles inside the tank, did the job. But a liquid that obeys magnets was too interesting to forget. A company formed by later researchers used it to seal spinning shafts. A ring of magnets holds a drop of ferrofluid in the gap, so that the shaft turns freely while dust stays out. In loudspeakers the liquid sits around the moving coil and carries its heat away.\n\nThe spikes appear when a strong magnetic field points up through the surface. Any small bump gathers the field and is pulled higher. Gravity and surface tension pull back. Below a certain strength the surface stays flat. Above it, the surface suddenly breaks into a regular pattern of peaks.\n\nThe liquid is not a magnet by itself. It becomes magnetic when a field is present and loses that again when the field is gone.\n\nIt stains skin and clothes and must never be swallowed. A sealed display bottle solves that, but strong magnets can still pinch fingers.",
+      "deep_dive": "A normal magnet melts long after it has stopped being one. Iron loses its strong magnetism at about 770 °C and melts only above 1,500 °C. A ferrofluid gets around that by a trick: the magnetic part stays solid, and only its surroundings are liquid.\n\nThe solid part is usually magnetite, in grains of about 10 nanometers or less. At that size the jostling of the molecules around them is enough to keep them from settling. It also spins their magnetic directions about at random, so without an outside field the liquid as a whole is not magnetic. In a field, the grains line up in an instant. Physicists call this superparamagnetism.\n\nThe grains attract each other, so each one is coated with a surfactant, a relative of soap. Over some years the coat breaks down, and an old ferrofluid may clump. Liquids with much larger grains behave differently. These magnetorheological fluids turn nearly solid in a field and are used in some adjustable car dampers.\n\nThe spikes are called the Rosensweig instability, after Ronald Rosensweig, who improved the fluids and gave them their name. In 1967 he and M. D. Cowley described how a layer in a vertical field forms a pattern of six-sided cells above a critical strength. A peak costs energy, because liquid is lifted and the surface grows. It also saves energy, because the field prefers to run through the liquid instead of the air. When the saving wins, the surface gives way.\n\nThe spacing between peaks depends on the density and surface tension of the liquid. The result looks alive, but every spike is a compromise between three forces."
+    },
+    "vi": {
+      "kids": "Chất lỏng này đen bóng như mực. Một kỹ sư NASA làm ra nó để dùng cho nhiên liệu tên lửa. Và nó biết làm một trò mà mực chịu thua.\n\nĐưa một nam châm mạnh xuống dưới đĩa. Gai mọc lên! Trông nó như một chú nhím tí hon. Dời nam châm đi đâu, chú nhím chạy theo đó. Bỏ nam châm ra, chất lỏng lại phẳng lì.\n\nVì sao vậy? Trong chất lỏng có vô số hạt chứa sắt, nhỏ đến mức không nhìn thấy được. Nam châm hút các hạt, và các hạt kéo chất lỏng đi cùng.\n\nNó dây ra đâu là bẩn đó, nên người ta thường để nó trong lọ kín. Còn nam châm mạnh thì chỉ người lớn mới được dùng.",
+      "explorer": "Chất lỏng từ là chất lỏng mà nam châm hút được. Thường đó là dầu có những hạt khoáng chất chứa sắt lơ lửng bên trong. Mỗi hạt chỉ rộng khoảng mười phần triệu milimét. Hạt nào cũng khoác một lớp áo giống xà phòng, nhờ vậy chúng không dính vào nhau.\n\nKhi không có nam châm, nó trông như dầu sẫm màu. Khi một nam châm mạnh lại gần, bề mặt tách thành những hàng gai đều đặn. Nam châm kéo chất lỏng lên. Trọng lượng và lớp “da” của chính nó kéo xuống. Gai mọc ở nơi hai bên hòa nhau.\n\nKỹ sư Steve Papell của NASA tạo ra nó để dùng cho nhiên liệu tên lửa. Cuối cùng tên lửa không cần đến, nhưng phát minh này tìm được việc khác. Vài giọt giúp làm mát nhiều chiếc loa.\n\nChất lỏng từ làm bẩn gần như mọi thứ, nên cách hay nhất để ngắm là để nó trong lọ kín.",
+      "adult": "Trên quỹ đạo, nhiên liệu chẳng có lý do gì để nằm yên dưới đáy bình. Đầu thập niên 1960, chuyện này khiến NASA lo lắng, vì động cơ phải khởi động lại được trong vũ trụ. Steve Papell, một kỹ sư ở Cleveland, đề xuất làm cho chính nhiên liệu có từ tính. Ông nghiền oxide sắt thật mịn, trộn vào nhiên liệu tên lửa, và cho thấy nam châm điện có thể kéo chất lỏng tới nơi cần đến.\n\nÝ tưởng ấy không bao giờ được đưa lên vũ trụ. Những bộ phận đơn giản hơn, như vách ngăn trong bình, đã làm được việc. Nhưng một chất lỏng biết nghe lời nam châm thì quá thú vị để bị lãng quên. Một công ty do các nhà nghiên cứu sau này lập ra dùng nó để làm kín những trục quay. Vòng nam châm giữ một giọt chất lỏng từ trong khe hở, nên trục quay tự do mà bụi không lọt vào. Trong loa, chất lỏng nằm quanh cuộn dây chuyển động và mang nhiệt đi.\n\nNhững chiếc gai nổi tiếng xuất hiện khi một từ trường mạnh hướng thẳng lên qua bề mặt. Chỗ nào hơi nhô thì từ trường tập trung vào đó và kéo nó cao thêm. Trọng lực và sức căng bề mặt kéo trở lại. Dưới một cường độ nhất định, bề mặt vẫn phẳng. Vượt qua mức đó, nó đột ngột tách thành những đỉnh nhọn đều đặn.\n\nNói cho đúng, bản thân chất lỏng không phải là nam châm. Nó chỉ có từ tính khi có từ trường bên ngoài, và mất đi khi từ trường không còn.\n\nNó làm bẩn da, quần áo và tuyệt đối không được nuốt. Lọ trưng bày kín giải quyết được chuyện đó, nhưng nam châm mạnh vẫn có thể kẹp đau tay.",
+      "deep_dive": "Một nam châm thường mất từ tính từ lâu trước khi nóng chảy. Sắt mất từ tính mạnh ở khoảng 770 °C, nhưng phải trên 1.500 °C mới chảy. Chất lỏng từ lách qua chuyện đó bằng một mẹo: phần có từ tính vẫn là chất rắn, chỉ môi trường quanh nó là lỏng.\n\nPhần rắn thường là magnetit, với những hạt cỡ 10 nanômét hoặc nhỏ hơn. Ở kích thước này, sự va đập của các phân tử xung quanh đủ để giữ chúng không lắng xuống. Nó cũng làm hướng từ của các hạt xoay lung tung, nên khi không có từ trường ngoài, cả khối chất lỏng không có từ tính. Khi có từ trường, các hạt lập tức quay về cùng một hướng. Các nhà vật lý gọi đó là tính siêu thuận từ.\n\nCác hạt hút nhau, nên mỗi hạt được bọc một chất hoạt động bề mặt, họ hàng của xà phòng. Sau vài năm, lớp bọc hỏng dần và chất lỏng cũ có thể vón cục. Những chất lỏng có hạt lớn hơn nhiều thì khác. Loại gọi là chất lỏng từ biến gần như hóa rắn trong từ trường, và được dùng trong một số bộ giảm xóc ô tô điều chỉnh được.\n\nHiện tượng mọc gai mang tên Rosensweig, theo Ronald Rosensweig, người cải tiến các chất lỏng này và đặt tên cho chúng. Năm 1967, ông và M. D. Cowley mô tả cách một lớp chất lỏng trong từ trường thẳng đứng tạo thành các ô sáu cạnh khi vượt một cường độ tới hạn. Dựng một đỉnh nhọn thì tốn năng lượng, vì chất lỏng bị nâng lên và bề mặt rộng ra. Nhưng nó cũng tiết kiệm năng lượng, vì từ trường “thích” đi qua chất lỏng hơn là qua không khí. Khi phần tiết kiệm thắng, bề mặt không giữ phẳng được nữa.\n\nKhoảng cách giữa các đỉnh phụ thuộc vào khối lượng riêng và sức căng bề mặt của chất lỏng. Trông nó như có sự sống, nhưng mỗi chiếc gai chỉ là sự thỏa hiệp giữa ba lực."
+    }
+  },
+  "didYouKnow": {
+    "en": "Many loudspeakers have ferrofluid inside. A magnet holds it in place around the moving coil, where it carries heat away.",
+    "vi": "Nhiều chiếc loa có chất lỏng từ bên trong. Nam châm giữ nó quanh cuộn dây chuyển động, và nó mang nhiệt đi."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "magnetic field",
+        "vi": "từ trường"
+      },
+      "meaning": {
+        "en": "The space around a magnet where it can push or pull.",
+        "vi": "Vùng quanh nam châm, nơi nó có thể hút hoặc đẩy."
+      }
+    },
+    {
+      "term": {
+        "en": "surface tension",
+        "vi": "sức căng bề mặt"
+      },
+      "meaning": {
+        "en": "The way the top of a liquid holds together like a thin skin.",
+        "vi": "Cách bề mặt chất lỏng níu vào nhau như một lớp da mỏng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens when the magnet is taken away?",
+        "vi": "Khi bỏ nam châm ra thì sao?"
+      },
+      "choices": [
+        {
+          "en": "The liquid turns hard",
+          "vi": "Chất lỏng cứng lại"
+        },
+        {
+          "en": "The liquid changes color",
+          "vi": "Chất lỏng đổi màu"
+        },
+        {
+          "en": "The liquid goes flat",
+          "vi": "Chất lỏng phẳng lại"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The spikes last only as long as the magnet pulls. Without it, the liquid lies down again.",
+        "vi": "Gai chỉ còn khi nam châm còn hút. Không có nam châm, chất lỏng lại xẹp xuống."
+      }
+    },
+    {
+      "question": {
+        "en": "What is floating in the liquid?",
+        "vi": "Trong chất lỏng có gì lơ lửng?"
+      },
+      "choices": [
+        {
+          "en": "Tiny bits with iron in them",
+          "vi": "Những hạt tí hon chứa sắt"
+        },
+        {
+          "en": "Very small living hedgehogs",
+          "vi": "Những chú nhím sống rất nhỏ"
+        },
+        {
+          "en": "Little pieces of black glass",
+          "vi": "Những mảnh thủy tinh đen nhỏ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The magnet pulls on the iron bits, and they drag the oil along with them.",
+        "vi": "Nam châm hút các hạt chứa sắt, và chúng kéo dầu đi theo."
+      }
+    }
+  ],
+  "related": [
+    "what-is-oobleck",
+    "what-is-aerogel",
+    "how-optical-illusions-trick-you"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Novel rocket fuel spawned ferrofluid industry",
+      "url": "https://www.nasa.gov/history/novel-rocket-fuel-spawned-ferrofluid-industry/"
+    },
+    {
+      "title": "NASA Spinoff: From magnetic rocket fuel to semiconductors",
+      "url": "https://spinoff.nasa.gov/node/11506"
+    },
+    {
+      "title": "Physics Today: Peaks and labyrinths in a magnetic fluid",
+      "url": "https://physicstoday.aip.org/news/peaks-and-labyrinths-in-a-magnetic-fluid"
+    },
+    {
+      "title": "Wikipedia: Ferrofluid",
+      "url": "https://en.wikipedia.org/wiki/Ferrofluid"
+    }
+  ]
+}

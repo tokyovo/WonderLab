@@ -91,7 +91,7 @@ export const howSilkIsMade = defineTopic({
         didYouKnow: "Sợi tơ của một cái kén có thể kéo hết một vòng quanh sân bóng đá!",
         quiz: { question: "Con tằm ăn gì?", choices: ["Lá dâu", "Cơm", "Khăn lụa"], correctIndex: 0, explanation: "Tằm ăn lá dâu cho đến lúc sẵn sàng nhả tơ." },
         previewQuestion: "Ai đang trốn trong cái kén?",
-        tryAtHome: { title: "Gỡ kén", materials: ["Một củ lạc hoặc hòn sỏi nhỏ", "Sợi chỉ may thật dài"], steps: ["Quấn chỉ quanh củ lạc hoặc hòn sỏi cho kín.", "Tìm đầu chỉ rồi kéo nhẹ.", "Bạn có gỡ hết được mà không bị rối không?"] },
+        tryAtHome: { title: "Gỡ kén", materials: ["Một củ lạc (đậu phộng) hoặc hòn sỏi nhỏ", "Sợi chỉ may thật dài"], steps: ["Quấn chỉ quanh củ lạc hoặc hòn sỏi cho kín.", "Tìm đầu chỉ rồi kéo nhẹ.", "Bạn có gỡ hết được mà không bị rối không?"] },
       },
       explorer: {
         title: "Từ lá dâu đến sợi tơ, rồi thành tấm lụa",

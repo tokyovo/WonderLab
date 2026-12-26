@@ -25,7 +25,7 @@ export const howSmallIsAnAtom = defineTopic({
   },
   coReadPrompts: {
     en: ["If you could shrink to the size of an atom, what would you want to look at first?", "What is the smallest thing each of us can see without a magnifying glass?"],
-    vi: ["Nếu thu nhỏ bằng nguyên tử, bạn muốn ngắm thứ gì trước tiên?", "Không dùng kính lúp, mỗi người thấy được vật nhỏ nhất là gì?"],
+    vi: ["Nếu thu nhỏ bằng nguyên tử, con muốn ngắm thứ gì trước tiên?", "Không dùng kính lúp, mỗi người thấy được vật nhỏ nhất là gì?"],
   },
   content: {
     en: {

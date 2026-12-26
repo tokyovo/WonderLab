@@ -1,0 +1,203 @@
+{
+  "slug": "how-hard-drives-remember",
+  "category": "science",
+  "color": "space",
+  "icon": "💽",
+  "title": {
+    "en": "How Do Hard Drives Remember?",
+    "vi": "Ổ cứng ghi nhớ bằng cách nào?"
+  },
+  "hook": {
+    "en": "The first hard drive was as big as two fridges! What fitted on it?",
+    "vi": "Ổ cứng đầu tiên to bằng hai chiếc tủ lạnh! Nó chứa được những gì nhỉ?"
+  },
+  "search": {
+    "en": [
+      "computer",
+      "memory",
+      "disk",
+      "storage",
+      "magnet",
+      "data",
+      "saving files"
+    ],
+    "vi": [
+      "máy tính",
+      "bộ nhớ",
+      "đĩa cứng",
+      "lưu trữ",
+      "nam châm",
+      "dữ liệu",
+      "tủ lạnh"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of an open hard drive. A shiny disk carries rings of red and blue marks, and a yellow arm with a small head reaches over it",
+      "vi": "Hình vẽ ổ cứng mở nắp. Chiếc đĩa sáng bóng có những vòng dấu đỏ và xanh, một cánh tay vàng có đầu đọc nhỏ vươn ra trên đĩa"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "The first hard drive weighed over a ton. How much could it hold?",
+      "vi": "Ổ cứng đầu tiên nặng hơn một tấn. Nó chứa được bao nhiêu?"
+    },
+    "choices": [
+      {
+        "en": "About one of today's photos",
+        "vi": "Chừng một bức ảnh ngày nay"
+      },
+      {
+        "en": "All the books in a big library",
+        "vi": "Mọi cuốn sách của một thư viện lớn"
+      },
+      {
+        "en": "A thousand films",
+        "vi": "Một nghìn bộ phim"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "It had fifty big disks. Still, only 3.75 megabytes fitted on them.",
+      "vi": "Nó có năm mươi chiếc đĩa lớn. Vậy mà chỉ chứa được 3,75 megabyte."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In a hard drive, a shiny disk spins very fast. It is covered with tiny magnets, far too small to see.\n\nEach little spot can point one way or the other. That is the secret code! One way means 0, the other way means 1. An arm moves over the disk and feels which way the spots point. It never needs to touch them. It floats on air!\n\nThe first hard drive was as big as two fridges. All it could hold was about one photo.",
+      "explorer": "A hard drive is a bit like a record player. A disk turns, and an arm swings across it. But there is no groove and no needle. The disk has a very thin magnetic coat, and at the tip of the arm sits a tiny head.\n\nTo write, the head makes a small magnetic field and turns the spots beneath it. To read, it feels which way they point. Every photo and every song is stored as a long row of such spots.\n\nThe disk usually turns 5,400 or 7,200 times a minute. It drags air along, and on this thin cushion the head floats. The gap is thousands of times thinner than a sheet of paper.\n\nThat is why you should not drop a running hard drive. If the head hits the disk, it can scratch it, and what was stored there may be lost.",
+      "adult": "In 1956 IBM delivered a machine that needed its own corner of the room. The Model 350 had fifty disks, each 61 centimeters across, and weighed more than a ton. It stored 3.75 megabytes, about as much as one photo from a modern camera. Reynold Johnson's team in San Jose had developed it, building on ideas of the engineer Jacob Rabinow.\n\nWhat was new was not the amount but the speed. Until then, data lay on punched cards or tape and had to be run through in order. Now an arm could jump to any place in about a second.\n\nThe principle has stayed the same. In the magnetic layer, one direction stands for 0 and the opposite one for 1. The marks have become so tiny that their fields are barely noticeable. A discovery from 1988 helped here. Albert Fert in France and Peter Grünberg in Germany found, independently of each other, that stacks of extremely thin metal layers react strongly to weak magnetic fields. They received the Nobel Prize in Physics for it in 2007.\n\nIn phones and in many laptops, flash memory without moving parts has taken over. In data centers, however, hard drives are still at work. In March 2026 a manufacturer began to supply drives with 44 terabytes. That is more than eleven million times as much as the giant of 1956.",
+      "deep_dive": "The magnetic layer on the disk is only 10 to 20 nanometers thick. It consists of tiny grains, and several of them together form one bit. During writing, a coil in the head creates a field that lines them up. During reading, a second element is used, whose electrical resistance changes with the direction of the field beneath it.\n\nThe head sits on a small slider that is shaped so that the air dragged along by the disk carries it. In modern drives the clearance can be as little as three nanometers. At the rim of a disk turning 7,200 times a minute, the surface races past at more than 100 kilometers an hour. The drive depends on air so much that many have a small filtered hole to balance the pressure. Others are sealed and filled with helium, which causes less friction and turbulence, so that more disks fit inside.\n\nAnyone who wants to store more must make the bits smaller, and there three wishes collide. Small grains are needed for sharp bits. But if they are too small, warmth alone is enough to flip them, and the memory forgets. A harder magnetic material would hold them in place, yet then the head is too weak to write.\n\nOne way out is to heat the spot for a moment. A laser in the head, guided through a structure smaller than its own wavelength, warms a tiny area for less than a billionth of a second. In that instant the material can be turned. Then it cools, and the bit is frozen in. For a long time engineers doubted whether this could be built. The 44-terabyte drives of 2026 work in this way.\n\nMistakes still happen while reading. For this reason, extra bits are stored with every block of data, from which small errors can be calculated and corrected without anyone noticing."
+    },
+    "vi": {
+      "kids": "Trong ổ cứng có một chiếc đĩa sáng bóng quay rất nhanh. Trên đĩa phủ đầy những nam châm tí hon, nhỏ đến mức mắt không thấy được.\n\nMỗi đốm nhỏ có thể hướng về phía này hoặc phía kia. Đó chính là mật mã! Một phía là 0, phía kia là 1. Một cánh tay lướt trên đĩa và cảm nhận các đốm đang hướng về đâu. Nó chẳng cần chạm vào đĩa. Nó lơ lửng trên không khí!\n\nỔ cứng đầu tiên to bằng hai chiếc tủ lạnh. Vậy mà nó chỉ chứa được chừng một bức ảnh.",
+      "explorer": "Ổ cứng hơi giống máy hát đĩa. Một chiếc đĩa quay, và một cánh tay đưa qua đưa lại trên đó. Nhưng ở đây không có rãnh, cũng không có kim. Đĩa được phủ một lớp từ tính rất mỏng, còn ở đầu cánh tay có một đầu đọc ghi tí hon.\n\nKhi ghi, đầu này tạo ra một từ trường nhỏ và xoay hướng các đốm bên dưới. Khi đọc, nó cảm nhận các đốm đang hướng về phía nào. Mỗi bức ảnh, mỗi bài hát đều được lưu thành một dãy dài những đốm như thế.\n\nĐĩa thường quay 5.400 hoặc 7.200 vòng mỗi phút. Nó kéo không khí theo, và đầu đọc ghi lơ lửng trên lớp đệm mỏng ấy. Khe hở mỏng hơn tờ giấy hàng nghìn lần.\n\nVì vậy đừng làm rơi ổ cứng khi nó đang chạy. Nếu đầu đọc va vào đĩa, đĩa có thể bị xước, và những gì lưu ở đó có thể mất.",
+      "adult": "Năm 1956, IBM giao một cỗ máy chiếm hẳn một góc phòng. Chiếc Model 350 có năm mươi đĩa, mỗi đĩa rộng 61 xentimét, và nặng hơn một tấn. Nó lưu được 3,75 megabyte, khoảng bằng một bức ảnh từ máy ảnh hiện đại. Nhóm của Reynold Johnson ở San Jose đã phát triển nó, dựa trên ý tưởng của kỹ sư Jacob Rabinow.\n\nĐiều mới mẻ không nằm ở dung lượng mà ở tốc độ. Trước đó, dữ liệu nằm trên bìa đục lỗ hoặc băng từ và phải chạy lần lượt từ đầu. Giờ đây, một cánh tay có thể nhảy đến bất cứ chỗ nào trong khoảng một giây.\n\nNguyên lý thì vẫn như cũ. Trong lớp từ tính, một hướng biểu thị số 0, hướng ngược lại là số 1. Các dấu đã nhỏ đến mức từ trường của chúng khó mà nhận ra. Một khám phá năm 1988 đã giúp giải quyết điều này. Albert Fert ở Pháp và Peter Grünberg ở Đức, độc lập với nhau, phát hiện rằng những chồng lớp kim loại cực mỏng phản ứng rất mạnh với từ trường yếu. Hai ông nhận giải Nobel Vật lý năm 2007 nhờ khám phá ấy.\n\nTrong điện thoại và nhiều máy tính xách tay, bộ nhớ flash không có bộ phận chuyển động đã thay thế ổ cứng. Nhưng ở các trung tâm dữ liệu, ổ cứng vẫn làm việc. Tháng 3 năm 2026, một nhà sản xuất bắt đầu giao loại ổ 44 terabyte. Như vậy là gấp hơn mười một triệu lần cỗ máy khổng lồ năm 1956.",
+      "deep_dive": "Lớp từ tính trên đĩa chỉ dày 10 đến 20 nanômét. Nó gồm những hạt tí hon, và vài hạt hợp lại thành một bit. Khi ghi, một cuộn dây trong đầu ghi tạo ra từ trường xếp chúng theo một hướng. Khi đọc, người ta dùng một bộ phận thứ hai có điện trở thay đổi theo hướng của từ trường bên dưới.\n\nĐầu đọc ghi gắn trên một con trượt nhỏ, có hình dạng sao cho luồng không khí bị đĩa kéo theo nâng nó lên. Ở những ổ hiện đại, khoảng hở có thể chỉ còn ba nanômét. Ở mép một chiếc đĩa quay 7.200 vòng mỗi phút, bề mặt lao đi với tốc độ hơn 100 kilômét mỗi giờ. Ổ cứng cần không khí đến mức nhiều chiếc có một lỗ nhỏ gắn bộ lọc để cân bằng áp suất. Những chiếc khác thì được hàn kín và bơm khí helium, loại khí gây ít ma sát và ít xoáy hơn, nhờ đó xếp được nhiều đĩa hơn.\n\nMuốn lưu nhiều hơn thì phải làm các bit nhỏ lại, và ở đây ba mong muốn đụng nhau. Bit muốn sắc nét thì hạt phải nhỏ. Nhưng nếu hạt quá nhỏ, chỉ riêng hơi ấm cũng đủ làm chúng lật hướng, và bộ nhớ sẽ quên. Vật liệu có từ tính cứng hơn thì giữ được chúng, song khi ấy đầu ghi lại quá yếu để ghi.\n\nMột lối thoát là nung nóng điểm cần ghi trong chốc lát. Một tia laser trong đầu ghi, được dẫn qua một cấu trúc nhỏ hơn cả bước sóng của chính nó, làm nóng một vùng tí hon trong chưa đầy một phần tỉ giây. Đúng khoảnh khắc ấy, vật liệu có thể đổi hướng. Rồi nó nguội đi, và bit được giữ chặt. Trong một thời gian dài, giới kỹ sư nghi ngờ liệu có chế tạo được không. Những ổ 44 terabyte của năm 2026 hoạt động theo cách này.\n\nKhi đọc vẫn xảy ra sai sót. Vì thế, mỗi khối dữ liệu được lưu kèm những bit bổ sung, nhờ đó các lỗi nhỏ được tính ra và sửa lại mà chẳng ai hay biết."
+    }
+  },
+  "didYouKnow": {
+    "en": "The first hard drive, from 1956, weighed more than a ton!",
+    "vi": "Ổ cứng đầu tiên, ra đời năm 1956, nặng hơn một tấn!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "hard drive",
+        "vi": "ổ cứng"
+      },
+      "meaning": {
+        "en": "A box with spinning disks that stores data.",
+        "vi": "Chiếc hộp có đĩa quay, dùng để lưu dữ liệu."
+      }
+    },
+    {
+      "term": {
+        "en": "magnet",
+        "vi": "nam châm"
+      },
+      "meaning": {
+        "en": "A thing that pulls iron toward it.",
+        "vi": "Vật hút được sắt."
+      }
+    },
+    {
+      "term": {
+        "en": "disk",
+        "vi": "đĩa"
+      },
+      "meaning": {
+        "en": "A flat round plate.",
+        "vi": "Tấm tròn và dẹt."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What are the disks in a hard drive covered with?",
+        "vi": "Đĩa trong ổ cứng được phủ đầy thứ gì?"
+      },
+      "choices": [
+        {
+          "en": "Tiny letters",
+          "vi": "Chữ tí hon"
+        },
+        {
+          "en": "Tiny magnets",
+          "vi": "Nam châm tí hon"
+        },
+        {
+          "en": "Tiny light bulbs",
+          "vi": "Bóng đèn tí hon"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Their direction is the code: one way means 0, the other way means 1.",
+        "vi": "Hướng của chúng là mật mã: một phía là 0, phía kia là 1."
+      }
+    },
+    {
+      "question": {
+        "en": "How does the arm read the spots on the disk?",
+        "vi": "Cánh tay đọc các đốm trên đĩa như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It scratches them with a needle",
+          "vi": "Nó dùng kim cào lên đĩa"
+        },
+        {
+          "en": "It takes photographs of them",
+          "vi": "Nó chụp ảnh các đốm ấy"
+        },
+        {
+          "en": "It floats just above them",
+          "vi": "Nó lơ lửng ngay phía trên"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The spinning disk drags air along, and the air carries the head.",
+        "vi": "Đĩa quay kéo không khí theo, và không khí nâng đầu đọc lên."
+      }
+    }
+  ],
+  "related": [
+    "how-flash-memory-remembers",
+    "how-magnets-work",
+    "how-computers-count-in-two"
+  ],
+  "sources": [
+    {
+      "title": "Computer History Museum: First commercial hard disk drive",
+      "url": "https://www.computerhistory.org/storageengine/first-commercial-hard-disk-drive-shipped/"
+    },
+    {
+      "title": "IBM: RAMAC",
+      "url": "https://www.ibm.com/history/ramac"
+    },
+    {
+      "title": "The Nobel Prize: Physics 2007, popular information",
+      "url": "https://www.nobelprize.org/prizes/physics/2007/popular-information/"
+    },
+    {
+      "title": "Tom's Hardware: 44-terabyte drives, 2026",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-begins-shipping-44tb-hard-drives-with-hamr-tech-to-data-centers-mozaic-4-platform-expands-to-10-platters"
+    },
+    {
+      "title": "Wikipedia: Hard disk drive",
+      "url": "https://en.wikipedia.org/wiki/Hard_disk_drive"
+    },
+    {
+      "title": "Wikipedia: Disk read-and-write head",
+      "url": "https://en.wikipedia.org/wiki/Disk_read-and-write_head"
+    },
+    {
+      "title": "Wikipedia: Heat-assisted magnetic recording",
+      "url": "https://en.wikipedia.org/wiki/Heat-assisted_magnetic_recording"
+    }
+  ]
+}

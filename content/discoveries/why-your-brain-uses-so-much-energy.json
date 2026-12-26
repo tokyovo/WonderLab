@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "Whose brain uses the most energy?",
-      "vi": "Não của ai dùng nhiều năng lượng nhất?"
+      "en": "You do a really hard math test. How much more energy does your brain use than when you rest?",
+      "vi": "Bạn làm một bài toán thật khó. So với lúc nghỉ, não dùng thêm bao nhiêu năng lượng?"
     },
     "choices": [
       {
-        "en": "A five-year-old child",
-        "vi": "Một em bé năm tuổi"
+        "en": "Only a little more",
+        "vi": "Chỉ thêm một chút"
       },
       {
-        "en": "A grown-up doing hard math",
-        "vi": "Một người lớn đang giải toán khó"
+        "en": "Twice as much",
+        "vi": "Nhiều gấp đôi"
       },
       {
-        "en": "A grown-up who is asleep",
-        "vi": "Một người lớn đang ngủ"
+        "en": "Ten times as much",
+        "vi": "Nhiều gấp mười lần"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "Around age five, a brain burns about twice as much sugar as the brain of a grown-up.",
-      "vi": "Khoảng năm tuổi, não đốt lượng đường gấp khoảng hai lần não người lớn."
+      "en": "Only about 5 percent more! Your brain works hard even when you rest. It looks after your breathing and your heartbeat.",
+      "vi": "Chỉ thêm khoảng 5 phần trăm! Ngay cả khi bạn nghỉ, não vẫn làm việc: nó lo cho hơi thở và nhịp tim."
     }
   },
   "body": {
@@ -70,9 +70,9 @@
     },
     "vi": {
       "kids": "Não của bạn nhỏ thôi, nhưng lúc nào cũng đói. Thức ăn của não là một loại đường. Bạn có loại đường ấy nhờ ăn uống.\n\nNão làm việc cả khi bạn nghỉ ngơi. Nó lo cho hơi thở và nhịp tim. Nó canh gác cả lúc bạn ngủ.\n\nCó phải não người lớn đói nhất không? Không đâu! Não của em bé khoảng năm tuổi dùng lượng đường gấp hai lần não người lớn. Em bé ấy đang học biết bao điều mới mà!",
-      "explorer": "Não của người lớn chỉ nặng khoảng 2 phần trăm cơ thể. Vậy mà nó dùng tới khoảng 20 phần trăm năng lượng. Thảo nào não cần được cung cấp đều đặn glucôzơ, loại đường đi theo dòng máu.\n\nCó thể bạn nghĩ rằng khi làm việc khó, như lúc kiểm tra toán, não sẽ đốt nhiều năng lượng hơn hẳn. Không phải vậy. Khi so sánh nhiều nghiên cứu, các nhà khoa học thấy một việc khó chỉ tốn hơn lúc nghỉ khoảng 5 phần trăm. Não chẳng bao giờ thật sự tắt máy. Nó điều khiển cơ thể, sắp xếp ký ức và đoán xem điều gì sắp xảy ra.\n\nBộ não háu ăn nhất là của trẻ nhỏ. Khoảng năm tuổi, não dùng lượng glucôzơ gấp chừng hai lần so với khi đã lớn. Ở tuổi đó, cơ thể trẻ lớn chậm hơn những lúc khác của tuổi thơ. Các nhà khoa học cho rằng não đang lấy một phần lớn nhiên liệu.",
-      "adult": "Tính theo từng gam, não là một trong những bộ phận tốn kém nhất của cơ thể. Nó chiếm khoảng 2 phần trăm cân nặng của người lớn nhưng dùng chừng 20 phần trăm năng lượng, tức là gấp mười lần phần của mình.\n\nĐiều bất ngờ là con số ấy hầu như không phụ thuộc vào việc bạn đang nghĩ gì. Một bài tổng quan do nhà thần kinh học Sharna Jamadar ở Úc đứng đầu ước tính rằng tập trung suy nghĩ chỉ tốn hơn khoảng 5 phần trăm so với khi để đầu óc thảnh thơi. Còn 95 phần trăm là chi phí vận hành. Ngay cả lúc nghỉ, não vẫn theo dõi thân nhiệt, hơi thở, nhịp tim, ôn lại ký ức và tính trước việc sắp tới.\n\nĐiều này cũng xóa bỏ một lời đồn cũ. Không phải chúng ta chỉ dùng 10 phần trăm bộ não. Trong một ngày, gần như mọi vùng não đều có lúc hoạt động, và cả những vùng đang yên ắng cũng tốn năng lượng.\n\n\"Hóa đơn\" của não cao nhất vào thời thơ ấu. Năm 2014, nhóm của Christopher Kuzawa so sánh ảnh chụp não ở nhiều độ tuổi. Trước đó người ta tưởng đỉnh điểm là lúc mới sinh, khi não to nhất so với cơ thể. Hóa ra đỉnh điểm rơi vào khoảng bốn, năm tuổi. Lúc ấy, năng lượng não dùng bằng khoảng hai phần ba mức của cả cơ thể khi nghỉ. Đó cũng là những năm cơ thể trẻ lớn chậm nhất. Theo nhóm nghiên cứu, đây không phải là chuyện tình cờ: cơ thể tạm lớn chậm lại để nuôi một bộ não còn rất nhiều điều phải học.",
-      "deep_dive": "Vậy số năng lượng ấy đi đâu? Một phần lớn dùng để giữ cho tế bào luôn sẵn sàng. Mỗi tế bào thần kinh duy trì lượng natri và kali khác nhau giữa bên trong và bên ngoài màng, và các bơm ion phải liên tục khôi phục sự chênh lệch đó. Nếu không, chẳng tín hiệu nào khởi phát được.\n\nMột khoản chi khác chỉ mới được tìm ra gần đây. Đầu tận cùng của dây thần kinh cất chất dẫn truyền trong những bọng tí hon. Năm 2021, hai nhà nghiên cứu ở trường y Weill Cornell cho thấy các bọng đã đầy vẫn bị rò. Proton cứ lọt ra ngoài, nên một chiếc bơm phải chạy mãi, ngay cả khi không có tin nào được gửi. Trong thí nghiệm của họ, chỗ rò này chiếm tới 44 phần trăm năng lượng mà các đầu tận cùng dùng lúc nghỉ. Não có ít nhất hàng trăm nghìn tỉ bọng như thế, nên mỗi bọng hao một chút cũng thành con số lớn. Có lẽ đây là cái giá của tốc độ: protein vận chuyển \"lỏng tay\" một chút thì nạp lại bọng nhanh hơn.\n\nĐiều này giúp giải thích một câu đố cũ. Ở người hôn mê, lượng glucôzơ não sử dụng thường chỉ giảm khoảng một nửa.\n\nVì chi phí nền cao như vậy, não phải biết tiết kiệm. Trung bình mỗi tế bào thần kinh chỉ phát xung khoảng bốn lần một giây, thấp hơn nhiều so với khả năng của nó, và nhiều tín hiệu đến xináp mà không làm giải phóng chất dẫn truyền nào. Có vẻ não được tạo ra để gửi nhiều thông tin nhất trên mỗi đơn vị năng lượng, chứ không phải để gửi thật nhiều thông tin.\n\nMột số con số vẫn còn để ngỏ. Mức 5 phần trăm khi suy nghĩ căng thẳng đến từ một bài tổng quan, còn các nghiên cứu riêng lẻ cho kết quả khác nhau, một phần có thể vì vùng này làm nhiều hơn thì vùng khác làm ít đi. Đỉnh điểm ở tuổi thơ được tính từ những ảnh chụp não có sẵn, vốn được chụp cho mục đích khác. Còn mối liên hệ với việc lớn chậm, tuy trùng khớp về thời điểm, vẫn rất khó chứng minh."
+      "explorer": "Não của người lớn chỉ nặng khoảng 2 phần trăm cơ thể. Vậy mà nó dùng tới khoảng 20 phần trăm năng lượng. Thảo nào não cần được cung cấp đều đặn glucose, loại đường đi theo dòng máu.\n\nCó thể bạn nghĩ rằng khi làm việc khó, như lúc kiểm tra toán, não sẽ đốt nhiều năng lượng hơn hẳn. Không phải vậy. Khi so sánh nhiều nghiên cứu, các nhà khoa học thấy một việc khó chỉ tốn hơn lúc nghỉ khoảng 5 phần trăm. Não chẳng bao giờ thật sự tắt máy. Nó điều khiển cơ thể, sắp xếp ký ức và đoán xem điều gì sắp xảy ra.\n\nBộ não háu ăn nhất là của trẻ nhỏ. Khoảng năm tuổi, não dùng lượng glucose gấp chừng hai lần so với khi đã lớn. Ở tuổi đó, cơ thể trẻ lớn chậm hơn những lúc khác của tuổi thơ. Các nhà khoa học cho rằng não đang lấy một phần lớn nhiên liệu.",
+      "adult": "Tính theo từng gam, não là một trong những bộ phận tốn kém nhất của cơ thể. Nó chiếm khoảng 2 phần trăm cân nặng của người lớn nhưng dùng chừng 20 phần trăm năng lượng, tức là gấp mười lần phần của mình.\n\nĐiều bất ngờ là con số ấy hầu như không phụ thuộc vào việc bạn đang nghĩ gì. Một bài tổng quan do nhà thần kinh học Sharna Jamadar ở Úc đứng đầu ước tính rằng tập trung suy nghĩ chỉ tốn hơn khoảng 5 phần trăm so với khi để đầu óc thảnh thơi. Còn 95 phần trăm là chi phí vận hành. Ngay cả lúc nghỉ, não vẫn theo dõi thân nhiệt, hơi thở, nhịp tim, ôn lại ký ức và tính trước việc sắp tới.\n\nĐiều này cũng xóa bỏ một lời đồn cũ. Không phải chúng ta chỉ dùng 10 phần trăm bộ não. Trong một ngày, gần như mọi vùng não đều có lúc hoạt động, và cả những vùng đang yên ắng cũng tốn năng lượng.\n\n“Hóa đơn” của não cao nhất vào thời thơ ấu. Năm 2014, nhóm của Christopher Kuzawa so sánh ảnh chụp não ở nhiều độ tuổi. Trước đó người ta tưởng đỉnh điểm là lúc mới sinh, khi não to nhất so với cơ thể. Hóa ra đỉnh điểm rơi vào khoảng bốn, năm tuổi. Lúc ấy, năng lượng não dùng bằng khoảng hai phần ba mức của cả cơ thể khi nghỉ. Đó cũng là những năm cơ thể trẻ lớn chậm nhất. Theo nhóm nghiên cứu, đây không phải là chuyện tình cờ: cơ thể tạm lớn chậm lại để nuôi một bộ não còn rất nhiều điều phải học.",
+      "deep_dive": "Vậy số năng lượng ấy đi đâu? Một phần lớn dùng để giữ cho tế bào luôn sẵn sàng. Mỗi tế bào thần kinh duy trì lượng sodium và potassium khác nhau giữa bên trong và bên ngoài màng, và các bơm ion phải liên tục khôi phục sự chênh lệch đó. Nếu không, chẳng tín hiệu nào khởi phát được.\n\nMột khoản chi khác chỉ mới được tìm ra gần đây. Đầu tận cùng của dây thần kinh cất chất dẫn truyền trong những bọng tí hon. Năm 2021, hai nhà nghiên cứu ở trường y Weill Cornell cho thấy các bọng đã đầy vẫn bị rò. Proton cứ lọt ra ngoài, nên một chiếc bơm phải chạy mãi, ngay cả khi không có tin nào được gửi. Trong thí nghiệm của họ, chỗ rò này chiếm tới 44 phần trăm năng lượng mà các đầu tận cùng dùng lúc nghỉ. Não có ít nhất hàng trăm nghìn tỉ bọng như thế, nên mỗi bọng hao một chút cũng thành con số lớn. Có lẽ đây là cái giá của tốc độ: protein vận chuyển “lỏng tay” một chút thì nạp lại bọng nhanh hơn.\n\nĐiều này giúp giải thích một câu đố cũ. Ở người hôn mê, lượng glucose não sử dụng thường chỉ giảm khoảng một nửa.\n\nVì chi phí nền cao như vậy, não phải biết tiết kiệm. Trung bình mỗi tế bào thần kinh chỉ phát xung khoảng bốn lần một giây, thấp hơn nhiều so với khả năng của nó, và nhiều tín hiệu đến xináp mà không làm giải phóng chất dẫn truyền nào. Có vẻ não được tạo ra để gửi nhiều thông tin nhất trên mỗi đơn vị năng lượng, chứ không phải để gửi thật nhiều thông tin.\n\nMột số con số vẫn còn để ngỏ. Mức 5 phần trăm khi suy nghĩ căng thẳng đến từ một bài tổng quan, còn các nghiên cứu riêng lẻ cho kết quả khác nhau, một phần có thể vì vùng này làm nhiều hơn thì vùng khác làm ít đi. Đỉnh điểm ở tuổi thơ được tính từ những ảnh chụp não có sẵn, vốn được chụp cho mục đích khác. Còn mối liên hệ với việc lớn chậm, tuy trùng khớp về thời điểm, vẫn rất khó chứng minh."
     }
   },
   "didYouKnow": {
@@ -83,7 +83,7 @@
     {
       "term": {
         "en": "glucose",
-        "vi": "glucôzơ"
+        "vi": "glucose"
       },
       "meaning": {
         "en": "The sugar in your blood. It is the main food of the brain.",

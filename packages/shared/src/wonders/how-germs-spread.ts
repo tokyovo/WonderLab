@@ -36,7 +36,7 @@ export const howGermsSpread = defineWonder({
       { text: t("Clean hands are not enough. Make 95% of everything clean", "Chỉ sạch tay thì chưa đủ. Hãy làm sạch 95% mọi thứ"), goal: { kind: "share", of: 2, atLeast: 0.95 } },
     ],
     kids: [
-      { text: t("Skip washing. Watch hand germs spread", "Thử không rửa tay, xem vi trùng sinh sôi"), goal: { kind: "share", of: 0, atLeast: 0.45 } },
+      { text: t("Skip washing. Watch hand germs spread", "Thử không rửa tay, xem vi trùng lan ra"), goal: { kind: "share", of: 0, atLeast: 0.45 } },
       { text: t("Wash every germ off the hands", "Rửa sạch hết vi trùng trên tay"), goal: { kind: "gone", of: 0 } },
       { text: t("Clean nearly everything, even the toys", "Làm sạch gần hết, cả đồ chơi nữa"), goal: { kind: "share", of: 2, atLeast: 0.9 } },
     ],
@@ -56,7 +56,7 @@ export const howGermsSpread = defineWonder({
   prove: [
     {
       question: t("You need to sneeze and have no tissue. What stops germs riding on your hands?", "Bạn sắp hắt hơi mà không có khăn giấy. Làm sao để vi trùng không bám vào tay?"),
-      choices: [t("Sneeze into your elbow", "Hắt hơi vào khuỷu tay"), t("Sneeze into your palms", "Hắt hơi vào lòng bàn tay"), t("Turn towards a friend", "Quay sang phía bạn bên cạnh")],
+      choices: [t("Sneeze into your elbow", "Hắt hơi vào khuỷu tay"), t("Sneeze into your palms", "Hắt hơi vào lòng bàn tay"), t("Turn toward a friend", "Quay sang phía bạn bên cạnh")],
       correct: 0,
       why: t("You touch things with your hands all day, but hardly ever with the inside of your elbow.", "Cả ngày bạn sờ mọi thứ bằng tay, nhưng hiếm khi chạm bằng mặt trong khuỷu tay."),
     },

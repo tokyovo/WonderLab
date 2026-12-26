@@ -26,7 +26,7 @@ export const howYourStomachDigests = defineTopic({
   },
   coReadPrompts: {
     en: ["What smell makes your mouth water the fastest?", "Can we act out the journey of a bite of rice, from mouth to gut?"],
-    vi: ["Mùi món nào làm bạn chảy nước miếng nhanh nhất?", "Cả nhà thử đóng vai một miếng cơm đi từ miệng xuống ruột nhé?"],
+    vi: ["Mùi món nào làm con chảy nước miếng nhanh nhất?", "Cả nhà thử đóng vai một miếng cơm đi từ miệng xuống ruột nhé?"],
   },
   content: {
     en: {

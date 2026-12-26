@@ -1,0 +1,200 @@
+{
+  "slug": "how-cicadas-count-years",
+  "category": "nature",
+  "color": "earth",
+  "icon": "🔢",
+  "title": {
+    "en": "How Cicadas Count the Years",
+    "vi": "Ve sầu đếm năm bằng cách nào?"
+  },
+  "hook": {
+    "en": "Some cicadas live in dark soil for 17 years. Then millions climb out in the same spring!",
+    "vi": "Có loài ve sầu sống 17 năm trong lòng đất tối. Rồi hàng triệu con cùng chui lên một lượt!"
+  },
+  "search": {
+    "en": [
+      "insect",
+      "bug",
+      "underground",
+      "loud",
+      "summer",
+      "prime numbers",
+      "17 years",
+      "America"
+    ],
+    "vi": [
+      "ve kêu",
+      "côn trùng",
+      "dưới lòng đất",
+      "mùa hè",
+      "số nguyên tố",
+      "ấu trùng",
+      "nước Mỹ"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A black cicada with bright red-orange eyes and clear, orange-veined wings sits on a green leaf.",
+      "vi": "Một con ve sầu đen, mắt đỏ cam rực rỡ, cánh trong có gân màu cam, đậu trên chiếc lá xanh."
+    },
+    "credit": "Katja Schulz",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magicicada_septendecula_134742421.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "There is no calendar down in the soil. How do these cicadas seem to know how many years have passed?",
+      "vi": "Dưới đất làm gì có lịch. Có vẻ loài ve này biết đã qua bao nhiêu năm nhờ đâu?"
+    },
+    "choices": [
+      {
+        "en": "They peek out every winter",
+        "vi": "Mỗi mùa đông thò đầu lên xem"
+      },
+      {
+        "en": "They dig one tunnel a year",
+        "vi": "Mỗi năm đào thêm một đường hầm"
+      },
+      {
+        "en": "They taste spring in tree sap",
+        "vi": "Nếm ra mùa xuân trong nhựa cây"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "They drink sap from tree roots. Each spring it is richer for a short time. The cicadas seem to count these springs.",
+      "vi": "Chúng hút nhựa từ rễ cây. Mỗi mùa xuân, nhựa bổ hơn trong một thời gian ngắn. Có vẻ ve đếm những mùa xuân ấy."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Deep in the dark soil sits a baby cicada. It drinks sap from tree roots, and it waits. One year. Two years. Ten years. Seventeen years!\n\nHow does it count? When spring comes, the tree wakes up and its sap gets richer. Scientists think the cicada notices this. One rich sip, one more year.\n\nThen comes a warm spring evening. Millions of cicadas crawl out of the ground together! They climb the trees and get their wings. The males sing so loudly that people cover their ears.",
+      "explorer": "Cicadas live in many parts of the world, and in most places you can hear some every summer. In eastern North America there are seven special kinds. Four of them stay underground for 13 years and three for 17. Then, in the same spring, they all come up at once.\n\nThe young ones start out no bigger than a small ant. They sit by the roots of a tree and drink sap. It is mostly water, but every spring, when the tree grows new leaves, the sap is richer for a while.\n\nA researcher in California tested whether they count these springs. He took cicadas that were 15 years old and put them on the roots of peach trees. With lamps, he made the trees have two springs in one year. The cicadas were fooled. They came out a year too early!\n\nWhen their year has come, they wait for the soil to warm up. At about 18 degrees Celsius, off they go.",
+      "adult": "Of roughly 3,400 kinds of cicada in the world, only nine are known to come out in step after many years. The most famous are the 13-year and 17-year cicadas of eastern North America.\n\nThey do not measure time itself. In an experiment published in 2000, researchers in California kept peach trees under artificial light so that they went through two springs in a year. Fifteen-year-old nymphs on their roots emerged one year early. They had lived 16 years but tasted 17 springs. The clue is probably the sap, which is briefly richer in nutrients when a tree comes into leaf.\n\nWhy come out all together? In the best places, more than a million climb out of an area smaller than a soccer field. They can hardly defend themselves, and birds, squirrels and dogs feast on them. But soon everybody is full, and there are plenty of cicadas left to sing, mate and lay eggs. The adults have only four to six weeks for that.\n\nTogether the males can reach 110 to 120 decibels, as loud as a jackhammer.\n\nNot all of them count correctly. Some appear a year early or late, and others four years off. If too few come, there is no safety in numbers, and predators can eat them all.",
+      "deep_dive": "Two questions about these insects are often mixed up. How do they count? And why 13 and 17?\n\nFor the first, there is good evidence that trees set the beat. Nymphs fed by peach trees with two leaf seasons in one year came out after 16 calendar years. The researchers concluded that the insects had counted seasons, not time or warmth. Yet nobody knows where the tally is kept.\n\nA Japanese and American team added a new piece in 2025. It dug up nymphs between 11 and 16 years old in the autumn. A nymph that is about to leave the soil next spring gives itself away, since its white eyes turn red. Almost all the 16-year-olds had red eyes, and so did a small share of the 12-year-olds, which were heavier than others of their age. At other ages, even heavy nymphs kept their white eyes. The team proposes a checkpoint every four years: if you are heavy enough, you go in the coming spring, and if not, you wait for the next one. That would explain why early birds are often four years ahead. How a cicada could count to four is still open. The researchers suspect chemical marks on its genes.\n\nThe second question is harder. Both 13 and 17 are prime numbers. A predator with a rhythm of two, three or four years would rarely match them, so one idea says that primes protect. Another says that primes keep 13-year and 17-year groups from mixing, because they meet only every 221 years. A third points to the ice ages, when cold summers slowed growth. All three can be modeled on a computer, but none has been proved. As the biologist John Cooley puts it, whatever led to this must have been rare, and rare things are the hardest to study."
+    },
+    "vi": {
+      "kids": "Sâu trong lòng đất tối có một chú ve con. Nó hút nhựa từ rễ cây và chờ đợi. Một năm. Hai năm. Mười năm. Mười bảy năm!\n\nNó đếm kiểu gì nhỉ? Khi xuân về, cây thức dậy và nhựa cây bổ hơn. Các nhà khoa học cho rằng ve nhận ra điều đó. Một lần nhựa ngon là thêm một năm.\n\nRồi một tối mùa xuân ấm áp, hàng triệu con ve cùng chui lên khỏi mặt đất! Chúng trèo lên cây và mọc cánh. Ve đực kêu to đến nỗi người ta phải bịt tai.",
+      "explorer": "Ve sầu sống ở nhiều nơi trên thế giới, và ở phần lớn các nơi, hè nào ta cũng nghe tiếng ve. Nhưng miền đông Bắc Mỹ có bảy loài rất đặc biệt. Bốn loài ở dưới đất 13 năm, ba loài ở 17 năm. Rồi vào cùng một mùa xuân, tất cả đồng loạt chui lên.\n\nLúc mới nở, ve con chỉ bằng một con kiến nhỏ. Chúng bám vào rễ cây và hút nhựa. Nhựa này gần như toàn là nước, nhưng mỗi độ xuân về, khi cây ra lá non, nó bổ hơn một thời gian.\n\nMột nhà nghiên cứu ở California muốn thử xem có phải ve đếm những mùa xuân ấy không. Ông lấy ve con 15 tuổi đặt vào rễ cây đào. Nhờ ánh đèn, ông làm cho cây có hai mùa xuân trong một năm. Ve bị lừa thật. Chúng chui lên sớm một năm!\n\nĐến đúng năm của mình, ve còn chờ cho đất ấm lên. Khi đất đạt khoảng 18 độ C, chúng lên đường.",
+      "adult": "Trong khoảng 3.400 loài ve sầu trên thế giới, người ta chỉ biết chín loài đồng loạt chui lên sau nhiều năm. Nổi tiếng nhất là ve 13 năm và ve 17 năm ở miền đông Bắc Mỹ.\n\nChúng không đo thời gian. Trong một thí nghiệm công bố năm 2000, các nhà nghiên cứu ở California dùng ánh sáng nhân tạo khiến cây đào trải qua hai mùa xuân trong một năm. Những ấu trùng 15 tuổi sống ở rễ cây chui lên sớm một năm. Chúng mới sống 16 năm nhưng đã nếm 17 mùa xuân. Manh mối có lẽ là nhựa cây, vốn giàu chất dinh dưỡng hơn trong một thời gian ngắn khi cây ra lá.\n\nVì sao phải lên cùng lúc? Ở những chỗ đông nhất, hơn một triệu con chui lên từ một khoảnh đất nhỏ hơn sân bóng đá. Chúng gần như không biết tự vệ, nên chim, sóc và chó tha hồ ăn. Nhưng chẳng mấy chốc ai cũng no, mà ve thì vẫn còn vô số để kêu, kết đôi và đẻ trứng. Ve trưởng thành chỉ có bốn đến sáu tuần cho việc đó.\n\nKhi cùng cất tiếng, ve đực có thể đạt 110 đến 120 decibel, ồn như máy khoan phá đường.\n\nKhông phải con nào cũng đếm đúng. Có con lên sớm hoặc muộn một năm, có con lệch hẳn bốn năm. Nếu lên quá ít thì không còn đông để mà an toàn, và kẻ săn mồi có thể ăn sạch.",
+      "deep_dive": "Có hai câu hỏi về loài ve này hay bị lẫn với nhau. Chúng đếm bằng cách nào? Và vì sao lại là 13 và 17?\n\nVới câu hỏi thứ nhất, có bằng chứng khá tốt cho thấy cây cối giữ nhịp. Những ấu trùng sống nhờ cây đào ra lá hai lần trong một năm đã chui lên sau 16 năm theo lịch. Các nhà nghiên cứu kết luận rằng chúng đếm mùa, chứ không đếm thời gian hay lượng nhiệt. Thế nhưng con số ấy được lưu ở đâu thì chưa ai biết.\n\nNăm 2025, một nhóm nghiên cứu Nhật Bản và Mỹ góp thêm một mảnh ghép. Vào mùa thu, họ đào lên những ấu trùng từ 11 đến 16 tuổi. Con nào sắp rời lòng đất vào mùa xuân tới sẽ tự để lộ, vì đôi mắt trắng của nó chuyển sang đỏ. Hầu như tất cả ấu trùng 16 tuổi đều mắt đỏ. Một số ít con 12 tuổi cũng vậy, và chúng nặng hơn các con cùng tuổi. Ở những tuổi khác, ấu trùng dù nặng vẫn giữ đôi mắt trắng. Nhóm nghiên cứu cho rằng cứ bốn năm có một lần kiểm tra: đủ nặng thì mùa xuân tới sẽ đi, chưa đủ thì đợi lần sau. Điều đó giải thích vì sao những con lên sớm thường sớm đúng bốn năm. Còn ve đếm đến bốn bằng cách nào thì vẫn là câu hỏi mở. Các nhà nghiên cứu ngờ rằng có những dấu hóa học trên gen.\n\nCâu hỏi thứ hai khó hơn. Cả 13 và 17 đều là số nguyên tố. Kẻ săn mồi có chu kỳ hai, ba hay bốn năm hiếm khi trùng nhịp với chúng, nên có ý kiến cho rằng số nguyên tố giúp bảo vệ ve. Ý kiến khác cho rằng nhờ số nguyên tố, ve 13 năm và ve 17 năm ít lai với nhau, vì 221 năm chúng mới gặp nhau một lần. Ý kiến thứ ba nhắc đến các kỷ băng hà, khi mùa hè lạnh làm ve chậm lớn. Cả ba đều có thể mô phỏng trên máy tính, nhưng chưa ý nào được chứng minh. Theo nhà sinh học John Cooley, điều gì dẫn đến lối sống này hẳn phải rất hiếm, mà những thứ hiếm lại khó nghiên cứu nhất."
+    }
+  },
+  "didYouKnow": {
+    "en": "Birds love to eat cicadas. But when millions come out at once, the birds are soon full, and most of the cicadas get away. Being many keeps them safe!",
+    "vi": "Chim rất thích ăn ve. Nhưng khi hàng triệu con cùng chui lên, chim no căng từ lâu mà ve vẫn còn đầy. Đông đúc chính là cách giữ an toàn!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "sap",
+        "vi": "nhựa cây"
+      },
+      "meaning": {
+        "en": "The juice that flows inside a tree.",
+        "vi": "Chất lỏng chảy bên trong cây."
+      }
+    },
+    {
+      "term": {
+        "en": "nymph",
+        "vi": "ấu trùng ve"
+      },
+      "meaning": {
+        "en": "A young cicada that has no wings yet.",
+        "vi": "Ve con chưa có cánh."
+      }
+    },
+    {
+      "term": {
+        "en": "prime number",
+        "vi": "số nguyên tố"
+      },
+      "meaning": {
+        "en": "A number bigger than 1 that you can divide evenly only by 1 and itself, like 13.",
+        "vi": "Số lớn hơn 1, chỉ chia hết cho 1 và chính nó, ví dụ số 13."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a young cicada live on underground?",
+        "vi": "Dưới lòng đất, ve con sống nhờ gì?"
+      },
+      "choices": [
+        {
+          "en": "Worms and beetles",
+          "vi": "Giun và bọ cánh cứng"
+        },
+        {
+          "en": "Sap from tree roots",
+          "vi": "Nhựa từ rễ cây"
+        },
+        {
+          "en": "Fallen fruit",
+          "vi": "Trái cây rụng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It pricks the roots and drinks. The sap is thin, so it grows slowly.",
+        "vi": "Nó chích vào rễ rồi hút. Nhựa cây rất loãng nên nó lớn chậm."
+      }
+    },
+    {
+      "question": {
+        "en": "Why is it good that millions come out at once?",
+        "vi": "Hàng triệu con cùng chui lên thì có lợi gì?"
+      },
+      "choices": [
+        {
+          "en": "Birds cannot eat them all",
+          "vi": "Chim không thể ăn hết"
+        },
+        {
+          "en": "They keep each other warm",
+          "vi": "Chúng sưởi ấm cho nhau"
+        },
+        {
+          "en": "They can push over trees",
+          "vi": "Chúng xô đổ được cây"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Soon every bird is full, and most cicadas are still there.",
+        "vi": "Chẳng mấy chốc con chim nào cũng no, mà ve thì vẫn còn rất nhiều."
+      }
+    }
+  ],
+  "related": [
+    "why-crickets-chirp",
+    "what-are-prime-numbers",
+    "how-trees-drink-so-high",
+    "how-monarchs-pass-on-the-way"
+  ],
+  "sources": [
+    {
+      "title": "University of Connecticut: Periodical cicada information",
+      "url": "https://cicadas.uconn.edu"
+    },
+    {
+      "title": "Scientific American: How do periodical cicadas know when to emerge?",
+      "url": "https://www.scientificamerican.com/article/how-do-periodical-cicadas-know-when-to-emerge"
+    },
+    {
+      "title": "Kyoto University: Making the weight in four years",
+      "url": "https://www.eurekalert.org/news-releases/1096044"
+    },
+    {
+      "title": "The Christian Science Monitor: How do cicadas know when to emerge?",
+      "url": "https://csmonitor.com/Science/2013/0506/Cicadas-return-How-do-they-know-when-it-s-time-to-emerge"
+    },
+    {
+      "title": "Wikipedia: Periodical cicadas",
+      "url": "https://en.wikipedia.org/wiki/Periodical_cicadas"
+    }
+  ]
+}

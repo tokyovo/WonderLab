@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "What color is the blood of an octopus?",
-      "vi": "Máu của bạch tuộc có màu gì?"
+      "en": "Your body keeps making new red blood cells. How many does it make in one second?",
+      "vi": "Cơ thể bạn luôn tạo ra tế bào hồng cầu mới. Mỗi giây được bao nhiêu?"
     },
     "choices": [
       {
-        "en": "Blue",
-        "vi": "Xanh lam"
+        "en": "About ten",
+        "vi": "Khoảng mười"
       },
       {
-        "en": "Yellow",
-        "vi": "Vàng"
+        "en": "Over two million",
+        "vi": "Hơn hai triệu"
       },
       {
-        "en": "Pink",
-        "vi": "Hồng nhạt"
+        "en": "About a thousand",
+        "vi": "Khoảng một nghìn"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "why": {
-      "en": "It carries oxygen with copper instead of iron. With oxygen on it, that turns blue.",
-      "vi": "Máu nó chở oxy bằng đồng thay vì sắt. Khi có oxy, chất ấy chuyển màu xanh lam."
+      "en": "They are tiny and wear out after about four months. So your body has to make new ones all the time!",
+      "vi": "Chúng bé tí và chỉ dùng được khoảng bốn tháng. Vì thế cơ thể phải tạo tế bào mới không ngừng!"
     }
   },
   "body": {
@@ -69,10 +69,10 @@
       "deep_dive": "In the seas around Antarctica live the icefish, at temperatures close to freezing. At least 16 species are known. Their blood is colorless. They are the only animals with a backbone that have no hemoglobin as adults. In their genes, only remains of the building plan are left.\n\nHow do they survive? Very cold water holds more oxygen than warm water, and some of it dissolves directly in the blood. The fish also live at a slow pace. Still, their blood can carry less than a fifth as much oxygen as that of related red-blooded fish. To make up for this, they have large hearts that pump a great deal of blood, and that costs energy. Researchers who looked into it concluded that losing hemoglobin was probably no advantage at all. It was a loss the fish could live with.\n\nAnother puzzle crawls through the forests of New Guinea. Several species of small lizards have green blood. They do have red blood cells, but the color is drowned out by a green waste product called biliverdin. It forms when old blood cells are broken down. In us, such substances are passed on and removed, and too much of them causes jaundice. In these lizards, there is so much that even their muscles, bones and tongues are green. In 2018, researchers compared the genes of many species and found that green blood had arisen four separate times. This suggests that it is good for something. Perhaps it protects against parasites such as the ones that cause malaria, but this has not been proven.\n\nAnd the blue blood of octopuses and horseshoe crabs? Its copper substance does not sit in cells, but floats freely in the liquid. Per amount of blood, it usually transports oxygen less well than hemoglobin. Red, blue, green or clear: the job is the same, but nature has found more than one way to do it."
     },
     "vi": {
-      "kids": "Bạn đã bao giờ bị trầy đầu gối chưa? Vậy thì bạn biết máu màu đỏ rồi.\n\nMàu đỏ đến từ những tế bào tròn tí hon. Chúng nhỏ đến mức bạn không thể thấy từng tế bào. Bên trong có một chất biết giữ oxy, và trong chất ấy có một chút sắt. Chính nó làm cho chúng có màu đỏ.\n\nNhưng không phải con vật nào cũng có máu đỏ! Bạch tuộc có máu xanh lam. Vài loài thằn lằn nhỏ trên đảo New Guinea có máu xanh lục. Còn ở vùng biển băng giá quanh Nam Cực, có loài cá máu trong như nước.",
-      "explorer": "Để yên một ống máu một lúc, nó sẽ tách lớp. Phía trên là chất lỏng màu vàng nhạt. Dưới đáy là các tế bào hồng cầu. Chính chúng làm cho máu có màu.\n\nHồng cầu chứa đầy một chất gọi là hemoglobin. Chất này có sắt, biết bắt lấy oxy rồi lại thả ra. Khi chở oxy, nó đỏ tươi. Khi không có oxy, nó đỏ sẫm. Vậy máu trong người bạn không bao giờ màu xanh, dù tĩnh mạch ở cổ tay trông có vẻ thế. Đó là do cách ánh sáng đi qua da, và cách mắt cùng não bạn so sánh màu sắc.\n\nBạn có hơn 20 nghìn tỉ tế bào như vậy. Chúng hao mòn sau khoảng bốn tháng. Vì thế cơ thể bạn tạo ra hơn hai triệu tế bào mới. Mỗi giây!\n\nBạch tuộc sống không cần hemoglobin. Chúng dùng một chất chứa đồng, và chất này có màu xanh lam khi chở oxy.",
-      "adult": "Máu trong tĩnh mạch có màu xanh không? Trong sách giáo khoa và dưới da thì trông như thế. Nhưng ai từng hiến máu đều biết: nó đỏ sẫm. Cảm giác màu xanh sinh ra ở làn da. Ánh sáng đỏ đi sâu vào da hơn ánh sáng xanh và bị máu nuốt mất một phần. Từ chỗ da phía trên tĩnh mạch, ánh đỏ quay lại ít hơn so với chỗ da bên cạnh. Não ta so sánh hai chỗ và khiến tĩnh mạch trông xanh xanh. Tĩnh mạch nằm sâu hay nông, to hay nhỏ cũng có ảnh hưởng.\n\nMàu đỏ do hemoglobin tạo ra, chất chở gần như toàn bộ oxy trong máu. Ở giữa nó là bốn nguyên tử sắt. Vì thế cơ thể cần sắt từ thức ăn. Khi thiếu sắt, người ta dễ mệt và có thể trông xanh xao. Xét nghiệm máu cho biết điều này. Viên sắt chỉ dành cho người được bác sĩ khuyên dùng, và phải để xa tầm tay trẻ em: lỡ uống nhầm có thể rất nguy hiểm.\n\nHồng cầu thật đáng nể. Ở người, trong lúc lớn lên chúng tống luôn nhân của mình ra ngoài, nhờ vậy có thêm chỗ cho hemoglobin. Chúng là loại tế bào nhiều nhất mà ta có, hơn hẳn các loại khác: cứ mười tế bào trong cơ thể thì khoảng bảy là hồng cầu. Mỗi tế bào đi khắp cơ thể trong 100 đến 120 ngày. Sau đó cơ thể tháo nó ra và tái chế các mảnh.",
-      "deep_dive": "Ở vùng biển quanh Nam Cực có họ cá băng, sống trong nước gần đóng băng. Người ta đã biết ít nhất 16 loài. Máu của chúng không màu. Chúng là nhóm động vật có xương sống duy nhất không có hemoglobin khi trưởng thành. Trong gen của chúng chỉ còn sót lại vài mảnh của bản thiết kế.\n\nChúng sống bằng cách nào? Nước rất lạnh giữ được nhiều oxy hơn nước ấm, và một phần oxy hòa tan thẳng vào máu. Loài cá này cũng sống chậm rãi. Dù vậy, máu chúng chở được chưa tới một phần năm lượng oxy so với các loài cá họ hàng máu đỏ. Để bù lại, chúng có quả tim lớn bơm rất nhiều máu, và việc đó tốn năng lượng. Các nhà nghiên cứu tìm hiểu chuyện này kết luận rằng mất hemoglobin có lẽ chẳng phải là lợi thế gì. Đó là một mất mát mà loài cá này vẫn sống chung được.\n\nMột câu đố khác đang bò trong rừng New Guinea. Vài loài thằn lằn nhỏ có máu xanh lục. Chúng vẫn có hồng cầu, nhưng màu đỏ bị lấn át bởi một chất thải màu xanh gọi là biliverdin. Chất này sinh ra khi các tế bào máu già bị phân hủy. Ở người, những chất như vậy được chuyển đi và thải ra, nếu quá nhiều sẽ gây vàng da. Ở các loài thằn lằn này, nó nhiều đến mức cả cơ, xương và lưỡi cũng xanh. Năm 2018, các nhà nghiên cứu so sánh gen của nhiều loài và thấy máu xanh lục đã xuất hiện riêng rẽ bốn lần. Điều đó gợi ý rằng nó có ích cho việc gì đấy. Có thể nó giúp chống lại ký sinh trùng như loại gây bệnh sốt rét, nhưng điều này chưa được chứng minh.\n\nCòn máu xanh lam của bạch tuộc và sam biển? Chất chứa đồng của chúng không nằm trong tế bào mà trôi tự do trong chất lỏng. Tính trên cùng lượng máu, nó thường chở oxy kém hơn hemoglobin. Đỏ, xanh lam, xanh lục hay trong suốt: công việc thì như nhau, nhưng thiên nhiên đã tìm ra hơn một cách để làm."
+      "kids": "Bạn đã bao giờ bị trầy đầu gối chưa? Vậy thì bạn biết máu màu đỏ rồi.\n\nMàu đỏ đến từ những tế bào tròn tí hon. Chúng nhỏ đến mức bạn không thể thấy từng tế bào. Bên trong có một chất biết giữ oxygen, và trong chất ấy có một chút sắt. Chính nó làm cho chúng có màu đỏ.\n\nNhưng không phải con vật nào cũng có máu đỏ! Bạch tuộc có máu xanh lam. Vài loài thằn lằn nhỏ trên đảo New Guinea có máu xanh lục. Còn ở vùng biển băng giá quanh Nam Cực, có loài cá máu trong như nước.",
+      "explorer": "Để yên một ống máu một lúc, nó sẽ tách lớp. Phía trên là chất lỏng màu vàng nhạt. Dưới đáy là các tế bào hồng cầu. Chính chúng làm cho máu có màu.\n\nHồng cầu chứa đầy một chất gọi là hemoglobin. Chất này có sắt, biết bắt lấy oxygen rồi lại thả ra. Khi chở oxygen, nó đỏ tươi. Khi không có oxygen, nó đỏ sẫm. Vậy máu trong người bạn không bao giờ màu xanh, dù tĩnh mạch ở cổ tay trông có vẻ thế. Đó là do cách ánh sáng đi qua da, và cách mắt cùng não bạn so sánh màu sắc.\n\nBạn có hơn 20 nghìn tỉ tế bào như vậy. Chúng hao mòn sau khoảng bốn tháng. Vì thế cơ thể bạn tạo ra hơn hai triệu tế bào mới. Mỗi giây!\n\nBạch tuộc sống không cần hemoglobin. Chúng dùng một chất chứa đồng, và chất này có màu xanh lam khi chở oxygen.",
+      "adult": "Máu trong tĩnh mạch có màu xanh không? Trong sách giáo khoa và dưới da thì trông như thế. Nhưng ai từng hiến máu đều biết: nó đỏ sẫm. Cảm giác màu xanh sinh ra ở làn da. Ánh sáng đỏ đi sâu vào da hơn ánh sáng xanh và bị máu nuốt mất một phần. Từ chỗ da phía trên tĩnh mạch, ánh đỏ quay lại ít hơn so với chỗ da bên cạnh. Não ta so sánh hai chỗ và khiến tĩnh mạch trông xanh xanh. Tĩnh mạch nằm sâu hay nông, to hay nhỏ cũng có ảnh hưởng.\n\nMàu đỏ do hemoglobin tạo ra, chất chở gần như toàn bộ oxygen trong máu. Ở giữa nó là bốn nguyên tử sắt. Vì thế cơ thể cần sắt từ thức ăn. Khi thiếu sắt, người ta dễ mệt và có thể trông xanh xao. Xét nghiệm máu cho biết điều này. Viên sắt chỉ dành cho người được bác sĩ khuyên dùng, và phải để xa tầm tay trẻ em: lỡ uống nhầm có thể rất nguy hiểm.\n\nHồng cầu thật đáng nể. Ở người, trong lúc lớn lên chúng tống luôn nhân của mình ra ngoài, nhờ vậy có thêm chỗ cho hemoglobin. Chúng là loại tế bào nhiều nhất mà ta có, hơn hẳn các loại khác: cứ mười tế bào trong cơ thể thì khoảng bảy là hồng cầu. Mỗi tế bào đi khắp cơ thể trong 100 đến 120 ngày. Sau đó cơ thể tháo nó ra và tái chế các mảnh.",
+      "deep_dive": "Ở vùng biển quanh Nam Cực có họ cá băng, sống trong nước gần đóng băng. Người ta đã biết ít nhất 16 loài. Máu của chúng không màu. Chúng là nhóm động vật có xương sống duy nhất không có hemoglobin khi trưởng thành. Trong gen của chúng chỉ còn sót lại vài mảnh của bản thiết kế.\n\nChúng sống bằng cách nào? Nước rất lạnh giữ được nhiều oxygen hơn nước ấm, và một phần oxygen hòa tan thẳng vào máu. Loài cá này cũng sống chậm rãi. Dù vậy, máu chúng chở được chưa tới một phần năm lượng oxygen so với các loài cá họ hàng máu đỏ. Để bù lại, chúng có quả tim lớn bơm rất nhiều máu, và việc đó tốn năng lượng. Các nhà nghiên cứu tìm hiểu chuyện này kết luận rằng mất hemoglobin có lẽ chẳng phải là lợi thế gì. Đó là một mất mát mà loài cá này vẫn sống chung được.\n\nMột câu đố khác đang bò trong rừng New Guinea. Vài loài thằn lằn nhỏ có máu xanh lục. Chúng vẫn có hồng cầu, nhưng màu đỏ bị lấn át bởi một chất thải màu xanh gọi là biliverdin. Chất này sinh ra khi các tế bào máu già bị phân hủy. Ở người, những chất như vậy được chuyển đi và thải ra, nếu quá nhiều sẽ gây vàng da. Ở các loài thằn lằn này, nó nhiều đến mức cả cơ, xương và lưỡi cũng xanh. Năm 2018, các nhà nghiên cứu so sánh gen của nhiều loài và thấy máu xanh lục đã xuất hiện riêng rẽ bốn lần. Điều đó gợi ý rằng nó có ích cho việc gì đấy. Có thể nó giúp chống lại ký sinh trùng như loại gây bệnh sốt rét, nhưng điều này chưa được chứng minh.\n\nCòn máu xanh lam của bạch tuộc và sam biển? Chất chứa đồng của chúng không nằm trong tế bào mà trôi tự do trong chất lỏng. Tính trên cùng lượng máu, nó thường chở oxygen kém hơn hemoglobin. Đỏ, xanh lam, xanh lục hay trong suốt: công việc thì như nhau, nhưng thiên nhiên đã tìm ra hơn một cách để làm."
     }
   },
   "didYouKnow": {
@@ -134,7 +134,7 @@
       "correct": 1,
       "why": {
         "en": "The iron is part of the thing that holds on to oxygen.",
-        "vi": "Sắt là một phần của chất giữ lấy oxy."
+        "vi": "Sắt là một phần của chất giữ lấy oxygen."
       }
     },
     {
@@ -159,7 +159,7 @@
       "correct": 2,
       "why": {
         "en": "Cold water holds a lot of oxygen, so these fish can live without red blood.",
-        "vi": "Nước lạnh giữ nhiều oxy nên loài cá này sống được mà không cần máu đỏ."
+        "vi": "Nước lạnh giữ nhiều oxygen nên loài cá này sống được mà không cần máu đỏ."
       }
     }
   ],

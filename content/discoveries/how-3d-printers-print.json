@@ -1,0 +1,205 @@
+{
+  "slug": "how-3d-printers-print",
+  "category": "science",
+  "color": "berry",
+  "icon": "🖨️",
+  "title": {
+    "en": "How Do 3D Printers Print?",
+    "vi": "Máy in 3D in bằng cách nào?"
+  },
+  "hook": {
+    "en": "Astronauts once got a wrench by e-mail, so to speak: a printer in space made it!",
+    "vi": "Phi hành gia từng nhận cờ lê gần như qua email: một máy in ngoài vũ trụ làm ra nó!"
+  },
+  "search": {
+    "en": [
+      "plastic",
+      "filament",
+      "astronaut",
+      "space station",
+      "dinosaur",
+      "inventor"
+    ],
+    "vi": [
+      "nhựa",
+      "sợi nhựa",
+      "phi hành gia",
+      "trạm vũ trụ",
+      "khủng long",
+      "nhà phát minh"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a 3D printer. An orange print head builds a long-necked dinosaur out of green layers, held up by thin purple supports",
+      "vi": "Hình vẽ máy in 3D. Đầu in màu cam xếp từng lớp màu xanh lá thành con khủng long cổ dài, có những cột chống mảnh màu tím"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "How does a 3D printer make a little dinosaur?",
+      "vi": "Máy in 3D làm ra chú khủng long nhỏ bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "It blows it up like a balloon",
+        "vi": "Nó thổi phồng lên như bong bóng"
+      },
+      {
+        "en": "It carves it out of a big block of stone",
+        "vi": "Nó đục ra từ một khối đá thật lớn"
+      },
+      {
+        "en": "It stacks many thin layers",
+        "vi": "Nó xếp thật nhiều lớp mỏng"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Each layer is about as thin as paper. Together they make a solid thing.",
+      "vi": "Mỗi lớp mỏng cỡ tờ giấy. Chồng lên nhau, chúng thành một vật chắc chắn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A normal printer puts ink on paper. A 3D printer makes things you can hold in your hand!\n\nIt works a bit like piping cream onto a cake. A long plastic thread runs into the printer. There it gets hot and soft. The tip draws a thin line with it, then another. Soon the plastic is hard again.\n\nThen the next layer goes on top. And another, and another! A small dinosaur can take hours.\n\nThe tip is very hot. So let a grown-up help, and never touch it while it is printing.",
+      "explorer": "Imagine cutting a potato into very thin slices. If you stack them up again, you have the potato back. A 3D printer thinks just like that. First a computer cuts the model into slices. Then the printer builds slice upon slice.\n\nA layer is often only a tenth of a millimeter thick. For a figure ten centimeters high, that makes about 1,000 layers! That is why printing takes from minutes to days.\n\nOne thing is tricky: the printer cannot print into thin air. If an arm sticks out to the side, thin supports have to grow underneath. Later you break them off.\n\nThere has been a 3D printer on the International Space Station since 2014. Engineers on Earth sent up the plan for a wrench, and the printer there made it. That is handy, because a forgotten tool cannot be delivered quickly.",
+      "adult": "Who invented 3D printing? The question is not easy. In 1980 Hideo Kodama in Nagoya described how plastic could be hardened by light, layer after layer. In the summer of 1984, several inventors in the USA and France filed patents within a few weeks. One of them, Chuck Hull, had been working with lamps that harden varnish. He turned his method into a business, and he is often named as the inventor.\n\nThe printers found in schools and homes work differently. They melt a plastic thread and lay it down in lines, a method that Scott Crump developed in 1988.\n\nThe advantage lies in what is left out. In a classic workshop, a part is cut from a block, and for some parts up to 30 kilograms of material become waste for every kilogram that is used. A printer puts material only where it is needed. It can also make hollow shapes that no drill could reach. For large numbers of identical things, however, it is usually too slow.\n\nPrinting is no longer limited to plastic. In 2021 a steel bridge twelve meters long was opened in Amsterdam, built by robot arms in six months. Doctors use implants made to fit one single patient.\n\nIf you print at home, make sure there is fresh air. The American environmental agency points out that melting plastic gives off vapors and very fine particles that could be harmful.",
+      "deep_dive": "What is called 3D printing is really a whole family of methods. They share one idea: material is added rather than taken away. That is why experts speak of additive manufacturing.\n\nIn the first group, a softened thread is pressed through a nozzle. The temperature has to be right. If it is too cold, the new line does not bond with the one below. If it is too hot, the shape sags. So the printer measures the heat all the time and corrects it.\n\nIn the second group, light does the work. A tank holds liquid resin, and a beam hardens it exactly where the model is to be solid. The platform then moves by the thickness of one layer. In this way very fine details are possible.\n\nThe third group uses powder. A thin layer is spread out, and a laser melts the grains together at the right places, or a print head glues them. The loose powder all around holds the part, so supports are often unnecessary with plastics. Metal parts for aircraft are made with such methods.\n\nIn space, experts wondered whether layers would hold together without weight. The first printer on the space station made more than a dozen parts, and a comparison with parts printed on the ground showed no significant effect. Now metal is being tested, as is recycling: a used wrench could become a spoon. For trips to Mars this would be valuable, since no supply ship comes quickly there.\n\nResearchers are also trying to print living cells into tissue. Simple pieces succeed, while a complete organ, with all its fine blood vessels, remains a goal for the future.\n\nBy the way, nature got there first. In caves, water drips and leaves behind a trace of mineral each time. Layer upon layer, a dripstone grows, though it takes a little longer than a printer."
+    },
+    "vi": {
+      "kids": "Máy in thường phun mực lên giấy. Máy in 3D thì làm ra những thứ bạn cầm được trên tay!\n\nNó làm việc hơi giống khi ta bắt kem lên bánh. Một sợi nhựa dài chạy vào máy. Ở đó sợi nhựa nóng lên và mềm ra. Đầu in dùng nó vẽ một đường mảnh, rồi thêm một đường nữa. Chẳng mấy chốc nhựa lại cứng.\n\nRồi lớp tiếp theo được đặt lên trên. Rồi lớp nữa, lớp nữa! Một chú khủng long nhỏ có thể mất hàng giờ.\n\nĐầu in rất nóng. Vì vậy hãy nhờ người lớn giúp, và đừng bao giờ chạm vào khi máy đang in nhé.",
+      "explorer": "Hãy tưởng tượng bạn thái củ khoai tây thành những lát thật mỏng. Xếp chồng chúng lại thì có lại củ khoai. Máy in 3D cũng làm y như thế. Đầu tiên máy tính cắt mô hình thành từng lát. Rồi máy in dựng lát này chồng lên lát kia.\n\nMột lớp thường chỉ dày một phần mười milimét. Với một bức tượng cao mười xentimét, đó là khoảng 1.000 lớp! Vì vậy việc in có thể mất từ vài phút đến vài ngày.\n\nCó một điều khó: máy không thể in giữa không trung. Nếu một cánh tay chìa ra bên cạnh, phải có những cột chống mảnh mọc lên bên dưới. In xong, bạn bẻ chúng đi.\n\nTừ năm 2014, trên Trạm Vũ trụ Quốc tế đã có máy in 3D. Các kỹ sư trên Trái Đất gửi lên bản thiết kế một chiếc cờ lê, và máy in trên đó làm ra nó. Như vậy rất tiện, vì dụng cụ bỏ quên thì không thể giao lên nhanh được.",
+      "adult": "Ai phát minh ra in 3D? Câu hỏi này không dễ. Năm 1980, Kodama Hideo ở Nagoya mô tả cách dùng ánh sáng làm cứng nhựa, từng lớp một. Mùa hè năm 1984, nhiều nhà phát minh ở Mỹ và Pháp nộp đơn xin bằng sáng chế chỉ cách nhau vài tuần. Một trong số họ, Chuck Hull, khi ấy đang làm việc với những loại đèn giúp lớp sơn phủ cứng lại. Ông biến phương pháp của mình thành việc kinh doanh, và thường được nhắc đến như người phát minh.\n\nLoại máy in có ở trường học và gia đình thì hoạt động khác. Chúng làm chảy một sợi nhựa rồi rải thành từng đường, phương pháp do Scott Crump phát triển năm 1988.\n\nƯu điểm nằm ở những gì được bỏ bớt. Trong xưởng kiểu cổ điển, chi tiết được cắt gọt từ một khối, và với một số chi tiết, để có một kilôgam dùng được phải bỏ đi tới 30 kilôgam vật liệu. Máy in chỉ đặt vật liệu vào chỗ cần. Nó còn làm được những hình rỗng mà không mũi khoan nào chạm tới. Tuy nhiên, khi cần làm thật nhiều món giống hệt nhau thì nó thường quá chậm.\n\nIn 3D không còn chỉ dùng nhựa. Năm 2021, một cây cầu thép dài mười hai mét được khánh thành ở Amsterdam, do các cánh tay robot dựng trong sáu tháng. Bác sĩ dùng những bộ phận cấy ghép làm vừa khít cho riêng từng bệnh nhân.\n\nNếu in ở nhà, hãy giữ cho phòng thoáng khí. Cơ quan Bảo vệ Môi trường Mỹ lưu ý rằng nhựa khi nóng chảy tỏa ra hơi và những hạt rất mịn có thể gây hại.",
+      "deep_dive": "Thứ được gọi là in 3D thật ra gồm nhiều phương pháp có họ hàng với nhau. Chúng có chung một ý tưởng: vật liệu được thêm vào chứ không bị lấy bớt đi. Vì vậy giới chuyên môn gọi là sản xuất bồi đắp.\n\nỞ nhóm thứ nhất, một sợi vật liệu đã mềm được ép qua vòi phun. Nhiệt độ phải vừa đúng. Nếu nguội quá, đường mới không dính với đường bên dưới. Nếu nóng quá, hình bị chảy xệ. Vì vậy máy in đo nhiệt độ liên tục và tự điều chỉnh.\n\nỞ nhóm thứ hai, ánh sáng làm việc. Trong bể có nhựa lỏng, và một chùm sáng làm cứng nhựa đúng ở những chỗ mô hình cần đặc. Rồi bàn đỡ dịch đi một khoảng bằng độ dày của một lớp. Bằng cách này có thể tạo ra những chi tiết rất nhỏ.\n\nNhóm thứ ba dùng bột. Người ta trải một lớp mỏng, rồi tia laser làm các hạt chảy dính vào nhau ở đúng chỗ, hoặc đầu in dán chúng lại. Phần bột rời xung quanh giữ lấy chi tiết, nên với nhựa thường không cần cột chống. Các chi tiết kim loại cho máy bay được làm bằng những phương pháp như vậy.\n\nNgoài vũ trụ, các chuyên gia muốn biết liệu các lớp có dính vào nhau khi không có trọng lượng hay không. Chiếc máy in đầu tiên trên trạm vũ trụ làm ra hơn một chục món, và khi so với những món in trên mặt đất, người ta không thấy ảnh hưởng đáng kể nào. Nay người ta đang thử in kim loại và cả việc tái chế: một chiếc cờ lê đã dùng có thể trở thành cái thìa. Với những chuyến đi Sao Hỏa, điều đó rất quý, vì không có tàu tiếp tế nào đến đó nhanh được.\n\nCác nhà nghiên cứu còn thử in tế bào sống thành mô. Những mẩu đơn giản thì làm được, còn cả một cơ quan hoàn chỉnh với mọi mạch máu li ti vẫn là mục tiêu của tương lai.\n\nNhân tiện, thiên nhiên đã làm thế từ trước. Trong hang động, nước nhỏ giọt và mỗi lần để lại một chút khoáng chất. Lớp này chồng lên lớp kia, thạch nhũ lớn dần, tuy có lâu hơn máy in một chút."
+    }
+  },
+  "didYouKnow": {
+    "en": "A figure ten centimeters tall can be made of about 1,000 layers!",
+    "vi": "Một bức tượng nhỏ cao mười xentimét có thể gồm khoảng 1.000 lớp!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "layer",
+        "vi": "lớp"
+      },
+      "meaning": {
+        "en": "Something flat that lies on top of something else.",
+        "vi": "Thứ dẹt nằm chồng lên thứ khác."
+      }
+    },
+    {
+      "term": {
+        "en": "plastic",
+        "vi": "nhựa"
+      },
+      "meaning": {
+        "en": "A material that gets soft when it is hot.",
+        "vi": "Vật liệu mềm ra khi bị nóng."
+      }
+    },
+    {
+      "term": {
+        "en": "wrench",
+        "vi": "cờ lê"
+      },
+      "meaning": {
+        "en": "A tool for turning nuts and bolts.",
+        "vi": "Dụng cụ để vặn đai ốc và bu lông."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to the plastic thread in the printer?",
+        "vi": "Sợi nhựa trong máy in sẽ thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It is woven into cloth",
+          "vi": "Nó được dệt thành vải"
+        },
+        {
+          "en": "It gets hot and soft",
+          "vi": "Nó nóng lên và mềm ra"
+        },
+        {
+          "en": "It turns into colored ink",
+          "vi": "Nó biến thành mực màu"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Soft plastic can be laid down in thin lines. Soon it is hard again.",
+        "vi": "Nhựa mềm có thể rải thành đường mảnh. Chẳng mấy chốc nó lại cứng."
+      }
+    },
+    {
+      "question": {
+        "en": "Why should you never touch the tip while it prints?",
+        "vi": "Vì sao không bao giờ được chạm vào đầu in khi máy đang in?"
+      },
+      "choices": [
+        {
+          "en": "It is very hot",
+          "vi": "Nó rất nóng"
+        },
+        {
+          "en": "It is ticklish",
+          "vi": "Nó sợ nhột"
+        },
+        {
+          "en": "It would print on your hand",
+          "vi": "Nó sẽ in lên tay bạn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "You could burn yourself. Let a grown-up help you with the printer.",
+        "vi": "Bạn có thể bị bỏng. Hãy nhờ người lớn giúp khi dùng máy in."
+      }
+    }
+  ],
+  "related": [
+    "how-robots-sense",
+    "how-caves-grow-stalactites",
+    "how-video-games-draw-worlds"
+  ],
+  "sources": [
+    {
+      "title": "US Department of Energy: How 3D printers work",
+      "url": "https://www.energy.gov/articles/how-3d-printers-work"
+    },
+    {
+      "title": "NASA: 3D printing on the space station",
+      "url": "https://www.nasa.gov/missions/station/iss-research/3d-printing-saving-weight-and-space-at-launch/"
+    },
+    {
+      "title": "EPA: 3D printing research",
+      "url": "https://www.epa.gov/chemical-research/3d-printing-research-epa"
+    },
+    {
+      "title": "National Inventors Hall of Fame: Charles Hull",
+      "url": "https://www.invent.org/inductees/charles-hull"
+    },
+    {
+      "title": "Wikipedia: 3D printing",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+      "title": "Wikipedia: Fused filament fabrication",
+      "url": "https://en.wikipedia.org/wiki/Fused_filament_fabrication"
+    },
+    {
+      "title": "Wikipedia: Stereolithography",
+      "url": "https://en.wikipedia.org/wiki/Stereolithography"
+    },
+    {
+      "title": "Wikipedia: 3D bioprinting",
+      "url": "https://en.wikipedia.org/wiki/3D_bioprinting"
+    }
+  ]
+}

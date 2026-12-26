@@ -1,0 +1,201 @@
+{
+  "slug": "rosetta-lands-on-a-comet",
+  "category": "space",
+  "color": "space",
+  "icon": "☄️",
+  "title": {
+    "en": "Landing on a Comet",
+    "vi": "Đáp xuống sao chổi"
+  },
+  "hook": {
+    "en": "A small robot with three legs went where no robot had landed before.",
+    "vi": "Một robot nhỏ ba chân tìm đến nơi chưa robot nào từng đáp xuống."
+  },
+  "search": {
+    "en": [
+      "Rosetta",
+      "Philae",
+      "67P",
+      "ESA",
+      "lander",
+      "comet mission"
+    ],
+    "vi": [
+      "Rosetta",
+      "Philae",
+      "67P",
+      "ESA",
+      "tàu đổ bộ",
+      "robot"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Artist's impression of the lander Philae, a box with solar panels and three long legs, floating above the rocky ground of a comet",
+      "vi": "Hình họa sĩ vẽ tàu đổ bộ Philae, chiếc hộp gắn tấm pin mặt trời với ba chân dài, lơ lửng trên mặt đất gồ ghề của sao chổi"
+    },
+    "credit": "DLR",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philae_over_a_comet.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In 2014, the robot Philae touched a comet. What happened next?",
+      "vi": "Năm 2014, robot Philae chạm xuống một sao chổi. Chuyện gì xảy ra tiếp theo?"
+    },
+    "choices": [
+      {
+        "en": "It sank in up to its knees",
+        "vi": "Nó lún sâu tới đầu gối"
+      },
+      {
+        "en": "It slid down an icy hill",
+        "vi": "Nó trượt dài xuống đồi băng"
+      },
+      {
+        "en": "It bounced off for two hours",
+        "vi": "Nó nảy lên gần hai tiếng"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The comet is small, so it hardly pulls at anything. The hooks that should have held the robot did not work.",
+      "vi": "Sao chổi nhỏ nên sức hút rất yếu. Mấy cái móc để giữ robot lại thì không hoạt động."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The spacecraft Rosetta flew for ten years to catch a comet. It carried a robot called Philae, which had three legs.\n\nRosetta let Philae go. Down, down, down it went. Bump! It had landed!\n\nBut the comet is small and can hardly hold on to anything. So Philae bounced up again, very high and very slowly. It took almost two hours to come down! Then it made one more little hop.\n\nAt last it stood still, in a dark corner. It took pictures and sent them home.",
+      "explorer": "On November 12, 2014, for the first time in history, something from the Earth landed gently on a comet. Then it took off again.\n\nPhilae should have shot two harpoons into the ground, and a small jet should have pressed it down. Neither worked. The comet is only about four kilometers across, and its gravity is tiny. So the lander, as big as a washing machine, drifted up about one kilometer. If it had bounced just a little faster, it would never have come back.\n\nAfter almost two hours it touched down again, hopped once more and got stuck under a cliff. There was sunlight for only an hour and a half a day, too little for its solar panels. Philae worked for about three days on its battery. Then it fell asleep.\n\nNobody knew exactly where it was. Rosetta found it almost two years later, in a dark crack.",
+      "adult": "Rosetta, built by the European Space Agency, left the Earth in 2004. It needed ten years, four swings past planets and 31 months of deep sleep to match the path of a comet with a long name: 67P/Churyumov-Gerasimenko. In August 2014, it became the first spacecraft to orbit a comet. The planners were amazed. The comet looked like a rubber duck, with a head, a neck and a body. Now they had to find a landing place on it.\n\nThe bouncing of the lander Philae became famous, but it also had a useful side. In 2020, researchers worked out where it had touched the comet the second time. There it had scraped along between boulders for almost two minutes and pressed a dent 25 centimeters deep into old ice. The marks showed how firm the ice was. The answer was: hardly at all. It was softer than the froth on a cappuccino. About three quarters of the boulder was empty space.\n\nRosetta itself stayed with the comet for more than two years. It watched it warm up near the Sun, spray out gas and dust and grow quiet again. Then the comet carried it so far from the Sun that its solar panels gave too little power. So on September 30, 2016, the team let Rosetta sink down onto the comet too. It took pictures until the end. Both machines are still there and are traveling around the Sun with it.",
+      "deep_dive": "Why go to so much trouble for a lump of dirty ice? Comets are leftovers. They formed more than 4.5 billion years ago, when the planets were being made, and have stayed cold for most of the time since. Whoever studies one is looking at the building material of the solar system.\n\n67P appears to be two such lumps. Its layers suggest that both parts grew separately and then met at low speed and stuck. The whole thing is only about half as dense as water. In the gas around it, Rosetta found glycine, a simple amino acid that is used in proteins, and phosphorus, which our DNA needs. That does not mean there was ever life on the comet. It shows that some ingredients can form without life, far out in the cold. A surprise was the oxygen, in a form that had been expected to react with other substances long ago.\n\nThe best-known result, however, had to be corrected. Water contains a little heavy hydrogen, called deuterium, and how much of it there is works like a fingerprint. In 2014, the instruments measured about three times as much as in our oceans. Many concluded that comets like this one could not have brought the Earth much of its water. Ten years later, a team led by NASA went through all the measurements of the mission, more than 16,000 of them. It noticed that the high values came with dust. Heavy water clings to dust grains more readily, and where these lose their ice, the gas gives a false picture. Farther from the comet, the water looked much more like ours.\n\nSo the question of where the oceans came from is open again. Asteroids remain strong candidates, and comets are back in the race.\n\nEven data that had been put away for years still had something new to tell. The comet itself is not finished either. It comes near the Sun about every six and a half years, next in April 2028, and each time it loses a bit more of its surface."
+    },
+    "vi": {
+      "kids": "Tàu vũ trụ Rosetta bay mười năm để đuổi theo một sao chổi. Nó chở theo robot Philae có ba chân.\n\nRosetta thả Philae ra. Philae rơi xuống, xuống nữa, xuống mãi. Bịch! Tới nơi rồi!\n\nNhưng sao chổi này nhỏ, gần như chẳng giữ nổi thứ gì. Thế là Philae nảy lên, rất cao và rất chậm. Gần hai tiếng sau nó mới rơi xuống lại! Rồi nó còn nhảy thêm một bước nhỏ nữa.\n\nCuối cùng, nó đứng yên trong một góc tối. Nó chụp hình và gửi về nhà.",
+      "explorer": "Ngày 12 tháng 11 năm 2014, lần đầu tiên trong lịch sử, một cỗ máy từ Trái Đất đáp nhẹ xuống sao chổi. Rồi nó lại bay lên.\n\nĐáng lẽ Philae phải bắn hai mũi lao móc xuống đất, còn một luồng khí nhỏ sẽ ép nó xuống. Cả hai đều không hoạt động. Sao chổi này chỉ rộng khoảng bốn kilômét nên sức hút rất yếu. Vì thế, con tàu đổ bộ to cỡ chiếc máy giặt trôi lên cao chừng một kilômét. Chỉ cần nảy nhanh hơn chút nữa, nó sẽ không bao giờ quay lại.\n\nGần hai tiếng sau, nó chạm đất lần nữa, nhảy thêm một bước rồi mắc kẹt dưới một vách đá. Ở đó, mỗi ngày chỉ có nắng một tiếng rưỡi, không đủ cho các tấm pin mặt trời. Philae làm việc khoảng ba ngày bằng pin dự trữ rồi thiếp ngủ.\n\nKhông ai biết chính xác nó ở đâu. Gần hai năm sau, Rosetta mới tìm thấy nó trong một khe tối.",
+      "adult": "Tàu Rosetta của Cơ quan Vũ trụ châu Âu rời Trái Đất năm 2004. Nó cần mười năm, bốn lần lượn qua các hành tinh và 31 tháng ngủ sâu để bắt kịp đường bay của một sao chổi có cái tên dài ngoằng: 67P/Churyumov-Gerasimenko. Tháng 8 năm 2014, nó trở thành tàu vũ trụ đầu tiên bay quanh một sao chổi. Hình ảnh gửi về khiến nhóm điều khiển sửng sốt. Sao chổi trông như con vịt cao su, có đầu, có cổ, có mình. Giờ họ phải tìm một chỗ đáp trên đó.\n\nCú nảy của tàu đổ bộ Philae trở nên nổi tiếng, nhưng nó cũng có cái lợi. Năm 2020, các nhà nghiên cứu xác định được nơi tàu chạm sao chổi lần thứ hai. Ở đó, nó cọ quẹt giữa mấy tảng đá gần hai phút và ấn một vết lõm sâu 25 xentimét vào lớp băng cổ xưa. Dấu vết ấy cho biết băng cứng đến đâu. Câu trả lời là gần như chẳng cứng chút nào. Nó mềm hơn cả lớp bọt trên ly cà phê cappuccino. Khoảng ba phần tư tảng đá ấy là chỗ trống.\n\nCòn Rosetta ở bên sao chổi hơn hai năm. Nó theo dõi sao chổi ấm dần khi đến gần Mặt Trời, phun khí và bụi, rồi lặng xuống. Sau đó, sao chổi đưa nó ra quá xa Mặt Trời, các tấm pin không còn đủ điện. Vì vậy, ngày 30 tháng 9 năm 2016, nhóm điều khiển cho Rosetta từ từ hạ xuống chính sao chổi ấy. Nó chụp hình cho tới phút cuối. Cả hai cỗ máy đến nay vẫn ở đó, cùng sao chổi đi vòng quanh Mặt Trời.",
+      "deep_dive": "Vì sao phải vất vả đến thế chỉ vì một cục băng bẩn? Sao chổi là những mẩu còn sót lại. Chúng hình thành hơn 4,5 tỉ năm trước, khi các hành tinh đang ra đời, và từ đó hầu như lúc nào cũng lạnh. Ai nghiên cứu một sao chổi là đang nhìn vào vật liệu xây nên hệ Mặt Trời.\n\n67P có vẻ gồm hai cục như thế ghép lại. Các lớp của nó cho thấy hai phần lớn lên riêng rẽ, rồi gặp nhau ở tốc độ chậm và dính vào nhau. Cả khối chỉ đặc bằng khoảng một nửa nước. Trong lớp khí quanh nó, Rosetta tìm thấy glyxin, một amino acid đơn giản có trong protein, và phosphorus, thứ mà DNA của chúng ta cần đến. Điều đó không có nghĩa là trên sao chổi từng có sự sống. Nó cho thấy một số nguyên liệu có thể hình thành ở nơi xa xôi lạnh lẽo mà không cần sự sống. Một điều bất ngờ khác là khí oxygen, ở dạng mà người ta tưởng đã phản ứng hết với chất khác từ lâu.\n\nTuy vậy, kết quả nổi tiếng nhất lại phải sửa. Trong nước có một ít hydrogen nặng, gọi là đơteri, và lượng đơteri nhiều hay ít giống như dấu vân tay. Năm 2014, máy đo được gấp khoảng ba lần so với đại dương của chúng ta. Nhiều người kết luận rằng những sao chổi như thế không thể mang cho Trái Đất bao nhiêu nước. Mười năm sau, một nhóm do NASA dẫn đầu xem lại toàn bộ hơn 16.000 phép đo của chuyến bay. Họ nhận ra trị số cao thường đi kèm với bụi. Nước nặng dễ bám vào hạt bụi hơn, và ở chỗ bụi mất băng, lớp khí cho ta một bức tranh sai lệch. Ra xa sao chổi hơn, nước trông giống nước của chúng ta hơn nhiều.\n\nVậy là câu hỏi đại dương từ đâu mà có lại được mở ra. Tiểu hành tinh vẫn là ứng viên nặng ký, còn sao chổi thì đã trở lại cuộc đua.\n\nNhững dữ liệu cất đi nhiều năm vẫn còn điều mới để kể. Bản thân sao chổi cũng chưa xong chuyện. Khoảng sáu năm rưỡi một lần, nó lại đến gần Mặt Trời, lần tới là tháng 4 năm 2028, và mỗi lần như vậy lại mất thêm một ít bề mặt."
+    }
+  },
+  "didYouKnow": {
+    "en": "Philae was lost for almost two years. Then Rosetta spotted it in a dark crack, with two of its legs sticking out!",
+    "vi": "Philae mất tích gần hai năm. Rồi Rosetta tìm ra nó nằm trong một khe tối, thò ra hai cái chân!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "comet",
+        "vi": "sao chổi"
+      },
+      "meaning": {
+        "en": "A lump of ice, dust and rock that travels around the Sun and grows a tail when it warms up.",
+        "vi": "Khối băng, bụi và đá bay quanh Mặt Trời, mọc đuôi khi ấm lên."
+      }
+    },
+    {
+      "term": {
+        "en": "lander",
+        "vi": "tàu đổ bộ"
+      },
+      "meaning": {
+        "en": "The part of a spacecraft that goes down to the ground.",
+        "vi": "Phần của tàu vũ trụ hạ xuống mặt đất."
+      }
+    },
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "trọng lực"
+      },
+      "meaning": {
+        "en": "The pull that makes things fall. Small worlds have very little of it.",
+        "vi": "Lực hút làm mọi thứ rơi xuống. Thiên thể nhỏ có rất ít trọng lực."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How long did Rosetta fly to reach the comet?",
+        "vi": "Rosetta bay bao lâu mới tới được sao chổi?"
+      },
+      "choices": [
+        {
+          "en": "Ten days",
+          "vi": "Mười ngày"
+        },
+        {
+          "en": "Ten years",
+          "vi": "Mười năm"
+        },
+        {
+          "en": "One night",
+          "vi": "Một đêm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The comet was moving fast, and Rosetta had to catch up with it.",
+        "vi": "Sao chổi bay rất nhanh, Rosetta phải đuổi cho kịp."
+      }
+    },
+    {
+      "question": {
+        "en": "Where did Philae come to rest?",
+        "vi": "Cuối cùng Philae nằm ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "On top of a mountain",
+          "vi": "Trên một đỉnh núi"
+        },
+        {
+          "en": "In a warm lake",
+          "vi": "Trong một hồ nước ấm"
+        },
+        {
+          "en": "In a dark corner",
+          "vi": "Trong một góc tối"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Its solar panels got too little light there.",
+        "vi": "Ở đó, các tấm pin mặt trời của nó nhận được quá ít ánh sáng."
+      }
+    }
+  ],
+  "related": [
+    "why-comets-have-tails",
+    "how-nasa-pushed-an-asteroid",
+    "how-gravity-assists-work",
+    "bringing-asteroid-dust-home"
+  ],
+  "sources": [
+    {
+      "title": "Three touchdowns for Rosetta's lander, ESA",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Three_touchdowns_for_Rosetta_s_lander"
+    },
+    {
+      "title": "Philae found!, ESA",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Philae_found"
+    },
+    {
+      "title": "Mission complete: Rosetta's journey ends in daring descent to comet, ESA",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Mission_complete_Rosetta_s_journey_ends_in_daring_descent_to_comet"
+    },
+    {
+      "title": "Philae's second touchdown site discovered, ESA",
+      "url": "https://www.esa.int/Newsroom/Press_Releases/Philae_s_second_touchdown_site_discovered_at_skull-top_ridge"
+    },
+    {
+      "title": "NASA-led Team Links Comet Water to Earth's Oceans, NASA",
+      "url": "https://science.nasa.gov/solar-system/nasa-led-team-links-comet-water-to-earths-oceans/"
+    },
+    {
+      "title": "Philae (spacecraft), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Philae_(spacecraft)"
+    }
+  ]
+}

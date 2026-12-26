@@ -41,41 +41,41 @@
   },
   "guess": {
     "question": {
-      "en": "An elephant's trunk is really two body parts grown together. Which two?",
-      "vi": "Vòi voi thật ra là hai bộ phận cơ thể nhập làm một. Đó là gì?"
+      "en": "How many bones are in an elephant's trunk?",
+      "vi": "Trong vòi voi có bao nhiêu cái xương?"
     },
     "choices": [
       {
-        "en": "Its nose and its upper lip",
-        "vi": "Mũi và môi trên"
+        "en": "About a hundred",
+        "vi": "Khoảng một trăm"
       },
       {
-        "en": "Its tongue and its lower chin",
-        "vi": "Lưỡi và cằm dưới"
+        "en": "Exactly two",
+        "vi": "Đúng hai cái"
       },
       {
-        "en": "Its neck and one extra arm",
-        "vi": "Cổ và một cánh tay thừa"
+        "en": "None at all",
+        "vi": "Không có cái nào"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "Nose and lip join long before the elephant is born. There is not a single bone inside.",
-      "vi": "Mũi và môi dính liền từ rất lâu trước khi voi chào đời. Bên trong không có cái xương nào."
+      "en": "The trunk is full of muscles, so it can bend every way.",
+      "vi": "Vòi toàn là cơ, nên uốn được về mọi phía."
     }
   },
   "body": {
     "en": {
       "kids": "Try to pick up a peanut with your nose. You can't! But an elephant can.\n\nA trunk is a nose and an upper lip grown together. It has no bones at all. It is full of muscles, so it bends every way.\n\nWith its trunk, an elephant smells, grabs leaves and says hello to friends. It sucks up water and squirts it into its mouth.\n\nBaby elephants have to practice. At first, the trunk just flops around, and sometimes they trip over it!",
       "explorer": "An elephant is tall, and its head is heavy. But its neck is short. So how does it get food from the ground? With its trunk!\n\nThe trunk is made of the nose and the upper lip. There are no bones in it, just muscles, which work a little like your tongue. It can lift a heavy log or crack a peanut without crushing the seed inside.\n\nMillions of years ago, relatives of elephants looked very different. Their lower jaws were incredibly long. One of them, Platybelodon, had a jaw like a shovel. The jaw cut the plants, and the trunk helped.\n\nThen the world grew cooler, and grasslands spread. Over a very long time, the jaws got shorter again. The trunk, however, stayed long and clever. Today it does nearly all the work of gathering food.",
-      "adult": "Many animals have a long nose, but only elephants have one that does the job of a hand. How did that come about?\n\nFossils tell a strange story. Between about 23 and 12 million years ago, many relatives of elephants had enormously long lower jaws, often with tusks at the end. At that time, it was the jaw that cut the plants. The trunk probably only helped, for example by pressing down branches.\n\nA study from 2024 compared three of these groups. In one of them, Platybelodon, the skull points to a strong, flexible trunk. The same animals had moved into more open country, where grass and soft herbs grow. Perhaps grasping upright stems was what made a skillful trunk worthwhile. Later, as the climate cooled and grasslands spread, the long jaws shrank in one family after another. In the ancestors of today's elephants, the trunk took over completely.\n\nWhat is left is a remarkable tool. It weighs over 100 kilograms and yet can pick up a tortilla chip without breaking it. To do that, the elephant sometimes simply breathes in and holds the chip by suction. African elephants also have two \"fingers\" at the tip for pinching. Asian elephants have only one and more often wrap the trunk around things.",
+      "adult": "Many animals have a long nose, but only elephants have one that does the job of a hand. How did that come about?\n\nFossils tell a strange story. Between about 23 and 12 million years ago, many relatives of elephants had enormously long lower jaws, often with tusks at the end. At that time, it was the jaw that cut the plants. The trunk probably only helped, for example by pressing down branches.\n\nA study from 2024 compared three of these groups. In one of them, Platybelodon, the skull points to a strong, flexible trunk. The same animals had moved into more open country, where grass and soft herbs grow. Perhaps grasping upright stems was what made a skillful trunk worthwhile. Later, as the climate cooled and grasslands spread, the long jaws shrank in one family after another. In the ancestors of today's elephants, the trunk took over completely.\n\nWhat is left is a remarkable tool. It weighs over 100 kilograms and yet can pick up a tortilla chip without breaking it. To do that, the elephant sometimes simply breathes in and holds the chip by suction. African elephants also have two “fingers” at the tip for pinching. Asian elephants have only one and more often wrap the trunk around things.",
       "deep_dive": "Nobody has ever found a fossil trunk. Soft tissue rots, and a trunk has no bones that could be left behind. So how can anyone say what the trunk of an animal looked like that died 15 million years ago? The answer lies in the skull. In living elephants, the nose opening sits high up between the eyes, and rough areas of bone show where the muscles of the trunk are attached. Researchers look for the same marks in fossils.\n\nThis is how the 2024 study worked. It also calculated how well the different jaws could cut plants, and it read from tooth enamel whether an animal had lived in forest or in open country. Choerolophodon apparently had a simple trunk and a jaw suited to branches. Platybelodon had the shovel. For a long time, it was pictured scooping up water plants. The wear on its teeth tells a different story, of bark and tough stems. Why the long jaws arose in the first place, and why they vanished, is still not fully understood.\n\nThe inside of a trunk is just as remarkable. For decades, books spoke of 150,000 muscle bundles. In 2023, researchers scanned the trunk of a baby Asian elephant and arrived at about 90,000. The thinnest sit at the tip, where the finest work is done.\n\nBecause there is no skeleton, the trunk works like a tongue or an octopus arm: its volume stays the same, so if some muscles make it thinner, it grows longer. With stiffened sections, it can even form a kind of temporary elbow.\n\nEven the wrinkles have something to say. Asian elephants have about 126 large ones on the upper side of the trunk, African elephants about 83. And because each elephant prefers to curl its trunk to the left or to the right, the two sides end up with different numbers. In this way, you can read a lifelong habit from the skin."
     },
     "vi": {
       "kids": "Bạn thử nhặt một hạt lạc bằng mũi xem. Không được đâu! Nhưng voi thì làm được.\n\nVòi voi là mũi và môi trên dính liền với nhau. Trong vòi không có cái xương nào. Nó toàn là cơ, nên uốn được về mọi phía.\n\nVoi dùng vòi để ngửi, để hái lá và để chào bạn bè. Voi còn hút nước vào vòi rồi phun vào miệng để uống.\n\nVoi con phải tập mới quen. Lúc đầu, chiếc vòi cứ vung vẩy lung tung, có khi làm chính voi con vấp ngã!",
       "explorer": "Voi rất cao, đầu lại nặng. Nhưng cổ thì ngắn. Vậy voi lấy thức ăn dưới đất bằng cách nào? Bằng vòi!\n\nVòi được tạo nên từ mũi và môi trên. Bên trong không có xương, chỉ có cơ, hoạt động hơi giống cái lưỡi của bạn. Nó nâng được khúc gỗ nặng, mà cũng tách được vỏ lạc không làm nát hạt bên trong.\n\nHàng triệu năm trước, họ hàng của voi trông khác hẳn. Hàm dưới của chúng dài đến khó tin. Một con trong số đó, Platybelodon, có hàm giống như cái xẻng. Hàm lo việc cắt cây, còn vòi thì phụ giúp.\n\nRồi thế giới lạnh đi, đồng cỏ lan rộng. Qua một thời gian rất dài, những chiếc hàm ngắn lại. Nhưng chiếc vòi thì vẫn dài và khéo léo. Ngày nay, nó làm gần hết công việc lấy thức ăn.",
-      "adult": "Nhiều loài vật có mũi dài, nhưng chỉ có voi mới có chiếc mũi làm được việc của một bàn tay. Chuyện đó đã xảy ra như thế nào?\n\nHóa thạch kể một câu chuyện lạ lùng. Trong khoảng từ 23 đến 12 triệu năm trước, nhiều họ hàng của voi có hàm dưới dài khổng lồ, đầu hàm thường mang ngà. Hồi ấy, chính chiếc hàm lo việc cắt cây. Vòi có lẽ chỉ phụ giúp, chẳng hạn đè cành cây xuống.\n\nMột nghiên cứu năm 2024 so sánh ba nhóm như vậy. Ở một nhóm là Platybelodon, hộp sọ cho thấy dấu vết của chiếc vòi khỏe và linh hoạt. Cũng chính loài này đã chuyển ra vùng đất thoáng hơn, nơi có cỏ và cây thân mềm. Có lẽ việc túm lấy những thân cây mọc thẳng đã khiến một chiếc vòi khéo léo trở nên đáng giá. Về sau, khi khí hậu lạnh đi và đồng cỏ lan rộng, hàm dài ngắn lại ở hết họ này đến họ khác. Ở tổ tiên của voi ngày nay, chiếc vòi đảm nhận toàn bộ công việc.\n\nThứ còn lại là một công cụ đáng nể. Nó nặng hơn 100 kilôgam mà vẫn nhặt được một miếng bánh ngô giòn không làm vỡ. Để làm vậy, có khi voi chỉ cần hít vào và giữ miếng bánh bằng lực hút. Voi châu Phi còn có hai \"ngón tay\" ở đầu vòi để kẹp. Voi châu Á chỉ có một ngón, nên thường cuộn vòi quanh đồ vật hơn.",
-      "deep_dive": "Chưa ai từng tìm thấy một chiếc vòi hóa thạch. Mô mềm thì phân hủy, mà vòi lại không có xương để lưu lại. Vậy làm sao biết được chiếc vòi của một con vật chết từ 15 triệu năm trước trông ra sao? Câu trả lời nằm ở hộp sọ. Ở voi ngày nay, lỗ mũi trên xương nằm rất cao, giữa hai mắt, và những vùng xương sần sùi cho biết các cơ của vòi bám vào đâu. Các nhà nghiên cứu tìm những dấu vết tương tự trên hóa thạch.\n\nNghiên cứu năm 2024 đã làm theo cách đó. Nhóm tác giả còn tính xem từng kiểu hàm cắt cây tốt đến đâu, và đọc từ men răng xem con vật từng sống trong rừng hay ở nơi thoáng đãng. Choerolophodon có vẻ chỉ có chiếc vòi đơn giản và bộ hàm hợp với cành cây. Platybelodon thì có \"cái xẻng\". Suốt một thời gian dài, nó được vẽ đang xúc cây thủy sinh. Nhưng vết mòn trên răng kể chuyện khác: vỏ cây và những thân cây dai. Vì sao hàm dài xuất hiện, rồi vì sao lại biến mất, đến nay vẫn chưa hiểu hết.\n\nBên trong chiếc vòi cũng đáng kinh ngạc không kém. Suốt nhiều thập kỷ, sách vở nói đến 150.000 bó cơ. Năm 2023, các nhà nghiên cứu chụp cắt lớp vòi của một con voi con châu Á và ra con số khoảng 90.000. Những bó mảnh nhất nằm ở đầu vòi, nơi làm những việc tinh tế nhất.\n\nVì không có bộ xương, vòi hoạt động như cái lưỡi hay cánh tay bạch tuộc: thể tích của nó giữ nguyên, nên khi một số cơ làm nó thon lại thì nó dài ra. Nhờ làm cứng từng đoạn, nó thậm chí tạo được một kiểu khuỷu tay tạm thời.\n\nĐến cả nếp nhăn cũng có chuyện để kể. Voi châu Á có khoảng 126 nếp lớn ở mặt trên của vòi, voi châu Phi khoảng 83. Và vì mỗi con voi thích cuộn vòi sang trái hoặc sang phải, hai bên vòi rốt cuộc có số nếp nhăn khác nhau. Thế là chỉ cần nhìn làn da, ta có thể đọc ra thói quen cả đời của một con voi."
+      "adult": "Nhiều loài vật có mũi dài, nhưng chỉ có voi mới có chiếc mũi làm được việc của một bàn tay. Chuyện đó đã xảy ra như thế nào?\n\nHóa thạch kể một câu chuyện lạ lùng. Trong khoảng từ 23 đến 12 triệu năm trước, nhiều họ hàng của voi có hàm dưới dài khổng lồ, đầu hàm thường mang ngà. Hồi ấy, chính chiếc hàm lo việc cắt cây. Vòi có lẽ chỉ phụ giúp, chẳng hạn đè cành cây xuống.\n\nMột nghiên cứu năm 2024 so sánh ba nhóm như vậy. Ở một nhóm là Platybelodon, hộp sọ cho thấy dấu vết của chiếc vòi khỏe và linh hoạt. Cũng chính loài này đã chuyển ra vùng đất thoáng hơn, nơi có cỏ và cây thân mềm. Có lẽ việc túm lấy những thân cây mọc thẳng đã khiến một chiếc vòi khéo léo trở nên đáng giá. Về sau, khi khí hậu lạnh đi và đồng cỏ lan rộng, hàm dài ngắn lại ở hết họ này đến họ khác. Ở tổ tiên của voi ngày nay, chiếc vòi đảm nhận toàn bộ công việc.\n\nThứ còn lại là một công cụ đáng nể. Nó nặng hơn 100 kilôgam mà vẫn nhặt được một miếng bánh ngô giòn không làm vỡ. Để làm vậy, có khi voi chỉ cần hít vào và giữ miếng bánh bằng lực hút. Voi châu Phi còn có hai “ngón tay” ở đầu vòi để kẹp. Voi châu Á chỉ có một ngón, nên thường cuộn vòi quanh đồ vật hơn.",
+      "deep_dive": "Chưa ai từng tìm thấy một chiếc vòi hóa thạch. Mô mềm thì phân hủy, mà vòi lại không có xương để lưu lại. Vậy làm sao biết được chiếc vòi của một con vật chết từ 15 triệu năm trước trông ra sao? Câu trả lời nằm ở hộp sọ. Ở voi ngày nay, lỗ mũi trên xương nằm rất cao, giữa hai mắt, và những vùng xương sần sùi cho biết các cơ của vòi bám vào đâu. Các nhà nghiên cứu tìm những dấu vết tương tự trên hóa thạch.\n\nNghiên cứu năm 2024 đã làm theo cách đó. Nhóm tác giả còn tính xem từng kiểu hàm cắt cây tốt đến đâu, và đọc từ men răng xem con vật từng sống trong rừng hay ở nơi thoáng đãng. Choerolophodon có vẻ chỉ có chiếc vòi đơn giản và bộ hàm hợp với cành cây. Platybelodon thì có “cái xẻng”. Suốt một thời gian dài, nó được vẽ đang xúc cây thủy sinh. Nhưng vết mòn trên răng kể chuyện khác: vỏ cây và những thân cây dai. Vì sao hàm dài xuất hiện, rồi vì sao lại biến mất, đến nay vẫn chưa hiểu hết.\n\nBên trong chiếc vòi cũng đáng kinh ngạc không kém. Suốt nhiều thập kỷ, sách vở nói đến 150.000 bó cơ. Năm 2023, các nhà nghiên cứu chụp cắt lớp vòi của một con voi con châu Á và ra con số khoảng 90.000. Những bó mảnh nhất nằm ở đầu vòi, nơi làm những việc tinh tế nhất.\n\nVì không có bộ xương, vòi hoạt động như cái lưỡi hay cánh tay bạch tuộc: thể tích của nó giữ nguyên, nên khi một số cơ làm nó thon lại thì nó dài ra. Nhờ làm cứng từng đoạn, nó thậm chí tạo được một kiểu khuỷu tay tạm thời.\n\nĐến cả nếp nhăn cũng có chuyện để kể. Voi châu Á có khoảng 126 nếp lớn ở mặt trên của vòi, voi châu Phi khoảng 83. Và vì mỗi con voi thích cuộn vòi sang trái hoặc sang phải, hai bên vòi rốt cuộc có số nếp nhăn khác nhau. Thế là chỉ cần nhìn làn da, ta có thể đọc ra thói quen cả đời của một con voi."
     }
   },
   "didYouKnow": {
@@ -117,27 +117,27 @@
   "quiz": [
     {
       "question": {
-        "en": "How many bones are in an elephant's trunk?",
-        "vi": "Trong vòi voi có bao nhiêu cái xương?"
+        "en": "An elephant's trunk is really two body parts grown together. Which two?",
+        "vi": "Vòi voi thật ra là hai bộ phận cơ thể nhập làm một. Đó là gì?"
       },
       "choices": [
         {
-          "en": "About a hundred",
-          "vi": "Khoảng một trăm"
+          "en": "Its nose and its upper lip",
+          "vi": "Mũi và môi trên"
         },
         {
-          "en": "Exactly two",
-          "vi": "Đúng hai cái"
+          "en": "Its tongue and its lower chin",
+          "vi": "Lưỡi và cằm dưới"
         },
         {
-          "en": "None",
-          "vi": "Không có cái nào"
+          "en": "Its neck and one extra arm",
+          "vi": "Cổ và một cánh tay thừa"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "why": {
-        "en": "The trunk is full of muscles, so it can bend every way.",
-        "vi": "Vòi toàn là cơ, nên uốn được về mọi phía."
+        "en": "Nose and lip join long before the elephant is born. There is not a single bone inside.",
+        "vi": "Mũi và môi dính liền từ rất lâu trước khi voi chào đời. Bên trong không có cái xương nào."
       }
     },
     {

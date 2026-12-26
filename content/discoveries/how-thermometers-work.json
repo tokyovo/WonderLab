@@ -1,0 +1,207 @@
+{
+  "slug": "how-thermometers-work",
+  "category": "science",
+  "color": "berry",
+  "icon": "🌡️",
+  "title": {
+    "en": "How Do Thermometers Work?",
+    "vi": "Nhiệt kế hoạt động ra sao?"
+  },
+  "hook": {
+    "en": "On the first Celsius scale, boiling water had 0 degrees and ice had 100!",
+    "vi": "Trên thang đo Celsius đầu tiên, nước sôi là 0 độ, còn nước đá là 100 độ!"
+  },
+  "search": {
+    "en": [
+      "temperature",
+      "degrees",
+      "mercury",
+      "Celsius",
+      "hot",
+      "cold",
+      "cricket"
+    ],
+    "vi": [
+      "nhiệt độ",
+      "cặp sốt",
+      "thủy ngân",
+      "nóng lạnh",
+      "độ C",
+      "con dế"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of two thermometers. On the left, with snowflakes, the red liquid stands low. On the right, with a sun, it stands high",
+      "vi": "Hình vẽ hai chiếc nhiệt kế. Bên trái có bông tuyết, chất lỏng đỏ ở mức thấp. Bên phải có Mặt Trời, chất lỏng lên cao"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Why does the red liquid in a thermometer climb when it gets warm?",
+      "vi": "Vì sao chất lỏng đỏ trong nhiệt kế dâng lên khi trời ấm?"
+    },
+    "choices": [
+      {
+        "en": "The sun pulls it up with its rays",
+        "vi": "Mặt Trời dùng tia nắng kéo nó lên"
+      },
+      {
+        "en": "A tiny pump pushes from below",
+        "vi": "Một cái bơm tí hon đẩy từ dưới lên"
+      },
+      {
+        "en": "Warm liquid needs more room",
+        "vi": "Chất lỏng ấm cần nhiều chỗ hơn"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "When it warms up, the liquid swells a little. In the thin tube it can only go up.",
+      "vi": "Khi ấm lên, chất lỏng nở ra một chút. Trong ống mảnh, nó chỉ có thể đi lên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Is it warm or cold today? The thermometer knows!\n\nAt the bottom is a little ball full of red liquid. A very thin tube goes up from it. When the air gets warm, the liquid swells and needs more room. Where can it go? Only up the tube! When it gets cold, the liquid shrinks and sinks again.\n\nNext to the tube there are numbers. At 0 degrees Celsius, water turns to ice. At 30 degrees you will want ice cream!\n\nSome thermometers have no liquid. They measure with electricity.",
+      "explorer": "Almost everything grows a little when it gets warmer. You do not notice, because it is so little. A whole liter of alcohol gains less than one milliliter per degree. How can you see something so small?\n\nWith a trick: a big bulb and a very thin tube. The little extra liquid from the bulb has to squeeze into the tube, and there it makes a long step upward. The glass grows too, but about thirty times less.\n\nThe red liquid is often colored alcohol. Older thermometers may contain a silver liquid, mercury. It is poisonous. If one breaks, do not touch it, leave the room, and tell an adult.\n\nMany thermometers today are electronic. A tiny part in the tip lets electricity through more easily or less easily, depending on how warm it is. A chip turns that into a number.\n\nThere is even a living thermometer: some crickets chirp faster when it is warm!",
+      "adult": "Around 1600, scholars such as Galileo Galilei and Santorio Santorio experimented with glass bulbs full of air. When the air warmed up, it pushed water down a tube. You could see that it was getting warmer, but not by how much, because there was no common scale.\n\nThis was changed by Daniel Gabriel Fahrenheit. In 1714 he built reliable thermometers with mercury, and in 1724 he proposed his scale. For its zero he took a very cold mixture of ice, water, and a salt. Two people with two of his thermometers finally read the same number.\n\nIn 1742 the Swede Anders Celsius chose two points that can be found anywhere: melting ice and boiling water. But he counted the other way round. For him, water boiled at 0 degrees and froze at 100. Soon afterward the scale was turned over, by Jean-Pierre Christin in Lyon in 1743, and in Sweden by Carl Linnaeus and others around 1745.\n\nMercury has largely disappeared from households, because its vapor is harmful. If an old thermometer breaks, the American environmental agency advises that everyone else leave the room, that the windows be opened, and that nobody use a vacuum cleaner or a broom, since both spread the droplets. Children should never help.\n\nA thermometer, by the way, only ever measures its own temperature. It has to stay in place long enough to become as warm as its surroundings.",
+      "deep_dive": "Temperature describes how vigorously the particles of a substance move. Nobody can count that directly, so every thermometer uses something else that changes with it: a volume, an electrical resistance, or radiation.\n\nIn the liquid thermometer it is the volume. Which liquid is suitable depends on the range. Mercury freezes at about minus 39 degrees and is useless in the deepest winter cold. Alcohol stays liquid far below that, but it boils at 78 degrees.\n\nIn a dial thermometer there is often a strip of two metals joined together. When heated, one grows more than the other, so the strip bends and moves the pointer. Digital models usually contain a thermistor, a small component whose resistance changes strongly with temperature.\n\nAn infrared thermometer does not even have to touch. All warm things give off heat radiation, and a lens gathers it onto a detector. But not every surface radiates equally well. Shiny metal gives off little and reflects the warmth of other things, so the reading can be quite wrong.\n\nEven nature can be used. In 1897 the physicist Amos Dolbear published a formula that gives the temperature from the chirping of crickets. In a simple version for degrees Celsius, you count the chirps in eight seconds and add five. It works well for one kind of tree cricket between about 5 and 30 degrees, and less reliably for common field crickets.\n\nBut what makes a degree a degree? For a long time, scales hung on the freezing and boiling of water. But the boiling point depends on air pressure, so it is lower in the mountains. Science therefore counts in kelvins from absolute zero, minus 273.15 degrees Celsius. Since 2019 the kelvin has been tied to a fixed constant of nature, the Boltzmann constant, which links temperature with the energy of particles. No particular piece of ice, no particular pot of water is needed anymore."
+    },
+    "vi": {
+      "kids": "Hôm nay trời ấm hay lạnh nhỉ? Nhiệt kế biết đấy!\n\nỞ dưới cùng có một bầu nhỏ đựng đầy chất lỏng đỏ. Từ đó, một chiếc ống rất mảnh đi lên. Khi không khí ấm, chất lỏng nở ra và cần thêm chỗ. Nó đi đâu được? Chỉ có thể dâng lên theo ống thôi! Khi trời lạnh, chất lỏng co lại và tụt xuống.\n\nBên cạnh ống có các con số. Ở 0 độ C, nước đóng thành đá. Đến 30 độ, bạn sẽ thèm ăn kem!\n\nCó những nhiệt kế không có chất lỏng. Chúng đo bằng điện.",
+      "explorer": "Hầu như mọi thứ đều nở ra một chút khi ấm lên. Bạn không nhận ra vì nó quá ít. Cả một lít cồn chỉ tăng thêm chưa đến một mililít cho mỗi độ. Làm sao nhìn thấy được điều nhỏ như thế?\n\nNhờ một mẹo: bầu thì to, ống thì rất mảnh. Phần chất lỏng dư ra từ bầu phải chen vào ống, và ở đó nó tạo thành một bước dài đi lên. Thủy tinh cũng nở, nhưng ít hơn khoảng ba mươi lần.\n\nChất lỏng đỏ thường là cồn pha màu. Nhiệt kế cũ có thể chứa một chất lỏng màu bạc, đó là thủy ngân. Chất này độc. Nếu nhiệt kế vỡ, đừng chạm vào, hãy ra khỏi phòng và báo cho người lớn.\n\nNgày nay nhiều nhiệt kế là loại điện tử. Một bộ phận tí hon ở đầu đo cho dòng điện đi qua dễ hơn hay khó hơn, tùy theo độ ấm. Con chip biến điều đó thành con số.\n\nCòn có cả nhiệt kế sống nữa: một số loài dế kêu nhanh hơn khi trời ấm!",
+      "adult": "Khoảng năm 1600, các học giả như Galileo Galilei và Santorio Santorio làm thí nghiệm với những bầu thủy tinh chứa đầy không khí. Khi ấm lên, không khí đẩy cột nước trong ống xuống. Người ta thấy được trời đang ấm hơn, nhưng không biết ấm hơn bao nhiêu, vì chưa có thang đo chung.\n\nDaniel Gabriel Fahrenheit đã thay đổi điều đó. Năm 1714, ông làm ra những chiếc nhiệt kế thủy ngân đáng tin cậy, và năm 1724 ông đề xuất thang đo của mình. Để làm mốc số không, ông dùng một hỗn hợp rất lạnh gồm nước đá, nước và một loại muối. Cuối cùng, hai người cầm hai chiếc nhiệt kế của ông cũng đọc được cùng một con số.\n\nNăm 1742, Anders Celsius người Thụy Điển chọn hai mốc có thể tìm được ở bất cứ đâu: nước đá đang tan và nước đang sôi. Nhưng ông lại đếm ngược. Với ông, nước sôi ở 0 độ và đóng băng ở 100 độ. Chẳng bao lâu sau, người ta lật lại thang đo: Jean-Pierre Christin làm việc đó ở Lyon năm 1743, còn ở Thụy Điển là Carl Linnaeus và những người khác, vào khoảng năm 1745.\n\nThủy ngân phần lớn đã biến mất khỏi các gia đình, vì hơi của nó có hại. Nếu một chiếc nhiệt kế cũ bị vỡ, Cơ quan Bảo vệ Môi trường Mỹ khuyên những người khác rời khỏi phòng, mở cửa sổ, và không ai được dùng máy hút bụi hay chổi, vì cả hai đều làm các giọt văng rộng ra. Trẻ em tuyệt đối không được phụ dọn.\n\nNhân tiện, nhiệt kế bao giờ cũng chỉ đo nhiệt độ của chính nó. Phải để nó yên một chỗ đủ lâu cho đến khi nó ấm bằng xung quanh.",
+      "deep_dive": "Nhiệt độ cho biết các hạt của một chất chuyển động mạnh đến mức nào. Không ai đếm trực tiếp được điều đó, nên mọi nhiệt kế đều dùng một thứ khác thay đổi theo nó: thể tích, điện trở hay bức xạ.\n\nỞ nhiệt kế chất lỏng, đó là thể tích. Chất lỏng nào phù hợp còn tùy vào khoảng cần đo. Thủy ngân đông đặc ở khoảng âm 39 độ nên vô dụng trong những mùa đông lạnh giá nhất. Cồn vẫn lỏng ở nhiệt độ thấp hơn thế rất nhiều, nhưng lại sôi ở 78 độ.\n\nTrong nhiệt kế mặt tròn thường có một dải gồm hai kim loại ghép với nhau. Khi nóng lên, kim loại này nở nhiều hơn kim loại kia, nên dải bị cong và đẩy cây kim. Các loại điện tử thường có một nhiệt điện trở, linh kiện nhỏ có điện trở thay đổi mạnh theo nhiệt độ.\n\nNhiệt kế hồng ngoại thậm chí không cần chạm vào vật. Mọi vật ấm đều phát ra bức xạ nhiệt, và một thấu kính gom bức xạ ấy vào đầu dò. Nhưng không phải bề mặt nào cũng bức xạ tốt như nhau. Kim loại sáng bóng phát ra ít và lại phản chiếu hơi ấm của những vật khác, nên số đo có thể sai khá nhiều.\n\nNgay cả thiên nhiên cũng dùng được. Năm 1897, nhà vật lý Amos Dolbear công bố một công thức tính nhiệt độ từ tiếng dế kêu. Bản đơn giản cho độ C là đếm số tiếng kêu trong tám giây rồi cộng thêm năm. Cách này khá đúng với một loài dế cây, trong khoảng từ 5 đến 30 độ, và kém tin cậy hơn với dế đồng thông thường.\n\nNhưng điều gì khiến một độ là một độ? Trong một thời gian dài, các thang đo dựa vào lúc nước đóng băng và nước sôi. Thế nhưng điểm sôi phụ thuộc vào áp suất không khí, nên ở trên núi nó thấp hơn. Vì vậy khoa học đếm bằng kelvin, bắt đầu từ độ không tuyệt đối, tức âm 273,15 độ C. Từ năm 2019, kelvin được gắn với một hằng số cố định của tự nhiên, hằng số Boltzmann, vốn nối nhiệt độ với năng lượng của các hạt. Không còn cần đến một cục nước đá hay một nồi nước cụ thể nào nữa."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some crickets are little thermometers: the warmer it is, the faster they chirp!",
+    "vi": "Một số loài dế là những chiếc nhiệt kế nhỏ: trời càng ấm, chúng kêu càng nhanh!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "thermometer",
+        "vi": "nhiệt kế"
+      },
+      "meaning": {
+        "en": "A thing that shows how warm or cold it is.",
+        "vi": "Đồ vật cho biết nóng hay lạnh bao nhiêu."
+      }
+    },
+    {
+      "term": {
+        "en": "degree",
+        "vi": "độ"
+      },
+      "meaning": {
+        "en": "The step we use to count warmth.",
+        "vi": "Nấc dùng để đếm mức nóng lạnh."
+      }
+    },
+    {
+      "term": {
+        "en": "liquid",
+        "vi": "chất lỏng"
+      },
+      "meaning": {
+        "en": "Something that flows, like water.",
+        "vi": "Thứ chảy được, giống như nước."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to the red liquid when it gets cold?",
+        "vi": "Chất lỏng đỏ ra sao khi trời lạnh?"
+      },
+      "choices": [
+        {
+          "en": "It shrinks and sinks",
+          "vi": "Nó co lại và tụt xuống"
+        },
+        {
+          "en": "It turns blue and starts to glow",
+          "vi": "Nó chuyển sang màu xanh và phát sáng"
+        },
+        {
+          "en": "It drips out of the tube",
+          "vi": "Nó nhỏ giọt ra khỏi ống"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Cold liquid needs less room, so the red line gets shorter.",
+        "vi": "Chất lỏng lạnh cần ít chỗ hơn, nên vạch đỏ ngắn lại."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens to water at 0 degrees Celsius?",
+        "vi": "Ở 0 độ C, nước trở nên thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It starts to boil",
+          "vi": "Nó bắt đầu sôi"
+        },
+        {
+          "en": "It turns to ice",
+          "vi": "Nó đóng thành đá"
+        },
+        {
+          "en": "It smells of fish",
+          "vi": "Nó có mùi cá"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "0 degrees is the point where water freezes. It boils at about 100.",
+        "vi": "0 độ là mốc nước đóng băng. Nước sôi ở khoảng 100 độ."
+      }
+    }
+  ],
+  "related": [
+    "what-is-absolute-zero",
+    "why-metal-feels-cold",
+    "how-fevers-help",
+    "how-evaporation-cools"
+  ],
+  "sources": [
+    {
+      "title": "NIST: SI units, temperature",
+      "url": "https://www.nist.gov/pml/owm/si-units-temperature"
+    },
+    {
+      "title": "EPA: What to do if a mercury thermometer breaks",
+      "url": "https://www.epa.gov/mercury/what-do-if-mercury-thermometer-breaks"
+    },
+    {
+      "title": "Wikipedia: Thermometer",
+      "url": "https://en.wikipedia.org/wiki/Thermometer"
+    },
+    {
+      "title": "Wikipedia: Celsius",
+      "url": "https://en.wikipedia.org/wiki/Celsius"
+    },
+    {
+      "title": "Wikipedia: Alcohol thermometer",
+      "url": "https://en.wikipedia.org/wiki/Alcohol_thermometer"
+    },
+    {
+      "title": "Wikipedia: Thermal expansion",
+      "url": "https://en.wikipedia.org/wiki/Thermal_expansion"
+    },
+    {
+      "title": "Wikipedia: Infrared thermometer",
+      "url": "https://en.wikipedia.org/wiki/Infrared_thermometer"
+    },
+    {
+      "title": "Wikipedia: Dolbear's law",
+      "url": "https://en.wikipedia.org/wiki/Dolbear%27s_law"
+    }
+  ]
+}

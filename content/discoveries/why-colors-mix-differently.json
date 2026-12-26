@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "You shine a red, a green and a blue lamp on the same spot of a white wall. What do you see?",
-      "vi": "Bạn chiếu đèn đỏ, đèn xanh lá và đèn xanh dương vào cùng một chỗ trên tường trắng. Bạn thấy gì?"
+      "en": "A printer can print almost every color. How many different inks does it need?",
+      "vi": "Máy in tạo ra được gần như mọi màu. Nó cần bao nhiêu loại mực?"
     },
     "choices": [
       {
-        "en": "White",
-        "vi": "Màu trắng"
+        "en": "About a hundred",
+        "vi": "Khoảng một trăm"
       },
       {
-        "en": "Black",
-        "vi": "Màu đen"
+        "en": "Exactly twenty",
+        "vi": "Đúng hai mươi"
       },
       {
-        "en": "Dark brown",
-        "vi": "Màu nâu sẫm"
+        "en": "Just four",
+        "vi": "Chỉ bốn loại"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "Every lamp adds light, so the spot gets brighter and brighter until it looks white.",
-      "vi": "Mỗi đèn thêm một ít ánh sáng, nên chỗ đó sáng dần lên cho đến khi trông thành trắng."
+      "en": "Blue, pink, yellow and black are enough. Each colored ink swallows a part of the light, and what is left makes the color you see.",
+      "vi": "Xanh, hồng, vàng và đen là đủ. Mỗi loại mực màu nuốt đi một phần ánh sáng, phần còn lại tạo nên màu bạn thấy."
     }
   },
   "body": {
@@ -71,8 +71,8 @@
     "vi": {
       "kids": "Đèn và sơn chơi theo hai luật khác nhau.\n\nĐèn thì thêm ánh sáng. Chiếu đèn đỏ, đèn xanh lá và đèn xanh dương vào cùng một chỗ, chỗ đó sáng rực lên. Trông nó thành màu trắng!\n\nSơn thì làm ngược lại. Nó lấy bớt ánh sáng đi. Sơn vàng nuốt mất ánh sáng xanh dương. Sơn xanh dương nuốt mất ánh sáng đỏ. Trộn hai loại sơn ấy, còn lại gì nào? Chủ yếu là màu xanh lá!\n\nCàng trộn nhiều màu sơn, ánh sáng càng bị nuốt nhiều. Cuối cùng gần như chẳng còn gì. Lúc đó sơn của bạn tối sẫm lại, trông như bùn.",
       "explorer": "Ánh sáng trắng là hỗn hợp của mọi màu trong cầu vồng. Sơn không tự phát ra ánh sáng. Nó chỉ trả lại một phần ánh sáng chiếu vào nó và nuốt mất phần còn lại.\n\nSơn vàng trả lại ánh sáng đỏ, vàng và xanh lá, nhưng nuốt ánh sáng xanh dương. Sơn xanh dương trả lại ánh sáng xanh dương và một ít xanh lá, nhưng nuốt ánh sáng đỏ. Khuấy hai loại sơn với nhau, chỉ có màu xanh lá lọt qua được cả hai. Vì thế xanh dương pha với vàng thành xanh lá.\n\nVới đèn thì ngược lại. Mỗi ngọn đèn mới lại đưa thêm ánh sáng vào mắt bạn. Ánh sáng đỏ và xanh lá hợp lại trông thành màu vàng, thêm ánh sáng xanh dương nữa thì bạn thấy màu trắng.\n\nĐố bạn nhé: nếu ba ngọn đèn màu cùng chiếu lên tường và bạn giơ tay ra, bóng của bàn tay có màu gì? Sẽ có nhiều cái bóng với nhiều màu khác nhau! Mỗi cái bóng là một chỗ mà vài ngọn đèn không chiếu tới được.",
-      "adult": "Hồi đi học, nhiều người trong chúng ta được dạy rằng đỏ, vàng và xanh dương là ba màu cơ bản. Họa sĩ đã dùng quy tắc này từ lâu trước khi có ai hiểu về ánh sáng, và nó khá hiệu quả. Vậy mà máy in của bạn lại dùng những loại mực khác: xanh lơ, hồng cánh sen và vàng. Vì sao?\n\nVì mỗi loại mực ấy có một nhiệm vụ rõ ràng. Mực xanh lơ lấy ánh sáng đỏ ra khỏi ánh sáng trắng, mực hồng cánh sen lấy đi ánh sáng lục, còn mực vàng lấy đi ánh sáng lam. Nhờ in nhiều hay ít ba loại mực này, máy in điều khiển được đúng ba phần của ánh sáng mà mắt ta quan tâm. Mực đỏ không làm được như vậy, vì nó nuốt cả ánh sáng lục lẫn ánh sáng lam cùng một lúc.\n\nVề lí thuyết, ba loại mực chồng lên nhau phải cho ra màu đen. Trên thực tế, chúng chỉ cho ra màu xám sẫm. Vì vậy máy in có thêm loại mực thứ tư là mực đen thật sự. Nó làm cho chữ sắc nét hơn, khô nhanh hơn và rẻ hơn so với dùng ba loại mực cùng lúc.\n\nHãy nhìn một bức hình in qua kính lúp thật mạnh, bạn sẽ thấy những chấm nhỏ. Màu hồng nhạt không phải là mực nhạt. Nó gồm những chấm hồng cánh sen bé xíu, xen giữa là giấy trắng. Nhìn từ xa, mắt bạn hòa các chấm với nền giấy. Như vậy, một cuốn tạp chí dùng cả hai kiểu pha màu: chỗ mực chồng lên nhau thì ánh sáng bị lấy bớt, còn ánh sáng từ những chấm cạnh nhau thì được mắt cộng lại.",
-      "deep_dive": "Các nhà vật lí gọi cách pha ánh sáng là pha màu cộng, còn cách pha mực là pha màu trừ. Tên gọi thứ hai hợp nhất với kính màu. Đặt một tấm lọc vàng trước ngọn đèn, nó giữ lại ánh sáng lam. Đặt thêm một tấm màu xanh lơ phía sau, nó lấy luôn cả ánh sáng đỏ. Còn lại là màu lục. Nếu tấm lọc thứ nhất cho một nửa ánh sáng của một bước sóng nào đó đi qua, tấm thứ hai cũng cho qua một nửa, thì chỉ một phần tư lọt được qua cả hai. Vậy thật ra đây là phép nhân chứ không phải phép trừ.\n\nSơn thì phức tạp hơn. Nó gồm những hạt màu tí hon. Ánh sáng đi vào lớp sơn, xuyên qua hạt này, bật khỏi hạt kia, rồi ló ra sau một hành trình mà không ai theo dõi được từng chi tiết. Nếu các hạt khá trong, ánh sáng được lọc nhiều lần, và xanh dương pha với vàng cho màu xanh lá đẹp. Nếu các hạt đục, ánh sáng bật ngay khỏi bề mặt. Khi ấy chỗ thì trả lại màu xanh dương, chỗ thì trả lại màu vàng, và mắt lấy trung bình. Kết quả có thể là một màu xám xỉn. Vì vậy hai màu xanh trông giống nhau khi còn trong tuýp có thể cho kết quả rất khác trên bảng pha màu.\n\nCòn cách pha thứ ba, nằm ở khoảng giữa. Hãy tô các phần của một chiếc đĩa bằng nhiều màu rồi quay thật nhanh. Mắt không theo kịp và thấy một màu pha trộn. Nhưng màu ấy không sáng hơn các màu thành phần như với đèn, cũng không tối hơn như với mực. Nó nằm ở mức trung bình.\n\nCả ba quy tắc có chung một gốc. Ánh sáng mang theo cả một dải bước sóng, và việc pha trộn làm thay đổi lượng của từng bước sóng đi đến mắt. Rồi mắt rút gọn tất cả thành tín hiệu của chỉ ba loại tế bào. Màu sắc chỉ thật sự nảy sinh ở đó và trong bộ não. Vì thế, một quy tắc đúng với đèn có thể sai với sơn, dù chẳng có điều gì bí ẩn trong cả hai trường hợp."
+      "adult": "Hồi đi học, nhiều người trong chúng ta được dạy rằng đỏ, vàng và xanh dương là ba màu cơ bản. Họa sĩ đã dùng quy tắc này từ lâu trước khi có ai hiểu về ánh sáng, và nó khá hiệu quả. Vậy mà máy in của bạn lại dùng những loại mực khác: xanh lơ, hồng cánh sen và vàng. Vì sao?\n\nVì mỗi loại mực ấy có một nhiệm vụ rõ ràng. Mực xanh lơ lấy ánh sáng đỏ ra khỏi ánh sáng trắng, mực hồng cánh sen lấy đi ánh sáng lục, còn mực vàng lấy đi ánh sáng lam. Nhờ in nhiều hay ít ba loại mực này, máy in điều khiển được đúng ba phần của ánh sáng mà mắt ta quan tâm. Mực đỏ không làm được như vậy, vì nó nuốt cả ánh sáng lục lẫn ánh sáng lam cùng một lúc.\n\nVề lý thuyết, ba loại mực chồng lên nhau phải cho ra màu đen. Trên thực tế, chúng chỉ cho ra màu xám sẫm. Vì vậy máy in có thêm loại mực thứ tư là mực đen thật sự. Nó làm cho chữ sắc nét hơn, khô nhanh hơn và rẻ hơn so với dùng ba loại mực cùng lúc.\n\nHãy nhìn một bức hình in qua kính lúp thật mạnh, bạn sẽ thấy những chấm nhỏ. Màu hồng nhạt không phải là mực nhạt. Nó gồm những chấm hồng cánh sen bé xíu, xen giữa là giấy trắng. Nhìn từ xa, mắt bạn hòa các chấm với nền giấy. Như vậy, một cuốn tạp chí dùng cả hai kiểu pha màu: chỗ mực chồng lên nhau thì ánh sáng bị lấy bớt, còn ánh sáng từ những chấm cạnh nhau thì được mắt cộng lại.",
+      "deep_dive": "Các nhà vật lý gọi cách pha ánh sáng là pha màu cộng, còn cách pha mực là pha màu trừ. Tên gọi thứ hai hợp nhất với kính màu. Đặt một tấm lọc vàng trước ngọn đèn, nó giữ lại ánh sáng lam. Đặt thêm một tấm màu xanh lơ phía sau, nó lấy luôn cả ánh sáng đỏ. Còn lại là màu lục. Nếu tấm lọc thứ nhất cho một nửa ánh sáng của một bước sóng nào đó đi qua, tấm thứ hai cũng cho qua một nửa, thì chỉ một phần tư lọt được qua cả hai. Vậy thật ra đây là phép nhân chứ không phải phép trừ.\n\nSơn thì phức tạp hơn. Nó gồm những hạt màu tí hon. Ánh sáng đi vào lớp sơn, xuyên qua hạt này, bật khỏi hạt kia, rồi ló ra sau một hành trình mà không ai theo dõi được từng chi tiết. Nếu các hạt khá trong, ánh sáng được lọc nhiều lần, và xanh dương pha với vàng cho màu xanh lá đẹp. Nếu các hạt đục, ánh sáng bật ngay khỏi bề mặt. Khi ấy chỗ thì trả lại màu xanh dương, chỗ thì trả lại màu vàng, và mắt lấy trung bình. Kết quả có thể là một màu xám xỉn. Vì vậy hai màu xanh trông giống nhau khi còn trong tuýp có thể cho kết quả rất khác trên bảng pha màu.\n\nCòn cách pha thứ ba, nằm ở khoảng giữa. Hãy tô các phần của một chiếc đĩa bằng nhiều màu rồi quay thật nhanh. Mắt không theo kịp và thấy một màu pha trộn. Nhưng màu ấy không sáng hơn các màu thành phần như với đèn, cũng không tối hơn như với mực. Nó nằm ở mức trung bình.\n\nCả ba quy tắc có chung một gốc. Ánh sáng mang theo cả một dải bước sóng, và việc pha trộn làm thay đổi lượng của từng bước sóng đi đến mắt. Rồi mắt rút gọn tất cả thành tín hiệu của chỉ ba loại tế bào. Màu sắc chỉ thật sự nảy sinh ở đó và trong bộ não. Vì thế, một quy tắc đúng với đèn có thể sai với sơn, dù chẳng có điều gì bí ẩn trong cả hai trường hợp."
     }
   },
   "didYouKnow": {

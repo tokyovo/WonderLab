@@ -1,0 +1,198 @@
+{
+  "slug": "why-ice-is-slippery",
+  "category": "science",
+  "color": "sky",
+  "icon": "⛸️",
+  "title": {
+    "en": "Why Is Ice Slippery?",
+    "vi": "Vì sao băng lại trơn?"
+  },
+  "hook": {
+    "en": "People have slid on it for ages, and scientists still argue about how it works.",
+    "vi": "Con người trượt trên băng từ lâu lắm rồi, mà các nhà khoa học vẫn còn tranh cãi về nó."
+  },
+  "search": {
+    "en": [
+      "skating",
+      "sliding",
+      "skiing",
+      "ice cube",
+      "winter sports",
+      "frozen lake",
+      "friction"
+    ],
+    "vi": [
+      "trượt băng",
+      "trượt ngã",
+      "nước đá",
+      "đá lạnh",
+      "trượt tuyết",
+      "mùa đông",
+      "ma sát"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Dark shapes of skaters on an ice rink in New York, lit in blue with patterns of snowflakes",
+      "vi": "Bóng người trượt băng trên một sân băng ở New York, dưới ánh đèn xanh có hình bông tuyết"
+    },
+    "credit": "Annanaïg",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ice_skating_rink_-_Rockefeller_center.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "An old idea said that a skier's weight melts the ice under the skis. How heavy would the skier have to be?",
+      "vi": "Có một ý tưởng cũ: sức nặng của người trượt làm băng dưới ván tan ra. Muốn vậy, người đó phải nặng cỡ nào?"
+    },
+    "choices": [
+      {
+        "en": "As heavy as a big dog",
+        "vi": "Nặng như một chú chó to"
+      },
+      {
+        "en": "As heavy as a cow",
+        "vi": "Nặng như một con bò"
+      },
+      {
+        "en": "As heavy as an elephant",
+        "vi": "Nặng như một con voi"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Scientists worked it out: thousands of kilograms! So weight alone can't be why ice is slippery for you.",
+      "vi": "Các nhà khoa học đã tính: phải nặng hàng nghìn kilôgam! Vậy chỉ riêng sức nặng thì không thể làm băng trơn dưới chân bạn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Whoops! On ice, your feet slide away. Why?\n\nIce has a secret. On its very top lies a layer so thin that you can't see it. There, the tiny bits of water are loose and wobbly, almost like a liquid. Your shoe slides on them.\n\nBut what makes this layer so slippery? Scientists have argued about that for more than 150 years, and they are still not finished!\n\nNever walk on a frozen lake or river unless a grown-up who knows the ice says it is safe.",
+      "explorer": "Ice is hard, like stone. Yet nobody skates on stone. What is different?\n\nMost scientists agree on one part of the answer. The top of the ice is covered by a very thin film that behaves almost like a liquid. Deep inside, each water molecule is held in place by its neighbors. At the surface some neighbors are missing, so the molecules there move about more easily.\n\nThe hard question is what makes the film so slippery. An old idea says your weight squeezes the ice until it melts. But for that, a skier would need the weight of an elephant! Another idea says that sliding rubs the ice and warms it. A third says the loose molecules are enough.\n\nCold matters too. For speed skating, about minus 7 degrees works best. In a laboratory at minus 100 degrees, ice was no longer good to slide on at all.",
+      "adult": "Few everyday questions have resisted science as long as this one. There is broad agreement that a thin, liquid-like film makes ice slippery. What creates the film, and what makes it so runny, is still debated.\n\nThe classic answer is pressure. Squeezed ice melts at a slightly lower temperature, so a skate might make its own water. In the 1930s two Cambridge physicists did the sums. An ordinary skier presses far too weakly. Their own answer was friction: rubbing warms the ice.\n\nThat cannot be everything either, because ice is slippery the moment you step on it. In 1842 Michael Faraday noticed that two pieces of ice freeze together when they touch. He suspected a thin wet layer on the surface, even below freezing. Today most researchers accept that such a layer exists, at least when the ice is not far from melting.\n\nPhysicists in Amsterdam slid skates over a miniature rink. At usual speeds the resistance was lowest at about minus 7 degrees, the temperature that ice masters aim for at speed skating rinks. Warmer ice is softer, and the skate digs in. At minus 100 degrees skating became impossible.\n\nIn 2025 and 2026, new computer studies again reached different conclusions about what matters most. One of the researchers involved in the debate thinks that several of the ideas are right at the same time.",
+      "deep_dive": "Four explanations compete. The first is pressure melting, suggested by James Thomson in the mid-1800s and applied to skates by John Joly in 1886. It fails on numbers: below about minus 3.5 degrees Celsius, the pressure needed is unrealistic.\n\nThe second is frictional heating. In the 1930s Frank Philip Bowden and T. P. Hughes measured sliding in an ice cave in the Swiss Alps. Brass, which carries heat away well, met more resistance than ebonite, a hard rubber that does not. That fits a film made by heat.\n\nThe third is premelting, which goes back to Faraday. Molecules at the surface have fewer partners to bond with, so they are mobile even below the melting point. In 2018 a team from Amsterdam and Mainz found that friction falls as this mobility rises. They described molecules rolling over the ice like tiny spheres.\n\nThe fourth came from Saarland University in 2025. In its simulations, sliding itself pulls molecules out of their orderly lattice, so a disordered film forms without any melting. Near absolute zero, however, that film is thicker than honey, so you could hardly ski on it.\n\nIn 2026 researchers from Norway and Germany combined two of the older ideas. Their simulations put glass on ice. A film was already present at rest, but it was not very slippery. Sliding for about a millimeter, at around 10 centimeters a second, warmed the contact almost to the melting point. The film became about ten times thicker and a hundred times less viscous.\n\nThe authors name the limits themselves. The result holds for glass-like materials, similar to the granite of a curling stone. Snow, other materials and ski wax remain open. Part of the quarrel may even be about words, since different teams give similar effects different names."
+    },
+    "vi": {
+      "kids": "Ối! Trên băng, chân bạn cứ trượt đi. Vì sao thế nhỉ?\n\nBăng có một bí mật. Trên cùng của nó có một lớp mỏng đến mức mắt ta không thấy được. Ở đó, những hạt nước bé xíu nằm lỏng lẻo và lắc lư, gần giống như chất lỏng. Giày của bạn trượt trên chúng.\n\nNhưng điều gì làm lớp ấy trơn đến vậy? Các nhà khoa học đã tranh cãi hơn 150 năm rồi mà vẫn chưa xong!\n\nNhớ nhé: đừng bao giờ bước lên mặt hồ hay mặt sông đóng băng, trừ khi có người lớn hiểu rõ về băng bảo rằng an toàn.",
+      "explorer": "Băng cứng như đá. Vậy mà chẳng ai trượt được trên đá cả. Khác nhau ở chỗ nào?\n\nPhần lớn các nhà khoa học đồng ý với nhau về một phần câu trả lời. Mặt trên của băng có phủ một lớp màng rất mỏng, gần giống chất lỏng. Ở sâu bên trong, mỗi phân tử nước được các phân tử xung quanh giữ chặt. Còn ở bề mặt, một số “hàng xóm” bị thiếu, nên các phân tử ở đó cựa quậy dễ hơn.\n\nCâu hỏi khó là điều gì làm lớp màng ấy trơn đến thế. Một ý tưởng cũ cho rằng sức nặng của bạn ép băng tan ra. Nhưng muốn vậy, người trượt tuyết phải nặng bằng cả con voi! Ý tưởng khác nói rằng khi trượt, ta cọ vào băng và làm nó ấm lên. Ý tưởng thứ ba cho rằng chỉ cần những phân tử lỏng lẻo ấy là đủ.\n\nĐộ lạnh cũng quan trọng. Với môn trượt băng tốc độ, khoảng âm 7 độ là tốt nhất. Trong phòng thí nghiệm lạnh âm 100 độ, trên băng không còn trượt nổi nữa.",
+      "adult": "Ít có câu hỏi đời thường nào làm khó khoa học lâu như câu này. Nhiều người đồng ý rằng một lớp màng mỏng gần giống chất lỏng làm băng trơn. Nhưng điều gì tạo ra lớp màng, và vì sao nó lại dễ trượt đến thế, thì vẫn còn tranh cãi.\n\nCâu trả lời kinh điển là áp suất. Khi bị ép, băng tan ở nhiệt độ thấp hơn một chút, nên lưỡi giày trượt có thể tự tạo ra nước cho mình. Vào thập niên 1930, hai nhà vật lý ở Cambridge ngồi tính lại. Một người trượt tuyết bình thường ép xuống quá yếu. Họ đưa ra câu trả lời khác là ma sát: sự cọ xát làm băng ấm lên.\n\nNhưng như vậy cũng chưa đủ, vì băng trơn ngay từ lúc ta vừa đặt chân lên. Năm 1842, Michael Faraday để ý thấy hai cục nước đá chạm vào nhau thì dính liền lại. Ông đoán rằng trên mặt băng có một lớp ướt rất mỏng, ngay cả khi lạnh dưới 0 độ. Ngày nay, phần lớn nhà nghiên cứu công nhận có lớp này, ít nhất là khi băng gần tới điểm tan.\n\nCác nhà vật lý ở Amsterdam đã cho lưỡi giày trượt trên một sân băng tí hon. Ở tốc độ thường gặp, lực cản thấp nhất vào khoảng âm 7 độ, đúng nhiệt độ mà người làm sân trượt tốc độ vẫn nhắm tới. Băng ấm hơn thì mềm hơn, và lưỡi giày lún vào. Ở âm 100 độ thì không thể trượt được nữa.\n\nNăm 2025 và 2026, những nghiên cứu mới bằng máy tính lại đi đến các kết luận khác nhau về điều gì quan trọng nhất. Một nhà khoa học tham gia cuộc tranh luận này cho rằng nhiều ý tưởng trong số đó cùng đúng một lúc.",
+      "deep_dive": "Có bốn cách giải thích đang cạnh tranh với nhau. Cách thứ nhất là tan do áp suất, được James Thomson nêu ra giữa thế kỷ 19 và được John Joly dùng để giải thích giày trượt băng năm 1886. Các con số không ủng hộ nó: khi lạnh hơn khoảng âm 3,5 độ C, áp suất cần có lớn đến mức phi thực tế.\n\nCách thứ hai là nhiệt do ma sát. Vào thập niên 1930, Frank Philip Bowden và T. P. Hughes đo sự trượt trong một hang băng trên dãy Alps ở Thụy Sĩ. Đồng thau, thứ dẫn nhiệt tốt, bị cản nhiều hơn ebonit, một loại cao su cứng dẫn nhiệt kém. Điều đó phù hợp với ý tưởng lớp màng do nhiệt tạo ra.\n\nCách thứ ba là hiện tượng tan sớm ở bề mặt, bắt nguồn từ Faraday. Các phân tử trên bề mặt có ít bạn để liên kết hơn, nên vẫn di động dù chưa tới điểm tan. Năm 2018, một nhóm ở Amsterdam và Mainz thấy rằng các phân tử này càng di động thì ma sát càng giảm. Họ mô tả chúng lăn trên mặt băng như những viên bi tí hon.\n\nCách thứ tư đến từ Đại học Saarland (Đức) năm 2025. Trong các mô phỏng của họ, chính chuyển động trượt kéo các phân tử ra khỏi mạng tinh thể ngay ngắn, nên một lớp màng lộn xộn hình thành mà băng không cần tan. Tuy vậy, ở gần độ không tuyệt đối, lớp màng ấy còn đặc hơn mật ong, và gần như không thể trượt tuyết trên đó.\n\nNăm 2026, các nhà nghiên cứu ở Na Uy và Đức kết hợp hai ý tưởng cũ. Họ mô phỏng thủy tinh trượt trên băng. Lớp màng đã có sẵn khi hai vật đứng yên, nhưng chưa trơn lắm. Chỉ cần trượt khoảng một milimét, với tốc độ chừng 10 xentimét mỗi giây, chỗ tiếp xúc đã ấm lên gần tới điểm tan. Lớp màng khi đó dày hơn khoảng mười lần và loãng hơn khoảng một trăm lần.\n\nChính các tác giả cũng nêu rõ giới hạn. Kết quả này đúng cho vật liệu giống thủy tinh, tương tự đá granit của những quả tạ trong môn bi đá trên băng. Còn tuyết, các vật liệu khác và sáp bôi ván trượt thì vẫn chưa rõ. Một phần cuộc tranh cãi có khi chỉ nằm ở từ ngữ, vì các nhóm khác nhau gọi những hiệu ứng tương tự bằng những cái tên khác nhau."
+    }
+  },
+  "didYouKnow": {
+    "en": "In a tiny ice rink in an Amsterdam laboratory, scientists cooled the ice to minus 100 degrees. Skating on it became impossible!",
+    "vi": "Trên một sân băng tí hon trong phòng thí nghiệm ở Amsterdam, các nhà khoa học làm lạnh băng tới âm 100 độ. Thế là không trượt được nữa!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "friction",
+        "vi": "ma sát"
+      },
+      "meaning": {
+        "en": "A force that resists when things slide over each other",
+        "vi": "Lực cản lại khi các vật trượt lên nhau"
+      }
+    },
+    {
+      "term": {
+        "en": "molecule",
+        "vi": "phân tử"
+      },
+      "meaning": {
+        "en": "The smallest piece of water that is still water",
+        "vi": "Hạt nhỏ nhất của nước mà vẫn còn là nước"
+      }
+    },
+    {
+      "term": {
+        "en": "viscous",
+        "vi": "nhớt"
+      },
+      "meaning": {
+        "en": "Thick and slow to flow, like honey",
+        "vi": "Đặc và chảy chậm, như mật ong"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do the water molecules on top of the ice move about more easily?",
+        "vi": "Vì sao các phân tử nước ở mặt trên của băng cựa quậy dễ hơn?"
+      },
+      "choices": [
+        {
+          "en": "They have fewer neighbors to hold them",
+          "vi": "Chúng có ít hàng xóm giữ lại hơn"
+        },
+        {
+          "en": "The air above them is always warm",
+          "vi": "Không khí phía trên chúng luôn ấm"
+        },
+        {
+          "en": "They are smaller than the others",
+          "vi": "Chúng nhỏ hơn những phân tử khác"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Deep inside, neighbors hold a molecule on every side. At the surface, some of those neighbors are missing.",
+        "vi": "Ở sâu bên trong, phân tử được hàng xóm giữ từ mọi phía. Ở bề mặt, một số hàng xóm ấy không có."
+      }
+    },
+    {
+      "question": {
+        "en": "Why is ice at almost 0 degrees not the best for speed skating?",
+        "vi": "Vì sao băng ở gần 0 độ không phải là tốt nhất cho trượt băng tốc độ?"
+      },
+      "choices": [
+        {
+          "en": "It is too rough and bumpy",
+          "vi": "Nó quá gồ ghề, lồi lõm"
+        },
+        {
+          "en": "It is soft, so the skate digs in",
+          "vi": "Nó mềm nên lưỡi giày lún vào"
+        },
+        {
+          "en": "It has no slippery layer left",
+          "vi": "Nó không còn lớp trơn nào nữa"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Near 0 degrees the surface is very mobile, but the ice is softer. In experiments, about minus 7 degrees was best.",
+        "vi": "Gần 0 độ, bề mặt băng rất linh động nhưng băng lại mềm hơn. Trong thí nghiệm, khoảng âm 7 độ là tốt nhất."
+      }
+    }
+  ],
+  "related": [
+    "what-is-friction",
+    "why-ice-floats",
+    "why-ice-circles-spin"
+  ],
+  "sources": [
+    {
+      "title": "Why Is Ice Slippery? A New Hypothesis Slides Into the Chat (Quanta Magazine)",
+      "url": "https://www.quantamagazine.org/why-is-ice-slippery-a-new-hypothesis-slides-into-the-chat-20251208/"
+    },
+    {
+      "title": "The slipperiness of ice explained (University of Amsterdam)",
+      "url": "https://iop.uva.nl/content/news/2018/05/the-slipperiness-of-ice-explained.html"
+    },
+    {
+      "title": "Why can we skate on ice? (University of Amsterdam)",
+      "url": "https://iop.uva.nl/content/news/2021/02/why-can-we-skate-on-ice.html"
+    },
+    {
+      "title": "Why ice is so slippery (arXiv, Bore, Persson and Sveinsson)",
+      "url": "https://arxiv.org/abs/2603.11539"
+    },
+    {
+      "title": "Scientists just overturned a 200-year-old theory of why ice is slippery (ScienceDaily, Saarland University)",
+      "url": "https://www.sciencedaily.com/releases/2025/09/250912081323.htm"
+    }
+  ]
+}

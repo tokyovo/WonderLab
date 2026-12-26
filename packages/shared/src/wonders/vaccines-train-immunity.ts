@@ -23,9 +23,9 @@ export const vaccinesTrainImmunity = defineWonder({
       ],
       environments: [
         { icon: "🚪", name: t("No training yet", "Chưa tập lần nào"), growth: [1.8, 1.8, 1.2] },
-        { icon: "🟠", name: t("Vaccine for round germs", "Vaccine chống vi trùng tròn"), growth: [0.5, 1.8, 1.4] },
-        { icon: "🟣", name: t("Vaccine for spiky germs", "Vaccine chống vi trùng gai"), growth: [1.8, 0.5, 1.4] },
-        { icon: "🛡️", name: t("Vaccine for both", "Vaccine chống cả hai"), growth: [0.5, 0.5, 1.7] },
+        { icon: "🟠", name: t("Vaccine for round germs", "Vắc xin chống vi trùng tròn"), growth: [0.5, 1.8, 1.4] },
+        { icon: "🟣", name: t("Vaccine for spiky germs", "Vắc xin chống vi trùng gai"), growth: [1.8, 0.5, 1.4] },
+        { icon: "🛡️", name: t("Vaccine for both", "Vắc xin chống cả hai"), growth: [0.5, 0.5, 1.7] },
       ],
       rounds: 10,
       roundName: t("Day", "Ngày"),
@@ -49,9 +49,9 @@ export const vaccinesTrainImmunity = defineWonder({
   },
   story: [
     { icon: "🔎", title: t("The first meeting is slow", "Lần đầu gặp thì chậm"), body: t("When a new germ arrives, your body needs time to make defenders that fit it. While it learns, you can get sick. The germs and numbers in our lab are made up.", "Khi một vi trùng lạ đến, cơ thể cần thời gian tạo ra chiến binh vừa khớp với nó. Trong lúc đó, bạn có thể bị ốm. Vi trùng và các con số trong phòng thí nghiệm này đều là tưởng tượng.") },
-    { icon: "🥋", title: t("A vaccine is practice", "Vaccine là buổi tập"), body: t("A vaccine shows your body a harmless piece or a weakened form of a germ, or instructions for making a piece. Your body practices without facing the full disease.", "Vaccine cho cơ thể xem một mảnh vô hại hoặc dạng đã làm yếu của vi trùng, hay bản hướng dẫn để tạo ra một mảnh. Cơ thể được tập mà không phải gặp bệnh thật.") },
+    { icon: "🥋", title: t("A vaccine is practice", "Vắc xin là buổi tập"), body: t("A vaccine shows your body a harmless piece or a weakened form of a germ, or instructions for making a piece. Your body practices without facing the full disease.", "Vắc xin cho cơ thể xem một mảnh vô hại hoặc dạng đã làm yếu của vi trùng, hay bản hướng dẫn để tạo ra một mảnh. Cơ thể được tập mà không phải gặp bệnh thật.") },
     { icon: "🧠", title: t("Cells that remember", "Những tế bào biết nhớ"), body: t("After practice, some cells stay on guard. They are called memory cells. If the real germ comes, they send out the right defenders fast.", "Tập xong, một số tế bào ở lại canh gác. Chúng được gọi là tế bào nhớ. Nếu vi trùng thật đến, chúng nhanh chóng gọi đúng chiến binh ra.") },
-    { icon: "🧩", title: t("One shape, one match", "Mỗi hình một mảnh khớp"), body: t("Defenders called antibodies fit one germ like puzzle pieces. That's why there are different vaccines. Some, like the measles, mumps and rubella vaccine, train for several germs at once.", "Những chiến binh tên là kháng thể khớp với một loại vi trùng như mảnh ghép hình. Vì thế có nhiều loại vaccine. Có loại tập chống vài bệnh cùng lúc, như vaccine sởi, quai bị và rubella.") },
+    { icon: "🧩", title: t("One shape, one match", "Mỗi hình một mảnh khớp"), body: t("Defenders called antibodies fit one germ like puzzle pieces. That's why there are different vaccines. Some, like the measles, mumps and rubella vaccine, train for several germs at once.", "Những chiến binh tên là kháng thể khớp với một loại vi trùng như mảnh ghép hình. Vì thế có nhiều loại vắc xin. Có loại tập chống vài bệnh cùng lúc, như vắc xin sởi, quai bị và rubella.") },
   ],
   prove: [
     {
@@ -61,10 +61,10 @@ export const vaccinesTrainImmunity = defineWonder({
       why: t("Memory cells already know the germ's shape, so the right defenders come quickly.", "Tế bào nhớ đã biết hình dạng của vi trùng nên đúng chiến binh sẽ ra rất nhanh."),
     },
     {
-      question: t("Tí had a measles vaccine. Which germ is his body trained for?", "Tí đã tiêm vaccine sởi. Cơ thể Tí đã tập chống lại gì?"),
+      question: t("Tí had a measles vaccine. Which germ is his body trained for?", "Tí đã tiêm vắc xin sởi. Cơ thể Tí đã tập chống lại gì?"),
       choices: [t("Every germ in the world", "Mọi vi trùng trên đời"), t("The measles virus", "Virus sởi"), t("The flu virus", "Virus cúm")],
       correct: 1,
-      why: t("Practice works for the germ that was shown. Flu has its own vaccine.", "Tập với loại nào thì giỏi chống loại đó. Bệnh cúm có vaccine riêng."),
+      why: t("Practice works for the germ that was shown. Flu has its own vaccine.", "Tập với loại nào thì giỏi chống loại đó. Bệnh cúm có vắc xin riêng."),
     },
   ],
   badge: t("Defender Coach", "Huấn luyện viên chiến binh"),

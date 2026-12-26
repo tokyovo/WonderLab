@@ -106,7 +106,7 @@ export const howFossilsForm = defineTopic({
       kids: {
         title: "How does a bone turn to stone?",
         dek: "Mud hides it, water fills it, and wind and rain bring it back.",
-        body: "Long ago, a dinosaur died beside a river. Its soft parts rotted away, but the bones stayed. Then mud covered them like a blanket.\n\nMore mud came, layer after layer. The layers got heavy and turned to rock.\n\nWater trickled through the bones. It left behind tiny bits of mineral, and slowly the bones became stony.\n\nMillions of years went by. The land was pushed up. Rain and wind wore the rock away. One day somebody looked down and said, \"Wow, a fossil!\"",
+        body: "Long ago, a dinosaur died beside a river. Its soft parts rotted away, but the bones stayed. Then mud covered them like a blanket.\n\nMore mud came, layer after layer. The layers got heavy and turned to rock.\n\nWater trickled through the bones. It left behind tiny bits of mineral, and slowly the bones became stony.\n\nMillions of years went by. The land was pushed up. Rain and wind wore the rock away. One day somebody looked down and said, “Wow, a fossil!”",
         keyTakeaways: [
           "Fossils need quick burying, often in mud.",
           "Water leaves minerals that make bones stony.",
@@ -171,7 +171,7 @@ export const howFossilsForm = defineTopic({
           "Remains may be filled, replaced, molded or, rarely, preserved whole.",
           "The fossil record favors hard-bodied animals that lived in water.",
         ],
-        didYouKnow: "The word fossil comes from the Latin fossilis, meaning \"dug up\".",
+        didYouKnow: "The word fossil comes from the Latin fossilis, meaning “dug up”.",
         quiz: {
           question: "Why are fossils of jungle animals scarce?",
           choices: [
@@ -275,7 +275,7 @@ export const howFossilsForm = defineTopic({
       adult: {
         title: "Vì sao có hóa thạch, và vì sao lại hiếm đến thế",
         dek: "Hóa thạch là thứ còn lại sau cả một chuỗi sự kiện ít khi xảy ra.",
-        body: "Thông thường, cái chết dẫn tới sự tái tạo. Động vật ăn xác, vi sinh vật và thời tiết sẽ phân rã cơ thể. Quá trình hóa thạch bắt đầu khi có điều gì đó làm gián đoạn chuỗi ấy, thường là việc bị vùi nhanh dưới trầm tích lắng ở biển, hồ hoặc sông. Phần cứng như vỏ, răng và xương có nhiều cơ hội nhất.\n\nVùi lấp mới chỉ là bước đầu. Khi trầm tích dày lên và cứng lại, nước ngầm mang khoáng chất hòa tan, thường là silica, calcite hoặc hợp chất sắt, vào các lỗ nhỏ của di tích. Ở một số hóa thạch, phần lớn vật liệu ban đầu vẫn còn, chỉ có khoảng trống được lấp đầy. Ở số khác, vật liệu ấy bị thay thế. Vỏ sinh vật cũng có thể tan đi và để lại khuôn. Trong những trường hợp hiếm hoi, trầm tích mịn, hổ phách, băng hoặc than bùn giữ được cả da, lông vũ hay nguyên con côn trùng.\n\nKết quả là một kho tư liệu rất lệch. Bảo tàng Lịch sử Tự nhiên ở Luân Đôn ước tính khoảng 99 phần trăm hóa thạch tìm được là của động vật biển. Các loài sống trong rừng rậm và trên núi rất hiếm gặp, vì xác của chúng ít khi được vùi lấp. Không tìm thấy hóa thạch không có nghĩa là loài ấy chưa từng tồn tại.\n\nCuối cùng, đá phải trở lại mặt đất và phải có người đến xem đúng lúc, trước khi mưa gió phá hủy chính thứ mà nó vừa làm lộ ra.\n\nViệt Nam cũng có kho tư liệu của riêng mình. Cao nguyên đá Đồng Văn ở cực Bắc, nay là Công viên địa chất toàn cầu UNESCO, có những hóa thạch sinh vật biển khoảng 500 triệu năm tuổi. Du khách nên để chúng nguyên tại chỗ, vì vị trí trong đá cũng là một phần của bằng chứng.",
+        body: "Thông thường, cái chết dẫn tới sự tái tạo. Động vật ăn xác, vi sinh vật và thời tiết sẽ phân rã cơ thể. Quá trình hóa thạch bắt đầu khi có điều gì đó làm gián đoạn chuỗi ấy, thường là việc bị vùi nhanh dưới trầm tích lắng ở biển, hồ hoặc sông. Phần cứng như vỏ, răng và xương có nhiều cơ hội nhất.\n\nVùi lấp mới chỉ là bước đầu. Khi trầm tích dày lên và cứng lại, nước ngầm mang khoáng chất hòa tan, thường là silica, calcite hoặc hợp chất sắt, vào các lỗ nhỏ của di tích. Ở một số hóa thạch, phần lớn vật liệu ban đầu vẫn còn, chỉ có khoảng trống được lấp đầy. Ở số khác, vật liệu ấy bị thay thế. Vỏ sinh vật cũng có thể tan đi và để lại khuôn. Trong những trường hợp hiếm hoi, trầm tích mịn, hổ phách, băng hoặc than bùn giữ được cả da, lông vũ hay nguyên con côn trùng.\n\nKết quả là một kho tư liệu rất lệch. Bảo tàng Lịch sử Tự nhiên ở London ước tính khoảng 99 phần trăm hóa thạch tìm được là của động vật biển. Các loài sống trong rừng rậm và trên núi rất hiếm gặp, vì xác của chúng ít khi được vùi lấp. Không tìm thấy hóa thạch không có nghĩa là loài ấy chưa từng tồn tại.\n\nCuối cùng, đá phải trở lại mặt đất và phải có người đến xem đúng lúc, trước khi mưa gió phá hủy chính thứ mà nó vừa làm lộ ra.\n\nViệt Nam cũng có kho tư liệu của riêng mình. Cao nguyên đá Đồng Văn ở cực Bắc, nay là Công viên địa chất toàn cầu UNESCO, có những hóa thạch sinh vật biển khoảng 500 triệu năm tuổi. Du khách nên để chúng nguyên tại chỗ, vì vị trí trong đá cũng là một phần của bằng chứng.",
         keyTakeaways: [
           "Vùi lấp nhanh làm gián đoạn quá trình phân hủy thông thường.",
           "Di tích có thể được lấp đầy, thay thế, để lại khuôn hoặc hiếm khi còn nguyên vẹn.",

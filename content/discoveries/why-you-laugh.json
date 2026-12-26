@@ -37,39 +37,39 @@
   },
   "guess": {
     "question": {
-      "en": "When do people laugh the most?",
-      "vi": "Khi nào người ta cười nhiều nhất?"
+      "en": "People laugh when they play. How many kinds of animals make special sounds when they play?",
+      "vi": "Con người cười khi vui đùa. Bao nhiêu loài động vật cũng phát ra âm thanh đặc biệt khi chơi?"
     },
     "choices": [
       {
-        "en": "When they are alone",
-        "vi": "Khi ở một mình"
+        "en": "None, only people do that",
+        "vi": "Không loài nào, chỉ có người"
       },
       {
-        "en": "When they are with other people",
-        "vi": "Khi ở cùng người khác"
+        "en": "At least 65 kinds",
+        "vi": "Ít nhất 65 loài"
       },
       {
-        "en": "When they read a joke book",
-        "vi": "Khi đọc truyện cười"
+        "en": "Exactly three kinds",
+        "vi": "Đúng ba loài"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "Laughing is something we do together. In one study, it happened about 30 times more often with others than alone.",
-      "vi": "Cười là việc ta làm cùng nhau. Trong một nghiên cứu, khi ở cùng người khác, người ta cười nhiều hơn khoảng 30 lần so với lúc một mình."
+      "en": "Dogs, seals and even some birds do it. The sound tells the other one: we are having fun!",
+      "vi": "Chó, hải cẩu và cả vài loài chim cũng thế. Âm thanh ấy báo cho bạn chơi biết: chúng mình đang vui!"
     }
   },
   "body": {
     "en": {
       "kids": "Ha ha ha! Your friend starts to laugh. Now you are laughing, too, and you do not even know why.\n\nLaughing is catching, just like yawning. It tells other people: I like you, and we are having fun. That is why you laugh much more with friends than alone.\n\nBabies laugh long before they can talk. And we are not the only ones! Chimpanzees laugh when they play. It sounds like quick, happy panting. When did you last laugh really hard?",
-      "explorer": "You might think that jokes make people laugh. An American scientist named Robert Provine wanted to know for sure. He and his students listened to 1,200 people laughing on sidewalks and at the university. Surprise! Only one or two in ten laughs came after something that was at all like a joke. Mostly, people had just said something ordinary, such as \"It was nice meeting you, too.\"\n\nSo laughing is mainly a message. It says that we are friends and that everything is fine. Provine's students also kept diaries. They laughed about 30 times more often in company than alone.\n\nAnimals use sounds like this too. Researchers at UCLA searched old reports and found at least 65 kinds of animals that make special sounds while playing, among them dogs, seals and even some birds. When you wrestle for fun, such a sound is useful. It tells the other one: This is a game, not a fight!",
+      "explorer": "You might think that jokes make people laugh. An American scientist named Robert Provine wanted to know for sure. He and his students listened to 1,200 people laughing on sidewalks and at the university. Surprise! Only one or two in ten laughs came after something that was at all like a joke. Mostly, people had just said something ordinary, such as “It was nice meeting you, too.”\n\nSo laughing is mainly a message. It says that we are friends and that everything is fine. Provine's students also kept diaries. They laughed about 30 times more often in company than alone.\n\nAnimals use sounds like this too. Researchers at UCLA searched old reports and found at least 65 kinds of animals that make special sounds while playing, among them dogs, seals and even some birds. When you wrestle for fun, such a sound is useful. It tells the other one: This is a game, not a fight!",
       "adult": "Laughter is one of the oddest things our bodies do. The muscles between the ribs jerk again and again and squeeze out air in bursts. If you laugh really hard, you can hardly talk, sit straight or breathe calmly. Fine control of the breath, which speech depends on, breaks down.\n\nThere seem to be two kinds. One bursts out of us and is hard to stop. The other is the short, polite laugh that we scatter through conversations. We can usually hear the difference. But the second kind is not simply fake. It shows agreement, takes the edge off a remark, and keeps a conversation friendly. The person who is speaking even laughs more often than the listeners do.\n\nLaughter also spreads. Hearing it is often enough to make us join in, which may be why comedy shows add recorded laughter. And it depends on closeness. According to one study, people laughed most when they could see each other's faces, less on the phone, and least when writing messages.\n\nIs it healthy? In six experiments, volunteers could stand somewhat more pain after laughing together at funny videos or shows. The researchers think that the body's own painkillers, called endorphins, are behind it. They did not measure these directly, but in 2017 brain scans of 12 men showed signs of them after laughter. Claims that laughter cures diseases go much further than the evidence.",
       "deep_dive": "How old is laughter? In 2009, a team led by Marina Davila-Ross recorded young orangutans, gorillas, chimpanzees, bonobos and human babies while they were being tickled. The researchers compared the sounds and drew a family tree from them, using nothing but the acoustics. It matched the tree known from genes. This suggests that laughter did not begin with us. An early form probably existed in the common ancestor of all great apes, many millions of years ago.\n\nApes sound different from us, however. Chimpanzees often laugh while breathing in and out, so it resembles panting. We chop up a single long breath out, and our voice rings more clearly.\n\nWhat about more distant relatives? Rats give high chirps when they play or are tickled, far too high for our ears. Some researchers call that laughter. Others are careful, because rats do not open their mouths in the typical play face, and similar sounds could have arisen independently.\n\nIn people, laughter does not have to be learned. Babies usually begin at around four months, and children who are born both deaf and blind laugh as well. It has been found in every known society. When we do it is partly shaped by culture.\n\nProvine pointed out that people know surprisingly little about their own laughter. Ask them, and they talk about jokes. Watch them, and you see friends. His method was simple: go out, listen, and take notes. Some of the most surprising discoveries about people were waiting on an ordinary sidewalk."
     },
     "vi": {
-      "kids": "Ha ha ha! Bạn của bạn bắt đầu cười. Thế là bạn cũng cười theo, mà chẳng biết vì sao.\n\nTiếng cười dễ lây, giống như ngáp vậy. Nó nói với người khác: mình thích bạn, tụi mình đang vui. Vì thế, bạn cười với bạn bè nhiều hơn hẳn so với lúc một mình.\n\nEm bé biết cười từ rất lâu trước khi biết nói. Và không chỉ có con người! Tinh tinh cũng cười khi chơi đùa. Nghe như tiếng thở gấp vui vẻ. Lần gần đây nhất bạn cười lăn cười bò là khi nào?",
-      "explorer": "Có thể bạn nghĩ người ta cười vì chuyện hài. Nhà khoa học người Mỹ Robert Provine muốn biết chắc. Ông và các sinh viên đã lắng nghe 1.200 người cười trên vỉa hè và trong trường đại học. Thật bất ngờ! Cứ mười tiếng cười thì chỉ một hoặc hai tiếng đến sau một câu gần giống chuyện đùa. Phần lớn, người ta vừa nói một câu bình thường, chẳng hạn \"Tôi cũng rất vui được gặp bạn\".\n\nVậy cười chủ yếu là một thông điệp. Nó nói rằng ta là bạn bè và mọi chuyện đều ổn. Sinh viên của Provine còn ghi nhật ký. Khi có người khác ở cùng, họ cười nhiều hơn khoảng 30 lần so với lúc một mình.\n\nĐộng vật cũng dùng những âm thanh như thế. Các nhà nghiên cứu ở UCLA tìm trong những báo cáo cũ và thấy ít nhất 65 loài vật phát ra âm thanh đặc biệt khi chơi, trong đó có chó, hải cẩu và cả vài loài chim. Khi vật nhau cho vui, âm thanh ấy rất có ích. Nó báo cho đối phương: đây là trò chơi, không phải đánh nhau đâu!",
+      "kids": "Ha ha ha! Bạn của bạn bắt đầu cười. Thế là bạn cũng cười theo, mà chẳng biết vì sao.\n\nTiếng cười dễ lây, giống như ngáp vậy. Nó nói với người khác: mình thích bạn, chúng mình đang vui. Vì thế, bạn cười với bạn bè nhiều hơn hẳn so với lúc một mình.\n\nEm bé biết cười từ rất lâu trước khi biết nói. Và không chỉ có con người! Tinh tinh cũng cười khi chơi đùa. Nghe như tiếng thở gấp vui vẻ. Lần gần đây nhất bạn cười lăn cười bò là khi nào?",
+      "explorer": "Có thể bạn nghĩ người ta cười vì chuyện hài. Nhà khoa học người Mỹ Robert Provine muốn biết chắc. Ông và các sinh viên đã lắng nghe 1.200 người cười trên vỉa hè và trong trường đại học. Thật bất ngờ! Cứ mười tiếng cười thì chỉ một hoặc hai tiếng đến sau một câu gần giống chuyện đùa. Phần lớn, người ta vừa nói một câu bình thường, chẳng hạn “Tôi cũng rất vui được gặp bạn”.\n\nVậy cười chủ yếu là một thông điệp. Nó nói rằng ta là bạn bè và mọi chuyện đều ổn. Sinh viên của Provine còn ghi nhật ký. Khi có người khác ở cùng, họ cười nhiều hơn khoảng 30 lần so với lúc một mình.\n\nĐộng vật cũng dùng những âm thanh như thế. Các nhà nghiên cứu ở UCLA tìm trong những báo cáo cũ và thấy ít nhất 65 loài vật phát ra âm thanh đặc biệt khi chơi, trong đó có chó, hải cẩu và cả vài loài chim. Khi vật nhau cho vui, âm thanh ấy rất có ích. Nó báo cho đối phương: đây là trò chơi, không phải đánh nhau đâu!",
       "adult": "Cười là một trong những việc kỳ lạ nhất mà cơ thể ta làm. Các cơ giữa xương sườn giật liên hồi và ép không khí ra từng đợt. Khi cười thật dữ dội, bạn gần như không nói được, không ngồi thẳng nổi, cũng chẳng thở đều được. Khả năng điều khiển hơi thở tinh vi mà lời nói cần đến bị rối tung.\n\nDường như có hai kiểu cười. Một kiểu bật ra khỏi ta và khó kìm lại. Kiểu kia là tiếng cười ngắn, lịch sự mà ta rải khắp các cuộc trò chuyện. Thường ta nghe là phân biệt được. Nhưng kiểu thứ hai không đơn thuần là giả tạo. Nó thể hiện sự đồng tình, làm một câu nói bớt gay gắt và giữ cho cuộc trò chuyện thân thiện. Người đang nói thậm chí còn cười nhiều hơn người nghe.\n\nTiếng cười còn lan truyền. Nhiều khi chỉ cần nghe thấy là ta cười theo. Có lẽ vì vậy mà các chương trình hài chèn thêm tiếng cười thu sẵn. Nó cũng phụ thuộc vào sự gần gũi. Theo một nghiên cứu, người ta cười nhiều nhất khi nhìn thấy mặt nhau, ít hơn khi gọi điện và ít nhất khi nhắn tin.\n\nCười có tốt cho sức khỏe không? Trong sáu thí nghiệm, sau khi cùng cười với các video hay buổi diễn hài, những người tham gia chịu đau được tốt hơn một chút. Các nhà nghiên cứu cho rằng đó là nhờ chất giảm đau của chính cơ thể, gọi là endorphin. Họ không đo trực tiếp chất này, nhưng năm 2017, ảnh chụp não của 12 người đàn ông cho thấy dấu hiệu của nó sau khi cười. Còn những lời nói rằng cười chữa được bệnh thì đi xa hơn nhiều so với bằng chứng.",
       "deep_dive": "Tiếng cười có từ bao giờ? Năm 2009, một nhóm nghiên cứu do Marina Davila-Ross dẫn đầu ghi âm đười ươi, khỉ đột, tinh tinh, tinh tinh lùn còn nhỏ và cả em bé loài người trong lúc bị cù. Họ so sánh các âm thanh rồi vẽ ra một cây phả hệ chỉ dựa vào âm học. Nó khớp với cây phả hệ dựng từ gen. Điều này gợi ý rằng tiếng cười không bắt đầu từ chúng ta. Có lẽ một dạng sơ khai đã tồn tại ở tổ tiên chung của các loài vượn lớn, từ nhiều triệu năm trước.\n\nDù vậy, vượn cười nghe khác ta. Tinh tinh thường cười cả khi hít vào lẫn thở ra, nên giống như thở gấp. Còn ta chia một hơi thở ra dài thành nhiều nhịp ngắn, và giọng nghe vang hơn.\n\nThế những họ hàng xa hơn thì sao? Chuột cống phát ra tiếng chíp rất cao khi chơi hoặc bị cù, cao đến mức tai ta không nghe được. Một số nhà nghiên cứu gọi đó là tiếng cười. Những người khác thì thận trọng, vì chuột không há miệng thành vẻ mặt đùa giỡn điển hình, và những âm thanh tương tự có thể đã hình thành độc lập.\n\nỞ người, không ai phải học cười. Em bé thường bắt đầu cười khi khoảng bốn tháng tuổi, và trẻ sinh ra vừa điếc vừa mù cũng cười. Người ta thấy tiếng cười ở mọi xã hội đã biết. Còn cười vào lúc nào thì một phần do văn hóa.\n\nProvine chỉ ra rằng con người biết rất ít về tiếng cười của chính mình. Hỏi thì họ kể về chuyện hài. Quan sát thì bạn thấy bạn bè bên nhau. Phương pháp của ông thật đơn giản: đi ra ngoài, lắng nghe và ghi chép. Có những khám phá bất ngờ nhất về con người đang chờ sẵn trên một vỉa hè bình thường."
     }
@@ -85,8 +85,8 @@
         "vi": "cười to"
       },
       "meaning": {
-        "en": "To make happy sounds like \"ha ha\".",
-        "vi": "Phát ra những tiếng vui vẻ như \"ha ha\"."
+        "en": "To make happy sounds like “ha ha”.",
+        "vi": "Phát ra những tiếng vui vẻ như “ha ha”."
       }
     },
     {

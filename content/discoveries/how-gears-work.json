@@ -1,0 +1,195 @@
+{
+  "slug": "how-gears-work",
+  "category": "science",
+  "color": "forest",
+  "icon": "⚙️",
+  "title": {
+    "en": "How Do Gears Work?",
+    "vi": "Bánh răng hoạt động thế nào?"
+  },
+  "hook": {
+    "en": "Wheels with teeth help clocks, bikes and cars. Nature had them first!",
+    "vi": "Bánh xe có răng giúp đồng hồ, xe đạp và ô tô chạy. Mà thiên nhiên đã có trước!"
+  },
+  "search": {
+    "en": [
+      "cogs",
+      "clock",
+      "bicycle",
+      "teeth",
+      "machine",
+      "gearbox",
+      "Antikythera"
+    ],
+    "vi": [
+      "đồng hồ",
+      "xe đạp",
+      "hộp số",
+      "răng cưa",
+      "máy móc",
+      "Antikythera"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a large yellow gear with 24 teeth meshes with a small blue one with 12. Arrows show that they turn in opposite directions",
+      "vi": "Hình vẽ: bánh răng lớn màu vàng có 24 răng ăn khớp với bánh răng nhỏ màu xanh có 12 răng. Mũi tên cho thấy chúng quay ngược chiều nhau"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "People make gears for clocks and cars. Which animal grows real, working gears on its own body?",
+      "vi": "Con người làm bánh răng cho đồng hồ và ô tô. Con vật nào tự mọc ra bánh răng hoạt động được trên cơ thể mình?"
+    },
+    "choices": [
+      {
+        "en": "A garden snail",
+        "vi": "Ốc sên trong vườn"
+      },
+      {
+        "en": "A crab on the beach",
+        "vi": "Con cua trên bãi biển"
+      },
+      {
+        "en": "A young jumping insect",
+        "vi": "Một loài rầy con biết nhảy"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Young planthoppers have tiny teeth on their back legs. The teeth lock together, so both legs push off at the same time.",
+      "vi": "Rầy con có những chiếc răng tí hon ở chân sau. Chúng khớp vào nhau nên hai chân cùng bật lên một lúc."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A gear is a wheel with teeth. Put two gears side by side, and their teeth fit together. Turn one, and the other must turn too!\n\nBut look closely. They turn in opposite directions. And if one gear is small, it has to spin faster to keep up with the big one.\n\nSome tiny insects have gears as well! A baby planthopper has little teeth on its back legs. They hook together when it jumps. That way both legs kick at the same moment, and it doesn't spin around.",
+      "explorer": "A gear is a wheel with teeth. When the teeth of two gears fit together, one gear can turn the other without slipping. The two always turn in opposite directions.\n\nCount the teeth and you know what happens. A gear with 24 teeth turns one with 12. While the big one goes around once, the small one goes around twice. So gears can make things faster. The other way around, a small gear turning a big one makes things slower, but stronger. On a bicycle, a chain links the toothed wheels, but the idea is the same.\n\nFor a long time everyone thought that only people made gears. Then, in 2013, scientists in Cambridge filmed a young insect called Issus. It lives in gardens in Europe. At the top of its back legs sit two curved strips with teeth. They lock together before a jump, so both legs kick at almost exactly the same time. When Issus grows up, it loses its gears.",
+      "adult": "Gears do three jobs. They pass on movement without slipping, they reverse its direction, and they trade speed for turning force. If a gear with 12 teeth drives one with 24, the large one turns half as fast but with twice the force, apart from losses. This is why cars start in a low gear, and why cyclists choose one for a hill.\n\nPeople have built gears for well over two thousand years. The oldest that survive come from China and date from the 4th century BC. A clock in Salisbury Cathedral in England, thought to date from about 1386, is often called the oldest geared clock that still works.\n\nYet evolution was there first. In 2013 zoologists at the University of Cambridge described working gears in the nymphs, or young, of Issus, a small planthopper found in European gardens. At the top of each hind leg is a curved strip of teeth. Before a jump the two strips lock together. The legs then move within 30 millionths of a second of each other.\n\nThe insect needs that precision. If one leg pushed off a little earlier, the animal would spin out of control. Nerves alone could not manage it, because a nerve signal lasts far longer than that. So the skeleton solves the problem.\n\nAdults have no gears. Perhaps this is because a broken tooth could no longer be replaced after the last molt. The researchers do not know for sure.",
+      "deep_dive": "Two gears that mesh must have teeth of the same size, so the number of teeth sets the ratio. A chain of such pairs can turn one steady movement into many different ones, and that is the secret of a mechanical clock. It is also the secret of the most puzzling machine from the ancient world.\n\nIn 1901 divers recovered a corroded lump of bronze from a shipwreck near the Greek island of Antikythera. X-ray images later showed what was inside: 30 gears are still visible. Someone turned a crank by hand, and pointers showed the positions of the Sun and the Moon and predicted eclipses. It is often called the oldest known analog computer. Its exact age is debated, but most estimates fall in the 2nd century BC or close to it.\n\nHow well did it run? In 2025 researchers from Argentina simulated its triangular teeth, including the small errors of a handmade device. In their model the gears jammed or slipped apart after about four months of dates. Perhaps it was a fancy toy. The researchers think it more likely that 2,000 years of corrosion have bent the parts, so that today's measurements mislead us.\n\nThe shape of a tooth matters a great deal. Modern teeth usually have curved sides, so that the wheels turn each other evenly. In Issus each tooth has a rounded corner at its base, as in human-made gears, which helps to keep it from breaking off. But the insect's gears hardly carry any power. They only keep the two legs in step.\n\nOther animals have parts that look like gears, such as the jagged shell of the cogwheel turtle. Those are only ornaments. Issus was the first creature in which gears were seen to work."
+    },
+    "vi": {
+      "kids": "Bánh răng là một bánh xe có răng. Đặt hai bánh răng cạnh nhau, răng của chúng khớp vào nhau. Quay một chiếc thì chiếc kia cũng phải quay theo!\n\nNhưng hãy nhìn kỹ nhé. Chúng quay ngược chiều nhau. Và nếu một chiếc nhỏ hơn, nó phải quay nhanh hơn mới theo kịp chiếc to.\n\nCó những con côn trùng bé xíu cũng có bánh răng! Rầy con có những chiếc răng nhỏ ở chân sau. Khi nó nhảy, các răng móc vào nhau. Nhờ vậy hai chân cùng đạp một lúc và nó không bị xoay vòng.",
+      "explorer": "Bánh răng là một bánh xe có răng. Khi răng của hai bánh khớp vào nhau, bánh này làm bánh kia quay mà không bị trượt. Hai bánh luôn quay ngược chiều nhau.\n\nCứ đếm số răng là biết chuyện gì sẽ xảy ra. Một bánh 24 răng làm quay một bánh 12 răng. Bánh to quay được một vòng thì bánh nhỏ quay hai vòng. Vậy là bánh răng có thể làm mọi thứ nhanh hơn. Ngược lại, bánh nhỏ làm quay bánh to thì chậm hơn nhưng khỏe hơn. Ở xe đạp, các bánh có răng được nối bằng dây xích, nhưng nguyên tắc vẫn thế.\n\nSuốt một thời gian dài, ai cũng nghĩ chỉ con người mới làm ra bánh răng. Rồi năm 2013, các nhà khoa học ở Cambridge quay phim một con côn trùng non tên là Issus. Đó là một loài rầy sống trong vườn ở châu Âu. Trên đầu hai chân sau của nó có hai dải cong mang răng. Trước khi nhảy, chúng khớp vào nhau, nên hai chân đạp gần như đúng cùng một lúc. Khi trưởng thành, Issus mất bánh răng.",
+      "adult": "Bánh răng làm ba việc. Nó truyền chuyển động mà không bị trượt, đổi chiều quay, và đổi tốc độ lấy lực quay. Nếu bánh 12 răng làm quay bánh 24 răng, bánh lớn quay chậm bằng một nửa nhưng khỏe gấp đôi, nếu không kể hao hụt. Vì thế ô tô khởi hành bằng số thấp, còn người đi xe đạp chọn số thấp khi leo dốc.\n\nCon người đã làm bánh răng từ hơn hai nghìn năm nay. Những chiếc cổ nhất còn lại là của Trung Quốc, có từ thế kỷ 4 trước Công nguyên. Chiếc đồng hồ ở nhà thờ chính tòa Salisbury nước Anh, có lẽ làm khoảng năm 1386, thường được coi là đồng hồ bánh răng lâu đời nhất vẫn còn chạy.\n\nThế nhưng sự tiến hóa đã đi trước. Năm 2013, các nhà động vật học ở Đại học Cambridge mô tả những bánh răng hoạt động được ở con non của Issus, một loài rầy nhỏ sống trong vườn ở châu Âu. Trên đầu mỗi chân sau có một dải răng cong. Trước cú nhảy, hai dải khớp vào nhau. Sau đó hai chân chuyển động lệch nhau không quá 30 phần triệu giây.\n\nCon vật cần sự chính xác ấy. Nếu một chân đạp sớm hơn chút xíu, nó sẽ xoay tít mất kiểm soát. Riêng thần kinh thì không làm nổi, vì một tín hiệu thần kinh kéo dài hơn thế rất nhiều. Vậy nên bộ xương ngoài giải quyết giúp.\n\nCon trưởng thành không có bánh răng. Có lẽ là vì sau lần lột xác cuối cùng, răng gãy sẽ không thay được nữa. Các nhà nghiên cứu cũng chưa biết chắc.",
+      "deep_dive": "Hai bánh răng muốn ăn khớp thì răng phải cùng cỡ, vì thế số răng quyết định tỉ lệ quay. Một chuỗi nhiều cặp như vậy có thể biến một chuyển động đều thành nhiều chuyển động khác nhau, và đó là bí mật của đồng hồ cơ. Đó cũng là bí mật của cỗ máy khó hiểu nhất còn lại từ thế giới cổ đại.\n\nNăm 1901, thợ lặn vớt được một khối đồng thanh han gỉ từ xác tàu đắm gần đảo Antikythera của Hy Lạp. Về sau, ảnh chụp tia X cho thấy bên trong có gì: 30 bánh răng vẫn còn nhìn thấy được. Người ta dùng tay quay cần, và các kim chỉ cho biết vị trí của Mặt Trời, Mặt Trăng và báo trước các kỳ nhật thực, nguyệt thực. Nó thường được gọi là máy tính cơ học lâu đời nhất từng biết. Tuổi chính xác còn tranh cãi, nhưng phần lớn ước tính rơi vào thế kỷ 2 trước Công nguyên hoặc gần đó.\n\nNó chạy tốt đến đâu? Năm 2025, các nhà nghiên cứu ở Argentina mô phỏng những chiếc răng hình tam giác của nó, tính cả các sai số nhỏ của đồ làm bằng tay. Trong mô hình của họ, các bánh răng bị kẹt hoặc trượt khỏi nhau sau khi quay được khoảng bốn tháng lịch. Có thể nó chỉ là một món đồ chơi sang trọng. Nhưng các nhà nghiên cứu cho rằng nhiều khả năng hơn là 2.000 năm han gỉ đã làm các bộ phận biến dạng, nên số đo ngày nay đánh lừa chúng ta.\n\nHình dạng của răng rất quan trọng. Răng hiện đại thường có cạnh cong để hai bánh làm nhau quay thật đều. Ở Issus, mỗi chiếc răng có góc bo tròn ở chân răng, giống bánh răng do người làm, nhờ đó răng khó gãy hơn. Nhưng bánh răng của con côn trùng này hầu như không truyền sức mạnh. Chúng chỉ giữ cho hai chân nhịp nhàng.\n\nMột số loài vật khác có những bộ phận trông giống bánh răng, chẳng hạn chiếc mai có viền răng cưa của một loài rùa. Đó chỉ là để trang trí. Issus là sinh vật đầu tiên mà người ta thấy bánh răng thật sự hoạt động."
+    }
+  },
+  "didYouKnow": {
+    "en": "An ancient Greek machine from a shipwreck still shows 30 bronze gears. Turning its crank moved pointers for the Sun and the Moon!",
+    "vi": "Một cỗ máy Hy Lạp cổ vớt từ tàu đắm đến nay vẫn còn thấy 30 bánh răng bằng đồng. Quay cần thì các kim chỉ Mặt Trời và Mặt Trăng chuyển động!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gear",
+        "vi": "bánh răng"
+      },
+      "meaning": {
+        "en": "A wheel with teeth that fit into the teeth of another wheel",
+        "vi": "Bánh xe có răng khớp với răng của bánh khác"
+      }
+    },
+    {
+      "term": {
+        "en": "nymph",
+        "vi": "con non (thiếu trùng)"
+      },
+      "meaning": {
+        "en": "A young insect that already looks a bit like the adult",
+        "vi": "Côn trùng còn non, trông đã hơi giống con trưởng thành"
+      }
+    },
+    {
+      "term": {
+        "en": "molt",
+        "vi": "lột xác"
+      },
+      "meaning": {
+        "en": "To shed the old skin in order to grow",
+        "vi": "Bỏ lớp vỏ cũ để lớn lên"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "A gear with 24 teeth turns a gear with 12 teeth. What does the small one do?",
+        "vi": "Bánh răng 24 răng làm quay bánh răng 12 răng. Bánh nhỏ sẽ thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It turns twice as fast",
+          "vi": "Nó quay nhanh gấp đôi"
+        },
+        {
+          "en": "It turns half as fast",
+          "vi": "Nó quay chậm bằng một nửa"
+        },
+        {
+          "en": "It turns at the same speed",
+          "vi": "Nó quay với tốc độ như cũ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "While 24 teeth go by on the big gear, the small one has to go around twice, because it has only 12.",
+        "vi": "Khi 24 răng của bánh lớn đi qua, bánh nhỏ phải quay hai vòng vì nó chỉ có 12 răng."
+      }
+    },
+    {
+      "question": {
+        "en": "Why must both back legs of a baby planthopper push off together?",
+        "vi": "Vì sao hai chân sau của rầy con phải đạp cùng một lúc?"
+      },
+      "choices": [
+        {
+          "en": "So that it makes no noise",
+          "vi": "Để không gây ra tiếng động"
+        },
+        {
+          "en": "So that it doesn't spin",
+          "vi": "Để không bị xoay tít"
+        },
+        {
+          "en": "So that its feet stay clean",
+          "vi": "Để chân được sạch sẽ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "If one leg kicks earlier, the insect whirls around out of control. The gears keep both legs in step.",
+        "vi": "Nếu một chân đạp sớm hơn, con vật sẽ xoay vòng mất kiểm soát. Bánh răng giữ cho hai chân cùng nhịp."
+      }
+    }
+  ],
+  "related": [
+    "how-levers-lift",
+    "how-bicycles-balance",
+    "how-pendulums-keep-time",
+    "how-screws-hold"
+  ],
+  "sources": [
+    {
+      "title": "Functioning mechanical gears seen in nature for the first time (University of Cambridge)",
+      "url": "https://www.cam.ac.uk/research/news/functioning-mechanical-gears-seen-in-nature-for-the-first-time"
+    },
+    {
+      "title": "Insect jumps powered by mechanical gears (Inside Science, AIP)",
+      "url": "https://www.aip.org/inside-science/insect-jumps-powered-by-mechanical-gears"
+    },
+    {
+      "title": "Antikythera Mechanism may have jammed constantly (Live Science)",
+      "url": "https://www.livescience.com/physics-mathematics/mathematics/mysterious-antikythera-mechanism-may-have-jammed-constantly-like-a-modern-printer-was-it-just-a-janky-toy"
+    },
+    {
+      "title": "Antikythera mechanism (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+    },
+    {
+      "title": "Gear (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gear"
+    }
+  ]
+}

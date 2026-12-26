@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "Romans wore wooden sandals in the hottest room of the baths. Why?",
-      "vi": "Vì sao người La Mã đi dép gỗ trong căn phòng nóng nhất của nhà tắm?"
+      "en": "Romans went from a cool room to a warm one, then to the hot one. What came last?",
+      "vi": "Người La Mã đi từ phòng mát sang phòng ấm, rồi tới phòng nóng. Cuối cùng là gì?"
     },
     "choices": [
       {
-        "en": "The floor was covered in ice",
-        "vi": "Sàn nhà phủ đầy băng"
+        "en": "A jump into cold water",
+        "vi": "Nhảy ùm xuống nước lạnh"
       },
       {
-        "en": "The sandals made music",
-        "vi": "Đôi dép phát ra tiếng nhạc"
+        "en": "A long nap on warm sand",
+        "vi": "Ngủ một giấc trên cát ấm"
       },
       {
-        "en": "The floor was very hot",
-        "vi": "Sàn nhà rất nóng"
+        "en": "A big bowl of hot soup",
+        "vi": "Ăn một tô súp nóng hổi"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "why": {
-      "en": "Hot air from a fire flowed under the floor. The tiles became too hot to touch.",
-      "vi": "Khí nóng từ bếp lửa chạy bên dưới sàn. Gạch lát nóng đến mức không chạm vào được."
+      "en": "Going to the baths was like walking through the seasons, with an icy end. Brrr!",
+      "vi": "Đi nhà tắm giống như đi qua các mùa trong năm, và mùa cuối cùng thì lạnh cóng!"
     }
   },
   "body": {

@@ -1,0 +1,198 @@
+{
+  "slug": "how-fog-forms",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🌫️",
+  "title": {
+    "en": "How does fog form?",
+    "vi": "Sương mù hình thành như thế nào?"
+  },
+  "hook": {
+    "en": "Walk through fog and you walk through a cloud. Something lives in it.",
+    "vi": "Đi trong sương mù là đi trong mây. Và trong đó có sự sống."
+  },
+  "search": {
+    "en": [
+      "mist",
+      "cloud",
+      "morning",
+      "haze",
+      "Hanoi",
+      "fog nets",
+      "Morocco"
+    ],
+    "vi": [
+      "mây",
+      "buổi sáng",
+      "mùa đông",
+      "Hà Nội",
+      "tầm nhìn",
+      "lưới hứng nước",
+      "thung lũng"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Morning fog lies like a white sea over a rainforest in Danum Valley, Borneo, with tall trees rising out of it",
+      "vi": "Sương mù buổi sáng trải như biển trắng trên rừng mưa ở thung lũng Danum, Borneo, những cây cao nhô lên khỏi sương"
+    },
+    "credit": "Christopher Michel",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morning_fog_over_Danum_Valley_(27329938517).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What did researchers find living in drops of fog?",
+      "vi": "Các nhà nghiên cứu tìm thấy gì đang sống trong giọt sương mù?"
+    },
+    "choices": [
+      {
+        "en": "Tiny bacteria that grow",
+        "vi": "Những vi khuẩn đang lớn lên"
+      },
+      {
+        "en": "Very small frogs that swim",
+        "vi": "Những con ếch tí hon biết bơi"
+      },
+      {
+        "en": "Baby spiders on tiny boats",
+        "vi": "Nhện con ngồi trên thuyền tí hon"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Fog drops are tiny ponds. In a few of them, bacteria grow and divide.",
+      "vi": "Giọt sương mù là những cái ao tí hon. Trong một số ít giọt, vi khuẩn lớn lên và phân chia."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Fog is a cloud that touches the ground. When you walk through fog, you are walking through a cloud!\n\nAt night, the ground gets cold. It cools the air just above it. Then water that was hidden in the air turns into tiny drops. They are so light that they float.\n\nIn the morning, the Sun warms the ground, and the fog often goes away.\n\nResearchers looked closely at fog drops. In a few of them they found bacteria, living things too small to see. They were growing!",
+      "explorer": "There is always some water in the air, but as a gas that you cannot see. When the air cools down enough, part of this gas turns into tiny drops. High up, we call them a cloud. On the ground, we call them fog.\n\nThere are several ways to make fog. On a clear, calm night, the ground loses its warmth and cools the air above it. In valleys, cold, heavy air collects at the bottom. At sea, warm, damp air drifts over cold water. And air that is blown up a mountain cools as it rises.\n\nWeather services speak of fog when you can see less than one kilometer. In very thick fog, it is less than 100 meters. That is dangerous on the road, so drivers have to slow down.\n\nIn Vietnam, fog comes mostly between late autumn and late spring, and most of all in winter.",
+      "adult": "In Hanoi, some winter mornings begin without a skyline. The towers have vanished, and motorbikes appear out of the white. The national weather center explains how this can happen. Damp air flows in from the Gulf of Tonkin. At the same time, a thin layer of cold air lies on the ground, while it is warmer some 900 meters up. This warm lid keeps everything below it: moisture, but also dust and dirt from the city. That is why fog and bad air often come together.\n\nIn other places, fog is a gift. On Mount Boutmezguida in Morocco, it seldom rains, but clouds often roll in from the Atlantic. People there have put up large nets. The drops catch on the mesh, run down and are collected. Pipes bring the water to homes in villages where women and girls used to spend hours fetching it.\n\nFog can also freeze without turning to ice at first. Its drops can stay liquid below 0 °C, because they need a surface to freeze on. When the wind blows them against a branch or a fence, they freeze there and build white feathers of ice. This is called rime. It grows on the side that faces the wind.",
+      "deep_dive": "For a long time, fog seemed to be nothing but water and a little dust. Researchers at Arizona State University wanted to know more. They chose radiation fog, the kind that forms on clear, still nights. Because the air hardly moves, researchers can test it before the fog comes, while it is there and once it has gone. So the team collected fog in Pennsylvania before sunrise.\n\nIn 2026, they reported what they had found. Fewer than one droplet in a hundred contained bacteria. But put all the droplets together, and a thimbleful of fog water holds about ten million, as crowded as the ocean. Under the microscope, the bacteria grew larger and divided. For them, a droplet is not just a vehicle but a place to live, if only for a few hours.\n\nOne group stood out, the methylobacteria. They feed on simple carbon compounds, among them formaldehyde, a harmful substance in polluted air. They broke it down so quickly that the team suspects a second reason besides hunger: too much formaldehyde is poisonous for the bacteria too, so they turn it into carbon dioxide. How much this matters for the air we breathe is not yet known.\n\nAnd why does fog disappear? In most cases it does not fly away. After sunrise the ground warms up, then the air above it, and the droplets turn back into invisible gas. In mountain valleys in winter, the Sun may be too weak for that. There, cold air lies at the bottom with warmer air above it, and the fog can stay for days."
+    },
+    "vi": {
+      "kids": "Sương mù là đám mây chạm xuống đất. Đi trong sương mù tức là bạn đang đi trong mây đấy!\n\nBan đêm, mặt đất lạnh đi. Nó làm lạnh lớp không khí ngay phía trên. Khi ấy, nước vẫn ẩn trong không khí biến thành những giọt tí hon. Chúng nhẹ đến mức lơ lửng được.\n\nBuổi sáng, Mặt Trời sưởi ấm mặt đất và sương mù thường tan đi.\n\nCác nhà nghiên cứu đã nhìn thật kỹ những giọt sương mù. Trong một số ít giọt có vi khuẩn, những sinh vật nhỏ đến mức mắt ta không thấy được. Chúng đang lớn lên!",
+      "explorer": "Trong không khí lúc nào cũng có nước, nhưng ở dạng khí nên ta không nhìn thấy. Khi không khí đủ lạnh, một phần khí ấy biến thành những giọt li ti. Ở trên cao, ta gọi đó là mây. Ở sát mặt đất, ta gọi là sương mù.\n\nCó nhiều cách tạo ra sương mù. Vào đêm quang mây, lặng gió, mặt đất mất nhiệt và làm lạnh không khí phía trên. Trong thung lũng, không khí lạnh và nặng dồn xuống đáy. Ngoài biển, không khí ấm và ẩm trôi qua vùng nước lạnh. Còn không khí bị gió đẩy lên sườn núi thì càng lên càng lạnh.\n\nNgành khí tượng gọi là sương mù khi tầm nhìn dưới một kilômét. Khi sương rất dày, ta nhìn không tới 100 mét. Đi đường lúc đó rất nguy hiểm, nên người lái xe phải chạy chậm.\n\nỞ nước ta, sương mù thường có từ cuối thu đến cuối xuân, nhiều nhất vào mùa đông.",
+      "adult": "Có những sáng mùa đông, Hà Nội như mất hẳn đường chân trời. Nhà cao tầng biến mất, xe máy hiện ra từ màn trắng. Trung tâm Dự báo Khí tượng Thủy văn quốc gia giải thích vì sao có chuyện ấy. Không khí ẩm từ Vịnh Bắc Bộ thổi vào. Cùng lúc đó, một lớp không khí lạnh mỏng nằm sát mặt đất, trong khi ở độ cao khoảng 900 mét lại ấm hơn. Các nhà khí tượng gọi đó là lớp nghịch nhiệt. Nó như chiếc vung ấm giữ mọi thứ ở bên dưới: hơi ẩm, và cả bụi bẩn của thành phố. Vì thế sương mù và không khí ô nhiễm hay đi cùng nhau.\n\nỞ nơi khác, sương mù lại là món quà. Trên núi Boutmezguida ở Maroc, trời ít mưa, nhưng mây thường tràn vào từ Đại Tây Dương. Người ta dựng những tấm lưới lớn. Giọt nước mắc vào mắt lưới, chảy xuống và được gom lại. Đường ống đưa nước về tận nhà trong những ngôi làng mà trước kia phụ nữ và trẻ em gái phải mất hàng giờ đi lấy nước.\n\nSương mù còn có thể lạnh dưới 0 °C mà chưa thành băng. Giọt nước vẫn lỏng, vì chúng cần một bề mặt để đóng băng. Khi gió thổi chúng vào cành cây hay hàng rào, chúng đông lại ở đó thành những chiếc lông vũ trắng bằng băng. Lớp băng này mọc về phía đón gió.",
+      "deep_dive": "Suốt một thời gian dài, sương mù có vẻ chỉ là nước và chút bụi. Các nhà nghiên cứu ở Đại học bang Arizona muốn biết nhiều hơn. Họ chọn sương mù bức xạ, loại hình thành vào những đêm quang mây, lặng gió. Vì không khí hầu như không di chuyển, họ có thể lấy mẫu cùng một khối không khí trước, trong và sau khi có sương mù. Thế là nhóm đi hứng sương mù ở bang Pennsylvania từ trước lúc Mặt Trời mọc.\n\nNăm 2026, họ công bố kết quả. Trong một trăm giọt, chưa tới một giọt có vi khuẩn. Nhưng nếu gộp mọi giọt lại, lượng nước sương mù đầy một cái đê khâu chứa khoảng mười triệu vi khuẩn, đông đúc như nước đại dương. Dưới kính hiển vi, vi khuẩn to ra và phân chia. Với chúng, giọt nước không chỉ là phương tiện đi lại mà còn là chỗ ở, dù chỉ trong vài giờ.\n\nCó một nhóm nổi bật là methylobacteria. Chúng ăn những hợp chất carbon đơn giản, trong đó có formaldehyde, một chất độc hại trong không khí ô nhiễm. Chúng phân hủy chất này nhanh đến mức nhóm nghiên cứu ngờ rằng ngoài chuyện ăn còn có lý do thứ hai: quá nhiều formaldehyde cũng gây độc cho chính vi khuẩn, nên chúng biến nó thành carbon dioxide. Điều này ảnh hưởng đến không khí ta thở nhiều hay ít thì chưa ai biết.\n\nVậy vì sao sương mù biến mất? Thường thì nó không bay đi đâu cả. Sau khi Mặt Trời mọc, mặt đất ấm lên, rồi không khí phía trên cũng ấm lên, và các giọt nước trở lại thành khí không nhìn thấy được. Ở những thung lũng núi vào mùa đông, nắng có thể quá yếu để làm việc đó. Không khí lạnh nằm dưới đáy, không khí ấm hơn nằm bên trên, và sương mù có thể ở lại nhiều ngày."
+    }
+  },
+  "didYouKnow": {
+    "en": "A thimble full of fog water can hold about ten million living bacteria. That is as many as in ocean water!",
+    "vi": "Lượng nước sương mù đầy một cái đê khâu có thể chứa khoảng mười triệu vi khuẩn sống, nhiều như trong nước biển!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fog",
+        "vi": "sương mù"
+      },
+      "meaning": {
+        "en": "A cloud that touches the ground.",
+        "vi": "Đám mây chạm xuống mặt đất."
+      }
+    },
+    {
+      "term": {
+        "en": "water vapor",
+        "vi": "hơi nước"
+      },
+      "meaning": {
+        "en": "Water as a gas that you cannot see.",
+        "vi": "Nước ở dạng khí mà mắt ta không thấy."
+      }
+    },
+    {
+      "term": {
+        "en": "bacteria",
+        "vi": "vi khuẩn"
+      },
+      "meaning": {
+        "en": "Living things made of just one tiny cell.",
+        "vi": "Sinh vật chỉ gồm một tế bào tí hon."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is fog?",
+        "vi": "Sương mù là gì?"
+      },
+      "choices": [
+        {
+          "en": "Smoke from chimneys",
+          "vi": "Khói từ ống khói"
+        },
+        {
+          "en": "Steam from the hot ground",
+          "vi": "Hơi nóng bốc lên từ đất"
+        },
+        {
+          "en": "A cloud that touches the ground",
+          "vi": "Đám mây chạm xuống mặt đất"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Fog is made of tiny floating drops of water, just like a cloud.",
+        "vi": "Sương mù gồm những giọt nước tí hon lơ lửng, giống hệt mây."
+      }
+    },
+    {
+      "question": {
+        "en": "What often makes morning fog go away?",
+        "vi": "Điều gì thường làm sương mù buổi sáng tan đi?"
+      },
+      "choices": [
+        {
+          "en": "Birds flap it away with their wings",
+          "vi": "Chim vỗ cánh quạt nó đi"
+        },
+        {
+          "en": "The Sun warms the ground",
+          "vi": "Mặt Trời sưởi ấm mặt đất"
+        },
+        {
+          "en": "The Moon pulls it up",
+          "vi": "Mặt Trăng hút nó lên"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "When it gets warmer, the drops turn back into gas that you cannot see.",
+        "vi": "Khi ấm lên, các giọt nước trở lại thành khí mà ta không nhìn thấy."
+      }
+    }
+  ],
+  "related": [
+    "how-clouds-form",
+    "how-dew-forms",
+    "how-forests-make-rain"
+  ],
+  "sources": [
+    {
+      "title": "Met Office: Fog",
+      "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/fog"
+    },
+    {
+      "title": "Arizona State University: The fog is alive",
+      "url": "https://news.asu.edu/20260514-environment-and-sustainability-fog-alive-researchers-discover-bacteria-fog-droplets-clear"
+    },
+    {
+      "title": "Thanh tra: Chuyên gia lý giải hiện tượng sương mù tại Hà Nội",
+      "url": "https://thanhtra.com.vn/moi-truong-9DBF44B9E/chuyen-gia-ly-giai-hien-tuong-suong-mu-trang-xoa-tai-ha-noi-4A387DEA.html"
+    },
+    {
+      "title": "WIPO Magazine: Harvesting fog",
+      "url": "https://www.wipo.int/en/web/wipo-magazine/articles/harvesting-fog-to-relieve-water-shortages-in-arid-regions-62982"
+    },
+    {
+      "title": "Wikipedia: Fog",
+      "url": "https://en.wikipedia.org/wiki/Fog"
+    }
+  ]
+}

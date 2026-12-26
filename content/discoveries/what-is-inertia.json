@@ -1,0 +1,205 @@
+{
+  "slug": "what-is-inertia",
+  "category": "science",
+  "color": "ocean",
+  "icon": "🚌",
+  "title": {
+    "en": "What Is Inertia?",
+    "vi": "Quán tính là gì?"
+  },
+  "hook": {
+    "en": "Everything around you is a bit lazy: it wants to keep doing what it is doing.",
+    "vi": "Mọi vật quanh bạn đều hơi “lười”: đang thế nào thì cứ muốn thế ấy."
+  },
+  "search": {
+    "en": [
+      "bus",
+      "seat belt",
+      "astronaut",
+      "weight in space",
+      "Newton",
+      "egg trick",
+      "space station",
+      "mass"
+    ],
+    "vi": [
+      "xe buýt",
+      "phanh gấp",
+      "dây an toàn",
+      "phi hành gia",
+      "Newton",
+      "cân nặng",
+      "quả trứng",
+      "trạm vũ trụ"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An astronaut with floating hair sits curled up on a measuring machine inside the space station",
+      "vi": "Một nữ phi hành gia tóc bay lơ lửng ngồi co người trên chiếc máy đo trong trạm vũ trụ"
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss036e007226"
+  },
+  "guess": {
+    "question": {
+      "en": "How can you tell a raw egg from a boiled one without opening it?",
+      "vi": "Làm sao biết trứng nào sống, trứng nào đã luộc mà không cần đập ra?"
+    },
+    "choices": [
+      {
+        "en": "The raw egg is always lighter",
+        "vi": "Trứng sống luôn nhẹ hơn"
+      },
+      {
+        "en": "The raw egg has a darker shell",
+        "vi": "Trứng sống có vỏ sẫm màu hơn"
+      },
+      {
+        "en": "The raw egg is harder to spin",
+        "vi": "Trứng sống khó xoay hơn"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The liquid inside a raw egg doesn't turn right along with the shell. It lags behind, and that slows the egg down.",
+      "vi": "Phần lỏng trong trứng sống không quay ngay theo vỏ. Nó chậm hơn, và điều đó làm quả trứng quay chậm lại."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You are standing on a bus. It stops, and whoops, you tip forward! Nobody pushed you. So what happened?\n\nYou were moving along with the bus. The bus stopped, but your body wanted to keep going. This habit is called inertia.\n\nThings that stand still have it too. They like to stay where they are. A full toy box is harder to get moving than an empty one.\n\nThat is why we hold on tight in a bus, and why we wear a seat belt in the car. Click!",
+      "explorer": "Everything around you has a habit. If it is still, it stays still. If it is moving, it keeps moving, straight ahead and at the same speed. Only a push or a pull can change that. This habit is called inertia.\n\nBut a rolling ball stops by itself, doesn't it? Not quite. The ground and the air slow it down.\n\nThe more matter there is in something, the more inertia it has. Astronauts use this to measure themselves. On the space station everybody floats, so a bathroom scale is useless. Instead, the astronaut holds on to a machine with springs. The springs move the astronaut with a force that is known exactly. A bigger body speeds up more slowly, and a computer works out the rest.\n\nTry it with two eggs, one raw and one hard-boiled, and spin them on a plate. The boiled one spins more easily, because the runny inside of the raw one lags behind. Wash your hands afterward!",
+      "adult": "Inertia is the tendency of things to keep doing what they are already doing. An object at rest stays at rest, and a moving one carries on in a straight line at the same speed, until a force changes that. This is Newton's first law of motion.\n\nDaily life hides it well. Push a chair, let go, and it stops. Aristotle concluded that motion needs a constant push. What he could not see so easily was that friction and air resistance do the stopping.\n\nIn a car, inertia is a matter of life and death. When the car stops suddenly, the people inside keep moving forward. In the United States, health officials say seat belts cut serious injuries and deaths in crashes by about half.\n\nSpace shows inertia almost undisguised. No engine drives Voyager 1 onward, yet it travels at about 17 kilometers a second. In November 2026 it became the first human-made object to be a full light-day from Earth.\n\nInertia also replaces the bathroom scale up there. In orbit, astronauts and scale fall around Earth together, so nothing presses down. A device on the space station uses springs to move the astronaut with a known force and measures how quickly they speed up. From that a laptop calculates body mass to within about 200 grams. Doctors want to know, because muscle and bone shrink in space.",
+      "deep_dive": "The idea took almost two thousand years to settle. Aristotle taught that a thing moves only as long as something moves it. In the 6th century John Philoponus objected: a thrown object must carry something with it from the thrower. In the 14th century Jean Buridan called this impetus. He argued that it would not fade by itself, but was worn down by air and weight.\n\nGalileo came close to the modern view, with one odd detail. He thought that a body moving on without hindrance would follow the curve of the Earth. Isaac Beeckman, René Descartes and Pierre Gassendi put this right: the natural path is a straight line. Newton made it the first of his three laws in 1687.\n\nThe word itself is older than the law. Johannes Kepler took it from the Latin for laziness, but he meant only that bodies resist being moved. Newton treated inertia as a force living inside matter. Physicists today no longer do. For them the word simply names the behavior, without explaining where it comes from.\n\nIt is easy to confuse inertia with a push. When a bus turns left, you seem to be thrown to the right. In fact your body is trying to go straight on, while the bus turns under you.\n\nMass tells us how much inertia something has. With the same force, twice the mass gains speed half as quickly. The space station has two instruments built on this. The American one applies an almost constant force with springs and follows the movement with an optical sensor. The Russian one works like a pogo stick: the astronaut crouches on a spring and bobs up and down, and a greater mass bobs more slowly. Neither needs any weight at all."
+    },
+    "vi": {
+      "kids": "Bạn đang đứng trên xe buýt. Xe dừng lại, và ối, bạn chúi về phía trước! Chẳng ai đẩy bạn cả. Vậy chuyện gì đã xảy ra?\n\nBạn đang di chuyển cùng với chiếc xe. Xe dừng rồi, nhưng cơ thể bạn vẫn muốn đi tiếp. Thói quen ấy gọi là quán tính.\n\nVật đứng yên cũng có quán tính. Chúng thích ở nguyên chỗ cũ. Thùng đồ chơi đầy thì khó đẩy cho chạy hơn thùng rỗng.\n\nVì thế khi đi xe buýt, ta phải bám thật chắc, còn khi ngồi ô tô, ta phải thắt dây an toàn. Tách!",
+      "explorer": "Mọi vật quanh bạn đều có một thói quen. Đang đứng yên thì cứ đứng yên. Đang chuyển động thì cứ đi tiếp, thẳng về phía trước với tốc độ như cũ. Chỉ có lực đẩy hoặc kéo mới thay đổi được điều đó. Thói quen ấy gọi là quán tính.\n\nNhưng quả bóng đang lăn rồi cũng tự dừng lại cơ mà? Không hẳn đâu. Chính mặt đất và không khí làm nó chậm dần.\n\nVật càng chứa nhiều chất thì quán tính càng lớn. Các phi hành gia dùng điều này để đo chính mình. Trên trạm vũ trụ, ai cũng lơ lửng nên chiếc cân sức khỏe trở nên vô dụng. Thay vào đó, phi hành gia bám vào một chiếc máy có lò xo. Lò xo làm họ chuyển động với một lực đã biết chính xác. Người to hơn thì tăng tốc chậm hơn, phần còn lại máy tính sẽ tính.\n\nBạn thử với hai quả trứng nhé, một sống và một luộc chín, xoay chúng trên đĩa. Quả luộc xoay dễ hơn, vì phần lỏng bên trong quả sống không theo kịp cái vỏ. Nhớ rửa tay sau khi chơi!",
+      "adult": "Quán tính là xu hướng của mọi vật cứ giữ nguyên trạng thái đang có. Vật đứng yên thì tiếp tục đứng yên, vật chuyển động thì tiếp tục đi thẳng với tốc độ cũ, cho đến khi có lực làm thay đổi điều đó. Đây chính là định luật thứ nhất của Newton về chuyển động.\n\nĐời sống hằng ngày che giấu điều này rất khéo. Đẩy cái ghế rồi buông tay, nó dừng lại. Aristotle kết luận rằng muốn chuyển động thì phải luôn có lực đẩy. Điều ông khó nhận ra là chính ma sát và sức cản của không khí đã làm vật dừng lại.\n\nTrên ô tô, quán tính là chuyện sống còn. Khi xe dừng đột ngột, người ngồi trong xe vẫn lao về phía trước. Theo cơ quan y tế Mỹ, dây an toàn giảm khoảng một nửa số ca chấn thương nặng và tử vong khi có va chạm.\n\nNgoài vũ trụ, quán tính lộ ra gần như nguyên vẹn. Không có động cơ nào đẩy tàu Voyager 1 đi tiếp, vậy mà nó vẫn bay khoảng 17 kilômét mỗi giây. Tháng 11 năm 2026, nó trở thành vật thể đầu tiên do con người làm ra ở cách Trái Đất trọn một ngày ánh sáng.\n\nTrên quỹ đạo, quán tính còn thay cho chiếc cân. Ở đó, cả phi hành gia lẫn chiếc cân cùng rơi vòng quanh Trái Đất, nên chẳng có gì đè xuống mặt cân. Một thiết bị trên trạm vũ trụ dùng lò xo làm phi hành gia chuyển động với một lực đã biết, rồi đo xem họ tăng tốc nhanh đến đâu. Từ đó, máy tính xách tay tính ra khối lượng cơ thể, sai lệch chỉ khoảng 200 gam. Các bác sĩ cần biết điều này, vì cơ và xương bị hao đi khi sống trong vũ trụ.",
+      "deep_dive": "Phải mất gần hai nghìn năm, ý tưởng này mới rõ ràng. Aristotle dạy rằng một vật chỉ chuyển động chừng nào còn có thứ làm nó chuyển động. Vào thế kỷ 6, John Philoponus phản đối: vật bị ném đi hẳn phải mang theo một thứ gì đó nhận từ người ném. Đến thế kỷ 14, Jean Buridan gọi thứ ấy là “impetus”. Ông cho rằng nó không tự mất đi, mà bị không khí và sức nặng làm hao mòn dần.\n\nGalileo tiến rất gần đến cách hiểu ngày nay, chỉ có một chi tiết lạ. Ông nghĩ rằng một vật chuyển động không bị cản trở sẽ đi theo đường cong của Trái Đất. Isaac Beeckman, René Descartes và Pierre Gassendi đã sửa lại: đường đi tự nhiên là đường thẳng. Năm 1687, Newton đưa điều này thành định luật đầu tiên trong ba định luật của mình.\n\nBản thân từ này còn ra đời trước cả định luật. Johannes Kepler lấy nó từ một từ Latinh nghĩa là lười biếng, nhưng ông chỉ muốn nói rằng các vật chống lại việc bị làm cho chuyển động. Newton coi quán tính là một lực nằm sẵn trong vật chất. Các nhà vật lý ngày nay không còn nghĩ vậy. Với họ, từ này chỉ gọi tên một cách hành xử, chứ không giải thích nó từ đâu mà có.\n\nQuán tính rất dễ bị nhầm với một lực đẩy. Khi xe buýt rẽ trái, bạn có cảm giác bị hất sang phải. Thật ra cơ thể bạn đang muốn đi thẳng, còn chiếc xe thì rẽ đi ngay dưới chân bạn.\n\nKhối lượng cho biết một vật có bao nhiêu quán tính. Với cùng một lực, vật có khối lượng gấp đôi chỉ tăng tốc được bằng một nửa. Trạm vũ trụ có hai thiết bị hoạt động nhờ điều này. Thiết bị của Mỹ dùng lò xo tạo ra một lực gần như không đổi, rồi theo dõi chuyển động bằng cảm biến quang học. Thiết bị của Nga giống như một cây gậy nhún: phi hành gia co người trên lò xo rồi nhún lên nhún xuống, khối lượng càng lớn thì nhún càng chậm. Cả hai đều không cần đến trọng lượng."
+    }
+  },
+  "didYouKnow": {
+    "en": "In November 2026 Voyager 1 was so far away that light from Earth took a whole day to reach it. No engine is pushing it: it just keeps going.",
+    "vi": "Tháng 11 năm 2026, tàu Voyager 1 ở xa đến mức ánh sáng từ Trái Đất phải mất trọn một ngày mới tới. Chẳng có động cơ nào đẩy, nó cứ thế bay tiếp."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "inertia",
+        "vi": "quán tính"
+      },
+      "meaning": {
+        "en": "The habit of things to stay still or keep moving as they are",
+        "vi": "Thói quen của mọi vật: đang đứng yên hay chuyển động thì cứ giữ như vậy"
+      }
+    },
+    {
+      "term": {
+        "en": "force",
+        "vi": "lực"
+      },
+      "meaning": {
+        "en": "A push or a pull",
+        "vi": "Sự đẩy hoặc kéo"
+      }
+    },
+    {
+      "term": {
+        "en": "mass",
+        "vi": "khối lượng"
+      },
+      "meaning": {
+        "en": "How much matter there is in something",
+        "vi": "Lượng chất có trong một vật"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does a rolling ball on the grass stop?",
+        "vi": "Vì sao quả bóng đang lăn trên cỏ lại dừng?"
+      },
+      "choices": [
+        {
+          "en": "Grass and air slow it down",
+          "vi": "Cỏ và không khí làm nó chậm lại"
+        },
+        {
+          "en": "Its movement simply runs out",
+          "vi": "Chuyển động của nó tự hết đi"
+        },
+        {
+          "en": "It gets heavier as it rolls",
+          "vi": "Càng lăn nó càng nặng thêm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Without anything to slow it, the ball would keep rolling. Movement does not run out like water from a bottle.",
+        "vi": "Nếu không có gì cản lại, quả bóng sẽ lăn mãi. Chuyển động không cạn dần như nước trong chai."
+      }
+    },
+    {
+      "question": {
+        "en": "On the space station everyone floats, so a bathroom scale shows nothing. How do astronauts check their bodies?",
+        "vi": "Trên trạm vũ trụ ai cũng lơ lửng, nên cân sức khỏe chẳng chỉ gì cả. Phi hành gia đo cơ thể bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "They stand on a scale on the ceiling",
+          "vi": "Họ đứng lên một cái cân gắn trên trần"
+        },
+        {
+          "en": "Springs move them, and a machine times it",
+          "vi": "Lò xo làm họ chuyển động, máy đo lại"
+        },
+        {
+          "en": "They wait until they are back on Earth",
+          "vi": "Họ đợi đến khi trở về Trái Đất"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The more there is of you, the harder it is to get you moving. That works even when you float!",
+        "vi": "Cơ thể càng nhiều chất thì càng khó làm cho chuyển động. Điều này đúng cả khi bạn đang lơ lửng!"
+      }
+    }
+  ],
+  "related": [
+    "how-seat-belts-lock",
+    "what-is-friction",
+    "living-on-the-space-station",
+    "what-is-gravity"
+  ],
+  "sources": [
+    {
+      "title": "How do astronauts weigh themselves in space? (Space.com)",
+      "url": "https://www.space.com/space-exploration/human-spaceflight/how-do-astronauts-weigh-themselves-in-space"
+    },
+    {
+      "title": "Where are Voyager 1 and Voyager 2 now? (NASA)",
+      "url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/"
+    },
+    {
+      "title": "Raw or cooked? That is the question (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/raw-or-cooked-that-is-the-question/"
+    },
+    {
+      "title": "Inertia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inertia"
+    },
+    {
+      "title": "Newton's laws of motion (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+    },
+    {
+      "title": "Seat belt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seat_belt"
+    }
+  ]
+}

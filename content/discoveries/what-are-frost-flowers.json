@@ -18,14 +18,14 @@
       "winter",
       "North Pole",
       "salty",
-      "bacteria"
+      "ice crystal"
     ],
     "vi": [
       "Bắc Cực",
       "mùa đông",
       "cánh hoa",
       "muối",
-      "vi khuẩn"
+      "tinh thể băng"
     ]
   },
   "picture": {
@@ -37,41 +37,41 @@
   },
   "guess": {
     "question": {
-      "en": "What are the petals of a sea frost flower made of?",
-      "vi": "Cánh hoa băng trên biển làm bằng gì?"
+      "en": "What is hidden inside a frost flower on the sea?",
+      "vi": "Bên trong một bông hoa băng trên biển có giấu gì?"
     },
     "choices": [
       {
-        "en": "Ice crystals",
-        "vi": "Tinh thể băng"
+        "en": "A frozen drop of fresh water",
+        "vi": "Một giọt nước ngọt đông cứng"
       },
       {
-        "en": "Frozen seaweed",
-        "vi": "Rong biển đông cứng"
+        "en": "A seed that waits for summer",
+        "vi": "Một hạt giống chờ mùa hè"
       },
       {
-        "en": "Tiny white shells",
-        "vi": "Vỏ sò trắng tí hon"
+        "en": "A million living things",
+        "vi": "Một triệu sinh vật tí hon"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "They are not plants at all. Water vapour from the ice freezes into feathery crystals.",
-      "vi": "Đó chẳng phải cây cỏ gì cả. Hơi nước từ mặt băng đông lại thành những tinh thể như lông vũ."
+      "en": "One team found about a million bacteria in each flower. They are far too small to see.",
+      "vi": "Một nhóm nghiên cứu tìm thấy khoảng một triệu vi khuẩn trong mỗi bông. Chúng nhỏ đến mức mắt không thấy được."
     }
   },
   "body": {
     "en": {
       "kids": "Imagine a white meadow on the sea. Everywhere there are little flowers, but no plants. They are made of ice!\n\nFrost flowers grow in very cold places, where the sea has just frozen. The new ice is much warmer than the air. A little water rises from it, like steam from a cup. At once it freezes into tiny feathers.\n\nThey soak up salt from the ice, so they are very salty. And there is a surprise inside: a million tiny living things, too small to see!",
-      "explorer": "In 2009 a student named Jeff Bowman stood on a ship on the way home from near the North Pole. As day broke, he saw small white flowers all over the frozen sea.\n\nThey were frost flowers, and they need three things: brand-new ice, bitterly cold air and hardly any wind. New sea ice is thin, so the water below keeps it fairly warm. The air above must be at least 15 degrees colder. Vapour leaves the warm ice, meets the cold air and turns back into ice. On little bumps, feathers grow a few centimetres tall.\n\nWhen sea water freezes, most of the salt is squeezed out. A film of very salty water is left on top, and the flowers suck it up. They can be about three times as salty as the sea.\n\nBowman melted some. Each flower held roughly a million bacteria!\n\nWind is their enemy. It blows the damp air away and covers them with snow.",
-      "adult": "Frost flowers are one of the quickest gardens on Earth. A crack opens in the polar ice, the water freezes over, and by the next morning the new surface may be covered with white, feathery blossoms.\n\nThey depend on contrast. Fresh sea ice is thin and close to the temperature of the water underneath, while the air may be 15 degrees colder or more. Vapour rises from the ice, much as steam rises from a mug, and the air just above it becomes overloaded with moisture. Anything that sticks up into this layer collects frost. Wind would sweep the layer away, so the show needs calm weather. As the ice thickens and its surface cools, growth stops.\n\nWhat sets them apart from ordinary frost is salt. Freezing sea water pushes its salt out into a film of brine on the surface, and the crystals draw it up. In one study near Alaska their average salinity was about twice that of sea water, and some were three times as salty.\n\nThat should make them a poor home: freezing air, strong sunshine, harsh brine. Yet a team from the University of Washington found about a million bacteria in each flower, more than in the ice below. What they do there is still being studied.\n\nIn mild places the same name is used for something else: thin ribbons of ice that curl out of plant stems on cold mornings.",
-      "deep_dive": "A frost flower begins as a problem of balance. Thin sea ice is kept warm by the ocean, and the polar air is far colder. Vapour leaves the ice and rises into air that cannot hold it. In calm weather a shallow layer builds up that carries more moisture than it should. Any roughness that reaches into this layer becomes a starting point for crystals.\n\nHow overloaded the air is shapes the result. With less extra moisture, crystals grow flat faces and side branches, rather like small trees. With more, they grow as rounded, star-like tips. Brine climbing up the crystals can melt their edges a little and make them look lumpy.\n\nThe saltiness varies a great deal. In samples taken near Barrow in Alaska it ran from 16 to 105 parts in a thousand, with an average of about 62. Ordinary sea water has about 35. As fresh frost and snow settle on them, older flowers become less salty again.\n\nChemists are interested because all those fine branches expose a large surface to the air. For a time flowers were suspected of supplying much of the bromine that destroys ozone near the ground in polar spring. Later measurements gave no clear evidence that they do so to an important degree.\n\nBiologists are interested for another reason. When a team in Washington State compared DNA from flowers and from the young ice beneath, the communities were different. One group of bacteria, the Rhizobiales, was unusually common in the flowers. The authors suggest that some of these belong to rare species spread through both polar oceans. That does not tell us whether they are busy or merely surviving.\n\nThere may be more to study in future. As thick old ice disappears, more of the polar sea freezes afresh each winter, and thin ice is exactly what frost flowers need. That is one professor's expectation, not something that has been measured."
+      "explorer": "In 2009 a student named Jeff Bowman stood on a ship on the way home from near the North Pole. As day broke, he saw small white flowers all over the frozen sea.\n\nThey were frost flowers, and they need three things: brand-new ice, bitterly cold air and hardly any wind. New sea ice is thin, so the water below keeps it fairly warm. The air above must be at least 15 degrees colder. Vapor leaves the warm ice, meets the cold air and turns back into ice. On little bumps, feathers grow a few centimeters tall.\n\nWhen sea water freezes, most of the salt is squeezed out. A film of very salty water is left on top, and the flowers suck it up. They can be about three times as salty as the sea.\n\nBowman melted some. Each flower held roughly a million bacteria!\n\nWind is their enemy. It blows the damp air away and covers them with snow.",
+      "adult": "Frost flowers are one of the quickest gardens on Earth. A crack opens in the polar ice, the water freezes over, and by the next morning the new surface may be covered with white, feathery blossoms.\n\nThey depend on contrast. Fresh sea ice is thin and close to the temperature of the water underneath, while the air may be 15 degrees colder or more. Vapor rises from the ice, much as steam rises from a mug, and the air just above it becomes overloaded with moisture. Anything that sticks up into this layer collects frost. Wind would sweep the layer away, so the show needs calm weather. As the ice thickens and its surface cools, growth stops.\n\nWhat sets them apart from ordinary frost is salt. Freezing sea water pushes its salt out into a film of brine on the surface, and the crystals draw it up. In one study near Alaska their average salinity was about twice that of sea water, and some were three times as salty.\n\nThat should make them a poor home: freezing air, strong sunshine, harsh brine. Yet a team from the University of Washington found about a million bacteria in each flower, more than in the ice below. What they do there is still being studied.\n\nIn mild places the same name is used for something else: thin ribbons of ice that curl out of plant stems on cold mornings.",
+      "deep_dive": "A frost flower begins as a problem of balance. Thin sea ice is kept warm by the ocean, and the polar air is far colder. Vapor leaves the ice and rises into air that cannot hold it. In calm weather a shallow layer builds up that carries more moisture than it should. Any roughness that reaches into this layer becomes a starting point for crystals.\n\nHow overloaded the air is shapes the result. With less extra moisture, crystals grow flat faces and side branches, rather like small trees. With more, they grow as rounded, star-like tips. Brine climbing up the crystals can melt their edges a little and make them look lumpy.\n\nThe saltiness varies a great deal. In samples taken near Barrow in Alaska it ran from 16 to 105 parts in a thousand, with an average of about 62. Ordinary sea water has about 35. As fresh frost and snow settle on them, older flowers become less salty again.\n\nChemists are interested because all those fine branches expose a large surface to the air. For a time flowers were suspected of supplying much of the bromine that destroys ozone near the ground in polar spring. Later measurements gave no clear evidence that they do so to an important degree.\n\nBiologists are interested for another reason. When a team in Washington State compared DNA from flowers and from the young ice beneath, the communities were different. One group of bacteria, the Rhizobiales, was unusually common in the flowers. The authors suggest that some of these belong to rare species spread through both polar oceans. That does not tell us whether they are busy or merely surviving.\n\nThere may be more to study in future. As thick old ice disappears, more of the polar sea freezes afresh each winter, and thin ice is exactly what frost flowers need. That is one professor's expectation, not something that has been measured."
     },
     "vi": {
       "kids": "Hãy tưởng tượng một đồng cỏ trắng tinh trên mặt biển. Đâu đâu cũng thấy hoa nhỏ, mà chẳng có cây nào. Hoa làm bằng băng đấy!\n\nHoa băng mọc ở xứ cực lạnh, nơi mặt biển vừa mới đóng băng. Lớp băng mới ấm hơn không khí rất nhiều. Một ít hơi nước bay lên, giống hơi bốc từ cốc nước nóng. Ngay lập tức, nó đông thành những chiếc lông vũ tí hon.\n\nHoa hút muối từ mặt băng nên rất mặn. Bên trong còn có điều bất ngờ: một triệu sinh vật tí hon, nhỏ đến mức mắt không thấy được!",
       "explorer": "Năm 2009, một sinh viên tên là Jeff Bowman đứng trên con tàu đang trở về từ gần Bắc Cực. Khi trời hửng sáng, anh thấy những bông hoa trắng nhỏ nở khắp mặt biển đóng băng.\n\nĐó là hoa băng, và chúng cần ba thứ: băng thật mới, không khí lạnh buốt và gần như không có gió. Băng biển mới còn mỏng nên được nước bên dưới giữ cho khá ấm. Không khí phía trên phải lạnh hơn ít nhất 15 độ. Hơi nước bay lên từ lớp băng ấm, gặp không khí lạnh và buộc phải biến lại thành băng. Nó bám vào những chỗ gồ nhỏ rồi mọc thành lông vũ cao vài xentimét.\n\nKhi nước biển đóng băng, phần lớn muối bị đẩy ra ngoài. Trên mặt băng còn lại một lớp nước rất mặn, và hoa hút lấy lớp nước ấy. Có bông mặn gấp khoảng ba lần nước biển.\n\nBowman đem vài bông hoa cho tan ra. Mỗi bông chứa chừng một triệu vi khuẩn!\n\nGió là kẻ thù của hoa băng. Gió thổi bay lớp không khí ẩm và phủ tuyết lên hoa.",
       "adult": "Hoa băng là một trong những khu vườn mọc nhanh nhất Trái Đất. Lớp băng vùng cực nứt ra, mặt nước đóng băng trở lại, và sáng hôm sau, lớp băng mới có thể đã phủ kín những bông hoa trắng mềm như lông vũ.\n\nChúng sinh ra nhờ sự chênh lệch. Băng biển mới còn mỏng, nhiệt độ gần bằng nước bên dưới, trong khi không khí có thể lạnh hơn 15 độ hoặc hơn nữa. Hơi nước bốc lên từ mặt băng như hơi bốc từ cốc nước nóng, làm lớp không khí sát mặt băng quá nhiều ẩm. Bất cứ thứ gì nhô lên lớp không khí này đều bám đầy sương giá. Gió sẽ quét lớp ẩm đi, nên cần trời lặng gió. Khi băng dày lên và bề mặt lạnh dần, hoa ngừng mọc.\n\nĐiểm khác với sương giá thường là muối. Nước biển khi đóng băng đẩy muối ra thành một lớp nước mặn trên bề mặt, và các tinh thể hút lớp nước ấy lên. Trong một nghiên cứu gần Alaska, độ mặn trung bình của hoa cao khoảng gấp đôi nước biển, có bông gấp ba.\n\nĐáng lẽ đó là nơi ở rất tệ. Không khí lạnh giá, nắng gắt, nước mặn chát. Vậy mà một nhóm ở Đại học Washington tìm thấy khoảng một triệu vi khuẩn trong mỗi bông, nhiều hơn trong lớp băng bên dưới. Chúng làm gì ở đó thì vẫn đang được nghiên cứu.\n\nỞ những vùng ít lạnh hơn, cái tên hoa băng còn được dùng cho một thứ khác: những dải băng mỏng cuộn ra từ thân cây vào sáng sớm giá rét.",
-      "deep_dive": "Hoa băng ra đời từ một thế mất cân bằng. Băng biển mỏng được đại dương giữ ấm, còn không khí vùng cực lạnh hơn nhiều. Hơi nước rời mặt băng và bay vào lớp không khí không chứa nổi nó. Khi lặng gió, sát mặt băng hình thành một lớp mỏng chứa nhiều hơi ẩm hơn mức bình thường. Chỗ gồ ghề nào nhô vào lớp ấy cũng trở thành điểm khởi đầu cho tinh thể.\n\nLượng ẩm dư quyết định hình dạng. Khi dư ít, tinh thể có mặt phẳng và nhánh bên, trông như cây nhỏ. Khi dư nhiều, đầu tinh thể tròn hơn, tỏa ra như ngôi sao. Nước mặn leo lên theo tinh thể có thể làm tan bớt các cạnh, khiến hoa trông như vón cục.\n\nĐộ mặn dao động rất nhiều. Các mẫu lấy gần Barrow ở Alaska có từ 16 đến 105 phần nghìn muối, trung bình khoảng 62. Nước biển thường có khoảng 35. Khi sương giá và tuyết mới phủ lên, hoa cũ lại nhạt dần.\n\nCác nhà hóa học quan tâm vì vô số nhánh nhỏ ấy tạo ra bề mặt tiếp xúc rất lớn với không khí. Có thời người ta nghi hoa băng cung cấp phần lớn lượng brom phá hủy ozone gần mặt đất vào mùa xuân vùng cực. Những phép đo sau đó không cho bằng chứng rõ ràng rằng chúng đóng góp đáng kể.\n\nCác nhà sinh học lại có lý do khác. Khi một nhóm ở bang Washington so sánh ADN từ hoa và từ lớp băng non bên dưới, hai cộng đồng vi khuẩn khác nhau. Một nhóm tên là Rhizobiales nhiều bất thường trong hoa. Theo các tác giả, một phần trong số đó có thể là những loài hiếm sống rải rác ở cả hai vùng biển cực. Điều này chưa cho biết chúng đang hoạt động hay chỉ cố sống sót.\n\nTrong tương lai có thể sẽ có nhiều hoa hơn để nghiên cứu. Khi lớp băng già dày biến mất, mỗi mùa đông lại có thêm mặt biển đóng băng mới, và băng mỏng chính là thứ hoa băng cần. Đó là dự đoán của một giáo sư, chưa phải điều đã đo được."
+      "deep_dive": "Hoa băng ra đời từ một thế mất cân bằng. Băng biển mỏng được đại dương giữ ấm, còn không khí vùng cực lạnh hơn nhiều. Hơi nước rời mặt băng và bay vào lớp không khí không chứa nổi nó. Khi lặng gió, sát mặt băng hình thành một lớp mỏng chứa nhiều hơi ẩm hơn mức bình thường. Chỗ gồ ghề nào nhô vào lớp ấy cũng trở thành điểm khởi đầu cho tinh thể.\n\nLượng ẩm dư quyết định hình dạng. Khi dư ít, tinh thể có mặt phẳng và nhánh bên, trông như cây nhỏ. Khi dư nhiều, đầu tinh thể tròn hơn, tỏa ra như ngôi sao. Nước mặn leo lên theo tinh thể có thể làm tan bớt các cạnh, khiến hoa trông như vón cục.\n\nĐộ mặn dao động rất nhiều. Các mẫu lấy gần Barrow ở Alaska có từ 16 đến 105 phần nghìn muối, trung bình khoảng 62. Nước biển thường có khoảng 35. Khi sương giá và tuyết mới phủ lên, hoa cũ lại nhạt dần.\n\nCác nhà hóa học quan tâm vì vô số nhánh nhỏ ấy tạo ra bề mặt tiếp xúc rất lớn với không khí. Có thời người ta nghi hoa băng cung cấp phần lớn lượng brom phá hủy ozone gần mặt đất vào mùa xuân vùng cực. Những phép đo sau đó không cho bằng chứng rõ ràng rằng chúng đóng góp đáng kể.\n\nCác nhà sinh học lại có lý do khác. Khi một nhóm ở bang Washington so sánh DNA từ hoa và từ lớp băng non bên dưới, hai cộng đồng vi khuẩn khác nhau. Một nhóm tên là Rhizobiales nhiều bất thường trong hoa. Theo các tác giả, một phần trong số đó có thể là những loài hiếm sống rải rác ở cả hai vùng biển cực. Điều này chưa cho biết chúng đang hoạt động hay chỉ cố sống sót.\n\nTrong tương lai có thể sẽ có nhiều hoa hơn để nghiên cứu. Khi lớp băng già dày biến mất, mỗi mùa đông lại có thêm mặt biển đóng băng mới, và băng mỏng chính là thứ hoa băng cần. Đó là dự đoán của một giáo sư, chưa phải điều đã đo được."
     }
   },
   "didYouKnow": {
@@ -81,7 +81,7 @@
   "words": [
     {
       "term": {
-        "en": "water vapour",
+        "en": "water vapor",
         "vi": "hơi nước"
       },
       "meaning": {
@@ -113,27 +113,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What lives inside frost flowers?",
-        "vi": "Thứ gì sống trong hoa băng?"
+        "en": "What are the petals of a sea frost flower made of?",
+        "vi": "Cánh hoa băng trên biển làm bằng gì?"
       },
       "choices": [
         {
-          "en": "Very small baby fish",
-          "vi": "Đàn cá con rất nhỏ"
+          "en": "Ice crystals",
+          "vi": "Tinh thể băng"
         },
         {
-          "en": "Sleeping honey bees",
-          "vi": "Ong mật đang ngủ"
+          "en": "Frozen seaweed",
+          "vi": "Rong biển đông cứng"
         },
         {
-          "en": "Tiny living things",
-          "vi": "Sinh vật tí hon"
+          "en": "Tiny white shells",
+          "vi": "Vỏ sò trắng tí hon"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "why": {
-        "en": "One team found about a million bacteria in each flower.",
-        "vi": "Một nhóm nghiên cứu tìm thấy khoảng một triệu vi khuẩn trong mỗi bông."
+        "en": "They are not plants at all. Water vapor from the ice freezes into feathery crystals.",
+        "vi": "Đó chẳng phải cây cỏ gì cả. Hơi nước từ mặt băng đông lại thành những tinh thể như lông vũ."
       }
     },
     {

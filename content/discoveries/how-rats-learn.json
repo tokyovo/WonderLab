@@ -9,7 +9,7 @@
   },
   "hook": {
     "en": "In one laboratory, rats got their own little cars, and drove them.",
-    "vi": "Ở một phòng thí nghiệm, chuột có xe hơi tí hon, và tự lái luôn."
+    "vi": "Ở một phòng thí nghiệm, chuột có ô tô tí hon, và tự lái luôn."
   },
   "search": {
     "en": [
@@ -34,33 +34,33 @@
   "picture": {
     "kind": "drawing",
     "alt": {
-      "en": "A brown rat walks through a small maze towards a treat, seen from above",
+      "en": "A brown rat walks through a small maze toward a treat, seen from above",
       "vi": "Con chuột nâu đi trong mê cung nhỏ để tới chỗ có phần thưởng, nhìn từ trên xuống"
     }
   },
   "guess": {
     "question": {
-      "en": "Why did scientists build a tiny car for rats?",
-      "vi": "Vì sao các nhà khoa học làm chiếc xe tí hon cho chuột?"
+      "en": "Rats learned to drive a tiny car. Which ones became the best drivers?",
+      "vi": "Chuột học lái chiếc xe tí hon. Những con nào lái giỏi nhất?"
     },
     "choices": [
       {
-        "en": "To take them quickly to the vet",
-        "vi": "Để chở chúng thật nhanh đến thú y"
+        "en": "Rats with lots to explore",
+        "vi": "Những con có nhiều thứ để khám phá"
       },
       {
-        "en": "To see how they learn",
-        "vi": "Để xem chúng học ra sao"
+        "en": "Rats that got the most sleep",
+        "vi": "Những con được ngủ nhiều nhất mỗi ngày"
       },
       {
-        "en": "To win a race",
-        "vi": "Để thắng cuộc đua"
+        "en": "The biggest and strongest rats",
+        "vi": "Những con to và khỏe nhất"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "why": {
-      "en": "Driving is new for every rat, so it is a good test of learning.",
-      "vi": "Lái xe là việc mới với mọi con chuột, nên rất hợp để thử sức học."
+      "en": "They lived among things to climb and explore. That seems to be good for learning.",
+      "vi": "Chúng sống giữa nhiều đồ để leo trèo, khám phá. Điều đó dường như giúp học tốt hơn."
     }
   },
   "body": {
@@ -68,13 +68,13 @@
       "kids": "Can a rat drive a car? Yes! Scientists built a tiny car with metal bars at the front. When a rat touched a bar, the car rolled.\n\nThe rats did not know this at first. They tried things out. When they got it right, there was a crunchy treat. So they tried again, and got better and better.\n\nSome rats lived in a cage full of things to climb and explore. They learned to drive best.\n\nRats learn by trying, by playing and by looking around. Just like you!",
       "explorer": "Rats learn quickly, and they do it in several ways.\n\nOne way is by reward. In 2019 researchers in Richmond, USA, taught rats to steer a tiny car. Touching a bar made it move, and at the end of the drive a piece of sweet cereal was waiting. Rats that lived among toys and climbing frames learned it much better than rats from bare cages.\n\nAnother way needs no reward at all. A rat that strolls through a maze remembers the corridors, even if there is nothing to eat. When food appears later, it knows the way.\n\nRats also learn games. In Berlin, scientists played hide-and-seek with them. The rats understood when it was their turn to hide and when to seek. There was no food for it, only play and tickling.\n\nGiant pouched rats in Africa even learn a job. They sniff out buried landmines and are too light to set them off.",
       "adult": "For a long time learning was seen as a matter of reward: whatever pays off is repeated. Around 1930 an experiment with rats in a maze cast doubt on this.\n\nThree groups wandered through the same maze day after day. The first always found food at the exit, the second never did. The third found none for ten days, and on the eleventh there was some. These rats had looked aimless until then. Now they ran to the goal almost at once, as well as the group that had been rewarded all along. They had learned the maze without showing it.\n\nThe psychologist Edward Tolman concluded that rats build something like a map in the head. He called it a cognitive map.\n\nReward still works, of course. In Richmond rats learned to drive a small vehicle for pieces of cereal. Animals from a rich environment, with company and things to explore, did much better than those from ordinary laboratory cages. They even stayed interested when the reward stopped.\n\nThe same principle helps to save lives. Trainers in Tanzania teach giant pouched rats that a click means food, and then that the smell of TNT brings the click. After nine months to a year the animals search minefields. One of them, Magawa, found 71 mines in Cambodia and received a medal.\n\nA pouched rat, by the way, belongs to another family than the rats of our cities and laboratories.",
-      "deep_dive": "What happens when a rat stands at a fork, looks left, looks right, and hesitates? Edward Tolman took this small moment seriously. For many of his colleagues a rat was a kind of telephone exchange: a stimulus comes in, a response goes out. Tolman compared the brain to a map room, in which incoming news is worked into a picture of the surroundings.\n\nHis paper of 1948 gathers the evidence. In one test, rats had learned a roundabout route to food. Then the path was blocked, and many new ones fanned out from the starting point. About a third of the animals, more than on any other path, chose the one that pointed towards the food, although they had never walked it. Tolman saw a map at work. But others who repeated the test rarely got this result, a review found in 2026.\n\nMaps are only part of it. In 2011 a team in Chicago let a rat run free in a space where its cage mate was stuck in a small tube. After several sessions the free rat had worked out how to open the door, and it did so on purpose and fast. Empty tubes were left alone. When there was a second container with chocolate, it opened both and usually shared. The authors speak of helping driven by something like empathy. How much a rat feels in such a moment cannot be read from its behaviour with certainty.\n\nPlay is another teacher. In the Berlin study of 2019 rats switched between hiding and seeking. As hiders they kept quiet and preferred boxes that were not transparent. Seekers searched where someone had been hidden before.\n\nFinally, surroundings count. In the driving study all animals were trained, but those from the varied home learned more reliably. Hormone traces in their droppings changed during training in both groups in a way the researchers link to resilience.\n\nFindings like these have a flip side. If rats learn better in interesting surroundings, then much of what we know about \"the rat\" comes from animals raised in very boring ones."
+      "deep_dive": "What happens when a rat stands at a fork, looks left, looks right, and hesitates? Edward Tolman took this small moment seriously. For many of his colleagues a rat was a kind of telephone exchange: a stimulus comes in, a response goes out. Tolman compared the brain to a map room, in which incoming news is worked into a picture of the surroundings.\n\nHis paper of 1948 gathers the evidence. In one test, rats had learned a roundabout route to food. Then the path was blocked, and many new ones fanned out from the starting point. About a third of the animals, more than on any other path, chose the one that pointed toward the food, although they had never walked it. Tolman saw a map at work. But others who repeated the test rarely got this result, a review found in 2026.\n\nMaps are only part of it. In 2011 a team in Chicago let a rat run free in a space where its cage mate was stuck in a small tube. After several sessions the free rat had worked out how to open the door, and it did so on purpose and fast. Empty tubes were left alone. When there was a second container with chocolate, it opened both and usually shared. The authors speak of helping driven by something like empathy. How much a rat feels in such a moment cannot be read from its behavior with certainty.\n\nPlay is another teacher. In the Berlin study of 2019 rats switched between hiding and seeking. As hiders they kept quiet and preferred boxes that were not transparent. Seekers searched where someone had been hidden before.\n\nFinally, surroundings count. In the driving study all animals were trained, but those from the varied home learned more reliably. Hormone traces in their droppings changed during training in both groups in a way the researchers link to resilience.\n\nFindings like these have a flip side. If rats learn better in interesting surroundings, then much of what we know about “the rat” comes from animals raised in very boring ones."
     },
     "vi": {
       "kids": "Chuột có lái xe được không? Được chứ! Các nhà khoa học làm một chiếc xe tí hon có những thanh kim loại ở phía trước. Chuột chạm vào thanh là xe lăn bánh.\n\nLúc đầu chuột đâu có biết. Chúng thử đủ kiểu. Khi làm đúng thì được món giòn giòn ngon tuyệt. Thế là chúng thử nữa, và ngày càng giỏi.\n\nCó những con sống trong chuồng đầy đồ để leo trèo, khám phá. Chúng học lái giỏi nhất.\n\nChuột học bằng cách thử, chơi và nhìn ngó xung quanh. Giống hệt bạn!",
       "explorer": "Chuột học rất nhanh, và học theo nhiều cách.\n\nMột cách là nhờ phần thưởng. Năm 2019, các nhà nghiên cứu ở Richmond, Mỹ, dạy chuột lái một chiếc xe tí hon. Chạm vào thanh kim loại thì xe chạy, và cuối đường có miếng ngũ cốc ngọt chờ sẵn. Những con sống giữa đồ chơi và khung leo học giỏi hơn hẳn những con sống trong chuồng trống trơn.\n\nCách khác thì chẳng cần phần thưởng. Con chuột dạo chơi trong mê cung sẽ nhớ các lối đi, dù ở đó không có gì để ăn. Về sau, khi có thức ăn, nó đã biết đường.\n\nChuột còn học được trò chơi. Ở Berlin, các nhà khoa học chơi trốn tìm với chúng. Chuột hiểu khi nào đến lượt mình trốn, khi nào phải đi tìm. Không có thức ăn thưởng, chỉ có chơi đùa và cù lét.\n\nChuột túi khổng lồ ở châu Phi thậm chí học được một nghề. Chúng đánh hơi tìm mìn chôn dưới đất, mà lại quá nhẹ để làm mìn nổ.",
       "adult": "Suốt một thời gian dài, việc học được xem là chuyện phần thưởng: cái gì có lợi thì lặp lại. Khoảng năm 1930, một thí nghiệm với chuột trong mê cung khiến người ta nghi ngờ điều đó.\n\nBa nhóm chuột ngày nào cũng đi qua cùng một mê cung. Nhóm thứ nhất luôn thấy thức ăn ở lối ra, nhóm thứ hai không bao giờ thấy. Nhóm thứ ba không thấy gì suốt mười ngày, đến ngày thứ mười một mới có. Trước đó, những con này trông như đi lang thang. Giờ thì chúng chạy đến đích gần như ngay lập tức, giỏi ngang nhóm được thưởng từ đầu. Chúng đã thuộc mê cung mà không để lộ ra.\n\nNhà tâm lý học Edward Tolman kết luận rằng chuột dựng một thứ giống như bản đồ trong đầu. Ông gọi đó là bản đồ nhận thức.\n\nPhần thưởng dĩ nhiên vẫn có tác dụng. Ở Richmond, chuột học lái xe nhỏ để lấy miếng ngũ cốc. Điều thú vị nằm ở phép so sánh: những con sống trong môi trường phong phú, có bạn và có thứ để khám phá, làm tốt hơn nhiều so với những con ở chuồng thí nghiệm thông thường. Chúng vẫn thích thú cả khi không còn phần thưởng.\n\nNguyên tắc này còn giúp cứu người. Ở Tanzania, người ta dạy chuột túi khổng lồ rằng tiếng tách nghĩa là có thức ăn, rồi dạy rằng mùi TNT sẽ mang lại tiếng tách. Sau chín tháng đến một năm, chúng đi dò bãi mìn. Một con tên Magawa đã tìm ra 71 quả mìn ở Campuchia và được tặng huy chương.\n\nNhân tiện, chuột túi khổng lồ thuộc một họ khác với chuột trong thành phố và trong phòng thí nghiệm.",
-      "deep_dive": "Điều gì diễn ra khi con chuột đứng ở ngã rẽ, nhìn trái, nhìn phải rồi ngập ngừng? Edward Tolman coi trọng khoảnh khắc nhỏ ấy. Với nhiều đồng nghiệp của ông, con chuột giống như tổng đài điện thoại: kích thích đi vào, phản ứng đi ra. Tolman lại ví bộ não với phòng bản đồ, nơi tin tức gửi đến được ghép thành bức tranh về môi trường xung quanh.\n\nBài báo năm 1948 của ông tập hợp các bằng chứng. Trong một thử nghiệm, chuột đã học một lối đi vòng đến thức ăn. Rồi lối ấy bị chặn, và nhiều lối mới tỏa ra từ điểm xuất phát. Khoảng một phần ba số chuột, nhiều hơn ở mọi lối khác, chọn lối hướng về phía có thức ăn, dù chưa từng đi qua. Tolman cho rằng đó là nhờ tấm bản đồ trong đầu. Nhưng theo một bài tổng quan năm 2026, những người làm lại thử nghiệm này hiếm khi thấy kết quả ấy.\n\nBản đồ mới là một phần câu chuyện. Năm 2011, một nhóm ở Chicago thả con chuột tự do vào khu vực có bạn cùng chuồng đang bị kẹt trong ống nhỏ. Sau vài buổi, con tự do tìm ra cách mở cửa, và nó làm việc đó có chủ ý và nhanh nhẹn. Ống trống thì nó mặc kệ. Khi có thêm một hộp đựng sô-cô-la, nó mở cả hai và thường chia phần. Các tác giả nói đến sự giúp đỡ xuất phát từ điều gì đó giống lòng đồng cảm. Còn lúc ấy con chuột cảm thấy bao nhiêu thì không thể đọc chắc chắn từ hành vi.\n\nTrò chơi là một người thầy khác. Trong nghiên cứu năm 2019 ở Berlin, chuột đổi vai giữa trốn và tìm. Khi trốn, chúng im lặng và chuộng những chiếc hộp không trong suốt. Khi tìm, chúng lục ở những chỗ từng có người trốn.\n\nCuối cùng, môi trường sống cũng quan trọng. Trong nghiên cứu lái xe, con nào cũng được huấn luyện, nhưng những con có chỗ ở phong phú học chắc hơn. Dấu vết hormone trong phân thay đổi theo quá trình tập luyện ở cả hai nhóm, theo hướng mà các nhà nghiên cứu cho là liên quan đến sức bật tinh thần.\n\nNhững phát hiện này có mặt trái. Nếu chuột học tốt hơn ở nơi thú vị, thì phần lớn những gì ta biết về \"con chuột\" lại đến từ những con lớn lên ở nơi rất tẻ nhạt."
+      "deep_dive": "Điều gì diễn ra khi con chuột đứng ở ngã rẽ, nhìn trái, nhìn phải rồi ngập ngừng? Edward Tolman coi trọng khoảnh khắc nhỏ ấy. Với nhiều đồng nghiệp của ông, con chuột giống như tổng đài điện thoại: kích thích đi vào, phản ứng đi ra. Tolman lại ví bộ não với phòng bản đồ, nơi tin tức gửi đến được ghép thành bức tranh về môi trường xung quanh.\n\nBài báo năm 1948 của ông tập hợp các bằng chứng. Trong một thử nghiệm, chuột đã học một lối đi vòng đến thức ăn. Rồi lối ấy bị chặn, và nhiều lối mới tỏa ra từ điểm xuất phát. Khoảng một phần ba số chuột, nhiều hơn ở mọi lối khác, chọn lối hướng về phía có thức ăn, dù chưa từng đi qua. Tolman cho rằng đó là nhờ tấm bản đồ trong đầu. Nhưng theo một bài tổng quan năm 2026, những người làm lại thử nghiệm này hiếm khi thấy kết quả ấy.\n\nBản đồ chỉ là một phần của câu chuyện. Năm 2011, một nhóm ở Chicago thả con chuột tự do vào khu vực có bạn cùng chuồng đang bị kẹt trong ống nhỏ. Sau vài buổi, con tự do tìm ra cách mở cửa, và nó làm việc đó có chủ ý và nhanh nhẹn. Ống trống thì nó mặc kệ. Khi có thêm một hộp đựng sô-cô-la, nó mở cả hai và thường chia phần. Các tác giả nói đến sự giúp đỡ xuất phát từ điều gì đó giống lòng đồng cảm. Còn lúc ấy con chuột cảm thấy bao nhiêu thì không thể đọc chắc chắn từ hành vi.\n\nTrò chơi là một người thầy khác. Trong nghiên cứu năm 2019 ở Berlin, chuột đổi vai giữa trốn và tìm. Khi trốn, chúng im lặng và chuộng những chiếc hộp không trong suốt. Khi tìm, chúng lục ở những chỗ từng có người trốn.\n\nCuối cùng, môi trường sống cũng quan trọng. Trong nghiên cứu lái xe, con nào cũng được huấn luyện, nhưng những con có chỗ ở phong phú học chắc hơn. Dấu vết hormone trong phân thay đổi theo quá trình tập luyện ở cả hai nhóm, theo hướng mà các nhà nghiên cứu cho là liên quan đến sức bật tinh thần.\n\nNhững phát hiện này có mặt trái. Nếu chuột học tốt hơn ở nơi thú vị, thì phần lớn những gì ta biết về “con chuột” lại đến từ những con lớn lên ở nơi rất tẻ nhạt."
     }
   },
   "didYouKnow": {
@@ -141,27 +141,27 @@
     },
     {
       "question": {
-        "en": "Which rats learned to drive best?",
-        "vi": "Những con chuột nào học lái giỏi nhất?"
+        "en": "How did a rat make its car roll?",
+        "vi": "Chuột làm cho xe lăn bánh bằng cách nào?"
       },
       "choices": [
         {
-          "en": "Rats that slept all day",
-          "vi": "Những con ngủ cả ngày"
+          "en": "It squeaked very loudly",
+          "vi": "Kêu chít chít thật to"
         },
         {
-          "en": "Rats in an empty cage",
-          "vi": "Những con sống trong chuồng trống trơn"
+          "en": "It touched a metal bar",
+          "vi": "Chạm vào thanh kim loại"
         },
         {
-          "en": "Rats with lots to explore",
-          "vi": "Những con có nhiều thứ khám phá"
+          "en": "It ran inside a wheel",
+          "vi": "Chạy trong một cái vòng"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "Climbing and exploring seem to be good for learning.",
-        "vi": "Leo trèo và khám phá dường như giúp học tốt hơn."
+        "en": "The bars were at the front of the car. The rats found out by trying.",
+        "vi": "Các thanh ấy ở phía trước xe. Chuột thử đủ kiểu rồi tự tìm ra."
       }
     }
   ],

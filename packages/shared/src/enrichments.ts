@@ -148,7 +148,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       deepQ: "Hoàn lưu và dòng khí dạt xuống giải thích lực nâng thế nào?",
       open: ["Sách giáo khoa nên dạy lực nâng thế nào để tránh hiểu lầm về hai luồng khí gặp lại cùng lúc?", "Khi gặp gió giật, lực nâng thay đổi liên tục. Đôi cánh mềm của chim điều khiển nó ra sao?", "Pin hiện nay hạn chế khả năng bay lên cao của máy bay điện thế nào?"],
       kidsTry: tryAtHome("Cánh giấy trước gió", ["Một dải giấy", "Hơi thở của bạn"], ["Cầm một đầu ngắn ngay dưới môi, để dải giấy cong và rủ xuống.", "Thổi nhẹ qua mặt trên. Đầu giấy đang rủ sẽ nâng lên."]),
-      explorerTry: tryAtHome("Thìa bị kéo dưới vòi nước", ["Một thìa kim loại", "Dòng nước vòi nhẹ"], ["Cầm lỏng đầu thìa.", "Đưa mặt cong vào dòng nước và cảm nhận thìa bị kéo về phía nước."]),
+      explorerTry: tryAtHome("Thìa bị kéo dưới vòi nước", ["Một thìa kim loại", "Dòng nước chảy nhẹ từ vòi"], ["Cầm lỏng đầu thìa.", "Đưa mặt cong vào dòng nước và cảm nhận thìa bị kéo về phía nước."]),
     },
   }),
   "time-near-black-holes": pack({
@@ -298,7 +298,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       explorerQ: "Tun là gì, và nó chịu được những điều kiện khắc nghiệt nào?",
       adultQ: "Trạng thái sống khô và các protein bảo vệ giúp gấu nước ra sao?",
       deepQ: "Các thí nghiệm phơi gấu nước ngoài quỹ đạo thật sự cho thấy điều gì?",
-      open: ["Phân tử nào bảo vệ DNA khi gấu nước bị khô và bị bức xạ?", "Ngoài tự nhiên, một cái tun sống được bao lâu?", "Protein của gấu nước có giúp bảo quản vaccine mà không cần giữ lạnh không?"],
+      open: ["Phân tử nào bảo vệ DNA khi gấu nước bị khô và bị bức xạ?", "Ngoài tự nhiên, một cái tun sống được bao lâu?", "Protein của gấu nước có giúp bảo quản vắc xin mà không cần giữ lạnh không?"],
       kidsTry: tryAtHome("Nho khô gặp nước", ["Một quả nho khô", "Một cốc nước"], ["Quan sát quả nho khô.", "Ngâm nó vào nước. Quả nho căng lại, giống gấu nước khi gặp nước."]),
       explorerTry: tryAtHome("Muối và đường làm khô trái cây", ["Lát táo", "Muối hoặc đường"], ["Để một lát táo ngoài không khí.", "Phủ muối hoặc đường lên một lát khác và xem nước thoát ra khỏi miếng táo."]),
     },
@@ -459,7 +459,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     vocabulary: [
       vocab("rem", "REM sleep", "giấc ngủ REM", "A sleep stage with rapid eye movements, when vivid dreams are common.", "Giai đoạn ngủ mà mắt chuyển động nhanh, cũng là lúc hay có những giấc mơ sống động."),
       vocab("memory", "memory", "ký ức", "Dreams may help the brain sort and store the day's experiences.", "Giấc mơ có thể giúp não sắp xếp và lưu lại những trải nghiệm trong ngày."),
-      vocab("neuron", "neuron", "nơ-ron", "A nerve cell that carries signals in the brain.", "Tế bào thần kinh mang tín hiệu trong não."),
+      vocab("neuron", "neuron", "neuron", "A nerve cell that carries signals in the brain.", "Tế bào thần kinh mang tín hiệu trong não."),
     ],
     myth: {
       en: { myth: "Dreams happen only for a split second when you wake.", reality: "Dreams unfold during sleep, especially REM, and can last many minutes." },
@@ -495,22 +495,22 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
   }),
   "vaccines-train-immunity": pack({
     vocabulary: [
-      vocab("vaccine", "vaccine", "vaccine", "A safe preview that trains immune memory.", "Bản xem trước an toàn, giúp hệ miễn dịch tập ghi nhớ."),
+      vocab("vaccine", "vaccine", "vắc xin", "A safe preview that trains immune memory.", "Bản xem trước an toàn, giúp hệ miễn dịch tập ghi nhớ."),
       vocab("antibody", "antibody", "kháng thể", "A protein that can recognize and help stop a germ.", "Protein nhận ra mầm bệnh và giúp chặn nó lại."),
       vocab("immune-memory", "immune memory", "trí nhớ miễn dịch", "The immune system's ability to respond faster the second time.", "Khả năng phản ứng nhanh hơn của hệ miễn dịch khi gặp lại mầm bệnh."),
     ],
     myth: {
       en: { myth: "A vaccine gives you the full disease so you can fight it.", reality: "Vaccines use a harmless piece, a weakened germ, or instructions for a harmless piece. They train memory without causing the full illness." },
-      vi: { myth: "Vaccine làm ta mắc bệnh thật để cơ thể tự chống lại.", reality: "Vaccine dùng một mảnh vô hại, mầm bệnh đã làm yếu, hoặc bản hướng dẫn tạo ra mảnh vô hại. Chúng giúp cơ thể ghi nhớ mà không gây ra cả trận bệnh." },
+      vi: { myth: "Vắc xin làm ta mắc bệnh thật để cơ thể tự chống lại.", reality: "Vắc xin dùng một mảnh vô hại, mầm bệnh đã làm yếu, hoặc bản hướng dẫn tạo ra mảnh vô hại. Chúng giúp cơ thể ghi nhớ mà không gây ra cả trận bệnh." },
     },
     prediction: {
       en: { question: "What does a vaccine show the immune system?", choices: ["A safe preview of a germ", "A small bag of sugar", "Nothing but vitamins"], correctIndex: 0, explanation: "The preview lets the body build memory before a real infection." },
-      vi: { question: "Vaccine cho hệ miễn dịch xem gì?", choices: ["Bản xem trước của mầm bệnh", "Một túi đường nho nhỏ", "Vitamin và chỉ vitamin thôi"], correctIndex: 0, explanation: "Bản xem trước ấy an toàn. Nó giúp cơ thể ghi nhớ trước khi gặp mầm bệnh thật." },
+      vi: { question: "Vắc xin cho hệ miễn dịch xem gì?", choices: ["Bản xem trước của mầm bệnh", "Một túi đường nho nhỏ", "Vitamin và chỉ vitamin thôi"], correctIndex: 0, explanation: "Bản xem trước ấy an toàn. Nó giúp cơ thể ghi nhớ trước khi gặp mầm bệnh thật." },
     },
     relatedSlugs: ["why-we-dream", "octopus-rna-and-color", "pho-broth-chemistry"],
     prompts: {
       en: ["How is a fire drill like a vaccine?", "What does your body remember after practice?", "Why do some vaccines need more than one dose?"],
-      vi: ["Diễn tập chữa cháy giống vaccine ở điểm nào?", "Sau khi tập, cơ thể nhớ được gì?", "Vì sao một số vaccine phải tiêm hơn một mũi?"],
+      vi: ["Diễn tập chữa cháy giống vắc xin ở điểm nào?", "Sau khi tập, cơ thể nhớ được gì?", "Vì sao một số vắc xin phải tiêm hơn một mũi?"],
     },
     en: {
       kidsQ: "How can a practice drill protect you later?",
@@ -523,10 +523,10 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     },
     vi: {
       kidsQ: "Vì sao một buổi tập lại giúp bảo vệ bạn về sau?",
-      explorerQ: "Sau khi tiêm vaccine, kháng thể và tế bào nhớ làm việc ra sao?",
-      adultQ: "Vì sao vaccine ngừa được bệnh nặng mà không gây bệnh?",
-      deepQ: "Các loại vaccine trình diện kháng nguyên theo những cách nào?",
-      open: ["Với mỗi loại vaccine, trí nhớ miễn dịch kéo dài bao lâu?", "Làm sao cập nhật vaccine nhanh hơn khi virus thay đổi?", "Cách dùng vaccine nào có thể giúp nhiều người hơn không phải tiêm bằng kim?"],
+      explorerQ: "Sau khi tiêm vắc xin, kháng thể và tế bào nhớ làm việc ra sao?",
+      adultQ: "Vì sao vắc xin ngừa được bệnh nặng mà không gây bệnh?",
+      deepQ: "Các loại vắc xin trình diện kháng nguyên theo những cách nào?",
+      open: ["Với mỗi loại vắc xin, trí nhớ miễn dịch kéo dài bao lâu?", "Làm sao cập nhật vắc xin nhanh hơn khi virus thay đổi?", "Cách dùng vắc xin nào có thể giúp nhiều người hơn không phải tiêm bằng kim?"],
       kidsTry: tryAtHome("Tập làm món ăn theo công thức", ["Một công thức đơn giản, không cần nấu", "Một người lớn cùng làm"], ["Cùng người lớn làm món đó một lần.", "Hôm khác làm lại. Bạn có thấy mình nhớ các bước nhanh hơn không?"]),
       explorerTry: tryAtHome("Ổ khóa và chìa bằng giấy", ["Giấy", "Kéo an toàn cho trẻ em"], ["Cắt hình một chiếc chìa và một lỗ khóa vừa khớp với nó.", "Thử một chiếc chìa sai. Kháng thể cũng hơi giống thế: hình phải khớp nhau."]),
     },

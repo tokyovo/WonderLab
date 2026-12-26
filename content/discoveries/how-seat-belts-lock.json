@@ -1,0 +1,198 @@
+{
+  "slug": "how-seat-belts-lock",
+  "category": "science",
+  "color": "forest",
+  "icon": "🔒",
+  "title": {
+    "en": "How Do Seat Belts Lock?",
+    "vi": "Dây an toàn khóa lại bằng cách nào?"
+  },
+  "hook": {
+    "en": "A small weight that swings can lock your seat belt before you even notice!",
+    "vi": "Một vật nặng nhỏ đung đưa có thể khóa dây an toàn trước cả khi bạn kịp nhận ra!"
+  },
+  "search": {
+    "en": [
+      "car safety",
+      "belt",
+      "car crash",
+      "buckle up",
+      "child seat",
+      "braking"
+    ],
+    "vi": [
+      "an toàn trên xe",
+      "đai an toàn",
+      "ô tô",
+      "thắt dây",
+      "ghế trẻ em",
+      "phanh gấp"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of two belt reels with teeth. On the left a red ball hangs straight and the belt moves. On the right it swings and a bar blocks the reel",
+      "vi": "Hình vẽ hai cuộn dây an toàn có răng. Bên trái quả cầu đỏ treo thẳng, dây kéo được. Bên phải quả cầu lắc sang và thanh chặn khóa cuộn dây"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In 1959 a car company brought out today's kind of seat belt. What did it do with the idea?",
+      "vi": "Năm 1959, một hãng ô tô đưa ra loại dây an toàn ngày nay. Hãng làm gì với ý tưởng ấy?"
+    },
+    "choices": [
+      {
+        "en": "It kept it secret for years",
+        "vi": "Giữ bí mật suốt nhiều năm"
+      },
+      {
+        "en": "It sold it only to the police",
+        "vi": "Chỉ bán cho xe của cảnh sát"
+      },
+      {
+        "en": "It let others use it for free",
+        "vi": "Cho các hãng khác dùng miễn phí"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "All other carmakers were allowed to build the belt too, without paying.",
+      "vi": "Mọi hãng ô tô khác đều được làm loại dây ấy mà không phải trả tiền."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Click! The seat belt is on. You can still lean forward, because the belt comes along.\n\nBut when the car brakes hard, the belt holds you tight. How does it know?\n\nThe belt is rolled up on a reel. It has teeth, like a saw. Next to it hangs a weight. When the car brakes, the weight swings forward and pushes a little bar between the teeth. Clack! The reel cannot turn anymore.\n\nAfter that the weight swings back, and the belt is free again.\n\nSo buckle up, even for a very short ride!",
+      "explorer": "Imagine you are standing on a bus and it brakes. You tip forward, although nobody pushed you. Your body simply keeps going at the old speed. This is called inertia.\n\nThe seat belt uses the same thing. In many cars a small weight hangs beside the belt reel, like a pendulum. If the car brakes sharply, the weight also wants to keep going and swings forward. In doing so it moves a bar that catches in the teeth of the reel. Now no more belt comes out.\n\nMany reels have a second lock too. It notices when the belt itself is pulled out very fast. If you pull gently to buckle up, nothing happens.\n\nThe belt has to sit in the right place: across the middle of the shoulder, not on the neck, and low over the hips, not on the tummy. If you are still too small for that, you need a child seat or a booster.",
+      "adult": "In a crash the car stops, but the people inside do not. Without a belt they go on at the old speed until they hit the steering wheel, the windshield, or the seat in front. The belt ties them to the car, so that they slow down together with it while the front end crumples.\n\nBelts are older than one might think. In the 19th century the Englishman George Cayley used one in a glider, and in 1903 Gustave-Désiré Leveau received a French patent for a car belt. The breakthrough came with Nils Bohlin, who had worked on ejection seats for pilots. For the Swedish carmaker Volvo he developed a belt that holds the chest and hips and can be buckled with one hand. An earlier belt with three points existed, so it was not even certain that he would get a patent. His went into cars in 1959, and the company let all other makers use the design free of charge.\n\nAccording to the American insurance institute IIHS, belts lower the risk of death for people in the front seats of cars by 45 percent. For the United States, the estimate is more than 450,000 lives saved between 1968 and 2019.\n\nEven so, many people had to be persuaded. In Germany, according to the patent office there, the share of those who buckled up rose from about 60 to over 90 percent only when a fine was introduced in 1984.",
+      "deep_dive": "The modern belt has to do two opposite things. In everyday life it should give way so that you can reach the glove compartment. In an emergency it must hold within a fraction of a second. The solution is a reel with a spring and a lock.\n\nThe spring rolls up the belt and keeps it lightly against the body. The lock usually responds to two signals. One is the motion of the car: a pendulum leaves its resting position when the car brakes hard or tips over, and lifts a pawl into the toothed wheel. The other is the motion of the strap: if it is pulled out abruptly, a clutch that reacts to fast turning grips. No electricity is needed for either.\n\nIn a severe crash even a locked belt has some slack. Many cars therefore have a pretensioner. The same sensors that fire the airbags light a small charge, whose gas drives a piston and pulls the belt tight.\n\nThen comes the opposite step. If a body is stopped from 50 kilometers an hour over half a meter, the average force is about twenty times its own weight. To keep the ribs from being overloaded, a load limiter lets a little belt out again once the pull becomes too strong. Stretching the braking distance by a few centimeters makes the peak smaller.\n\nThe strap lies where the skeleton is strong: on the shoulder, the ribs, and the pelvis. If it lies on the belly instead, it can injure the organs there. This is why children need a raised seat until the belt fits, for some not until the age of twelve.\n\nPeople who do not buckle up endanger others as well. According to a study quoted by the IIHS, the risk of death for a belted driver in a frontal crash more than doubles if the person behind is not wearing a belt, because that person is thrown against the front seat."
+    },
+    "vi": {
+      "kids": "Tách! Dây an toàn đã cài xong. Bạn vẫn ngả người về phía trước được, vì dây kéo ra theo.\n\nNhưng khi xe phanh gấp, dây giữ chặt lấy bạn. Làm sao nó biết nhỉ?\n\nDây được cuốn trên một cuộn tròn. Cuộn ấy có răng, giống như lưỡi cưa. Bên cạnh treo một vật nặng nhỏ. Khi xe phanh, vật nặng lắc về phía trước và đẩy một thanh nhỏ vào giữa các răng. Cạch! Cuộn dây không quay được nữa.\n\nSau đó vật nặng lắc về chỗ cũ, và dây lại kéo ra được.\n\nVì vậy hãy thắt dây, dù chỉ đi một quãng rất ngắn nhé!",
+      "explorer": "Hãy tưởng tượng bạn đang đứng trên xe buýt thì xe phanh. Bạn chúi về phía trước, dù chẳng ai đẩy. Cơ thể bạn chỉ đơn giản là tiếp tục đi với tốc độ cũ. Hiện tượng này gọi là quán tính.\n\nDây an toàn dùng chính điều đó. Trong nhiều ô tô, một vật nặng nhỏ treo cạnh cuộn dây, giống như con lắc. Nếu xe phanh gấp, vật nặng cũng muốn đi tiếp nên lắc về phía trước. Khi đó nó đẩy một thanh chặn móc vào răng của cuộn dây. Thế là dây không ra thêm được nữa.\n\nNhiều cuộn dây còn có khóa thứ hai. Khóa này nhận ra khi chính sợi dây bị kéo ra rất nhanh. Nếu bạn kéo nhẹ nhàng để cài thì không sao cả.\n\nDây phải nằm đúng chỗ: vắt qua giữa vai chứ không lên cổ, và nằm thấp ngang hông chứ không đè lên bụng. Nếu bạn còn quá nhỏ để dây nằm như vậy, bạn cần ghế trẻ em hoặc ghế nâng.",
+      "adult": "Khi va chạm, chiếc xe dừng lại, nhưng người trong xe thì không. Không có dây, họ tiếp tục lao đi với tốc độ cũ cho đến khi đập vào vô lăng, kính chắn gió hay ghế trước. Dây an toàn buộc họ vào chiếc xe, để họ chậm lại cùng với nó trong lúc đầu xe bẹp dần.\n\nDây an toàn có từ lâu hơn ta tưởng. Vào thế kỷ 19, George Cayley người Anh đã dùng nó trên tàu lượn, và năm 1903, Gustave-Désiré Leveau được cấp bằng sáng chế ở Pháp cho dây an toàn trên ô tô. Bước đột phá đến từ Nils Bohlin, người từng nghiên cứu ghế phóng cho phi công. Ông phát triển cho hãng xe Thụy Điển Volvo loại dây giữ được cả ngực lẫn hông và cài được bằng một tay. Trước đó đã có một loại dây ba điểm, nên không chắc ông có được cấp bằng sáng chế hay không. Dây của ông được lắp vào ô tô từ năm 1959, và hãng cho mọi nhà sản xuất khác dùng thiết kế này miễn phí.\n\nTheo IIHS, viện nghiên cứu của ngành bảo hiểm Mỹ, dây an toàn giảm 45 phần trăm nguy cơ tử vong cho người ngồi ghế trước của ô tô con. Riêng ở Mỹ, ước tính hơn 450.000 người đã được cứu sống từ năm 1968 đến 2019.\n\nDù vậy, nhiều người vẫn phải được thuyết phục. Ở Đức, theo cơ quan sáng chế nước này, tỉ lệ người thắt dây chỉ tăng từ khoảng 60 lên hơn 90 phần trăm khi có quy định phạt tiền vào năm 1984.",
+      "deep_dive": "Dây an toàn hiện đại phải làm hai việc trái ngược nhau. Hằng ngày, nó phải nới ra để bạn với tới được ngăn đựng đồ. Khi khẩn cấp, nó phải giữ chặt trong tích tắc. Giải pháp là một cuộn dây có lò xo và khóa.\n\nLò xo cuốn dây lại và giữ nó áp nhẹ vào người. Khóa thường phản ứng với hai tín hiệu. Một là chuyển động của xe: con lắc rời khỏi vị trí nghỉ khi xe phanh gấp hoặc bị lật, và nâng một chốt chặn vào bánh răng. Hai là chuyển động của chính sợi dây: nếu dây bị giật ra đột ngột, một bộ li hợp phản ứng với chuyển động quay nhanh sẽ bám lại. Cả hai đều không cần đến điện.\n\nTrong va chạm nặng, ngay cả dây đã khóa vẫn còn hơi chùng. Vì vậy nhiều ô tô có bộ căng dây. Chính những cảm biến kích hoạt túi khí sẽ đốt một lượng nhỏ thuốc nổ, khí sinh ra đẩy pít-tông và kéo căng dây.\n\nRồi đến bước ngược lại. Nếu một cơ thể bị hãm lại từ tốc độ 50 kilômét một giờ trên quãng đường nửa mét, lực trung bình gấp khoảng hai mươi lần trọng lượng của nó. Để xương sườn không bị quá tải, bộ giới hạn lực nhả thêm một chút dây khi lực kéo trở nên quá mạnh. Quãng đường hãm dài thêm vài xentimét sẽ làm lực lớn nhất giảm xuống.\n\nDây nằm ở những nơi bộ xương chắc khỏe: vai, xương sườn và xương chậu. Nếu nằm trên bụng, nó có thể làm tổn thương các cơ quan ở đó. Vì vậy trẻ em cần ngồi ghế nâng cho đến khi dây vừa người, có em đến tận mười hai tuổi.\n\nNgười không thắt dây còn gây nguy hiểm cho người khác. Theo một nghiên cứu được IIHS dẫn lại, trong vụ đâm trực diện, nguy cơ tử vong của người lái có thắt dây tăng hơn gấp đôi nếu người ngồi phía sau không thắt, vì người đó bị hất vào ghế trước."
+    }
+  },
+  "didYouKnow": {
+    "en": "The company that brought out today's kind of seat belt in 1959 let all other carmakers use it for free!",
+    "vi": "Hãng đưa ra loại dây an toàn ngày nay vào năm 1959 đã cho mọi hãng ô tô khác dùng miễn phí!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "seat belt",
+        "vi": "dây an toàn"
+      },
+      "meaning": {
+        "en": "A strong strap that holds you in your seat.",
+        "vi": "Sợi đai chắc chắn giữ bạn trên ghế."
+      }
+    },
+    {
+      "term": {
+        "en": "reel",
+        "vi": "cuộn dây"
+      },
+      "meaning": {
+        "en": "A round thing that a strap is rolled up on.",
+        "vi": "Vật tròn dùng để cuốn dây lên."
+      }
+    },
+    {
+      "term": {
+        "en": "to swing",
+        "vi": "lắc"
+      },
+      "meaning": {
+        "en": "To move to one side and back while hanging.",
+        "vi": "Đưa qua đưa lại trong khi đang treo."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the little bar do when the car brakes hard?",
+        "vi": "Thanh nhỏ làm gì khi xe phanh gấp?"
+      },
+      "choices": [
+        {
+          "en": "It rings a loud bell",
+          "vi": "Nó rung một cái chuông thật to"
+        },
+        {
+          "en": "It slips between the teeth of the reel",
+          "vi": "Nó chen vào giữa các răng của cuộn dây"
+        },
+        {
+          "en": "It cuts the belt into two equal pieces",
+          "vi": "Nó cắt sợi dây thành hai phần bằng nhau"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Then the reel cannot turn, and the belt holds you.",
+        "vi": "Khi đó cuộn dây không quay được, và dây giữ bạn lại."
+      }
+    },
+    {
+      "question": {
+        "en": "When should you buckle up?",
+        "vi": "Khi nào bạn nên thắt dây an toàn?"
+      },
+      "choices": [
+        {
+          "en": "On every ride, even a short one",
+          "vi": "Mỗi lần đi xe, kể cả quãng ngắn"
+        },
+        {
+          "en": "Only when you ride at night",
+          "vi": "Chỉ khi đi xe vào ban đêm"
+        },
+        {
+          "en": "Only when it rains very hard outside",
+          "vi": "Chỉ khi bên ngoài trời mưa rất to"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "A car may have to brake hard at any time, also close to home.",
+        "vi": "Xe có thể phải phanh gấp bất cứ lúc nào, kể cả khi ở gần nhà."
+      }
+    }
+  ],
+  "related": [
+    "how-airbags-open-in-time",
+    "what-is-inertia",
+    "how-brakes-stop-you",
+    "how-gears-work"
+  ],
+  "sources": [
+    {
+      "title": "Insurance Institute for Highway Safety: Seat belts",
+      "url": "https://www.iihs.org/topics/seat-belts"
+    },
+    {
+      "title": "Insurance Institute for Highway Safety: Child safety",
+      "url": "https://www.iihs.org/topics/child-safety"
+    },
+    {
+      "title": "Lemelson-MIT: Nils Bohlin",
+      "url": "https://lemelson.mit.edu/resources/nils-bohlin"
+    },
+    {
+      "title": "German Patent and Trade Mark Office: Three-point safety belt",
+      "url": "https://www.dpma.de/english/our_office/publications/milestones/inventionsthatmadehistory/safetybelt/index.html"
+    },
+    {
+      "title": "Swedish Intellectual Property Office: Life-saving invention",
+      "url": "https://prv.se/en/patents/the-advanced-patent-guide/examples-of-what-patents-cost/examples-of-patents/life-saving-invention"
+    },
+    {
+      "title": "Wikipedia: Seat belt",
+      "url": "https://en.wikipedia.org/wiki/Seat_belt"
+    }
+  ]
+}

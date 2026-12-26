@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "Which lid can never fall through its own hole, whichever way you turn it?",
-      "vi": "Nắp nào không bao giờ rơi lọt qua hố của nó, dù xoay kiểu gì?"
+      "en": "A British coin has seven curved sides. You measure its width in every direction. What do you find?",
+      "vi": "Có một đồng xu của Anh với bảy cạnh cong. Bạn đo bề rộng của nó theo mọi hướng. Kết quả thế nào?"
     },
     "choices": [
       {
-        "en": "A square one",
-        "vi": "Nắp hình vuông"
+        "en": "It is widest from corner to corner",
+        "vi": "Rộng nhất khi đo từ góc sang góc"
       },
       {
-        "en": "A round one",
-        "vi": "Nắp hình tròn"
+        "en": "It is equally wide every way",
+        "vi": "Hướng nào cũng rộng như nhau"
       },
       {
-        "en": "A long rectangle",
-        "vi": "Nắp hình chữ nhật dài"
+        "en": "It has seven different widths",
+        "vi": "Bảy hướng, bảy số khác nhau"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "A circle is equally wide in every direction. A square hole is wider from corner to corner, so a square lid can slip in.",
-      "vi": "Hình tròn rộng bằng nhau theo mọi hướng. Hố vuông thì rộng hơn theo đường chéo, nên nắp vuông có thể lọt xuống."
+      "en": "In this, the 50 pence coin is just like a circle. A round lid is equally wide every way too, so it cannot slip into its hole.",
+      "vi": "Về điểm này, đồng 50 xu giống hệt hình tròn. Nắp tròn cũng rộng như nhau theo mọi hướng, nên không lọt xuống hố của nó được."
     }
   },
   "body": {
@@ -69,9 +69,9 @@
     },
     "vi": {
       "kids": "Dưới lòng đường có nhiều đường ống và đường hầm. Các cô chú công nhân leo xuống đó qua một cái hố. Người ta đậy hố bằng một chiếc nắp rất nặng, và ở nhiều thành phố, chiếc nắp ấy hình tròn.\n\nVì sao lại tròn? Nắp vuông có thể bị xoay nghiêng rồi lọt xuống chính cái hố của nó. Tõm! Nắp tròn thì không thể. Xoay kiểu gì nó cũng rộng hơn miệng hố.\n\nNắp tròn còn dễ di chuyển nữa. Công nhân có thể lăn nó như lăn bánh xe!\n\nBạn nhớ tránh xa hố đang mở nhé. Chỉ những người thợ được huấn luyện mới nên đến gần.",
-      "explorer": "Lấy một hình vuông và đo từ cạnh này sang cạnh kia. Rồi đo từ góc này sang góc đối diện. Đường thứ hai dài hơn hẳn. Đó chính là rắc rối của nắp vuông. Dựng nó lên, xoay theo đường chéo của miệng hố, và nó có thể rơi tọt xuống.\n\nHình tròn không có góc. Theo hướng nào nó cũng rộng bằng nhau. Trong miệng hố có một gờ nhỏ khiến lỗ hẹp hơn nắp một chút, nên nắp tròn không bao giờ lọt qua được.\n\nCòn nhiều lí do hay khác. Nắp tròn xoay hướng nào cũng khớp. Nó tốn ít kim loại hơn nắp vuông có cùng bề rộng. Nó lại có thể nặng hơn 90 kilôgam, nên lăn đi dễ hơn khiêng nhiều.\n\nDù vậy, không phải nơi nào cũng chọn hình tròn. Ở Anh, hầu hết nắp hố loại này là hình vuông hoặc hình chữ nhật!",
-      "adult": "Vào những năm 1990, Microsoft nổi tiếng vì hay hỏi người đi xin việc câu này: vì sao nắp cống lại tròn? Công ty không chờ một đáp án đúng duy nhất. Họ muốn xem người ta suy nghĩ ra sao, và quả thật có nhiều câu trả lời hợp lí.\n\nCâu trả lời nổi tiếng nhất là vì an toàn. Đường chéo của hình vuông dài hơn cạnh khoảng 41 phần trăm, nên nắp vuông xoay đúng chiều có thể rơi xuống hố. Hình tròn thì rộng như nhau theo mọi hướng. Nằm trên một gờ hẹp hơn một chút, nó không thể rơi, dù người ta có lóng ngóng đến đâu.\n\nNhững lí do khác thì rất thực tế. Phần giếng bên dưới thường là ống tròn, vì hình này chịu lực ép của đất xung quanh rất tốt. Nắp tròn không cần căn cho khớp góc, tốn ít kim loại hơn nắp vuông cùng bề rộng, và một người thợ có thể lăn nó đi dù không tài nào nhấc nổi. Nắp cống ở New York nặng khoảng 90 đến 136 kilôgam.\n\nNhưng như thế không có nghĩa hình tròn là lựa chọn duy nhất. Nắp cống ở Anh gần như luôn là hình vuông hoặc hình chữ nhật. Nếu gờ đủ rộng hoặc có bản lề, những loại nắp ấy vẫn an toàn. Thành phố Nashua ở Mỹ thậm chí từng dùng nắp hình tam giác, chỉ theo hướng nước chảy bên dưới.",
-      "deep_dive": "Có phải chỉ hình tròn mới không lọt qua được hố của chính nó? Thật bất ngờ, câu trả lời là không. Hãy vẽ một tam giác đều. Từ mỗi đỉnh, vẽ một cung tròn nối hai đỉnh còn lại. Bạn được một hình tam giác phồng, đo theo hướng nào cũng rộng như nhau. Nó được gọi là tam giác Reuleaux, theo tên một kĩ sư Đức ở thế kỉ 19, dù Leonhard Euler đã nghiên cứu những hình như thế từ trước đó rất lâu.\n\nCác nhà toán học gọi chúng là đường cong có bề rộng không đổi, và có vô số hình như vậy. Chúng có chung một tính chất kì lạ, được Joseph-Émile Barbier chứng minh vào năm 1860. Nếu hai hình có cùng bề rộng thì chu vi của chúng cũng bằng nhau, và bằng số pi nhân với bề rộng. Chỉ có diện tích là khác. Hình tròn có diện tích lớn nhất, còn tam giác Reuleaux nhỏ nhất, kém khoảng một phần mười.\n\nVậy là một chiếc nắp hình tam giác phồng vẫn an toàn, lại còn tiết kiệm được chút kim loại. Vì sao ta hầu như không thấy chúng? Hình tròn dễ chế tạo hơn nhiều và đặt góc nào cũng vừa, còn tam giác phồng thì phải xoay cho đến khi khớp.\n\nTuy thế, những hình này lại có thể nằm ngay trong túi áo. Đồng 20 xu và 50 xu của Anh có bảy cạnh hơi cong. Máy có thể đo bề rộng của chúng dù đồng xu lăn vào theo hướng nào, và chúng cũng ít bị kẹt hơn.\n\nBạn còn có thể đặt một tấm ván lên những con lăn có hình dạng này, và tấm ván sẽ trượt đi thăng bằng, không hề nhấp nhô. Nhưng dùng chúng làm bánh xe thì hỏng bét. Phần đỉnh luôn giữ nguyên độ cao, còn phần tâm lại nhấp nhô lên xuống, nên trục xe sẽ rung lắc.\n\nCó một nơi mà ngay cả nắp tròn và nặng cũng chưa đủ an toàn. Luồng khí chạy dưới gầm xe đua hiện đại có thể hút bật nắp cống khỏi mặt đường. Trước mỗi cuộc đua trên đường phố, người ta phải hàn hoặc khóa chặt các nắp cống lại."
+      "explorer": "Lấy một hình vuông và đo từ cạnh này sang cạnh kia. Rồi đo từ góc này sang góc đối diện. Đường thứ hai dài hơn hẳn. Đó chính là rắc rối của nắp vuông. Dựng nó lên, xoay theo đường chéo của miệng hố, và nó có thể rơi tọt xuống.\n\nHình tròn không có góc. Theo hướng nào nó cũng rộng bằng nhau. Trong miệng hố có một gờ nhỏ khiến lỗ hẹp hơn nắp một chút, nên nắp tròn không bao giờ lọt qua được.\n\nCòn nhiều lý do hay khác. Nắp tròn xoay hướng nào cũng khớp. Nó tốn ít kim loại hơn nắp vuông có cùng bề rộng. Nó lại có thể nặng hơn 90 kilôgam, nên lăn đi dễ hơn khiêng nhiều.\n\nDù vậy, không phải nơi nào cũng chọn hình tròn. Ở Anh, hầu hết nắp hố loại này là hình vuông hoặc hình chữ nhật!",
+      "adult": "Vào những năm 1990, Microsoft nổi tiếng vì hay hỏi người đi xin việc câu này: vì sao nắp cống lại tròn? Công ty không chờ một đáp án đúng duy nhất. Họ muốn xem người ta suy nghĩ ra sao, và quả thật có nhiều câu trả lời hợp lý.\n\nCâu trả lời nổi tiếng nhất là vì an toàn. Đường chéo của hình vuông dài hơn cạnh khoảng 41 phần trăm, nên nắp vuông xoay đúng chiều có thể rơi xuống hố. Hình tròn thì rộng như nhau theo mọi hướng. Nằm trên một gờ hẹp hơn một chút, nó không thể rơi, dù người ta có lóng ngóng đến đâu.\n\nNhững lý do khác thì rất thực tế. Phần giếng bên dưới thường là ống tròn, vì hình này chịu lực ép của đất xung quanh rất tốt. Nắp tròn không cần căn cho khớp góc, tốn ít kim loại hơn nắp vuông cùng bề rộng, và một người thợ có thể lăn nó đi dù không tài nào nhấc nổi. Nắp cống ở New York nặng khoảng 90 đến 136 kilôgam.\n\nNhưng như thế không có nghĩa hình tròn là lựa chọn duy nhất. Nắp cống ở Anh gần như luôn là hình vuông hoặc hình chữ nhật. Nếu gờ đủ rộng hoặc có bản lề, những loại nắp ấy vẫn an toàn. Thành phố Nashua ở Mỹ thậm chí từng dùng nắp hình tam giác, chỉ theo hướng nước chảy bên dưới.",
+      "deep_dive": "Có phải chỉ hình tròn mới không lọt qua được hố của chính nó? Thật bất ngờ, câu trả lời là không. Hãy vẽ một tam giác đều. Từ mỗi đỉnh, vẽ một cung tròn nối hai đỉnh còn lại. Bạn được một hình tam giác phồng, đo theo hướng nào cũng rộng như nhau. Nó được gọi là tam giác Reuleaux, theo tên một kỹ sư Đức ở thế kỷ 19, dù Leonhard Euler đã nghiên cứu những hình như thế từ trước đó rất lâu.\n\nCác nhà toán học gọi chúng là đường cong có bề rộng không đổi, và có vô số hình như vậy. Chúng có chung một tính chất kỳ lạ, được Joseph-Émile Barbier chứng minh vào năm 1860. Nếu hai hình có cùng bề rộng thì chu vi của chúng cũng bằng nhau, và bằng số pi nhân với bề rộng. Chỉ có diện tích là khác. Hình tròn có diện tích lớn nhất, còn tam giác Reuleaux nhỏ nhất, kém khoảng một phần mười.\n\nVậy là một chiếc nắp hình tam giác phồng vẫn an toàn, lại còn tiết kiệm được chút kim loại. Vì sao ta hầu như không thấy chúng? Hình tròn dễ chế tạo hơn nhiều và đặt góc nào cũng vừa, còn tam giác phồng thì phải xoay cho đến khi khớp.\n\nTuy thế, những hình này lại có thể nằm ngay trong túi áo. Đồng 20 xu và 50 xu của Anh có bảy cạnh hơi cong. Máy có thể đo bề rộng của chúng dù đồng xu lăn vào theo hướng nào, và chúng cũng ít bị kẹt hơn.\n\nBạn còn có thể đặt một tấm ván lên những con lăn có hình dạng này, và tấm ván sẽ trượt đi thăng bằng, không hề nhấp nhô. Nhưng dùng chúng làm bánh xe thì hỏng bét. Phần đỉnh luôn giữ nguyên độ cao, còn phần tâm lại nhấp nhô lên xuống, nên trục xe sẽ rung lắc.\n\nCó một nơi mà ngay cả nắp tròn và nặng cũng chưa đủ an toàn. Luồng khí chạy dưới gầm xe đua hiện đại có thể hút bật nắp cống khỏi mặt đường. Trước mỗi cuộc đua trên đường phố, người ta phải hàn hoặc khóa chặt các nắp cống lại."
     }
   },
   "didYouKnow": {

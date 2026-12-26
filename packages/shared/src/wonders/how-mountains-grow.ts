@@ -21,7 +21,7 @@ export const howMountainsGrow = defineWonder({
         { name: t("Land pushed up each year", "Mỗi năm đất được nâng lên"), icon: "⬆️", unit: "mm", min: 0, max: 10, step: 1, start: 1 },
         { name: t("Rock worn away each year", "Mỗi năm đá bị bào mòn"), icon: "🌧️", unit: "mm", min: 0, max: 10, step: 1, start: 3 },
       ],
-      // One millimetre a year is 1,000 metres in a million years.
+      // One millimeter a year is 1,000 meters in a million years.
       formula: { kind: "sum", base: 0, factors: [1000, -1000] },
       output: { name: t("Height change in a million years", "Độ cao thay đổi sau một triệu năm"), unit: "m", digits: 0 },
       bands: [

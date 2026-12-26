@@ -1,0 +1,208 @@
+{
+  "slug": "how-joints-move",
+  "category": "human_body",
+  "color": "space",
+  "icon": "🦴",
+  "title": {
+    "en": "How your joints move",
+    "vi": "Khớp của bạn cử động thế nào?"
+  },
+  "hook": {
+    "en": "Bones are stiff as sticks. So how can you squat, throw and dance?",
+    "vi": "Xương cứng như que gỗ. Vậy sao bạn ngồi xổm, ném bóng và nhảy múa được?"
+  },
+  "search": {
+    "en": [
+      "knee",
+      "elbow",
+      "shoulder",
+      "bones",
+      "knuckles",
+      "cartilage",
+      "sprain"
+    ],
+    "vi": [
+      "đầu gối",
+      "khuỷu tay",
+      "vai",
+      "bộ xương",
+      "bẻ ngón tay",
+      "sụn",
+      "bong gân"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of two joints. On the left a round bone end sits in a socket, on the right two bones meet like a hinge. Blue cartilage covers the ends.",
+      "vi": "Hình vẽ hai khớp xương. Bên trái, đầu xương tròn nằm trong một hốc, bên phải, hai xương gặp nhau như bản lề. Lớp sụn xanh bọc các đầu xương."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Some people pull their fingers and it goes crack. What makes the sound?",
+      "vi": "Có người kéo ngón tay nghe rắc một tiếng. Tiếng ấy từ đâu ra?"
+    },
+    "choices": [
+      {
+        "en": "A gas bubble in the joint",
+        "vi": "Bong bóng khí trong khớp"
+      },
+      {
+        "en": "Two bones banging together",
+        "vi": "Hai đầu xương va vào nhau"
+      },
+      {
+        "en": "A tiny bone that breaks each time",
+        "vi": "Một mẩu xương tí hon bị gãy"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "There is a slippery fluid in the joint. When you pull, a bubble forms in it.",
+      "vi": "Trong khớp có chất dịch trơn. Khi bị kéo, một bong bóng hiện ra trong đó."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Bend your arm. Now stretch it. The place where it bends is a joint. There, two bones meet.\n\nYour elbow works like a door. It opens and closes. Your shoulder works like a ball in a bowl. It can go round and round. Try it!\n\nThe ends of the bones are smooth and rubbery. Between them is a slippery juice. So the bones glide and do not scrape.\n\nStrong bands hold everything together. And who does the pulling? Your muscles!",
+      "explorer": "Wherever two bones meet, there is a joint. You have hundreds of them. Some hardly move at all, like the seams in your skull. Others are made for moving.\n\nThe elbow and knee are hinges: they open and close. The shoulder and hip are ball joints: a round head sits in a hollow and can turn in almost every direction.\n\nThe bone ends are covered with cartilage, which is smooth and a little springy. The space between is filled with a fluid that feels like egg white. Tough bands, the ligaments, tie the bones together.\n\nIf you twist your ankle, a ligament can be overstretched or torn. That is a sprain. Tell an adult. If you cannot walk on it, or it hurts more and more, a doctor should look at it. If you heard a crack, or the foot looks crooked, goes numb, blue or cold, it is an emergency.",
+      "adult": "Engineers envy joints. In a healthy hip or knee, two cartilage surfaces slide past each other with a friction coefficient of as little as 0.001, even under high pressure. According to a review from 2016, no material made by humans can match that. Water bound to large molecules at the surface seems to play a big part, but the details are still being studied.\n\nThe price is slow repair. Cartilage has no blood vessels and no nerves. It gets its food from the fluid around it. That is why small damage often goes unnoticed and hardly heals.\n\nDoes running wear out your knees? For healthy people who run for fun, a recent review says no. Moderate running seemed better for the knees than sitting around, and only very high amounts were linked with more trouble.\n\nAnd what about cracking your knuckles? The American doctor Donald Unger cracked those of his left hand for more than fifty years, and never the right. In the end neither hand had arthritis. One man proves little. But a study of 215 people did not find more arthritis among those who cracked, either. If a joint hurts, swells or gets stuck, though, a doctor should look at it.",
+      "deep_dive": "The crack of a knuckle has kept researchers busy since the middle of the last century. The fluid in the joint contains dissolved gas. When you pull the finger, the bones resist at first, then they suddenly spring apart. The pressure drops, and a gas-filled cavity forms, as when you open a bottle of soda.\n\nBut what exactly makes the noise? For decades people said: the bubble as it collapses. In 2015 a team in Canada filmed ten finger joints with a fast magnetic resonance scanner. The cavity appeared at the moment of the crack, and it was still there afterward. So the forming is to blame, they said, not the collapsing. In 2018 two other researchers did the sums. In their model, a partial collapse is enough for the typical sound, and a small bubble remains. That would fit the pictures too, because the scanner took only about three images per second, while the crack is over much sooner. The question is still open.\n\nAfterward you have to wait. It takes about twenty minutes until the gas has dissolved again and the same joint can crack once more.\n\nJoints of this kind are old. They appeared about 400 million years ago, in the first fish with jaws. A bite needs a hinge. Later, animals with legs walked on such joints, and birds fly with them.\n\nMost joints are also a compromise. The shoulder can do almost everything, but its socket is shallow, so it slips out more easily than others. The hip sits deep and firm, but it moves less. Every joint is a deal between freedom and safety. Muscles, ligaments and a sense that constantly reports the position of your limbs to your brain keep that deal in balance while you simply walk to school."
+    },
+    "vi": {
+      "kids": "Bạn gập tay lại đi. Giờ duỗi ra. Chỗ gập được ấy là một khớp. Ở đó, hai cái xương gặp nhau.\n\nKhuỷu tay hoạt động như cánh cửa, mở ra rồi đóng lại. Vai thì như quả bóng nằm trong cái bát, xoay tròn được. Thử xem nào!\n\nĐầu xương nhẵn và hơi giống cao su. Ở giữa có chất dịch trơn tuột. Nhờ vậy xương trượt êm mà không cọ rít vào nhau.\n\nNhững dải dây chắc giữ mọi thứ lại với nhau. Thế ai kéo xương chuyển động? Cơ bắp của bạn đấy!",
+      "explorer": "Chỗ nào có hai xương gặp nhau, chỗ đó có khớp. Bạn có tới hàng trăm khớp. Có những khớp gần như không nhúc nhích, như các đường nối trên hộp sọ. Những khớp khác thì sinh ra để cử động.\n\nKhuỷu tay và đầu gối là khớp bản lề: chúng mở ra, đóng lại. Vai và hông là khớp cầu: một đầu tròn nằm trong cái hốc và xoay được gần như mọi hướng.\n\nĐầu xương được bọc sụn, nhẵn và hơi đàn hồi. Khoảng trống ở giữa chứa một chất dịch sền sệt như lòng trắng trứng. Những dải rất dai, gọi là dây chằng, buộc các xương lại với nhau.\n\nNếu bạn bị trẹo cổ chân, một dây chằng có thể bị giãn quá mức hoặc bị rách. Đó là bong gân. Hãy nói với người lớn. Nếu bạn không đi được, hoặc càng lúc càng đau, bạn cần được bác sĩ khám. Nếu lúc bị thương nghe tiếng rắc, hoặc bàn chân trông lệch hẳn, bị tê, tím hay lạnh thì phải đi cấp cứu.",
+      "adult": "Các kỹ sư phải ghen tị với khớp xương. Trong khớp hông hay khớp gối khỏe mạnh, hai mặt sụn trượt qua nhau với hệ số ma sát chỉ chừng 0,001, ngay cả khi chịu áp lực lớn. Theo một bài tổng quan năm 2016, chưa vật liệu nào do con người làm ra sánh được. Nước bám vào những phân tử lớn trên bề mặt có vẻ đóng vai trò quan trọng, nhưng chi tiết thì vẫn đang được nghiên cứu.\n\nCái giá phải trả là sửa chữa chậm. Sụn không có mạch máu và không có dây thần kinh. Nó nhận chất dinh dưỡng từ chất dịch xung quanh. Vì thế tổn thương nhỏ thường không ai hay biết và khó lành.\n\nChạy bộ có làm mòn đầu gối không? Với người khỏe mạnh chạy cho vui, một bài tổng quan gần đây nói là không. Chạy vừa phải có vẻ còn tốt cho gối hơn là ngồi một chỗ, chỉ khi chạy rất nhiều mới thấy liên quan đến nhiều rắc rối hơn.\n\nCòn bẻ khớp ngón tay thì sao? Bác sĩ người Mỹ Donald Unger bẻ ngón tay trái suốt hơn năm mươi năm mà không bao giờ bẻ tay phải. Rốt cuộc chẳng tay nào bị viêm khớp. Một người thì chưa chứng minh được gì nhiều. Nhưng một nghiên cứu trên 215 người cũng không thấy ai hay bẻ tay thì bị viêm khớp nhiều hơn. Dù vậy, nếu khớp đau, sưng hoặc bị kẹt, bạn nên đi khám.",
+      "deep_dive": "Tiếng rắc của ngón tay khiến các nhà nghiên cứu bận rộn từ giữa thế kỷ trước. Chất dịch trong khớp có khí hòa tan. Khi bạn kéo ngón tay, lúc đầu hai xương chống lại, rồi đột nhiên bật xa nhau. Áp suất tụt xuống và một khoang chứa khí hình thành, giống như khi mở chai nước ngọt có ga.\n\nNhưng chính xác thì cái gì gây ra tiếng động? Suốt nhiều thập kỷ, người ta nói: do bong bóng xẹp xuống. Năm 2015, một nhóm ở Canada quay phim mười khớp ngón tay bằng máy cộng hưởng từ chụp nhanh. Khoang khí xuất hiện đúng lúc có tiếng rắc, và sau đó vẫn còn nguyên. Vậy thủ phạm là lúc bong bóng hình thành chứ không phải lúc nó xẹp, họ nói. Năm 2018, hai nhà nghiên cứu khác ngồi tính toán. Trong mô hình của họ, bong bóng chỉ cần xẹp một phần là đủ tạo ra âm thanh quen thuộc, và một bong bóng nhỏ vẫn ở lại. Điều đó cũng hợp với những hình đã chụp, vì máy chỉ chụp khoảng ba hình mỗi giây, trong khi tiếng rắc qua nhanh hơn nhiều. Câu hỏi vẫn còn bỏ ngỏ.\n\nSau đó bạn phải chờ. Mất khoảng hai mươi phút để khí hòa tan trở lại và khớp ấy kêu được lần nữa.\n\nLoại khớp này đã có từ rất lâu. Chúng xuất hiện khoảng 400 triệu năm trước, ở những loài cá đầu tiên có hàm. Muốn cắn thì phải có bản lề. Về sau, những con vật có chân bước đi trên những khớp như thế, còn chim thì bay nhờ chúng.\n\nPhần lớn khớp cũng là một sự thỏa hiệp. Vai làm được gần như mọi động tác, nhưng hốc khớp của nó nông nên dễ bị trật hơn các khớp khác. Hông nằm sâu và chắc, nhưng cử động ít hơn. Khớp nào cũng là cuộc mặc cả giữa tự do và an toàn. Giữ cho cuộc mặc cả ấy cân bằng là cơ bắp, dây chằng và một giác quan luôn báo cho não biết tay chân đang ở đâu. Còn bạn thì chỉ đơn giản là đi bộ đến trường."
+    }
+  },
+  "didYouKnow": {
+    "en": "The juice in your joints feels a bit like egg white.",
+    "vi": "Chất dịch trong khớp của bạn sền sệt như lòng trắng trứng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "joint",
+        "vi": "khớp"
+      },
+      "meaning": {
+        "en": "The place where two bones meet.",
+        "vi": "Chỗ hai cái xương gặp nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "cartilage",
+        "vi": "sụn"
+      },
+      "meaning": {
+        "en": "The smooth, rubbery cover on the ends of bones.",
+        "vi": "Lớp bọc nhẵn, hơi giống cao su ở đầu xương."
+      }
+    },
+    {
+      "term": {
+        "en": "ligament",
+        "vi": "dây chằng"
+      },
+      "meaning": {
+        "en": "A tough band that ties two bones together.",
+        "vi": "Dải dây dai chắc buộc hai xương lại với nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does your elbow work like?",
+        "vi": "Khuỷu tay của bạn hoạt động giống cái gì?"
+      },
+      "choices": [
+        {
+          "en": "A wheel on a bicycle",
+          "vi": "Bánh xe đạp"
+        },
+        {
+          "en": "A door that opens and closes",
+          "vi": "Cánh cửa mở ra đóng lại"
+        },
+        {
+          "en": "A spring in your mattress",
+          "vi": "Lò xo trong nệm giường"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It is a hinge joint, just like your knee.",
+        "vi": "Nó là khớp bản lề, giống như đầu gối."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the juice in a joint feel like?",
+        "vi": "Chất dịch trong khớp giống thứ gì?"
+      },
+      "choices": [
+        {
+          "en": "Dry sand",
+          "vi": "Cát khô"
+        },
+        {
+          "en": "Thick glue that holds the bones",
+          "vi": "Keo đặc dính chặt hai xương"
+        },
+        {
+          "en": "Egg white",
+          "vi": "Lòng trắng trứng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It helps the bones glide.",
+        "vi": "Nó giúp xương trượt êm."
+      }
+    }
+  ],
+  "related": [
+    "why-bones-are-alive",
+    "how-tendons-pull",
+    "why-muscles-get-sore",
+    "why-funny-bones-tingle"
+  ],
+  "sources": [
+    {
+      "title": "Cleveland Clinic: Joints",
+      "url": "https://my.clevelandclinic.org/health/body/25137-joints"
+    },
+    {
+      "title": "Nemours KidsHealth: Bones, muscles and joints",
+      "url": "https://kidshealth.org/en/kids/bones.html"
+    },
+    {
+      "title": "NHS: Sprains and strains",
+      "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+    },
+    {
+      "title": "Kawchuk and others 2015: Filming the crack",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549/"
+    },
+    {
+      "title": "Chandran Suja and Barakat 2018: The sound",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876406/"
+    },
+    {
+      "title": "Jahn and others 2016: How cartilage slides",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27420572/"
+    },
+    {
+      "title": "Running and knees, a review (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13453297/"
+    },
+    {
+      "title": "Wikipedia: Cracking joints",
+      "url": "https://en.wikipedia.org/wiki/Cracking_joints"
+    }
+  ]
+}

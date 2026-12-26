@@ -1,0 +1,210 @@
+{
+  "slug": "how-weather-is-forecast",
+  "category": "nature",
+  "color": "sky",
+  "icon": "📡",
+  "title": {
+    "en": "How is the weather forecast?",
+    "vi": "Người ta dự báo thời tiết như thế nào?"
+  },
+  "hook": {
+    "en": "People love to laugh at the forecast. But how often is it right?",
+    "vi": "Nhiều người hay trêu bản tin thời tiết. Nhưng mười lần thì nó đúng mấy lần?"
+  },
+  "search": {
+    "en": [
+      "weather report",
+      "meteorologist",
+      "satellite",
+      "weather balloon",
+      "rain tomorrow",
+      "butterfly effect"
+    ],
+    "vi": [
+      "bản tin thời tiết",
+      "khí tượng",
+      "vệ tinh",
+      "bóng thám không",
+      "mưa ngày mai",
+      "máy tính",
+      "hiệu ứng cánh bướm"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A white weather balloon rises into a blue sky with a small red parachute hanging below it",
+      "vi": "Quả bóng thám không màu trắng bay lên trời xanh, bên dưới treo một chiếc dù đỏ nhỏ"
+    },
+    "credit": "NASA/Carla Thomas",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/AFRC2018-0287-337"
+  },
+  "guess": {
+    "question": {
+      "en": "The forecast says what the weather will be in five days. How often is it right?",
+      "vi": "Bản tin nói trước thời tiết của năm ngày sau. Mười lần thì đúng mấy lần?"
+    },
+    "choices": [
+      {
+        "en": "Never, it is only a guess",
+        "vi": "Không bao giờ, toàn đoán mò"
+      },
+      {
+        "en": "About 9 times out of 10",
+        "vi": "Khoảng 9 trên 10 lần"
+      },
+      {
+        "en": "Always, down to the last raindrop",
+        "vi": "Luôn luôn, đúng từng giọt mưa"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The American weather agency NOAA says so. For ten days ahead, it is right only about half the time.",
+      "vi": "Cơ quan NOAA của Mỹ cho biết như vậy. Còn trước mười ngày thì chỉ đúng khoảng một nửa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "How can anyone know today if it will rain tomorrow?\n\nFirst, people measure. Balloons carry small devices high into the sky. Satellites look down at the clouds from space. On the ground, stations measure warmth, wind and rain.\n\nThen very fast computers calculate how the air will move. People who know the weather well check the result.\n\nDoes it work? For five days ahead, the forecast is right about 9 times out of 10. For ten days ahead, it is right only about half the time.",
+      "explorer": "At the same moment, twice a day, balloons go up at around a thousand places on Earth. Below each one hangs a little box. It measures temperature, moisture and air pressure and radios the numbers down. The balloon climbs up to 40 kilometers high. There the air is so thin that the balloon swells up and bursts. Its job is done.\n\nSatellites help as well. Some always hang over the same place and film the clouds. Others circle the Earth from pole to pole and see every place twice a day.\n\nAll these numbers go into a weather model. That is a computer program that treats the air like a huge puzzle of boxes. It calculates how warmth, wind and water move from box to box, step by step into the future.\n\nBut little mistakes grow with every step. That is why the forecast for tomorrow is better than the one for next week.",
+      "adult": "More than a hundred years ago, Lewis Fry Richardson wanted to calculate the weather like the path of a planet. During the First World War, Richardson drove for an ambulance unit in France. In between, the calculation took shape, by hand: how did the air change over Europe on May 20, 1910, within six hours? The work took at least six weeks, and the result was nonsense. The air pressure was supposed to shoot up enormously. In reality, it had hardly changed.\n\nYet Richardson published everything in 1922, including the failure. The idea was right. Only the computer was missing. In 1950, an early electronic computer called ENIAC made the first computer forecasts. It needed almost 24 hours to calculate the weather of the next 24 hours. Later research showed that with a small correction of the starting data, Richardson's own result would have been quite good.\n\nToday, artificial intelligence is changing the work once more. Since February 2025, the European weather center has run an AI system every day alongside its classic model. The AI has learned from the weather of the past. It is about ten times faster and uses about a thousand times less energy. In Vietnam, too, AI helps to find the position and strength of storms. Still, rain at one exact place remains hard to predict.",
+      "deep_dive": "In 1961, Edward Lorenz wanted to look at one computer run again. To save time, Lorenz started in the middle and typed in a number from the printout: 0.506. Then it was time for a cup of coffee. An hour later, the computer had calculated about two months of weather. At first the new curve followed the old one. Then it moved away, a little at first, then more and more. In the end, it was completely different weather.\n\nThe computer was not broken. In its memory, the number had been 0.506127. The printout had been shortened. This tiny difference was enough. Later Lorenz asked whether the flap of a butterfly's wings could set off a tornado. The picture became famous. It does not mean that butterflies make storms. It means that we can never know the state of the air exactly enough.\n\nFrom this follows a limit. According to today's understanding, the weather of a single day can be forecast for about two weeks at most, even with a perfect model. Weather centers deal with this honestly. They do not calculate the future once but many times, each time with slightly changed starting values. If all the runs agree, the forecast is fairly certain. If they drift apart, it is not.\n\nStatements about whole seasons are something else. No one can say today whether it will rain on a certain day in three months. But whether the season will be warmer or drier than usual can sometimes be estimated, for example when El Niño has warmed the Pacific."
+    },
+    "vi": {
+      "kids": "Làm sao hôm nay đã biết ngày mai có mưa hay không?\n\nTrước hết, người ta đo. Những quả bóng mang thiết bị nhỏ bay lên rất cao. Vệ tinh từ vũ trụ nhìn xuống mây. Dưới mặt đất, các trạm đo độ nóng, gió và mưa.\n\nRồi những máy tính rất nhanh tính xem không khí sẽ chuyển động ra sao. Những người am hiểu thời tiết kiểm tra lại kết quả.\n\nCó đúng không nhỉ? Dự báo trước năm ngày thì đúng khoảng 9 trên 10 lần. Dự báo trước mười ngày thì chỉ đúng khoảng một nửa.",
+      "explorer": "Mỗi ngày hai lần, vào cùng một lúc, bóng thám không được thả lên từ khoảng một nghìn nơi trên Trái Đất. Dưới mỗi quả bóng treo một chiếc hộp nhỏ. Nó đo nhiệt độ, độ ẩm và áp suất rồi gửi số liệu xuống bằng sóng vô tuyến. Bóng có thể lên cao tới 40 kilômét. Ở đó không khí loãng đến mức quả bóng phồng to rồi vỡ. Thế là xong nhiệm vụ.\n\nVệ tinh cũng giúp sức. Có vệ tinh luôn đứng yên trên một chỗ và quay phim mây. Có vệ tinh bay vòng qua hai cực và nhìn thấy mỗi nơi hai lần một ngày.\n\nTất cả số liệu ấy được đưa vào mô hình thời tiết. Đó là chương trình máy tính coi bầu không khí như một bộ xếp hình khổng lồ gồm nhiều ô. Nó tính xem hơi nóng, gió và nước đi từ ô này sang ô khác thế nào, từng bước một về phía tương lai.\n\nNhưng qua mỗi bước, sai số nhỏ lại lớn thêm. Vì thế dự báo cho ngày mai tốt hơn dự báo cho tuần sau.",
+      "adult": "Hơn một trăm năm trước, Lewis Fry Richardson muốn tính thời tiết như người ta tính đường đi của hành tinh. Trong Thế chiến thứ nhất, ông phục vụ trong một đội xe cứu thương ở Pháp. Những lúc rảnh, ông ngồi tính bằng tay: trong sáu giờ của ngày 20 tháng 5 năm 1910, không khí trên bầu trời châu Âu đã thay đổi ra sao? Việc ấy mất ít nhất sáu tuần, mà kết quả thì vô lý. Theo phép tính, áp suất không khí phải tăng vọt. Thật ra nó hầu như không đổi.\n\nDù vậy, năm 1922 ông vẫn công bố tất cả, kể cả thất bại. Ý tưởng thì đúng. Chỉ thiếu máy tính. Năm 1950, một máy tính điện tử đời đầu tên là ENIAC làm ra những dự báo bằng máy đầu tiên. Nó cần gần 24 giờ để tính thời tiết của 24 giờ tiếp theo. Nghiên cứu về sau cho thấy, chỉ cần chỉnh lại số liệu ban đầu một chút thì kết quả của Richardson đã khá đúng.\n\nNgày nay, trí tuệ nhân tạo lại làm công việc này thay đổi. Từ tháng 2 năm 2025, trung tâm dự báo của châu Âu chạy một hệ thống AI hằng ngày bên cạnh mô hình truyền thống. AI học từ thời tiết trong quá khứ. Nó nhanh hơn khoảng mười lần và tốn ít năng lượng hơn khoảng một nghìn lần. Ở Việt Nam, AI cũng giúp nhận ra vị trí và cường độ của bão. Nhưng đoán đúng mưa ở một nơi cụ thể thì vẫn khó.",
+      "deep_dive": "Năm 1961, Edward Lorenz muốn xem lại một lần chạy máy tính. Để đỡ mất thời gian, ông bắt đầu từ giữa chừng và gõ vào một con số lấy từ bản in: 0,506. Rồi ông đi uống cà phê. Một giờ sau, máy đã tính xong khoảng hai tháng thời tiết. Lúc đầu, đường mới đi theo đường cũ. Rồi nó tách ra, mới đầu một chút, sau càng lúc càng nhiều. Cuối cùng, đó là một kiểu thời tiết hoàn toàn khác.\n\nMáy tính không hỏng. Trong bộ nhớ của nó, con số là 0,506127. Bản in đã viết gọn lại. Chỉ chừng ấy khác biệt là đủ. Về sau, Lorenz đặt câu hỏi liệu một con bướm vỗ cánh có thể gây ra vòi rồng hay không. Hình ảnh ấy trở nên nổi tiếng. Nó không có nghĩa là bướm tạo ra bão. Nó có nghĩa là ta không bao giờ biết được trạng thái của không khí đủ chính xác.\n\nTừ đó có một giới hạn. Theo hiểu biết hiện nay, thời tiết của một ngày cụ thể chỉ dự báo được trước nhiều nhất khoảng hai tuần, kể cả khi mô hình hoàn hảo. Các trung tâm thời tiết xử lý chuyện này rất thẳng thắn. Họ không tính tương lai một lần mà tính nhiều lần, mỗi lần thay đổi số liệu ban đầu một chút. Nếu các lần tính đều giống nhau, dự báo khá chắc chắn. Nếu chúng tản ra nhiều hướng thì không chắc.\n\nNói về cả một mùa lại là chuyện khác. Không ai biết được ba tháng nữa, vào một ngày nhất định, trời có mưa hay không. Nhưng đôi khi người ta ước tính được mùa đó sẽ ấm hơn hay khô hơn bình thường, chẳng hạn khi El Niño làm Thái Bình Dương nóng lên."
+    }
+  },
+  "didYouKnow": {
+    "en": "Weather balloons can climb 40 kilometers high or more. Up there they swell so much that they burst!",
+    "vi": "Bóng thám không có thể lên cao 40 kilômét hoặc hơn. Ở trên đó, chúng phồng to đến mức vỡ tung!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "forecast",
+        "vi": "dự báo"
+      },
+      "meaning": {
+        "en": "Saying what will probably happen later.",
+        "vi": "Nói trước điều có lẽ sẽ xảy ra."
+      }
+    },
+    {
+      "term": {
+        "en": "satellite",
+        "vi": "vệ tinh"
+      },
+      "meaning": {
+        "en": "A device that circles the Earth in space.",
+        "vi": "Thiết bị bay quanh Trái Đất trong vũ trụ."
+      }
+    },
+    {
+      "term": {
+        "en": "weather model",
+        "vi": "mô hình thời tiết"
+      },
+      "meaning": {
+        "en": "A computer program that calculates how the air will move.",
+        "vi": "Chương trình máy tính tính xem không khí sẽ chuyển động ra sao."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What looks down at the clouds from space?",
+        "vi": "Thứ gì nhìn xuống mây từ vũ trụ?"
+      },
+      "choices": [
+        {
+          "en": "Weather roosters",
+          "vi": "Gà trống báo thời tiết"
+        },
+        {
+          "en": "Very tall ladders",
+          "vi": "Những cái thang rất cao"
+        },
+        {
+          "en": "Satellites",
+          "vi": "Vệ tinh"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They send pictures and measurements down to the Earth.",
+        "vi": "Chúng gửi hình ảnh và số đo về Trái Đất."
+      }
+    },
+    {
+      "question": {
+        "en": "Which forecast is more often right?",
+        "vi": "Dự báo nào hay đúng hơn?"
+      },
+      "choices": [
+        {
+          "en": "The one for five days ahead",
+          "vi": "Dự báo trước năm ngày"
+        },
+        {
+          "en": "The one for ten days ahead",
+          "vi": "Dự báo trước mười ngày"
+        },
+        {
+          "en": "The one for next year",
+          "vi": "Dự báo cho năm sau"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The further ahead people look, the more small mistakes grow.",
+        "vi": "Nhìn càng xa về phía trước, những sai số nhỏ càng lớn lên."
+      }
+    }
+  ],
+  "related": [
+    "what-is-the-jet-stream",
+    "what-is-el-nino",
+    "how-hurricanes-get-names",
+    "how-rain-forms"
+  ],
+  "sources": [
+    {
+      "title": "NOAA NESDIS: How reliable are weather forecasts?",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/weather-forecasting/how-reliable-are-weather-forecasts"
+    },
+    {
+      "title": "arXiv: AI and physics-based weather forecasting, a comparative study (2026)",
+      "url": "https://arxiv.org/abs/2606.02508"
+    },
+    {
+      "title": "ECMWF: AI forecasts become operational (February 2025)",
+      "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational"
+    },
+    {
+      "title": "Nhân Dân: Nâng cao năng lực ứng phó thiên tai",
+      "url": "https://nhandan.vn/nang-cao-nang-luc-ung-pho-thien-tai-post956725.html"
+    },
+    {
+      "title": "Wikipedia: Lewis Fry Richardson",
+      "url": "https://en.wikipedia.org/wiki/Lewis_Fry_Richardson"
+    },
+    {
+      "title": "Wikipedia: Numerical weather prediction",
+      "url": "https://en.wikipedia.org/wiki/Numerical_weather_prediction"
+    },
+    {
+      "title": "Wikipedia: Butterfly effect",
+      "url": "https://en.wikipedia.org/wiki/Butterfly_effect"
+    },
+    {
+      "title": "Wikipedia: Weather balloon",
+      "url": "https://en.wikipedia.org/wiki/Weather_balloon"
+    }
+  ]
+}

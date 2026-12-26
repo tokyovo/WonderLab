@@ -1,0 +1,204 @@
+{
+  "slug": "why-things-fall-together",
+  "category": "science",
+  "color": "ember",
+  "icon": "🏀",
+  "title": {
+    "en": "The Secret of Falling Things",
+    "vi": "Bí mật của những vật rơi"
+  },
+  "hook": {
+    "en": "Throw one ball and drop another. The ground has a surprise for you.",
+    "vi": "Ném một quả bóng và buông rơi một quả khác. Mặt đất có điều bất ngờ cho bạn."
+  },
+  "search": {
+    "en": [
+      "gravity",
+      "drop",
+      "throw",
+      "feather",
+      "Galileo",
+      "heavy and light",
+      "Tower of Pisa"
+    ],
+    "vi": [
+      "trọng lực",
+      "rơi tự do",
+      "ném bóng",
+      "lông chim",
+      "Galileo",
+      "nặng và nhẹ",
+      "tháp nghiêng Pisa"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a red ball falls straight down and a blue ball flies sideways off a table. Dotted lines show them at the same height at each moment",
+      "vi": "Hình vẽ: quả bóng đỏ rơi thẳng xuống, quả bóng xanh bay ngang khỏi mặt bàn. Đường chấm cho thấy lúc nào chúng cũng ở cùng độ cao"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Almost all the air was pumped out of a huge room. Then a bowling ball and a feather were dropped. What happened?",
+      "vi": "Người ta hút gần hết không khí khỏi một căn phòng khổng lồ, rồi thả quả bóng bowling và chiếc lông chim. Chuyện gì xảy ra?"
+    },
+    "choices": [
+      {
+        "en": "They fell side by side",
+        "vi": "Chúng rơi song song bên nhau"
+      },
+      {
+        "en": "The bowling ball landed first",
+        "vi": "Quả bóng chạm đất trước"
+      },
+      {
+        "en": "The feather hung in the air",
+        "vi": "Chiếc lông lơ lửng giữa phòng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Earth pulls everything down in the same way. Only the air holds a feather back, and here there was almost none.",
+      "vi": "Trái Đất kéo mọi vật rơi xuống như nhau. Chỉ có không khí giữ chiếc lông lại, mà ở đây gần như chẳng còn không khí."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Drop a ball. Plop! It falls because Earth pulls it down. That pull is called gravity.\n\nNow throw a ball straight ahead. It flies far away. But the whole time, it is also falling! It falls just as quickly as the ball you dropped. On flat ground, both go plop together.\n\nWhat about a big stone and a small stone? They also land at almost the same time.\n\nA feather is slower. It is so light and fluffy that the air holds it back.",
+      "explorer": "Think of a ball rolling off a table. It has two jobs at once: it moves forward, and it falls. The surprise is that one job does not disturb the other. A ball that shoots off the table and a ball that simply drops from the edge reach the floor together.\n\nTry it with two coins on the edge of a table. Flick one away and nudge the other so that it just drops. Then listen. Do you hear one click or two?\n\nWeight makes less difference than people think, too. In a book from 1586, Simon Stevin tells how two lead balls were dropped from about nine meters in the Dutch city of Delft. One was ten times heavier. They landed together.\n\nSo why does a feather float down so slowly? Air gets in its way. In a huge NASA chamber in Ohio, almost all the air was pumped out. There, a bowling ball and a feather fell side by side.",
+      "adult": "Two things about falling go against our instincts. The first is that moving sideways does not delay a fall. A ball thrown exactly level and a ball let go at the same height hit level ground together. Universities show this with a device that launches one ball and releases the other at the same instant.\n\nThe second is that weight hardly matters. Aristotle thought that heavy things fall faster in proportion to their weight. In a book of 1586, Simon Stevin described a simple test from Delft: two lead balls, one ten times heavier, were dropped about nine meters onto a wooden platform, and they struck it together.\n\nThe famous story that Galileo did the same from the Leaning Tower of Pisa comes from a biography by his pupil. Galileo himself never mentioned it, and most historians doubt it. What he did leave was a lovely piece of reasoning. Tie a light stone to a heavy one. If light stones were slower, the light one should hold the heavy one back. Yet together they are heavier, so they should fall faster. Both cannot be true.\n\nAir spoils the picture. It slows a feather almost at once, and even a skydiver stops speeding up at around 190 kilometers an hour. That is why a coin and a sheet of paper do not land together, while a coin and a stone nearly do.",
+      "deep_dive": "Galileo's great book of 1638 treats a thrown object as two motions in one: a steady one forward and a speeding-up one downward. Together they draw a curve called a parabola. In the first half second something falls about 1.2 meters, and after a full second almost 5 meters, whether or not it is also flying forward.\n\nWhy does weight cancel out? Gravity pulls twice as hard on twice the mass. But twice the mass is also twice as hard to get moving. The two effects balance exactly. Isaac Newton tested this with pendulums made of different materials and found no difference in their swing.\n\nFor Newton the match was simply a fact. For Albert Einstein it was a clue. In 1907 he suggested that inside a closed box you could not tell gravity from steady acceleration. That idea, the equivalence principle, led him to general relativity, in which falling objects just follow the shape of space and time.\n\nBecause so much depends on it, physicists keep testing it. The French satellite MICROSCOPE compared pieces of titanium and platinum as they fell around Earth. The final results, published in 2022, showed no difference down to a few parts in a million billion.\n\nAnd antimatter? In 2023 the ALPHA experiment at CERN let atoms of antihydrogen escape from a magnetic trap. Most left through the bottom, as ordinary atoms would. So antimatter falls down, not up. The measurement is still too rough to say whether it falls at exactly the same rate. The teams at CERN hope to get much closer in the coming years."
+    },
+    "vi": {
+      "kids": "Bạn buông tay thả một quả bóng. Bộp! Nó rơi vì Trái Đất kéo nó xuống. Sức kéo ấy gọi là trọng lực.\n\nGiờ hãy ném một quả bóng thẳng về phía trước. Nó bay ra xa. Nhưng suốt lúc bay, nó cũng đang rơi đấy! Nó rơi nhanh y như quả bóng bạn vừa thả. Trên mặt đất phẳng, cả hai cùng kêu “bộp” một lúc.\n\nThế còn hòn đá to và hòn đá nhỏ? Chúng cũng chạm đất gần như cùng lúc.\n\nChiếc lông chim thì chậm hơn. Nó nhẹ và xốp đến mức bị không khí giữ lại.",
+      "explorer": "Hãy nghĩ đến một quả bóng lăn khỏi mép bàn. Nó làm hai việc cùng lúc: vừa đi tới trước, vừa rơi xuống. Điều bất ngờ là việc này không làm phiền việc kia. Quả bóng lao vụt khỏi bàn và quả bóng chỉ rơi thẳng từ mép bàn sẽ chạm sàn cùng lúc.\n\nBạn thử với hai đồng xu đặt ở mép bàn nhé. Búng một đồng văng ra xa, còn đồng kia chỉ đẩy nhẹ cho nó rơi xuống. Rồi lắng nghe. Bạn nghe thấy một tiếng “keng” hay hai?\n\nSức nặng cũng không quan trọng như nhiều người nghĩ. Trong một cuốn sách năm 1586, Simon Stevin kể chuyện hai quả cầu chì được thả từ độ cao khoảng chín mét ở thành phố Delft, Hà Lan. Một quả nặng gấp mười lần quả kia. Vậy mà chúng rơi xuống cùng lúc.\n\nThế sao chiếc lông chim lại lững lờ rơi chậm vậy? Vì không khí cản đường nó. Trong một căn phòng khổng lồ của NASA ở bang Ohio, người ta hút ra gần hết không khí. Ở đó, quả bóng bowling và chiếc lông chim rơi song song bên nhau.",
+      "adult": "Có hai điều về sự rơi trái hẳn với cảm giác của chúng ta. Điều thứ nhất là chuyển động ngang không làm vật rơi chậm lại. Quả bóng được ném thật ngang và quả bóng được buông ra ở cùng độ cao sẽ chạm mặt đất bằng phẳng cùng lúc. Các trường đại học minh họa điều này bằng một dụng cụ vừa bắn quả này đi, vừa thả quả kia ra đúng khoảnh khắc ấy.\n\nĐiều thứ hai là nặng hay nhẹ gần như không quan trọng. Aristotle cho rằng vật càng nặng thì rơi càng nhanh, theo đúng tỉ lệ với sức nặng. Trong cuốn sách năm 1586, Simon Stevin mô tả một phép thử đơn giản ở Delft: hai quả cầu chì, một quả nặng gấp mười lần quả kia, được thả từ độ cao khoảng chín mét xuống một tấm ván gỗ, và chúng đập xuống cùng lúc.\n\nCâu chuyện nổi tiếng rằng Galileo cũng làm thế từ tháp nghiêng Pisa là do một học trò của ông viết trong cuốn tiểu sử. Bản thân Galileo không hề nhắc đến, và phần lớn nhà sử học nghi ngờ chuyện này. Điều ông thật sự để lại là một lập luận tuyệt đẹp. Hãy buộc hòn đá nhẹ vào hòn đá nặng. Nếu đá nhẹ rơi chậm hơn, nó phải níu hòn đá nặng lại. Nhưng cả hai cộng lại thì nặng hơn, nên phải rơi nhanh hơn. Hai điều đó không thể cùng đúng.\n\nKhông khí làm mọi chuyện rối thêm. Nó hãm chiếc lông chim gần như ngay lập tức, và ngay cả người nhảy dù khi chưa bung dù cũng thôi tăng tốc ở khoảng 190 kilômét mỗi giờ. Vì thế đồng xu và tờ giấy không chạm đất cùng lúc, còn đồng xu và hòn đá thì gần như cùng lúc.",
+      "deep_dive": "Trong cuốn sách lớn năm 1638, Galileo xem đường bay của một vật bị ném là hai chuyển động gộp lại: một chuyển động đều về phía trước và một chuyển động nhanh dần xuống dưới. Cùng nhau, chúng vẽ nên một đường cong gọi là parabol. Trong nửa giây đầu, một vật rơi được khoảng 1,2 mét, sau tròn một giây thì gần 5 mét, dù nó có đang bay về phía trước hay không.\n\nVì sao sức nặng lại không gây ra khác biệt? Vật có khối lượng gấp đôi thì bị trọng lực kéo mạnh gấp đôi. Nhưng khối lượng gấp đôi cũng khó làm cho chuyển động gấp đôi. Hai điều ấy bù trừ nhau vừa khít. Isaac Newton đã kiểm tra bằng những con lắc làm từ nhiều chất liệu khác nhau và không thấy chúng đung đưa khác nhau.\n\nVới Newton, sự trùng khớp ấy đơn giản là một sự thật. Với Albert Einstein, nó là một manh mối. Năm 1907, ông nêu ý tưởng rằng ở trong một chiếc hộp kín, bạn không thể phân biệt trọng lực với sự tăng tốc đều. Ý tưởng đó, gọi là nguyên lý tương đương, đã dẫn ông đến thuyết tương đối rộng, trong đó vật rơi chỉ đơn giản là đi theo hình dạng của không gian và thời gian.\n\nVì có quá nhiều điều dựa vào nguyên lý này, các nhà vật lý vẫn không ngừng kiểm tra nó. Vệ tinh MICROSCOPE của Pháp so sánh những mẩu titan và bạch kim khi chúng rơi vòng quanh Trái Đất. Kết quả cuối cùng, công bố năm 2022, không cho thấy khác biệt nào, chính xác đến vài phần triệu tỉ.\n\nCòn phản vật chất thì sao? Năm 2023, thí nghiệm ALPHA ở CERN để các nguyên tử phản hydrogen thoát ra khỏi một cái bẫy từ. Phần lớn chúng thoát ra ở phía dưới, giống như nguyên tử bình thường. Vậy là phản vật chất rơi xuống chứ không bay lên. Phép đo này còn quá thô để biết nó có rơi nhanh đúng bằng vật chất thường hay không. Các nhóm nghiên cứu ở CERN hy vọng sẽ đo chính xác hơn nhiều trong những năm tới."
+    }
+  },
+  "didYouKnow": {
+    "en": "For a film, a bowling ball and a feather were dropped in a NASA chamber in Ohio. About 30 metric tons of air were pumped out first, and only about 2 grams stayed inside!",
+    "vi": "Để quay phim, người ta thả quả bóng bowling và chiếc lông chim trong một căn phòng của NASA ở Ohio. Trước đó, khoảng 30 tấn không khí được hút ra, chỉ còn chừng 2 gam!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "trọng lực"
+      },
+      "meaning": {
+        "en": "The pull that makes things fall toward the ground",
+        "vi": "Lực kéo làm mọi vật rơi xuống đất"
+      }
+    },
+    {
+      "term": {
+        "en": "air resistance",
+        "vi": "sức cản không khí"
+      },
+      "meaning": {
+        "en": "The push of the air against something that moves through it",
+        "vi": "Lực của không khí cản lại vật đang chuyển động"
+      }
+    },
+    {
+      "term": {
+        "en": "parabola",
+        "vi": "parabol"
+      },
+      "meaning": {
+        "en": "The curved path of a thrown ball",
+        "vi": "Đường cong của quả bóng khi được ném đi"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does a feather fall more slowly than a stone?",
+        "vi": "Vì sao chiếc lông chim rơi chậm hơn hòn đá?"
+      },
+      "choices": [
+        {
+          "en": "Earth does not pull on feathers",
+          "vi": "Trái Đất không hút lông chim"
+        },
+        {
+          "en": "The air holds it back much more",
+          "vi": "Không khí cản nó lại nhiều hơn hẳn"
+        },
+        {
+          "en": "It has a bit of magic from birds",
+          "vi": "Nó còn chút phép lạ của loài chim"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Take away the air, and a feather and a bowling ball fall side by side. That was filmed in a giant chamber in Ohio.",
+        "vi": "Nếu bỏ không khí đi, lông chim và bóng bowling rơi ngang nhau. Người ta đã quay phim điều đó trong một căn phòng khổng lồ ở Ohio."
+      }
+    },
+    {
+      "question": {
+        "en": "Did Galileo really drop balls from the Leaning Tower of Pisa?",
+        "vi": "Galileo có thật sự thả các quả cầu từ tháp nghiêng Pisa không?"
+      },
+      "choices": [
+        {
+          "en": "Yes, he wrote about it himself",
+          "vi": "Có, chính ông đã viết về việc đó"
+        },
+        {
+          "en": "Yes, there is a painting from that day",
+          "vi": "Có, còn một bức tranh vẽ ngày hôm đó"
+        },
+        {
+          "en": "Most historians doubt it",
+          "vi": "Phần lớn nhà sử học nghi ngờ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The story was told by his pupil. Galileo never mentioned it. In Delft, though, two lead balls really were dropped.",
+        "vi": "Câu chuyện do học trò của ông kể. Galileo không hề nhắc đến. Còn ở Delft thì đúng là hai quả cầu chì đã được thả."
+      }
+    }
+  ],
+  "related": [
+    "what-is-gravity",
+    "what-is-inertia",
+    "how-parachutes-slow-you",
+    "who-was-galileo"
+  ],
+  "sources": [
+    {
+      "title": "Vertical projectile free fall (University of Colorado Boulder)",
+      "url": "https://physicslabs.colorado.edu/demos/mechanics/motion-in-two-dimensions/projectile-motion/vertical-projectile-free-fall/"
+    },
+    {
+      "title": "Watch a bowling ball and feather fall in the world's biggest vacuum chamber (ScienceAlert)",
+      "url": "https://www.sciencealert.com/watch-a-bowling-ball-and-feather-fall-in-world-s-biggest-vacuum-chamber"
+    },
+    {
+      "title": "Galileo's Leaning Tower of Pisa experiment (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment"
+    },
+    {
+      "title": "Delft tower experiment (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Delft_tower_experiment"
+    },
+    {
+      "title": "Equivalence principle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_principle"
+    },
+    {
+      "title": "MICROSCOPE mission: final results of the test of the Equivalence Principle (arXiv)",
+      "url": "https://arxiv.org/abs/2209.15487"
+    },
+    {
+      "title": "ALPHA experiment at CERN observes the influence of gravity on antimatter (CERN)",
+      "url": "https://ep-news.web.cern.ch/alpha-experiment-cern-observes-influence-gravity-antimatter/"
+    }
+  ]
+}

@@ -8,8 +8,8 @@
     "vi": "Phóng xạ là gì?"
   },
   "hook": {
-    "en": "It powers spacecraft, helps doctors, and there is a tiny bit of it inside you.",
-    "vi": "Nó nuôi tàu vũ trụ, giúp bác sĩ, và có một chút xíu ngay trong người bạn."
+    "en": "It powers spacecraft and helps doctors find sickness. So what is it?",
+    "vi": "Nó nuôi tàu vũ trụ và giúp bác sĩ tìm ra bệnh. Vậy nó là gì?"
   },
   "search": {
     "en": [
@@ -61,7 +61,7 @@
     "correct": 2,
     "why": {
       "en": "Your body needs potassium from food, and a tiny part of all potassium is radioactive. It has always been that way for people.",
-      "vi": "Cơ thể cần kali từ thức ăn, mà một phần rất nhỏ của kali có tính phóng xạ. Con người xưa nay vẫn vậy."
+      "vi": "Cơ thể cần potassium từ thức ăn, mà một phần rất nhỏ của potassium có tính phóng xạ. Con người xưa nay vẫn vậy."
     }
   },
   "body": {
@@ -73,14 +73,14 @@
     },
     "vi": {
       "kids": "Phần lớn nguyên tử cứ giữ nguyên như thế. Nhưng có những nguyên tử không bền. Bỗng nhiên, chúng biến đổi và bắn ra một chút xíu năng lượng. Ta gọi đó là phóng xạ.\n\nPhóng xạ có trong đá, trong không khí và trong thức ăn. Trong người bạn cũng có một chút! Lượng nhỏ xíu ấy là chuyện bình thường của mọi cơ thể sống.\n\nNhiều phóng xạ thì nguy hiểm, vì nó làm hại cơ thể. Nhưng bác sĩ cũng dùng nó, thật cẩn thận, để tìm bệnh và chữa bệnh.",
-      "explorer": "Ở giữa mỗi nguyên tử là hạt nhân. Có những nguyên tử mà hạt nhân không bền. Sớm hay muộn, nó sẽ biến đổi và phóng ra năng lượng dưới dạng những hạt rất nhanh hoặc những tia không nhìn thấy được. Đó là hiện tượng phóng xạ.\n\nĐây là chuyện tự nhiên. Đất đá, không khí và thức ăn đều có một ít. Chuối cũng vậy, vì chuối chứa kali, mà một phần nhỏ của kali có tính phóng xạ. Phải ăn khoảng 100 quả chuối mới nhận được lượng phóng xạ bằng lượng mà thiên nhiên đem đến cho một người ở Mỹ trong một ngày.\n\nCơ thể bạn cũng có kali. Ở người lớn, mỗi giây có khoảng 4.000 đến 5.000 nguyên tử kali biến đổi!\n\nNhững lượng nhỏ trong tự nhiên như thế là một phần của cuộc sống. Lượng lớn thì nguy hiểm, vì tia phóng xạ có thể làm hỏng tế bào. Do đó, người làm việc với nguồn phóng xạ mạnh phải dùng tấm chắn, giữ khoảng cách và đo lượng mình nhận vào.",
-      "adult": "Phóng xạ là quá trình một hạt nhân nguyên tử không bền trở về trạng thái bền hơn. Nó phóng ra một hạt hoặc một tia, và thường biến thành nguyên tố khác. Không ai biết trước một nguyên tử cụ thể sẽ biến đổi lúc nào.\n\nCó ba loại tia chính. Hạt alpha nặng, không xuyên qua nổi lớp ngoài của da, nhưng rất có hại nếu chất phóng xạ bị hít hay nuốt vào người. Hạt beta đi xa hơn, và một tấm nhôm mỏng có thể chặn lại. Tia gamma xuyên qua cả cơ thể, nên phải dùng chì hoặc bê tông dày.\n\nChúng ta sống giữa một nền phóng xạ tự nhiên đến từ đất đá, không khí, vũ trụ và thức ăn. Ở Mỹ, khoảng một phần mười liều tự nhiên mà một người đàn ông trung bình nhận mỗi năm đến từ chính cơ thể mình.\n\nNguy hiểm hay không là tùy liều lượng. Tia phóng xạ có thể làm hỏng ADN. Tế bào sửa chữa phần lớn hư hại rất tốt, nhưng liều rất cao gây bệnh nhiễm xạ cấp, còn những hư hại sửa không đúng có thể dẫn đến ung thư nhiều năm sau.\n\nCũng chính tính chất ấy lại rất hữu ích. Bác sĩ dùng chất đánh dấu phóng xạ để xem các cơ quan hoạt động ra sao, và dùng chùm tia để thu nhỏ khối u. Một số máy báo khói có chứa một nguồn phóng xạ cực nhỏ. Nhiệt từ plutoni giúp hai tàu Voyager hoạt động ở nơi rất xa Mặt Trời.",
-      "deep_dive": "Năm 1896, Henri Becquerel muốn thử xem muối urani có phát ra tia sau khi phơi nắng hay không. Mấy ngày trời nhiều mây làm hỏng kế hoạch, nhưng lại khiến ông nổi tiếng. Muối urani vẫn làm đen tấm kính ảnh, ngay cả khi có lá kim loại chắn giữa. Năng lượng ấy đến từ chính urani.\n\nMarie Curie là người đặt tên cho hiện tượng này và cho rằng nó là tính chất của nguyên tử. Cùng với Pierre Curie, bà tìm ra hai nguyên tố mới là poloni và radi, và hai vợ chồng chia giải Nobel Vật lý năm 1903 với Becquerel. Họ thấy radi có thể làm bỏng da, nhưng không ngờ nó đang làm hại sức khỏe của mình. Bà mất năm 1934 vì một bệnh về máu, có lẽ do tia phóng xạ gây ra.\n\nHạt nhân không bền có thể trở về trạng thái bền theo vài cách. Phân rã alpha phóng ra hai proton và hai nơtron. Phân rã beta phóng ra một electron. Tia gamma mang đi phần năng lượng còn dư. Một số nguyên tử, như urani, phải qua cả một chuỗi biến đổi mới trở nên bền.\n\nĐơn vị đo là becơren: một phân rã mỗi giây. Chỉ riêng kali-40, dạng chiếm vỏn vẹn 0,0117% lượng kali, đã có khoảng 4.000 đến 5.000 becơren trong cơ thể một người lớn.\n\nLiều nhỏ có hại đến mức nào? Liều cao thì đã được nghiên cứu kỹ: nó gây bệnh và làm tăng nguy cơ ung thư. Ở liều thấp, phần nguy cơ tăng thêm quá nhỏ nên rất khó nhận ra. Khi đặt quy định an toàn, các cơ quan giả định rằng nguy cơ tăng theo đường thẳng cùng với liều, và không có mức nào an toàn tuyệt đối. Đây là một mô hình thận trọng, và không phải ai cũng cho rằng nó mô tả đúng các liều rất thấp.\n\nLợi ích và mối nguy đều bắt nguồn từ một điều. Tia phóng xạ có thể đi sâu vào vật chất và làm nó thay đổi. Vì thế nó chữa được khối u, và cũng vì thế các nguồn mạnh phải được cất giữ nghiêm ngặt."
+      "explorer": "Ở giữa mỗi nguyên tử là hạt nhân. Có những nguyên tử mà hạt nhân không bền. Sớm hay muộn, nó sẽ biến đổi và phóng ra năng lượng dưới dạng những hạt rất nhanh hoặc những tia không nhìn thấy được. Đó là hiện tượng phóng xạ.\n\nĐây là chuyện tự nhiên. Đất đá, không khí và thức ăn đều có một ít. Chuối cũng vậy, vì chuối chứa potassium, mà một phần nhỏ của potassium có tính phóng xạ. Phải ăn khoảng 100 quả chuối mới nhận được lượng phóng xạ bằng lượng mà thiên nhiên đem đến cho một người ở Mỹ trong một ngày.\n\nCơ thể bạn cũng có potassium. Ở người lớn, mỗi giây có khoảng 4.000 đến 5.000 nguyên tử potassium biến đổi!\n\nNhững lượng nhỏ trong tự nhiên như thế là một phần của cuộc sống. Lượng lớn thì nguy hiểm, vì tia phóng xạ có thể làm hỏng tế bào. Do đó, người làm việc với nguồn phóng xạ mạnh phải dùng tấm chắn, giữ khoảng cách và đo lượng mình nhận vào.",
+      "adult": "Phóng xạ là quá trình một hạt nhân nguyên tử không bền trở về trạng thái bền hơn. Nó phóng ra một hạt hoặc một tia, và thường biến thành nguyên tố khác. Không ai biết trước một nguyên tử cụ thể sẽ biến đổi lúc nào.\n\nCó ba loại tia chính. Hạt alpha nặng, không xuyên qua nổi lớp ngoài của da, nhưng rất có hại nếu chất phóng xạ bị hít hay nuốt vào người. Hạt beta đi xa hơn, và một tấm nhôm mỏng có thể chặn lại. Tia gamma xuyên qua cả cơ thể, nên phải dùng chì hoặc bê tông dày.\n\nChúng ta sống giữa một nền phóng xạ tự nhiên đến từ đất đá, không khí, vũ trụ và thức ăn. Ở Mỹ, khoảng một phần mười liều tự nhiên mà một người đàn ông trung bình nhận mỗi năm đến từ chính cơ thể mình.\n\nNguy hiểm hay không là tùy liều lượng. Tia phóng xạ có thể làm hỏng DNA. Tế bào sửa chữa phần lớn hư hại rất tốt, nhưng liều rất cao gây bệnh nhiễm xạ cấp, còn những hư hại sửa không đúng có thể dẫn đến ung thư nhiều năm sau.\n\nCũng chính tính chất ấy lại rất hữu ích. Bác sĩ dùng chất đánh dấu phóng xạ để xem các cơ quan hoạt động ra sao, và dùng chùm tia để thu nhỏ khối u. Một số máy báo khói có chứa một nguồn phóng xạ cực nhỏ. Nhiệt từ plutoni giúp hai tàu Voyager hoạt động ở nơi rất xa Mặt Trời.",
+      "deep_dive": "Năm 1896, Henri Becquerel muốn thử xem muối urani có phát ra tia sau khi phơi nắng hay không. Mấy ngày trời nhiều mây làm hỏng kế hoạch, nhưng lại khiến ông nổi tiếng. Muối urani vẫn làm đen tấm kính ảnh, ngay cả khi có lá kim loại chắn giữa. Năng lượng ấy đến từ chính urani.\n\nMarie Curie là người đặt tên cho hiện tượng này và cho rằng nó là tính chất của nguyên tử. Cùng với Pierre Curie, bà tìm ra hai nguyên tố mới là poloni và radi, và hai vợ chồng chia giải Nobel Vật lý năm 1903 với Becquerel. Họ thấy radi có thể làm bỏng da, nhưng không ngờ nó đang làm hại sức khỏe của mình. Bà mất năm 1934 vì một bệnh về máu, có lẽ do tia phóng xạ gây ra.\n\nHạt nhân không bền có thể trở về trạng thái bền theo vài cách. Phân rã alpha phóng ra hai proton và hai neutron. Phân rã beta phóng ra một electron. Tia gamma mang đi phần năng lượng còn dư. Một số nguyên tử, như urani, phải qua cả một chuỗi biến đổi mới trở nên bền.\n\nĐơn vị đo là becơren: một phân rã mỗi giây. Chỉ riêng potassium-40, dạng chiếm vỏn vẹn 0,0117% lượng potassium, đã có khoảng 4.000 đến 5.000 becơren trong cơ thể một người lớn.\n\nLiều nhỏ có hại đến mức nào? Liều cao thì đã được nghiên cứu kỹ: nó gây bệnh và làm tăng nguy cơ ung thư. Ở liều thấp, phần nguy cơ tăng thêm quá nhỏ nên rất khó nhận ra. Khi đặt quy định an toàn, các cơ quan giả định rằng nguy cơ tăng theo đường thẳng cùng với liều, và không có mức nào an toàn tuyệt đối. Đây là một mô hình thận trọng, và không phải ai cũng cho rằng nó mô tả đúng các liều rất thấp.\n\nLợi ích và mối nguy đều bắt nguồn từ một điều. Tia phóng xạ có thể đi sâu vào vật chất và làm nó thay đổi. Vì thế nó chữa được khối u, và cũng vì thế các nguồn mạnh phải được cất giữ nghiêm ngặt."
     }
   },
   "didYouKnow": {
     "en": "Bananas are very slightly radioactive! That is nothing to worry about. The potassium in them is something your body needs.",
-    "vi": "Chuối có tính phóng xạ, nhưng cực kỳ ít! Bạn đừng lo. Kali trong chuối là chất mà cơ thể bạn cần."
+    "vi": "Chuối có tính phóng xạ, nhưng cực kỳ ít! Bạn đừng lo. Potassium trong chuối là chất mà cơ thể bạn cần."
   },
   "words": [
     {
@@ -106,7 +106,7 @@
     {
       "term": {
         "en": "potassium",
-        "vi": "kali"
+        "vi": "potassium"
       },
       "meaning": {
         "en": "Something in food that your body needs. Bananas have it.",
@@ -137,7 +137,7 @@
       "correct": 1,
       "why": {
         "en": "Bananas have potassium, and a tiny part of all potassium is radioactive. The amount is far too small to be a danger.",
-        "vi": "Chuối có kali, mà một phần rất nhỏ của kali có tính phóng xạ. Lượng này quá nhỏ nên không nguy hiểm."
+        "vi": "Chuối có potassium, mà một phần rất nhỏ của potassium có tính phóng xạ. Lượng này quá nhỏ nên không nguy hiểm."
       }
     },
     {

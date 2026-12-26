@@ -1,0 +1,200 @@
+{
+  "slug": "why-you-sweat",
+  "category": "human_body",
+  "color": "ocean",
+  "icon": "💧",
+  "title": {
+    "en": "Why you sweat",
+    "vi": "Vì sao bạn đổ mồ hôi?"
+  },
+  "hook": {
+    "en": "You have your own rain shower built in, with millions of tiny nozzles.",
+    "vi": "Trong người bạn có sẵn một dàn phun nước với hàng triệu vòi tí hon."
+  },
+  "search": {
+    "en": [
+      "perspiration",
+      "hot",
+      "armpits",
+      "smell",
+      "sport",
+      "cooling",
+      "salty"
+    ],
+    "vi": [
+      "nóng",
+      "nách",
+      "mùi",
+      "thể thao",
+      "làm mát",
+      "mặn",
+      "tuyến"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a child with rosy cheeks and drops of sweat on a hot, sunny day, next to a football.",
+      "vi": "Hình vẽ một bạn nhỏ má ửng hồng, lấm tấm mồ hôi giữa ngày nắng nóng, bên cạnh là quả bóng đá."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Smelly socks after sport! Who makes the smell?",
+      "vi": "Chơi thể thao xong, tất bốc mùi! Ai làm ra cái mùi ấy?"
+    },
+    "choices": [
+      {
+        "en": "The fresh sweat",
+        "vi": "Mồ hôi mới tiết ra"
+      },
+      {
+        "en": "The salt in the sweat",
+        "vi": "Muối trong mồ hôi"
+      },
+      {
+        "en": "Tiny bacteria",
+        "vi": "Vi khuẩn tí hon"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Fresh sweat has no smell. Bacteria on your skin eat it, and that is when it starts to stink.",
+      "vi": "Mồ hôi mới tiết ra không có mùi. Vi khuẩn trên da ăn nó, và lúc đó mới bốc mùi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You run and jump. You get hot. Then little drops come out of your skin. That is sweat.\n\nIs your body crying? No, it is cooling itself! The water on your skin dries. As it dries, it takes heat away with it. It is like the shiver you feel when you step out of the bath.\n\nFresh sweat does not smell. The smell comes from tiny bacteria that live on your skin.\n\nAfter you play, drink some water. And then have a wash!",
+      "explorer": "Your muscles make heat when you run. Too much of it would be dangerous. So your brain, which keeps watch over your temperature, tells millions of tiny glands in the skin: water, please!\n\nBut the water alone does not cool you much. The trick comes next. When sweat turns into vapor, it needs energy, and it takes that energy from your warm skin. That is why a breeze feels so good. On a damp, sticky day the sweat dries slowly and simply drips off. Then it helps you less.\n\nThe glands sit closest together on your palms and the soles of your feet. They also start working when you are nervous. So wet hands before a test are quite normal.\n\nDrink when you are thirsty, and more often when it is hot. If you feel dizzy, sick or very weak in the heat, go into the shade at once and tell an adult.",
+      "adult": "An adult has roughly two to four million sweat glands. Nearly all of them make a thin liquid: about 99 percent water, and most of the rest is salt.\n\nIn the armpits and a few other places there is a second kind. These glands are there from birth, but they start work only at puberty. Their sweat is thicker and contains fats and proteins. Fresh, it has no smell either. But for the bacteria on the skin it is a feast, and what they leave behind is what we smell. So smelling different at 12 than at 6 is part of growing up.\n\nOne popular idea does not hold up. Sweating is said to flush poisons out of the body. Studies show that the share is tiny. That job belongs to the kidneys and the gut.\n\nHeat can become too much for the best cooling system. Someone who is dizzy, sick, weak or cramping needs a cool place, water to drink, and wet, fanned skin. If they are not better after 30 minutes, call an ambulance. Call at once if someone is confused, faints, has a fit, or is very hot without sweating. That can be heatstroke.",
+      "deep_dive": "Many animals cool themselves by panting, or by wallowing in mud. Humans pour water over themselves from the inside. Among the primates we are the champions at it. In chimpanzees and macaques, the glands that produce watery sweat are about ten times less dense, and in the heat we sweat four to ten times as much as a chimpanzee. In a hot place, an adult can lose a liter or more in an hour of hard work.\n\nHow did that come about? In 2021 a team found one piece of the puzzle. A gene called EN1 influences how many sweat glands develop before birth. Near it lies a switch, a stretch of DNA that sets how strongly the gene is used. In humans, several letters in that switch have changed, and in tests it worked more strongly than the version of the chimpanzee. In mice that were given the human switch, the number of glands rose a little. That is a clue, not the whole story, as the authors say themselves.\n\nA common explanation goes like this. Our ancestors lost most of their hair and moved about in open, hot country. Bare, wet skin dries quickly, so it lets you keep going for hours while others have to rest in the shade. It sounds convincing, but skin and sweat glands hardly ever turn into fossils. So nobody can say exactly when it happened.\n\nWe are not the only ones who sweat to stay cool. Horses do it as well, though with a different kind of gland. Their sweat contains a protein that works a bit like soap. It helps the liquid spread through the coat, and it is why a galloping horse can be covered in white foam."
+    },
+    "vi": {
+      "kids": "Bạn chạy, bạn nhảy. Bạn nóng bừng. Rồi những giọt nước nhỏ rịn ra trên da. Đó là mồ hôi.\n\nCơ thể bạn đang khóc à? Không, nó đang tự làm mát đấy! Nước trên da khô đi. Khi khô, nó mang theo hơi nóng. Giống như lúc bạn vừa tắm xong bước ra và thấy rùng mình.\n\nMồ hôi mới tiết ra không có mùi. Mùi là do những vi khuẩn tí hon sống trên da.\n\nChơi xong, bạn nhớ uống nước. Rồi đi tắm thôi!",
+      "explorer": "Khi bạn chạy, cơ bắp sinh ra nhiệt. Nóng quá thì nguy hiểm. Thế nên bộ não, vốn luôn canh chừng nhiệt độ, ra lệnh cho hàng triệu tuyến tí hon trong da: cho nước ra nào!\n\nNhưng chỉ có nước thì chưa mát mấy. Mẹo nằm ở bước tiếp theo. Muốn biến thành hơi, mồ hôi cần năng lượng, và nó lấy năng lượng ấy từ làn da đang nóng của bạn. Vì vậy có gió thổi qua mới dễ chịu làm sao. Hôm nào trời oi, mồ hôi lâu khô, chỉ chảy thành giọt rồi rơi xuống. Khi ấy nó giúp được ít hơn.\n\nCác tuyến này nằm dày nhất ở lòng bàn tay và gan bàn chân. Chúng cũng làm việc khi bạn hồi hộp. Cho nên tay ướt trước giờ kiểm tra là chuyện rất bình thường.\n\nBạn hãy uống nước khi khát, và uống thường xuyên hơn khi trời nóng. Nếu đang ở ngoài nắng mà thấy chóng mặt, buồn nôn hay mệt lả, hãy vào chỗ mát ngay và báo cho người lớn.",
+      "adult": "Một người lớn có chừng hai đến bốn triệu tuyến mồ hôi. Gần như tất cả đều tiết ra thứ nước loãng: khoảng 99 phần trăm là nước, phần còn lại chủ yếu là muối.\n\nỞ nách và vài chỗ khác còn có loại tuyến thứ hai. Chúng có mặt từ lúc ta chào đời, nhưng đến tuổi dậy thì mới bắt đầu làm việc. Mồ hôi của chúng đặc hơn, có chất béo và protein. Khi mới tiết ra, nó cũng không có mùi. Nhưng với vi khuẩn trên da, đó là một bữa tiệc, và thứ ta ngửi thấy chính là những gì chúng để lại. Vì thế, ở tuổi 12 có mùi khác với hồi 6 tuổi là một phần của việc lớn lên.\n\nCó một ý nghĩ phổ biến lại không đúng. Người ta hay nói đổ mồ hôi giúp thải độc. Các nghiên cứu cho thấy phần đó rất nhỏ. Đấy là việc của thận và ruột.\n\nHệ thống làm mát tốt đến mấy cũng có lúc quá tải vì nóng. Người bị chóng mặt, buồn nôn, mệt lả hay chuột rút cần được đưa vào chỗ mát, uống nước, làm ướt da rồi quạt. Nếu sau 30 phút vẫn không đỡ, hãy gọi cấp cứu. Hãy gọi ngay nếu người đó lú lẫn, ngất, co giật, hoặc nóng ran mà không ra mồ hôi. Đó có thể là sốc nhiệt.",
+      "deep_dive": "Nhiều loài vật làm mát bằng cách thở hổn hển hoặc đằm mình trong bùn. Con người thì tự tưới nước cho mình từ bên trong. Trong các loài linh trưởng, ta là nhà vô địch về khoản này. Ở tinh tinh và khỉ macaca, mật độ những tuyến tiết mồ hôi loãng thấp hơn khoảng mười lần. Khi trời nóng, ta đổ mồ hôi nhiều gấp bốn đến mười lần tinh tinh. Ở nơi nóng bức, một người lớn làm việc nặng có thể mất một lít nước hoặc hơn trong một giờ.\n\nChuyện đó đã xảy ra như thế nào? Năm 2021, một nhóm nghiên cứu tìm được một mảnh ghép. Gen tên là EN1 ảnh hưởng đến số tuyến mồ hôi hình thành trước khi sinh. Gần nó có một công tắc, tức một đoạn DNA quyết định gen được dùng mạnh đến mức nào. Ở người, vài chữ cái trong công tắc ấy đã thay đổi, và khi thử nghiệm, nó hoạt động mạnh hơn phiên bản của tinh tinh. Ở những con chuột được gắn công tắc của người, số tuyến tăng lên một chút. Đó là một manh mối, chưa phải toàn bộ câu chuyện, như chính các tác giả đã nói.\n\nCách giải thích thường gặp là thế này. Tổ tiên ta mất gần hết lông và đi lại ở những vùng trống trải, nóng nực. Da trần ướt mồ hôi thì khô nhanh, nhờ vậy có thể đi liên tục nhiều giờ, trong khi loài khác phải nghỉ dưới bóng râm. Nghe rất hợp lý, nhưng da và tuyến mồ hôi hầu như chẳng bao giờ thành hóa thạch. Vì thế không ai nói được chính xác chuyện ấy diễn ra khi nào.\n\nTa cũng không phải loài duy nhất đổ mồ hôi cho mát. Ngựa cũng thế, dù bằng một loại tuyến khác. Mồ hôi ngựa có một protein hơi giống xà phòng. Nó giúp nước lan khắp bộ lông, và cũng vì nó mà một con ngựa đang phi có thể phủ đầy bọt trắng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Sweat glands sit closest together on your palms and the soles of your feet.",
+    "vi": "Tuyến mồ hôi nằm dày nhất ở lòng bàn tay và gan bàn chân bạn."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gland",
+        "vi": "tuyến"
+      },
+      "meaning": {
+        "en": "A tiny part of the body that makes a liquid.",
+        "vi": "Bộ phận nhỏ xíu tiết ra chất lỏng."
+      }
+    },
+    {
+      "term": {
+        "en": "evaporate",
+        "vi": "bay hơi"
+      },
+      "meaning": {
+        "en": "To turn from liquid into invisible vapor.",
+        "vi": "Từ chất lỏng biến thành hơi không nhìn thấy."
+      }
+    },
+    {
+      "term": {
+        "en": "bacteria",
+        "vi": "vi khuẩn"
+      },
+      "meaning": {
+        "en": "Living things too small to see.",
+        "vi": "Sinh vật nhỏ đến mức mắt không thấy được."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does sweat cool you?",
+        "vi": "Mồ hôi làm bạn mát bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "It is as cold as ice",
+          "vi": "Nó lạnh như đá"
+        },
+        {
+          "en": "It dries and takes heat away",
+          "vi": "Nó khô đi và mang theo hơi nóng"
+        },
+        {
+          "en": "It makes a nice cool shadow",
+          "vi": "Nó tạo bóng râm mát trên da"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "That is why a breeze helps so much.",
+        "vi": "Vì vậy có gió thì càng dễ chịu."
+      }
+    },
+    {
+      "question": {
+        "en": "Where are your sweat glands closest together?",
+        "vi": "Tuyến mồ hôi của bạn nằm dày nhất ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "On your palms and soles",
+          "vi": "Lòng bàn tay, gan bàn chân"
+        },
+        {
+          "en": "On your back and your knees",
+          "vi": "Trên lưng và ở hai đầu gối"
+        },
+        {
+          "en": "On your ears",
+          "vi": "Trên hai vành tai"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Those glands also start up when you are nervous.",
+        "vi": "Các tuyến ở đó còn làm việc cả khi bạn hồi hộp."
+      }
+    }
+  ],
+  "related": [
+    "why-you-shiver",
+    "how-the-body-handles-heat",
+    "why-you-need-water",
+    "why-fingers-wrinkle-in-water"
+  ],
+  "sources": [
+    {
+      "title": "Baker 2019: Physiology of sweat glands",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773238/"
+    },
+    {
+      "title": "Aldea and others 2021: Why humans have so many sweat glands",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8072367/"
+    },
+    {
+      "title": "Cleveland Clinic: Sweat",
+      "url": "https://my.clevelandclinic.org/health/body/sweat"
+    },
+    {
+      "title": "NHS: Heat exhaustion and heatstroke",
+      "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/"
+    },
+    {
+      "title": "Tam Anh Hospital: Heat illness (Vietnamese)",
+      "url": "https://tamanhhospital.vn/say-nang-say-nong/"
+    },
+    {
+      "title": "Wikipedia: Perspiration",
+      "url": "https://en.wikipedia.org/wiki/Perspiration"
+    }
+  ]
+}

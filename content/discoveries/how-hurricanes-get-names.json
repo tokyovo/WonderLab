@@ -1,0 +1,209 @@
+{
+  "slug": "how-hurricanes-get-names",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🌀",
+  "title": {
+    "en": "How do hurricanes get their names?",
+    "vi": "Bão được đặt tên như thế nào?"
+  },
+  "hook": {
+    "en": "A frog, a snake, a dolphin: all of them are names of storms.",
+    "vi": "Con ếch, con rắn, cá heo: tất cả đều là tên bão."
+  },
+  "search": {
+    "en": [
+      "typhoon",
+      "storm",
+      "cyclone",
+      "storm warning",
+      "list of names",
+      "Yagi"
+    ],
+    "vi": [
+      "tên bão",
+      "bão số 1",
+      "bão nhiệt đới",
+      "cảnh báo bão",
+      "danh sách tên",
+      "bão Yagi",
+      "Hoa Ban"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The white swirl of Typhoon Dolphin with its eye over the Pacific, seen from the International Space Station",
+      "vi": "Xoáy mây trắng của bão Dolphin với mắt bão ở giữa trên Thái Bình Dương, nhìn từ Trạm Vũ trụ Quốc tế"
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss075e0001816"
+  },
+  "guess": {
+    "question": {
+      "en": "Which of these names is on the official list for typhoons in Asia?",
+      "vi": "Tên nào dưới đây có trong danh sách chính thức đặt tên bão ở châu Á?"
+    },
+    "choices": [
+      {
+        "en": "Homework",
+        "vi": "Bài tập về nhà"
+      },
+      {
+        "en": "Toothbrush",
+        "vi": "Bàn chải đánh răng"
+      },
+      {
+        "en": "Dim-sum",
+        "vi": "Dim-sum"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Dim-sum are little dishes from Hong Kong. Hong Kong suggested the name, and it joined the list in 2026.",
+      "vi": "Dim-sum là những món ăn nhỏ của Hồng Kông. Hồng Kông đề xuất tên này và nó vào danh sách năm 2026."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A big storm is coming! What is its name?\n\nNobody has to think one up quickly. There are lists with names, made long before. When a new storm grows strong enough, it simply gets the next name.\n\nFor storms in East Asia, 14 countries and regions gave names. Many are not names of people. One storm may be called Frog, one Snake and one even Dim-sum, after a food!\n\nNames are practical. If two storms are on the way at once, nobody mixes them up.",
+      "explorer": "The same kind of storm has different names. Over the Atlantic it is called a hurricane, over the western Pacific a typhoon. Each region also has its own list of storm names.\n\nFor the Atlantic there are six lists, one for each year. They contain first names of women and men, in the order of the alphabet. After six years, the first list comes round again. The names of 2026 will be back in 2032.\n\nFor the western Pacific, 14 countries and regions gave ten names each. That makes 140. The weather center in Tokyo gives them out one after another. Vietnam's names include Son-Tinh, a mountain god, and Halong, a famous bay.\n\nA gentle name does not mean a gentle storm! Typhoon Dolphin in August 2026 was so strong that more than a million people in China had to leave their homes. So listen to the warning, not to the name.",
+      "adult": "In earlier times, storms got their names afterwards and rather by chance. In the Caribbean, many were named after the saint whose day it was, such as Santa Ana in 1825. One storm tore the mast off a boat named Antje, and so it became Antje's hurricane.\n\nAt the end of the 19th century, the weather researcher Clement Wragge in Australia had a new idea: names for storms while they are still raging. Wragge took figures from Polynesian myths and later also politicians. During the Second World War, American forecasters in the Pacific used women's names. In 1953, the United States made this the rule for the Atlantic. Since 1979, men's names have been there too.\n\nWhy not just use numbers? In Vietnam, people do: they speak of storm number 1, number 2 and so on, counted anew each year. But for messages between many countries, short names have proved quicker, and they cause fewer mistakes. In the past, radio warnings were sometimes taken for warnings about quite another storm, hundreds of kilometers away. That led to false rumors. A name makes it clear at once which storm is meant.",
+      "deep_dive": "The names on the Asian list must follow rules. They may have nine letters at most. They have to be easy to say on radio and television. They must not mean anything bad in the languages of the member countries, and they must not be brand names. That is not so simple with so many languages. In 2026, the name Jebi from South Korea was taken off the list because it has an unsuitable meaning in other languages.\n\nMost names disappear for a sadder reason. If a storm has caused very great damage, a country can ask for its name never to be used again. Then the country that once gave the name suggests three new ones, and the Typhoon Committee picks one. That is what happened in March 2026: nine names were replaced at once. Yagi, the storm that hit northern Vietnam hard in September 2024, became Tomo. Trami, a name from Vietnam, became Hoaban, after the flower that blooms in spring in the mountains of the northwest. The Atlantic has such a list too. By 2026, 100 names had been retired there.\n\nWhen does a storm get its name at all? In the western Pacific, its wind has to blow at 63 kilometers an hour or more, measured as an average over ten minutes. Before that it is only a tropical depression. The order of the names has nothing to do with strength. The next name on the list is the next name, whether a weak storm gets it or a very strong one.\n\nIn the end, a name is above all a tool. It helps people to find the right warning, to pass it on and to act on it. Anyone who is told to leave by the authorities should go at once, whatever the storm is called."
+    },
+    "vi": {
+      "kids": "Một cơn bão lớn đang đến! Nó tên là gì nhỉ?\n\nKhông ai phải vội nghĩ ra tên. Đã có sẵn những danh sách tên lập từ lâu. Khi một cơn bão mới đủ mạnh, nó chỉ việc nhận cái tên tiếp theo.\n\nỞ Đông Á, 14 nước và vùng lãnh thổ đã góp tên cho bão. Nhiều tên không phải tên người. Có cơn bão tên là Ếch, có cơn tên là Rắn, lại có cả tên Dim-sum, một món ăn!\n\nĐặt tên rất tiện. Nếu có hai cơn bão cùng lúc, chẳng ai nhầm cơn này với cơn kia.",
+      "explorer": "Cùng một loại bão mà mỗi nơi gọi một kiểu. Trên Đại Tây Dương, tiếng Anh gọi là hurricane, còn ở tây Thái Bình Dương thì gọi là typhoon. Mỗi vùng cũng có danh sách tên bão riêng.\n\nĐại Tây Dương có sáu danh sách, mỗi năm dùng một danh sách. Trong đó là tên phụ nữ và tên đàn ông, xếp theo bảng chữ cái. Sau sáu năm, danh sách đầu tiên quay lại. Những cái tên của năm 2026 sẽ trở lại vào năm 2032.\n\nỞ tây Thái Bình Dương, 14 nước và vùng lãnh thổ mỗi nơi góp mười tên. Tổng cộng là 140 tên. Trung tâm bão ở Tokyo lần lượt đặt từng tên. Tên do Việt Nam góp có Sơn Tinh, Hạ Long, Cỏ May, Lục Bình và Sao Biển.\n\nTên hiền không có nghĩa là bão hiền! Bão Dolphin, nghĩa là cá heo, vào tháng 8 năm 2026 mạnh đến mức hơn một triệu người ở Trung Quốc phải rời nhà đi tránh. Vì thế, hãy nghe lời cảnh báo chứ đừng nhìn cái tên.",
+      "adult": "Ngày xưa, bão được đặt tên sau khi đã qua, mà lại khá tùy tiện. Ở vùng Caribe, nhiều cơn bão mang tên vị thánh của ngày hôm đó, chẳng hạn bão Santa Ana năm 1825. Có cơn bão giật gãy cột buồm của một chiếc thuyền tên là Antje, thế là nó thành bão Antje.\n\nCuối thế kỷ 19, nhà khí tượng Clement Wragge ở Úc có một ý tưởng mới: đặt tên cho bão ngay khi nó còn đang hoành hành. Wragge lấy tên các nhân vật trong thần thoại Polynesia, về sau lấy cả tên các chính trị gia. Trong Thế chiến thứ hai, những người dự báo thời tiết của Mỹ ở Thái Bình Dương dùng tên phụ nữ. Năm 1953, Hoa Kỳ biến việc đó thành quy định cho Đại Tây Dương. Từ năm 1979 có thêm cả tên đàn ông.\n\nSao không đánh số cho xong? Ở Việt Nam, người ta vẫn làm thế: bão số 1, bão số 2, rồi sang năm lại đếm từ đầu. Nhưng khi nhiều nước cần báo tin cho nhau, tên ngắn tỏ ra nhanh hơn và ít gây nhầm lẫn hơn. Trước đây, có khi người nghe đài tưởng lời cảnh báo nói về một cơn bão khác hẳn, cách xa hàng trăm kilômét. Từ đó sinh ra tin đồn sai. Có tên thì biết ngay là đang nói đến cơn bão nào.",
+      "deep_dive": "Tên trong danh sách của châu Á phải theo quy tắc. Mỗi tên dài nhất là chín chữ cái. Tên phải dễ đọc trên đài phát thanh và truyền hình. Tên không được mang nghĩa xấu trong ngôn ngữ của các nước thành viên, cũng không được là tên thương mại. Có nhiều thứ tiếng như thế thì việc này chẳng dễ. Năm 2026, tên Jebi do Hàn Quốc góp bị đưa ra khỏi danh sách vì có nghĩa không phù hợp trong những ngôn ngữ khác.\n\nPhần lớn các tên bị bỏ vì một lý do buồn hơn. Nếu cơn bão gây thiệt hại rất lớn, một nước có thể đề nghị không bao giờ dùng lại tên đó nữa. Khi ấy, nước từng góp tên sẽ đề xuất ba tên mới để Ủy ban Bão chọn một. Tháng 3 năm 2026, chín tên được thay cùng một lúc. Yagi, cơn bão tàn phá miền Bắc nước ta tháng 9 năm 2024, được thay bằng Tomo. Trà Mi, một cái tên do Việt Nam góp, được thay bằng Hoa Ban, loài hoa nở vào mùa xuân ở vùng núi Tây Bắc. Đại Tây Dương cũng có danh sách như vậy. Tính đến năm 2026, ở đó đã có 100 tên không còn được dùng nữa.\n\nVậy khi nào một cơn bão mới có tên? Ở tây Thái Bình Dương, gió của nó phải đạt từ 63 kilômét một giờ trở lên, tính trung bình trong mười phút. Trước đó, nó mới chỉ là áp thấp nhiệt đới. Thứ tự các tên không liên quan gì đến sức mạnh. Tên kế tiếp trong danh sách là tên kế tiếp, dù rơi vào một cơn bão yếu hay một cơn bão rất mạnh.\n\nRốt cuộc, cái tên trước hết là một công cụ. Nó giúp mọi người tìm đúng lời cảnh báo, truyền tin cho nhau và làm theo. Khi chính quyền yêu cầu sơ tán, hãy đi ngay, dù cơn bão mang tên gì đi nữa."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 2026, a flower from Vietnam joined the list of typhoon names: Hoaban. It took the place of the name Trami.",
+    "vi": "Năm 2026, một loài hoa của Việt Nam vào danh sách tên bão: Hoa Ban. Tên này thay cho tên Trà Mi."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "typhoon",
+        "vi": "bão nhiệt đới"
+      },
+      "meaning": {
+        "en": "A very strong storm that turns in a circle over a warm sea. Over the Atlantic it is called a hurricane.",
+        "vi": "Cơn bão rất mạnh, xoay tròn trên vùng biển ấm."
+      }
+    },
+    {
+      "term": {
+        "en": "list",
+        "vi": "danh sách"
+      },
+      "meaning": {
+        "en": "Many names or things written down one after another.",
+        "vi": "Nhiều cái tên hoặc đồ vật được ghi lần lượt."
+      }
+    },
+    {
+      "term": {
+        "en": "warning",
+        "vi": "cảnh báo"
+      },
+      "meaning": {
+        "en": "A message that tells you about a danger in time.",
+        "vi": "Lời báo cho biết trước một mối nguy hiểm."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where does a new storm's name come from?",
+        "vi": "Tên của một cơn bão mới lấy từ đâu?"
+      },
+      "choices": [
+        {
+          "en": "From a list made long before",
+          "vi": "Từ danh sách đã lập từ lâu"
+        },
+        {
+          "en": "From the captain of the nearest ship",
+          "vi": "Từ thuyền trưởng con tàu ở gần nhất"
+        },
+        {
+          "en": "From a child's birthday",
+          "vi": "Từ ngày sinh của một em bé"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The storm simply gets the next name on the list.",
+        "vi": "Cơn bão chỉ việc nhận tên tiếp theo trong danh sách."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are storm names practical?",
+        "vi": "Vì sao đặt tên cho bão lại tiện?"
+      },
+      "choices": [
+        {
+          "en": "The storm then comes when called",
+          "vi": "Gọi là bão tới"
+        },
+        {
+          "en": "Nobody mixes up two storms",
+          "vi": "Không ai nhầm hai cơn bão với nhau"
+        },
+        {
+          "en": "Storms with names are always weak",
+          "vi": "Bão có tên thì luôn luôn yếu"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Sometimes several storms are on the way at the same time.",
+        "vi": "Đôi khi có mấy cơn bão cùng lúc."
+      }
+    }
+  ],
+  "related": [
+    "how-typhoons-form",
+    "how-weather-is-forecast",
+    "how-tornadoes-form"
+  ],
+  "sources": [
+    {
+      "title": "Hong Kong Observatory: New names for tropical cyclones in 2026",
+      "url": "https://www.hko.gov.hk/en/Press-Releases/110611/New-names-for-tropical-cyclones-in-2026"
+    },
+    {
+      "title": "Japan Meteorological Agency: Names of tropical cyclones",
+      "url": "https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/tyname.html"
+    },
+    {
+      "title": "NOAA National Hurricane Center: Naming history and retired names",
+      "url": "https://www.nhc.noaa.gov/aboutnames_history.shtml"
+    },
+    {
+      "title": "World Meteorological Organization: Tropical cyclone naming",
+      "url": "https://wmo.int/content/tropical-cyclone-naming"
+    },
+    {
+      "title": "Nhân Dân: Ủy ban Bão thống nhất thay tên bão Yagi bằng Tomo",
+      "url": "https://nhandan.vn/uy-ban-bao-khu-vuc-chau-a-thai-binh-duong-thong-nhat-thay-ten-bao-yagi-bang-tomo-post947825.html"
+    },
+    {
+      "title": "Nhân Dân: Các cơn bão được đặt tên như thế nào?",
+      "url": "https://nhandan.vn/cac-con-bao-duoc-dat-ten-nhu-the-nao-post838171.html"
+    },
+    {
+      "title": "Al Jazeera: Typhoon Dolphin (August 2026)",
+      "url": "https://www.aljazeera.com/news/2026/8/10/one-million-evacuated-as-typhoon-dolphin-pummels-east-china-what-we-know"
+    },
+    {
+      "title": "Wikipedia: Tropical cyclone naming",
+      "url": "https://en.wikipedia.org/wiki/Tropical_cyclone_naming"
+    }
+  ]
+}

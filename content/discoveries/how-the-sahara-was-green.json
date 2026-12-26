@@ -33,52 +33,49 @@
     ]
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "Old rock painting of a giraffe with a white outline and red spots, with small red figures around it",
-      "vi": "Tranh cổ trên đá vẽ hươu cao cổ viền trắng đốm đỏ, xung quanh là những hình nhỏ màu đỏ"
-    },
-    "credit": "Roberto D'Angelo",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tadrart_Acacus_1.jpg"
+      "en": "Drawing in two halves: on the left bare sand dunes, on the right the same land long ago with grass, trees, a giraffe and hippos in a lake",
+      "vi": "Hình vẽ chia hai nửa: bên trái là đồi cát trơ trụi, bên phải là vùng đất ấy ngày xưa, có cỏ, cây, hươu cao cổ và hà mã dưới hồ"
+    }
   },
   "guess": {
     "question": {
-      "en": "Long ago, someone painted a giraffe on a rock in the Sahara. Why a giraffe?",
-      "vi": "Ngày xưa, có người vẽ hươu cao cổ lên đá giữa Sahara. Vì sao lại là hươu cao cổ?"
+      "en": "Seven thousand years ago, people lived in the middle of the Sahara. How did they get their food?",
+      "vi": "Bảy nghìn năm trước, có người sống ngay giữa Sahara. Họ kiếm ăn bằng cách nào?"
     },
     "choices": [
       {
-        "en": "Giraffes like to eat sand",
-        "vi": "Hươu cao cổ thích ăn cát"
+        "en": "They fished and kept cows",
+        "vi": "Họ bắt cá và nuôi bò"
       },
       {
-        "en": "Giraffes lived there then",
-        "vi": "Hồi đó chúng sống ở đấy"
+        "en": "They waited for ships with food",
+        "vi": "Họ chờ tàu chở thức ăn đến"
       },
       {
-        "en": "The painter copied a movie",
-        "vi": "Người vẽ bắt chước một bộ phim"
+        "en": "They ate nothing but cactus",
+        "vi": "Họ chỉ ăn toàn xương rồng"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "why": {
-      "en": "The Sahara was green back then! There was grass, there were lakes, and many animals lived there.",
-      "vi": "Hồi đó Sahara xanh tươi! Có cỏ, có hồ, và rất nhiều loài vật sinh sống."
+      "en": "There was water and grass enough for fish, cows and people.",
+      "vi": "Có đủ nước và cỏ cho cá, bò và con người."
     }
   },
   "body": {
     "en": {
       "kids": "The Sahara is the biggest hot desert in the world. There is sand, rock and hardly any rain.\n\nBut it was not always so! Seven thousand years ago, grass grew there. There were rivers and big lakes. Giraffes and elephants walked around, and hippos and crocodiles splashed in the water.\n\nPeople lived there too. They caught fish and kept cows. And they painted pictures on the rocks.\n\nThen the rain stopped coming, and the land dried out. The painted animals are still there today, in the middle of the desert!",
-      "explorer": "Between about 14,600 and 5,000 years ago, large parts of the Sahara were covered with grass and trees. Scientists call that time the African Humid Period. \"Humid\" means damp.\n\nThe proof lies in the sand. Researchers find fish bones, hippo bones and mud from old lakes. One lake, called Megachad, was about as large as all of Vietnam.\n\nWhat brought the rain? The Earth spins like a top, and like a top it wobbles. Because of that wobble, the northern summer was a time when the Earth came closest to the Sun. The land in North Africa heated up more strongly and drew in wet air from the ocean. More rain fell, and grass grew.\n\nThe whole cycle takes a very long time, about 21,000 years. When it moved on, the summer rain grew weaker and the desert returned.",
+      "explorer": "Between about 14,600 and 5,000 years ago, large parts of the Sahara were covered with grass and trees. Scientists call that time the African Humid Period. “Humid” means damp.\n\nThe proof lies in the sand. Researchers find fish bones, hippo bones and mud from old lakes. One lake, called Megachad, was about as large as all of Vietnam.\n\nWhat brought the rain? The Earth spins like a top, and like a top it wobbles. Because of that wobble, the northern summer was a time when the Earth came closest to the Sun. The land in North Africa heated up more strongly and drew in wet air from the ocean. More rain fell, and grass grew.\n\nThe whole cycle takes a very long time, about 21,000 years. When it moved on, the summer rain grew weaker and the desert returned.",
       "adult": "About 7,000 years ago, two people were buried under a rock shelter in what is now the south of Libya. The dry air later turned their bodies into mummies. In 2025, researchers in Leipzig published what their DNA revealed. The two belonged to a group of cattle herders whose line had lived apart from others for tens of thousands of years, and which no longer exists in that form. They probably did not learn herding from a wave of newcomers. The idea seems to have been passed from neighbor to neighbor.\n\nTheir home would have amazed any traveler of today. The Sahara was a savanna with lakes, rivers and wetlands. Rock paintings from the region show giraffes, elephants and ostriches.\n\nThe change back to desert did not come everywhere at once. In some places the green faded gradually, in others suddenly. Many people followed the water. Some of them settled along the Nile, where the great civilization of Egypt later grew.\n\nIt was not the first green time, either. Calculations suggest 21 of them in the past 800,000 years. They returned about every 21,000 years, but skipped the coldest parts of the ice ages. Such green times may have helped early humans to spread out of Africa. In the last one, though, people north and south of the desert apparently mixed little: the DNA from Libya shows little sign of ancestors from farther south.",
       "deep_dive": "The Earth's path around the Sun is not a perfect circle, so once a year we are a little closer to the Sun than usual. At present this happens in January. Because the Earth's axis slowly turns like that of a spinning top, the date moves through the calendar. Around 11,000 years ago it fell in the northern summer. North Africa then received more summer sun, and the monsoon, a seasonal wind that brings rain, pushed much farther inland.\n\nYet the sunlight alone is not enough. When climate models are given only the change in the orbit, their Sahara stays too dry. Something must have strengthened the effect. Plants are one candidate. Dark, leafy ground soaks up more warmth than pale sand and gives water back to the air. Lakes and wet soil also add moisture, and a green land sends up less dust, which can change the clouds. How much each of these counts is still being studied.\n\nThis also explains why the ice ages could break the rhythm. Huge ice sheets in the north weakened the African rains, even when the orbit was right.\n\nTraces of the wet time still matter. Beneath the desert there is water that seeped in tens of thousands of years ago. And the bed of the shrunken Megachad is now one of the great dust sources on Earth. The wind carries this dust, full of the shells of tiny algae, across the Atlantic, where it brings nutrients to the Amazon rainforest.\n\nWill the Sahara turn green again? If the old rhythm holds, yes, but nobody alive today will see it. One estimate says about 15,000 years from now."
     },
     "vi": {
-      "kids": "Sahara là hoang mạc nóng lớn nhất thế giới. Ở đó có cát, có đá và hầu như không có mưa.\n\nNhưng không phải lúc nào cũng thế đâu! Bảy nghìn năm trước, cỏ mọc ở đó. Có sông và những hồ thật lớn. Hươu cao cổ và voi đi lại, còn hà mã và cá sấu vẫy vùng dưới nước.\n\nCon người cũng sống ở đó. Họ bắt cá và nuôi bò. Họ còn vẽ tranh lên đá nữa.\n\nRồi mưa thôi không đến, đất khô cằn. Những con vật trong tranh đến nay vẫn còn đó, ngay giữa hoang mạc!",
+      "kids": "Sahara là hoang mạc nóng lớn nhất thế giới. Ở đó có cát, có đá và hầu như không có mưa.\n\nNhưng không phải lúc nào cũng thế đâu! Bảy nghìn năm trước, cỏ mọc ở đó. Có sông và những hồ thật lớn. Hươu cao cổ và voi đi lại, còn hà mã và cá sấu vẫy vùng dưới nước.\n\nCon người cũng sống ở đó. Họ bắt cá và nuôi bò. Họ còn vẽ tranh lên đá nữa.\n\nRồi mưa không đến nữa, đất khô cằn. Những con vật trong tranh đến nay vẫn còn đó, ngay giữa hoang mạc!",
       "explorer": "Từ khoảng 14.600 đến 5.000 năm trước, nhiều vùng rộng lớn của Sahara phủ đầy cỏ và cây. Các nhà khoa học gọi đó là Thời kỳ Ẩm ướt châu Phi.\n\nBằng chứng nằm ngay trong cát. Các nhà nghiên cứu tìm thấy xương cá, xương hà mã và bùn của những cái hồ cổ. Có một hồ tên là Megachad rộng gần bằng cả nước Việt Nam.\n\nCái gì đã mang mưa tới? Trái Đất quay như con quay, và cũng lảo đảo như con quay. Nhờ sự lảo đảo ấy, có thời Trái Đất đến gần Mặt Trời nhất đúng vào mùa hè ở phía bắc. Đất Bắc Phi nóng lên nhiều hơn và hút không khí ẩm từ đại dương vào. Mưa nhiều hơn, thế là cỏ mọc.\n\nCả chu kỳ ấy kéo dài rất lâu, khoảng 21.000 năm. Khi nó đi tiếp, mưa mùa hè yếu dần và hoang mạc quay trở lại.",
       "adult": "Khoảng 7.000 năm trước, có hai người được chôn cất dưới một mái đá, nơi nay là miền nam Libya. Về sau, không khí khô biến thi thể họ thành xác ướp. Năm 2025, các nhà nghiên cứu ở Leipzig công bố những gì DNA của họ kể lại. Hai người thuộc một nhóm chăn nuôi bò, dòng dõi đã sống tách biệt hàng chục nghìn năm và nay không còn tồn tại ở dạng ấy nữa. Có lẽ họ không học nghề chăn nuôi từ một làn sóng người mới đến. Dường như ý tưởng ấy được truyền từ láng giềng này sang láng giềng khác.\n\nQuê hương họ hẳn sẽ làm du khách ngày nay kinh ngạc. Sahara khi ấy là đồng cỏ có hồ, sông và đất ngập nước. Tranh trên đá trong vùng vẽ hươu cao cổ, voi và đà điểu.\n\nSự trở lại của hoang mạc không diễn ra ở mọi nơi cùng lúc. Có chỗ màu xanh phai dần từ từ, có chỗ mất đi đột ngột. Nhiều người đi theo nguồn nước. Một số định cư dọc sông Nile, nơi về sau nền văn minh Ai Cập vĩ đại ra đời.\n\nĐó cũng không phải lần đầu Sahara xanh. Tính toán cho thấy có 21 lần như vậy trong 800.000 năm qua. Cứ khoảng 21.000 năm chúng lại trở lại, nhưng vắng mặt trong những giai đoạn lạnh nhất của kỷ băng hà. Những thời kỳ xanh ấy có thể đã giúp con người thời xưa tỏa ra khỏi châu Phi. Nhưng trong lần gần nhất, người ở phía bắc và phía nam hoang mạc có vẻ ít hòa vào nhau: DNA ở Libya cho thấy rất ít dấu vết tổ tiên từ phía nam.",
-      "deep_dive": "Đường đi của Trái Đất quanh Mặt Trời không phải hình tròn hoàn hảo, nên mỗi năm có một lần ta ở gần Mặt Trời hơn bình thường một chút. Hiện nay việc đó xảy ra vào tháng Giêng. Vì trục Trái Đất xoay chậm rãi như trục con quay, thời điểm ấy dịch dần trên tờ lịch. Khoảng 11.000 năm trước, nó rơi vào mùa hè ở phía bắc. Khi đó Bắc Phi nhận nhiều nắng hè hơn, và gió mùa, thứ gió mang mưa theo mùa, thổi sâu hơn hẳn vào đất liền.\n\nNhưng chỉ nắng thôi thì chưa đủ. Khi mô hình khí hậu chỉ được cho biết thay đổi của quỹ đạo, Sahara trong máy tính vẫn quá khô. Phải có thứ gì đó khuếch đại tác động. Cây cỏ là một ứng viên. Mặt đất sẫm màu, nhiều lá giữ nhiều hơi ấm hơn cát nhạt và trả hơi nước lại cho không khí. Hồ và đất ướt cũng góp thêm hơi ẩm, còn vùng đất xanh thì ít bụi bay lên hơn, mà bụi có thể làm mây thay đổi. Mỗi yếu tố góp bao nhiêu thì vẫn đang được nghiên cứu.\n\nĐiều này cũng giải thích vì sao kỷ băng hà có thể phá vỡ nhịp điệu. Những tảng băng khổng lồ ở phía bắc làm mưa châu Phi yếu đi, ngay cả khi quỹ đạo thuận lợi.\n\nDấu tích của thời ẩm ướt đến nay vẫn quan trọng. Dưới hoang mạc có những lớp nước đã ngấm xuống từ hàng chục nghìn năm trước. Còn đáy hồ Megachad đã cạn nay là một trong những nguồn bụi lớn trên Trái Đất. Gió mang thứ bụi đầy vỏ tảo li ti ấy vượt Đại Tây Dương, đem chất dinh dưỡng đến rừng mưa Amazon.\n\nSahara có xanh trở lại không? Nếu nhịp điệu cũ vẫn giữ nguyên thì có, nhưng không ai đang sống hôm nay được thấy. Có ước tính cho rằng phải khoảng 15.000 năm nữa."
+      "deep_dive": "Đường đi của Trái Đất quanh Mặt Trời không phải hình tròn hoàn hảo, nên mỗi năm có một lần ta ở gần Mặt Trời hơn bình thường một chút. Hiện nay việc đó xảy ra vào tháng Giêng. Vì trục Trái Đất xoay chậm rãi như trục con quay, thời điểm ấy dịch dần trên tờ lịch. Khoảng 11.000 năm trước, nó rơi vào mùa hè ở phía bắc. Khi đó Bắc Phi nhận nhiều nắng hè hơn, và gió mùa, thứ gió mang mưa theo mùa, thổi sâu hơn hẳn vào đất liền.\n\nNhưng chỉ nắng thôi thì chưa đủ. Khi chỉ đưa thay đổi của quỹ đạo vào mô hình khí hậu, Sahara trong máy tính vẫn quá khô. Phải có thứ gì đó khuếch đại tác động. Cây cỏ là một ứng viên. Mặt đất sẫm màu, nhiều lá giữ nhiều hơi ấm hơn cát nhạt và trả hơi nước lại cho không khí. Hồ và đất ướt cũng góp thêm hơi ẩm, còn vùng đất xanh thì ít bụi bay lên hơn, mà bụi có thể làm mây thay đổi. Mỗi yếu tố góp bao nhiêu thì vẫn đang được nghiên cứu.\n\nĐiều này cũng giải thích vì sao kỷ băng hà có thể phá vỡ nhịp điệu. Những tảng băng khổng lồ ở phía bắc làm mưa châu Phi yếu đi, ngay cả khi quỹ đạo thuận lợi.\n\nDấu tích của thời ẩm ướt đến nay vẫn quan trọng. Dưới hoang mạc có những lớp nước đã ngấm xuống từ hàng chục nghìn năm trước. Còn đáy hồ Megachad đã cạn nay là một trong những nguồn bụi lớn trên Trái Đất. Gió mang thứ bụi đầy vỏ tảo li ti ấy vượt Đại Tây Dương, đem chất dinh dưỡng đến rừng mưa Amazon.\n\nSahara có xanh trở lại không? Nếu nhịp điệu cũ vẫn giữ nguyên thì có, nhưng không ai đang sống hôm nay được thấy. Có ước tính cho rằng phải khoảng 15.000 năm nữa."
     }
   },
   "didYouKnow": {
@@ -120,27 +117,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What did people in the green Sahara do?",
-        "vi": "Người sống ở Sahara xanh làm gì?"
+        "en": "Long ago, someone painted a giraffe on a rock in the Sahara. Why a giraffe?",
+        "vi": "Ngày xưa, có người vẽ hươu cao cổ lên đá giữa Sahara. Vì sao lại là hươu cao cổ?"
       },
       "choices": [
         {
-          "en": "They fished and kept cows",
-          "vi": "Họ bắt cá và nuôi bò"
+          "en": "Giraffes like to eat sand",
+          "vi": "Hươu cao cổ thích ăn cát"
         },
         {
-          "en": "They built giant snowmen and igloos",
-          "vi": "Họ đắp người tuyết và làm nhà băng"
+          "en": "Giraffes lived there then",
+          "vi": "Hồi đó chúng sống ở đấy"
         },
         {
-          "en": "They drove trucks over sand",
-          "vi": "Họ lái xe tải trên cát"
+          "en": "The painter copied a movie",
+          "vi": "Người vẽ bắt chước một bộ phim"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "why": {
-        "en": "There was water and grass enough for fish, cows and people.",
-        "vi": "Có đủ nước và cỏ cho cá, bò và con người."
+        "en": "The Sahara was green back then! There was grass, there were lakes, and many animals lived there.",
+        "vi": "Hồi đó Sahara xanh tươi! Có cỏ, có hồ, và rất nhiều loài vật sinh sống."
       }
     },
     {
@@ -159,7 +156,7 @@
         },
         {
           "en": "The rain stopped coming",
-          "vi": "Mưa thôi không đến"
+          "vi": "Mưa không đến nữa"
         }
       ],
       "correct": 2,

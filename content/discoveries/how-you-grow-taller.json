@@ -1,0 +1,204 @@
+{
+  "slug": "how-you-grow-taller",
+  "category": "human_body",
+  "color": "forest",
+  "icon": "📏",
+  "title": {
+    "en": "How you grow taller",
+    "vi": "Bạn cao lên thế nào?"
+  },
+  "hook": {
+    "en": "Your body gets longer bit by bit. Then, one day, it simply stops. How does it do that?",
+    "vi": "Cơ thể bạn cứ dài ra từng chút một. Rồi một ngày nó dừng lại. Sao lại thế nhỉ?"
+  },
+  "search": {
+    "en": [
+      "growing",
+      "height",
+      "tall",
+      "short",
+      "growth spurt",
+      "bones"
+    ],
+    "vi": [
+      "chiều cao",
+      "phát triển chiều cao",
+      "dậy thì",
+      "xương",
+      "lớn lên"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing: on the left, a child is measured at a door frame. On the right, a leg bone with a soft blue zone near each end, where it grows",
+      "vi": "Hình vẽ: bên trái, một bạn nhỏ được đo chiều cao ở khung cửa. Bên phải là xương chân với vùng mềm màu xanh gần mỗi đầu, nơi xương dài ra"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Your leg bones are getting longer. Where does the new length come from?",
+      "vi": "Xương chân của bạn đang dài ra. Phần dài thêm ấy mọc từ đâu?"
+    },
+    "choices": [
+      {
+        "en": "From the middle of the bone",
+        "vi": "Từ giữa thân xương"
+      },
+      {
+        "en": "From everywhere, like chewing gum",
+        "vi": "Từ khắp nơi, như kẹo cao su"
+      },
+      {
+        "en": "From zones near the ends",
+        "vi": "Từ những vùng gần hai đầu"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Near the ends lie the growth plates. There, soft cartilage grows and then turns into bone.",
+      "vi": "Gần hai đầu xương có đĩa tăng trưởng. Ở đó, sụn mềm lớn lên rồi biến thành xương."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Are last year's pants too short? Then your legs have grown!\n\nA leg bone does not stretch like chewing gum. It grows near its two ends. There lies a thin, soft layer called a growth plate. Its cells make more and more cells. Then the soft layer turns into hard bone. Bit by bit, the bone gets longer.\n\nOne day the growth plates turn into bone, too. Then you are grown up.\n\nSome people end up tall and some short. Both are just right. Nobody grows at the same speed as their friends.",
+      "explorer": "Between the ages of 6 and 12, children usually grow about 6 to 7 centimeters a year. Then, in the teenage years, comes a growth spurt. In girls it usually starts about two years earlier than in boys. So for a while, many girls are taller than the boys in their class.\n\nHow do we know where bones grow? Almost 300 years ago, the English scientist Stephen Hales marked the leg bone of a growing chicken in two places. Two months later, the bone was longer. But the two marks were exactly as far apart as before! So the middle had not grown at all. The new length had come from the ends.\n\nToday, an X-ray of the hand can show how much growing you still have ahead. Most growth plates close at about 14 to 17. After that, you stay the size you are.\n\nHow tall you get is mostly up to your genes. There is nothing you did right or wrong.",
+      "adult": "“Will I be tall?” Nobody can tell a child exactly. Researchers estimate that about 80 percent of the differences in height between people come from the genes. But there is no single gene for being tall. In 2022, a study of more than five million people found over 12,000 places in our DNA that each play a tiny part. Even brothers and sisters get different mixtures.\n\nThe rest comes from the world around us. Children grow better when they have enough to eat, when they are not ill all the time and when there are doctors nearby. You can see that in whole countries. In Vietnam, young men in 2020 were on average 3.7 centimeters taller than young men ten years before, and young women 1.4 centimeters. Genes do not change that fast. Living conditions do.\n\nAnd what about powders, pills and gadgets that promise extra centimeters? For a healthy child who eats enough, there is no good evidence that they work. Save your money. Varied food, plenty of sleep and playing outside are good for children anyway, whatever height they reach.\n\nDoctors care less about how tall a child is than about the curve. A small child who keeps growing steadily is usually fine. If a child stops growing, or the clothes fit for a very long time, a doctor should take a look.\n\nNo height is better than another. Bodies come in many sizes, and each of them can run, hug and think.",
+      "deep_dive": "A growth plate is only a thin disk, but a lot is going on inside. On one side, cells rest and wait. In the middle, they divide and stack up in columns like coins. On the other side, they swell up and push the end of the bone away. Then they die. Blood vessels grow in, and bone cells build real bone on the remains. In this way the plate keeps moving outward, and the bone behind it gets longer.\n\nGrowth hormone and other messengers drive this factory. During puberty, the hormone estrogen first helps to speed growth up and later brings it to an end. It does this in boys as well, whose bodies make some of it, too. The store of resting cells runs out, the cartilage becomes bone, and the plate closes. After that, nothing can make the bone longer in a natural way.\n\nDo we grow evenly? Perhaps not. In 1992, Michelle Lampl and colleagues measured 31 babies, some of them every single day. For days or weeks, often nothing happened. Then a baby gained between half a centimeter and two and a half centimeters. Very exact measurements of children's lower legs also showed small spurts, with a pause of about one to two months between them. How strongly growth jumps is debated, though, because tiny amounts are hard to measure on someone who will not keep still.\n\nIs it true that you grow at night? In lambs, researchers put tiny sensors on the leg bones. At least 90 percent of the growth happened while the animals were lying down. Perhaps that is because no weight presses on the growth plates then. Whether it is the same in children has not been shown.\n\nThe question of the genes is not finished, either. The 12,000 places explain about 40 percent of the differences in people of European descent, but much less in others, because too few people from the rest of the world have been studied. For now, a pencil mark on the door frame still tells you more than a genetic test."
+    },
+    "vi": {
+      "kids": "Chiếc quần năm ngoái bị ngắn rồi à? Vậy là chân bạn đã dài ra!\n\nXương chân không giãn ra như kẹo cao su. Nó mọc dài ở gần hai đầu. Ở đó có một lớp mỏng và mềm gọi là đĩa tăng trưởng. Các tế bào ở đấy sinh ra thêm thật nhiều tế bào. Rồi lớp mềm ấy biến thành xương cứng. Cứ thế, từng chút một, xương dài ra.\n\nĐến một ngày, đĩa tăng trưởng cũng thành xương. Khi ấy bạn đã là người lớn.\n\nCó người lớn lên thì cao, có người thấp. Cao hay thấp đều tốt cả. Mỗi bạn lớn nhanh chậm một kiểu, chẳng ai giống ai.",
+      "explorer": "Từ 6 đến 12 tuổi, trẻ em thường cao thêm khoảng 6 đến 7 xentimét mỗi năm. Rồi đến tuổi dậy thì, chiều cao tăng vọt. Ở con gái, giai đoạn này thường bắt đầu sớm hơn con trai khoảng hai năm. Vì thế có một thời gian, nhiều bạn nữ cao hơn các bạn nam cùng lớp.\n\nLàm sao ta biết xương dài ra ở đâu? Gần 300 năm trước, nhà khoa học người Anh Stephen Hales đánh dấu hai chỗ trên xương chân của một con gà đang lớn. Hai tháng sau, chiếc xương dài hơn. Nhưng hai dấu ấy vẫn cách nhau đúng như cũ! Vậy là phần giữa không hề dài ra. Phần dài thêm mọc từ hai đầu.\n\nNgày nay, một tấm ảnh X-quang bàn tay có thể cho biết bạn còn lớn thêm được bao nhiêu. Phần lớn các đĩa tăng trưởng đóng lại vào khoảng 14 đến 17 tuổi. Sau đó, chiều cao của bạn sẽ dừng lại.\n\nBạn cao đến đâu chủ yếu do gen. Bạn chẳng làm gì đúng hay sai ở đây cả.",
+      "adult": "“Lớn lên con có cao không?” Không ai trả lời chính xác được cho một đứa trẻ. Các nhà nghiên cứu ước tính khoảng 80 phần trăm khác biệt về chiều cao giữa mọi người là do gen. Nhưng không có một gen nào quyết định việc cao hay thấp. Năm 2022, một nghiên cứu trên hơn năm triệu người đã tìm ra hơn 12.000 vị trí trong DNA, mỗi vị trí chỉ góp một phần nhỏ xíu. Ngay cả anh chị em ruột cũng nhận được những cách pha trộn khác nhau.\n\nPhần còn lại đến từ cuộc sống quanh ta. Trẻ em lớn tốt hơn khi được ăn đủ, không ốm đau liên miên và có bác sĩ ở gần. Có thể thấy điều đó ở cả một đất nước. Ở Việt Nam, nam thanh niên năm 2020 cao hơn nam thanh niên mười năm trước trung bình 3,7 xentimét, còn nữ thanh niên cao hơn 1,4 xentimét. Gen không thể thay đổi nhanh như vậy. Điều kiện sống thì có.\n\nThế còn các loại sữa bột, viên uống, dụng cụ hứa giúp cao thêm vài xentimét thì sao? Với một đứa trẻ khỏe mạnh và ăn uống đầy đủ, chưa có bằng chứng tốt nào cho thấy chúng có tác dụng. Bạn cứ giữ tiền lại. Ăn uống đa dạng, ngủ đủ và chơi ngoài trời vốn đã tốt cho trẻ, dù trẻ cao đến đâu.\n\nBác sĩ ít quan tâm đến việc trẻ cao bao nhiêu, mà để ý đường biểu đồ tăng trưởng. Một đứa trẻ nhỏ người nhưng lớn đều đặn thì thường không sao. Nếu trẻ ngừng lớn, hoặc quần áo mặc mãi vẫn vừa, nên đưa trẻ đi khám.\n\nKhông có chiều cao nào tốt hơn chiều cao nào. Cơ thể người có nhiều cỡ khác nhau, và cỡ nào cũng biết chạy, biết ôm và biết suy nghĩ.",
+      "deep_dive": "Đĩa tăng trưởng chỉ là một lớp mỏng, nhưng bên trong rất bận rộn. Ở một phía, các tế bào nằm nghỉ và chờ đợi. Ở giữa, chúng phân chia rồi xếp thành từng cột như những chồng đồng xu. Ở phía kia, chúng phồng to lên và đẩy đầu xương ra xa. Rồi chúng chết đi. Mạch máu mọc vào, và tế bào xương xây xương thật trên phần còn lại. Cứ như vậy, đĩa sụn dịch dần ra ngoài, còn phần xương phía sau nó dài thêm.\n\nHormone tăng trưởng và các chất truyền tin khác điều khiển nhà máy này. Vào tuổi dậy thì, hormone estrogen lúc đầu góp phần làm ta lớn nhanh hơn, về sau lại khiến sự tăng trưởng kết thúc. Ở con trai cũng vậy, vì cơ thể con trai cũng tạo ra một ít chất này. Kho tế bào dự trữ cạn dần, sụn thành xương, và đĩa tăng trưởng đóng lại. Từ đó, không gì có thể làm xương dài thêm một cách tự nhiên nữa.\n\nChúng ta có lớn đều đều không? Có lẽ không. Năm 1992, bà Michelle Lampl và các đồng nghiệp đo 31 em bé, trong đó có em được đo mỗi ngày. Nhiều ngày hoặc nhiều tuần liền thường chẳng có gì thay đổi. Rồi em bé dài thêm từ nửa xentimét đến hai xentimét rưỡi. Những phép đo rất chính xác ở cẳng chân trẻ em cũng cho thấy những đợt tăng nhỏ, cách nhau khoảng một đến hai tháng. Tuy vậy, việc lớn theo từng đợt rõ đến mức nào vẫn còn được tranh luận, vì rất khó đo những khoảng bé tí trên một người không chịu nằm yên.\n\nCó đúng là ta lớn vào ban đêm không? Ở cừu non, các nhà nghiên cứu gắn cảm biến tí hon lên xương chân. Ít nhất 90 phần trăm sự tăng trưởng diễn ra khi con vật đang nằm. Có lẽ vì lúc đó không có sức nặng nào đè lên đĩa tăng trưởng. Ở trẻ em có giống như vậy không thì chưa ai chứng minh được.\n\nCâu hỏi về gen cũng chưa có lời đáp trọn vẹn. 12.000 vị trí kia giải thích được khoảng 40 phần trăm khác biệt ở người gốc châu Âu, nhưng ít hơn nhiều ở những người khác, vì còn quá ít người từ các vùng khác trên thế giới được nghiên cứu. Hiện giờ, một vạch bút chì trên khung cửa vẫn cho bạn biết nhiều hơn một xét nghiệm gen."
+    }
+  },
+  "didYouKnow": {
+    "en": "In one study, babies did not grow a little every day. For days or weeks nothing happened. Then they grew by up to 2.5 centimeters in a short time.",
+    "vi": "Trong một nghiên cứu, các em bé không dài ra đều mỗi ngày. Nhiều ngày hay nhiều tuần chẳng có gì, rồi trong thời gian ngắn, các em dài thêm đến 2,5 xentimét."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "growth plate",
+        "vi": "đĩa tăng trưởng"
+      },
+      "meaning": {
+        "en": "The soft layer near the end of a bone where it gets longer.",
+        "vi": "Lớp mềm gần đầu xương, nơi xương dài ra."
+      }
+    },
+    {
+      "term": {
+        "en": "gene",
+        "vi": "gen"
+      },
+      "meaning": {
+        "en": "A piece of the instructions in your cells.",
+        "vi": "Một đoạn hướng dẫn nằm trong tế bào của bạn."
+      }
+    },
+    {
+      "term": {
+        "en": "hormone",
+        "vi": "hormone"
+      },
+      "meaning": {
+        "en": "A messenger that travels through the blood.",
+        "vi": "Chất đưa tin đi theo dòng máu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to the growth plates when you are grown up?",
+        "vi": "Khi bạn đã lớn hẳn, đĩa tăng trưởng ra sao?"
+      },
+      "choices": [
+        {
+          "en": "They turn into bone",
+          "vi": "Chúng biến thành xương"
+        },
+        {
+          "en": "They move to the feet",
+          "vi": "Chúng dời xuống bàn chân"
+        },
+        {
+          "en": "They get softer and softer",
+          "vi": "Chúng ngày càng mềm ra"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Then the bones cannot get any longer.",
+        "vi": "Khi đó xương không thể dài thêm nữa."
+      }
+    },
+    {
+      "question": {
+        "en": "How did the babies in the study grow?",
+        "vi": "Các em bé trong nghiên cứu lớn lên ra sao?"
+      },
+      "choices": [
+        {
+          "en": "The same amount each day",
+          "vi": "Mỗi ngày dài thêm như nhau"
+        },
+        {
+          "en": "In sudden spurts",
+          "vi": "Theo từng đợt bất chợt"
+        },
+        {
+          "en": "Only while they were eating",
+          "vi": "Chỉ khi đang ăn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "In between, days or weeks went by without any growth.",
+        "vi": "Giữa các đợt là nhiều ngày hay nhiều tuần không dài thêm chút nào."
+      }
+    }
+  ],
+  "related": [
+    "why-bones-are-alive",
+    "why-you-are-shorter-at-night",
+    "how-genes-mix"
+  ],
+  "sources": [
+    {
+      "title": "KidsHealth: Growth and your 6- to 12-year-old",
+      "url": "https://kidshealth.org/en/parents/growth-6-12.html"
+    },
+    {
+      "title": "MedlinePlus: Is height determined by genetics?",
+      "url": "https://medlineplus.gov/genetics/understanding/traits/height/"
+    },
+    {
+      "title": "Yengo 2022: A saturated map of common genetic variants associated with human height",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9605867/"
+    },
+    {
+      "title": "Lampl 1992: Saltation and stasis, a model of human growth",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1439787/"
+    },
+    {
+      "title": "Bartoníček 2024: Early history of the study of bone growth",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11176209/"
+    },
+    {
+      "title": "Sài Gòn Giải Phóng: Chiều cao trung bình của thanh niên Việt Nam",
+      "url": "https://www.sggp.org.vn/sau-10-nam-chieu-cao-trung-binh-cua-nam-thanh-nien-viet-nam-tang-37-cm-post590610.html"
+    },
+    {
+      "title": "Yahoo Life: Pediatricians on height supplements",
+      "url": "https://www.aol.com/boys-falling-truheight-supplement-promising-100007193.html"
+    },
+    {
+      "title": "Wikipedia: Epiphyseal plate",
+      "url": "https://en.wikipedia.org/wiki/Epiphyseal_plate"
+    }
+  ]
+}

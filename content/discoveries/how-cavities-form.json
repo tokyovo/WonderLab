@@ -1,0 +1,205 @@
+{
+  "slug": "how-cavities-form",
+  "category": "human_body",
+  "color": "earth",
+  "icon": "🦷",
+  "title": {
+    "en": "How a Hole Gets Into a Tooth",
+    "vi": "Vì sao răng bị sâu?"
+  },
+  "hook": {
+    "en": "All day long there is a tug-of-war in your mouth. Who is pulling?",
+    "vi": "Suốt ngày, trong miệng bạn có một trận kéo co. Ai đang kéo thế nhỉ?"
+  },
+  "search": {
+    "en": [
+      "cavity",
+      "toothache",
+      "brushing teeth",
+      "dentist",
+      "sugar",
+      "plaque"
+    ],
+    "vi": [
+      "đau răng",
+      "đánh răng",
+      "nha sĩ",
+      "đường",
+      "mảng bám",
+      "sún răng"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "One brown and black Neanderthal molar seen from four sides, with a pit in its chewing surface",
+      "vi": "Một chiếc răng hàm Neanderthal màu nâu đen chụp từ bốn phía, mặt nhai có một hốc lõm"
+    },
+    "credit": "Alisa Zubova et al., PLOS ONE",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0347662"
+  },
+  "guess": {
+    "question": {
+      "en": "What makes a hole in a tooth?",
+      "vi": "Thứ gì tạo ra lỗ sâu trên răng?"
+    },
+    "choices": [
+      {
+        "en": "Acid made by bacteria",
+        "vi": "Acid do vi khuẩn tạo ra"
+      },
+      {
+        "en": "A little worm that bites",
+        "vi": "Một con sâu nhỏ biết cắn"
+      },
+      {
+        "en": "Sharp crumbs of sugar",
+        "vi": "Những hạt đường sắc cạnh"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Bacteria on your teeth eat sugar and starch and make acid. The acid takes bits out of the tooth.",
+      "vi": "Vi khuẩn trên răng ăn đường và tinh bột rồi tạo ra acid. Acid lấy dần từng chút của răng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, people thought a tiny worm lived in a sore tooth. But there is no worm!\n\nThe real hole makers are much smaller. Bacteria live on your teeth. When you eat something sweet, they eat too. Then they make acid. The acid pulls tiny bits out of the tooth.\n\nBut you have a helper: your spit! It washes the acid away and puts tiny bits back.\n\nSo it is a tug-of-war all day long. Brushing helps your team to win!",
+      "explorer": "In many old stories, a worm gnaws holes in teeth. One such story was written on a clay tablet in ancient Babylonia! The truth is stranger.\n\nBacteria live on your teeth in a sticky layer called plaque. When you eat something with sugar or starch, such as candy or bread, they feast on it too. Then they release acid, and the acid pulls minerals out of your enamel.\n\nLuckily, your spit fights back. It carries minerals and puts them back into the tooth. So all day long, there is a tug-of-war!\n\nIf you snack all the time, the acid team keeps winning. First a white spot appears. At this stage, the tooth can still recover. But if it goes on, a real hole forms, and then only a dentist can fix it.\n\nDentists are nothing new, by the way. A Neanderthal had a bad tooth drilled about 59,000 years ago!",
+      "adult": "Sugar alone does not make a hole in a tooth. It takes a middleman. Bacteria in the sticky film on our teeth ferment sugar and starch and give off acid. This acid dissolves minerals out of the enamel.\n\nThat happens to everyone, day after day, and usually does no lasting harm. Saliva neutralizes the acid and supplies calcium and phosphate, which settle back into the enamel. Fluoride supports this repair. The US dental research institute compares the process to a tug-of-war. What matters is not only how much sugar we eat, but also how often: anyone who nibbles all day gives the tooth no time to recover.\n\nThe first visible sign is often a white spot. Up to this point, the damage can be reversed. Once the surface breaks down, it is permanent, and a dentist has to fill the hole. According to the World Health Organization, around 2.5 billion people have tooth decay, which makes it the most common noncommunicable disease in the world.\n\nPeople tried to help each other astonishingly early. In 2026, researchers described a Neanderthal molar from a cave in Siberia, about 59,000 years old. In its chewing surface is a deep pit. Traces show that someone worked on the decayed tooth with a pointed stone tool while its owner was still alive. The team considers it the oldest known treatment of a cavity.",
+      "deep_dive": "For thousands of years, a worm was to blame. A Babylonian clay tablet tells how it was offered figs and apricots by the gods, but asked to live between the teeth and the gums instead. The belief turned up in many parts of the world and survived into the 18th century, when the French dentist Pierre Fauchard looked for the worms under a microscope and found none. Where did the idea come from? Perhaps from the soft inside of a diseased tooth, which can look like a small worm when it is taken out.\n\nToday we know the opponents better. When bacteria have been fed, the plaque turns acidic. At a pH of around 5.5, enamel begins to dissolve. Then the saliva gradually balances things out, and minerals return. During sleep, less saliva flows, so the defense is weaker at night.\n\nOld teeth reveal how this balance has shifted. Plaque that hardens into tartar can preserve genetic material from bacteria for thousands of years. In 2013, researchers examined samples from 34 early Europeans. When hunters and gatherers became farmers and ate more grain, the community in the mouth changed for the worse. Bacteria that cause decay became dominant much later, apparently when industrial flour and refined sugar spread from around 1850.\n\nBut cavities are older than sugar bowls, as the Neanderthal tooth in the photo shows. To find out how the pit was made, the researchers took modern human teeth and drilled them by hand with small stone points. It took between 5 and 50 minutes, depending on the depth. The marks matched those on the ancient tooth. The authors conclude that somebody understood where the pain came from and did something about it on purpose. What the patient felt can't be read from a tooth. But the edges of the pit are smooth, which means the owner went on chewing with it afterwards."
+    },
+    "vi": {
+      "kids": "Ngày xưa, người ta tưởng có con sâu tí hon sống trong chiếc răng đau. Vì thế mới gọi là “sâu răng”. Nhưng làm gì có con sâu nào!\n\nThủ phạm thật sự nhỏ hơn nhiều. Vi khuẩn sống trên răng bạn. Khi bạn ăn đồ ngọt, chúng cũng ăn theo. Rồi chúng tạo ra acid. Acid lấy đi từng mẩu bé xíu của chiếc răng.\n\nNhưng bạn có một trợ thủ: nước bọt! Nước bọt rửa trôi acid và đắp những mẩu bé xíu trở lại.\n\nThế là suốt ngày có một trận kéo co. Chải răng giúp đội của bạn chiến thắng!",
+      "explorer": "Trong nhiều câu chuyện cổ, có một con sâu gặm thủng răng. Một chuyện như thế từng được khắc trên tấm đất sét ở xứ Babylon cổ đại! Tiếng Việt đến giờ vẫn gọi là “sâu răng”. Sự thật còn lạ hơn.\n\nVi khuẩn sống trên răng bạn trong một lớp dính gọi là mảng bám. Khi bạn ăn thứ có đường hoặc tinh bột, như kẹo hay bánh mì, chúng cũng được một bữa no nê. Sau đó chúng thải ra acid, và acid kéo khoáng chất ra khỏi men răng.\n\nMay thay, nước bọt của bạn chống trả. Nó mang theo khoáng chất và trả lại cho răng. Vậy là suốt cả ngày diễn ra một trận kéo co!\n\nNếu bạn ăn vặt liên tục, đội acid cứ thắng mãi. Đầu tiên, một đốm trắng hiện ra. Lúc này, chiếc răng vẫn có thể hồi phục. Nhưng nếu cứ tiếp diễn, một cái lỗ thật sự sẽ hình thành, và khi ấy chỉ nha sĩ mới chữa được.\n\nNhân tiện, chữa răng chẳng phải chuyện mới. Khoảng 59.000 năm trước, đã có một người Neanderthal được khoan chiếc răng hỏng!",
+      "adult": "Riêng đường thôi thì chưa làm thủng được răng. Phải có kẻ trung gian. Vi khuẩn trong lớp màng dính trên răng lên men đường và tinh bột rồi thải ra acid. Acid này hòa tan khoáng chất trong men răng.\n\nChuyện đó xảy ra với mọi người, ngày này qua ngày khác, và thường không gây hại lâu dài. Nước bọt trung hòa acid và cung cấp calcium cùng phosphate để bồi đắp lại men răng. Fluor hỗ trợ việc sửa chữa này. Viện nghiên cứu nha khoa quốc gia Mỹ ví quá trình ấy như một trận kéo co. Điều quan trọng không chỉ là ta ăn bao nhiêu đường mà còn là ăn bao nhiêu lần: ai nhấm nháp suốt ngày thì răng chẳng có lúc nào để hồi phục.\n\nDấu hiệu đầu tiên nhìn thấy được thường là một đốm trắng. Đến lúc này, tổn thương vẫn có thể đảo ngược. Một khi bề mặt đã vỡ, hư hại là vĩnh viễn và nha sĩ phải trám lỗ lại. Theo Tổ chức Y tế Thế giới, khoảng 2,5 tỉ người bị sâu răng, khiến đây là bệnh không lây nhiễm phổ biến nhất trên thế giới.\n\nCon người đã tìm cách giúp nhau từ rất sớm. Năm 2026, các nhà nghiên cứu mô tả một chiếc răng hàm của người Neanderthal tìm thấy trong một hang động ở Siberia, khoảng 59.000 năm tuổi. Trên mặt nhai có một hốc sâu. Các dấu vết cho thấy có người đã dùng dụng cụ đá nhọn xử lý chiếc răng sâu khi chủ nhân của nó còn sống. Nhóm nghiên cứu coi đây là lần chữa sâu răng cổ nhất từng được biết đến.",
+      "deep_dive": "Suốt hàng nghìn năm, con sâu bị coi là thủ phạm. Một tấm đất sét Babylon kể rằng các vị thần mời nó ăn quả sung và quả mơ, nhưng nó lại xin được sống giữa răng và lợi. Niềm tin ấy xuất hiện ở nhiều nơi trên thế giới và tồn tại đến tận thế kỷ 18, khi nha sĩ người Pháp Pierre Fauchard dùng kính hiển vi tìm sâu mà chẳng thấy con nào. Ý tưởng ấy từ đâu ra? Có lẽ từ phần mềm bên trong chiếc răng bệnh, khi lấy ra trông có thể giống một con sâu nhỏ. Trong tiếng Việt, con sâu ấy vẫn còn sống trong cái tên “sâu răng”.\n\nNgày nay, ta hiểu các đối thủ rõ hơn. Khi vi khuẩn được ăn no, mảng bám trở nên chua. Ở độ pH khoảng 5,5, men răng bắt đầu tan. Sau đó, nước bọt dần dần lập lại cân bằng, và khoáng chất quay trở về. Trong lúc ngủ, nước bọt tiết ra ít hơn, nên ban đêm việc phòng thủ yếu đi.\n\nNhững chiếc răng cổ cho biết thế cân bằng ấy đã xê dịch ra sao. Mảng bám khi hóa cứng thành cao răng có thể giữ được vật chất di truyền của vi khuẩn suốt hàng nghìn năm. Năm 2013, các nhà nghiên cứu xem xét mẫu của 34 người châu Âu thời xưa. Khi những người săn bắt hái lượm trở thành nông dân và ăn nhiều ngũ cốc hơn, cộng đồng vi khuẩn trong miệng thay đổi theo hướng xấu đi. Vi khuẩn gây sâu răng chiếm ưu thế muộn hơn nhiều, có vẻ là khi bột mì công nghiệp và đường tinh luyện lan rộng từ khoảng năm 1850.\n\nThế nhưng sâu răng có từ trước cả những hũ đường, như chiếc răng Neanderthal trong ảnh cho thấy. Để tìm hiểu cái hốc được tạo ra thế nào, các nhà nghiên cứu lấy răng người hiện đại rồi khoan bằng tay với những mũi đá nhỏ. Việc ấy mất từ 5 đến 50 phút, tùy độ sâu. Dấu vết để lại khớp với chiếc răng cổ. Các tác giả kết luận rằng đã có người hiểu cơn đau đến từ đâu và chủ ý làm gì đó để xử lý. Người bệnh cảm thấy thế nào thì chiếc răng không kể được. Nhưng mép hốc nhẵn nhụi, nghĩa là chủ nhân của nó còn tiếp tục nhai bằng chiếc răng ấy về sau."
+    }
+  },
+  "didYouKnow": {
+    "en": "About 59,000 years ago, someone used a pointed stone to drill a Neanderthal's bad tooth!",
+    "vi": "Khoảng 59.000 năm trước, có người đã dùng mũi đá nhọn khoan chiếc răng sâu của một người Neanderthal!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "acid",
+        "vi": "acid"
+      },
+      "meaning": {
+        "en": "A sour liquid that can dissolve things.",
+        "vi": "Chất lỏng chua có thể làm tan các thứ."
+      }
+    },
+    {
+      "term": {
+        "en": "plaque",
+        "vi": "mảng bám"
+      },
+      "meaning": {
+        "en": "A sticky layer of bacteria on teeth.",
+        "vi": "Lớp vi khuẩn dính trên răng."
+      }
+    },
+    {
+      "term": {
+        "en": "spit",
+        "vi": "nước bọt"
+      },
+      "meaning": {
+        "en": "The liquid your mouth makes.",
+        "vi": "Chất lỏng do miệng bạn tiết ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Who helps your teeth in the tug-of-war?",
+        "vi": "Ai giúp răng bạn trong trận kéo co?"
+      },
+      "choices": [
+        {
+          "en": "Candy",
+          "vi": "Kẹo"
+        },
+        {
+          "en": "Your spit",
+          "vi": "Nước bọt"
+        },
+        {
+          "en": "A tooth worm",
+          "vi": "Con sâu răng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Spit washes acid away and brings minerals back.",
+        "vi": "Nước bọt rửa trôi acid và mang khoáng chất trở lại."
+      }
+    },
+    {
+      "question": {
+        "en": "What did someone use to drill a tooth 59,000 years ago?",
+        "vi": "59.000 năm trước, người ta khoan răng bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "A metal needle",
+          "vi": "Chiếc kim sắt"
+        },
+        {
+          "en": "A bird's beak",
+          "vi": "Chiếc mỏ chim"
+        },
+        {
+          "en": "A pointed stone",
+          "vi": "Mũi đá nhọn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The people of that cave made small, sharp tools from stone.",
+        "vi": "Cư dân hang động ấy làm ra những dụng cụ nhỏ và sắc từ đá."
+      }
+    }
+  ],
+  "related": [
+    "why-saliva-matters",
+    "how-teeth-grow",
+    "how-toothbrushes-began",
+    "how-good-bacteria-help"
+  ],
+  "sources": [
+    {
+      "title": "US National Institute of Dental Research: Tooth decay process",
+      "url": "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process"
+    },
+    {
+      "title": "NHS: Tooth decay",
+      "url": "https://www.nhs.uk/conditions/tooth-decay/"
+    },
+    {
+      "title": "World Health Organization: Sugars and dental caries",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries"
+    },
+    {
+      "title": "PLOS ONE: Neanderthal treatment of a cavity (2026)",
+      "url": "https://doi.org/10.1371/journal.pone.0347662"
+    },
+    {
+      "title": "Ancient dental plaque and changing diets (2013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3996550/"
+    },
+    {
+      "title": "Wikipedia: Tooth worm",
+      "url": "https://en.wikipedia.org/wiki/Tooth_worm"
+    },
+    {
+      "title": "Wikipedia: Tooth decay",
+      "url": "https://en.wikipedia.org/wiki/Tooth_decay"
+    }
+  ]
+}

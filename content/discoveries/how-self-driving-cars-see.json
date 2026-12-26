@@ -1,0 +1,206 @@
+{
+  "slug": "how-self-driving-cars-see",
+  "category": "science",
+  "color": "ocean",
+  "icon": "🚗",
+  "title": {
+    "en": "How Do Self-Driving Cars See?",
+    "vi": "Xe tự lái nhìn đường ra sao?"
+  },
+  "hook": {
+    "en": "Many self-driving cars look forward, backward and sideways, all at the same time!",
+    "vi": "Nhiều xe tự lái nhìn trước, nhìn sau và nhìn hai bên, tất cả cùng một lúc!"
+  },
+  "search": {
+    "en": [
+      "robot car",
+      "driverless",
+      "autonomous",
+      "radar",
+      "sensor",
+      "traffic"
+    ],
+    "vi": [
+      "ô tô tự lái",
+      "xe không người lái",
+      "ra-đa",
+      "cảm biến",
+      "giao thông",
+      "camera"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a road from above. A white car sends out a blue, an orange and a green dotted signal toward two cars and a cyclist",
+      "vi": "Hình vẽ con đường nhìn từ trên xuống. Chiếc xe trắng phát ra tín hiệu xanh dương, cam và chấm xanh lá về phía hai xe và người đạp xe"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In 2004, cars without drivers raced through a desert. How many reached the finish?",
+      "vi": "Năm 2004, xe không người lái đua trên sa mạc. Có bao nhiêu xe về đích?"
+    },
+    "choices": [
+      {
+        "en": "Not a single one",
+        "vi": "Không có xe nào cả"
+      },
+      {
+        "en": "Exactly half of them",
+        "vi": "Đúng một nửa số xe"
+      },
+      {
+        "en": "All of them",
+        "vi": "Tất cả các xe"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "It was still too hard for them. Only one year later, five cars made it!",
+      "vi": "Hồi ấy đường đua còn quá khó. Chỉ một năm sau, có năm xe làm được!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A self-driving car has no eyes. How does it find its way?\n\nIt has cameras. They look at signs, lines and traffic lights.\n\nMany of these cars also have a laser. It sends out light that you cannot see. The light bounces off trees, houses and people and comes back. The car measures how long that takes. So it knows how far everything is!\n\nA computer puts it all together, again and again.\n\nBut it can make mistakes. So with every car, wait and look before you cross, even if nobody sits at the wheel!",
+      "explorer": "Imagine you had eyes all around your head. Many self-driving cars are a bit like that. Their sensors look in every direction, and each kind can do something different.\n\nCameras see colors and signs, but they need light. Laser scanners measure how long light takes to come back, and so they draw a picture of the surroundings made of dots. Radar uses radio waves. It notices how fast something is moving, and fog bothers it less.\n\nIf one sensor is wrong, another may notice. That is why many builders use several kinds. Some rely on cameras alone, because people drive with their eyes too.\n\nThe hardest part comes afterward. Is that a bag blowing in the wind or a cat? Will the cyclist turn? The computer has to guess what happens next. It has learned this from huge numbers of examples, but it can still be wrong.",
+      "adult": "In the spring of 2004, a race for driverless cars was held in the desert of the American West. The route was about 240 kilometers long. The best car managed not even 12 of them. One and a half years later, five vehicles completed a course of 212 kilometers.\n\nSuch experiments are older than many people think. In Germany, Ernst Dickmanns and his team let a van find its way by camera as early as 1986, at first on empty roads.\n\nToday experts speak of levels. At level 0 a person does everything. At level 5 a car could drive anywhere and in all conditions without help. Cars you can buy mostly assist, and the person remains responsible. Cars without a driver do carry passengers in some cities, but within limited areas.\n\nAre they safer than people? A study by an American insurance institute in 2026 looked at one company's cars from 2021 to 2024. Per mile, they had 68 percent fewer crashes than human drivers in the same regions. But they did not use the big interstate highways, and the result says nothing about other makers. Another study found them safer in most situations, but more at risk at dawn and dusk.\n\nSmaller helpers have proved themselves too. According to the same institute, brakes that react by themselves cut rear-end crashes in half.",
+      "deep_dive": "Seeing here means three tasks. First the car must measure, then recognize, then predict.\n\nMeasuring is the job of the sensors. At 50 kilometers an hour, a car covers almost 14 meters every second, so the picture has to be renewed many times in that second. The laser scanner gives a cloud of points with distances but no colors. The camera gives colors and writing but no direct distances. Radar gives speed at once, because the returning wave is slightly squeezed or stretched when something approaches or moves away. Its picture, however, is coarse.\n\nRecognizing is the job of neural networks, which have been trained with many examples. They draw a box around each object and give a probability: cyclist, 96 percent. Shadows were a problem for a long time. The winner of the 2005 desert race got better at them after its team had recorded how people drive and let the computer learn from it.\n\nPredicting is the hardest. The computer works out several possible futures for every road user and chooses a path that remains safe in as many of them as possible. People do this without thinking: a ball rolls into the street, and we expect a child behind it.\n\nHow much is needed for this is disputed. Some builders combine cameras, lasers and radar and use very detailed maps. Others leave out lasers and radar and trust in cameras and a great deal of training. Combining costs more but allows the sensors to check one another.\n\nThe rare cases remain the real test: a police officer waving, a sofa on the road, snow over the lines. No car can be prepared for each of them one by one. And safety is hard to prove, since serious accidents are rare per kilometer. It takes an enormous number of kilometers before a comparison with people means something."
+    },
+    "vi": {
+      "kids": "Xe tự lái không có mắt. Vậy nó tìm đường bằng cách nào?\n\nNó có camera. Camera nhìn biển báo, vạch kẻ đường và đèn giao thông.\n\nNhiều xe như vậy còn có tia laser. Nó phát ra thứ ánh sáng mà bạn không nhìn thấy. Ánh sáng ấy dội lại từ cây cối, nhà cửa, con người rồi quay về. Xe đo xem mất bao lâu. Nhờ vậy nó biết mọi thứ ở cách bao xa!\n\nMáy tính ghép tất cả lại với nhau, hết lần này đến lần khác.\n\nNhưng nó có thể nhầm. Vì vậy với bất cứ xe nào, hãy dừng lại và nhìn kỹ trước khi qua đường, kể cả khi không có ai ngồi sau tay lái nhé!",
+      "explorer": "Hãy tưởng tượng bạn có mắt ở khắp quanh đầu. Nhiều xe tự lái cũng hơi giống như thế. Các cảm biến của chúng nhìn về mọi hướng, và mỗi loại giỏi một việc khác nhau.\n\nCamera thấy được màu sắc và biển báo, nhưng cần ánh sáng. Máy quét laser đo xem ánh sáng mất bao lâu để quay về, rồi vẽ ra một bức tranh xung quanh bằng các chấm. Radar dùng sóng vô tuyến. Nó nhận ra vật đang chạy nhanh đến đâu, và ít bị sương mù cản trở hơn.\n\nNếu một cảm biến nhầm, có thể cảm biến khác nhận ra. Vì vậy nhiều nhà chế tạo dùng vài loại cùng lúc. Có hãng chỉ dựa vào camera, vì con người cũng lái xe bằng mắt.\n\nPhần khó nhất đến sau đó. Kia là cái túi bay trong gió hay một con mèo? Người đạp xe có rẽ không? Máy tính phải đoán điều sắp xảy ra. Nó đã học điều đó từ vô số ví dụ, nhưng vẫn có thể sai.",
+      "adult": "Mùa xuân năm 2004, một cuộc đua xe không người lái diễn ra trên sa mạc miền Tây nước Mỹ. Chặng đường dài khoảng 240 kilômét. Chiếc xe giỏi nhất chạy chưa nổi 12 kilômét. Một năm rưỡi sau, năm chiếc xe hoàn thành chặng đường 212 kilômét.\n\nNhững thử nghiệm như vậy có từ lâu hơn nhiều người nghĩ. Ở Đức, ngay từ năm 1986, Ernst Dickmanns và nhóm của ông đã để một chiếc xe tải nhỏ tự tìm đường bằng camera, lúc đầu trên những con đường vắng.\n\nNgày nay các chuyên gia nói đến các cấp độ. Ở cấp 0, con người làm tất cả. Ở cấp 5, xe có thể chạy khắp nơi, trong mọi điều kiện mà không cần giúp. Những chiếc xe bạn mua được phần lớn chỉ hỗ trợ, và người lái vẫn chịu trách nhiệm. Xe không có người lái quả thật đã chở khách ở một số thành phố, nhưng trong những khu vực giới hạn.\n\nChúng có an toàn hơn con người không? Năm 2026, một viện bảo hiểm của Mỹ nghiên cứu xe của một công ty trong giai đoạn 2021 đến 2024. Tính trên mỗi dặm đường, chúng gặp ít va chạm hơn 68 phần trăm so với người lái trong cùng khu vực. Nhưng chúng không chạy trên các xa lộ liên bang lớn, và kết quả này không nói gì về các hãng khác. Một nghiên cứu khác cho thấy chúng an toàn hơn trong phần lớn tình huống, nhưng dễ gặp nạn hơn lúc rạng đông và chạng vạng.\n\nNhững trợ thủ nhỏ hơn cũng đã chứng tỏ giá trị. Cũng theo viện ấy, phanh tự động phản ứng làm giảm một nửa số vụ đâm đuôi xe.",
+      "deep_dive": "“Nhìn” ở đây gồm ba nhiệm vụ. Trước hết xe phải đo, rồi nhận ra, rồi dự đoán.\n\nĐo là việc của các cảm biến. Ở tốc độ 50 kilômét một giờ, mỗi giây xe đi được gần 14 mét, nên hình ảnh phải được làm mới nhiều lần trong một giây ấy. Máy quét laser cho một đám mây điểm có khoảng cách nhưng không có màu. Camera cho màu sắc và chữ viết nhưng không cho khoảng cách trực tiếp. Radar cho biết ngay tốc độ, vì sóng quay về hơi bị ép lại hoặc giãn ra khi vật tiến đến gần hay đi ra xa. Tuy nhiên, hình ảnh của nó khá thô.\n\nNhận diện là việc của các mạng neuron đã được huấn luyện bằng rất nhiều ví dụ. Chúng vẽ một khung quanh mỗi vật và đưa ra xác suất: người đạp xe, 96 phần trăm. Bóng râm từng là vấn đề trong thời gian dài. Chiếc xe thắng cuộc đua sa mạc năm 2005 xử lý bóng râm tốt hơn sau khi nhóm chế tạo ghi lại cách con người lái và cho máy tính học theo.\n\nDự đoán là việc khó nhất. Máy tính tính ra vài tương lai có thể xảy ra cho mỗi người tham gia giao thông, rồi chọn lối đi vẫn an toàn trong càng nhiều tương lai càng tốt. Con người làm điều này mà chẳng cần nghĩ: quả bóng lăn ra đường, ta đoán ngay có đứa trẻ chạy theo sau.\n\nCần bao nhiêu thiết bị cho việc này thì còn tranh cãi. Có hãng kết hợp camera, laser và radar, lại dùng thêm bản đồ rất chi tiết. Có hãng bỏ laser và radar, tin vào camera và lượng huấn luyện khổng lồ. Kết hợp thì tốn kém hơn, nhưng các cảm biến có thể kiểm tra lẫn nhau.\n\nNhững trường hợp hiếm mới là thử thách thật sự: một cảnh sát vẫy tay, một chiếc ghế sofa nằm giữa đường, tuyết phủ kín vạch kẻ. Không xe nào có thể được chuẩn bị riêng cho từng chuyện như thế. Và rất khó chứng minh độ an toàn, vì tính trên mỗi kilômét thì tai nạn nghiêm trọng khá hiếm. Phải chạy một quãng đường khổng lồ thì việc so sánh với con người mới có ý nghĩa."
+    }
+  },
+  "didYouKnow": {
+    "en": "In a desert race for driverless cars in 2004, not one car reached the finish. In 2005, five did!",
+    "vi": "Trong cuộc đua xe không người lái trên sa mạc năm 2004, chẳng xe nào về đích. Đến năm 2005, có năm xe làm được!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "laser",
+        "vi": "tia laser"
+      },
+      "meaning": {
+        "en": "A very narrow, strong beam of light.",
+        "vi": "Một chùm sáng rất hẹp và mạnh."
+      }
+    },
+    {
+      "term": {
+        "en": "to bounce off",
+        "vi": "dội lại"
+      },
+      "meaning": {
+        "en": "To hit something and come back.",
+        "vi": "Chạm vào vật gì đó rồi bật ngược về."
+      }
+    },
+    {
+      "term": {
+        "en": "wheel",
+        "vi": "tay lái"
+      },
+      "meaning": {
+        "en": "The round thing a driver turns to steer.",
+        "vi": "Vòng tròn người lái xoay để điều khiển xe."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do the car's cameras look at?",
+        "vi": "Camera của xe nhìn vào những gì?"
+      },
+      "choices": [
+        {
+          "en": "Signs, lines and traffic lights",
+          "vi": "Biển báo, vạch đường và đèn giao thông"
+        },
+        {
+          "en": "Only the clouds in the sky",
+          "vi": "Chỉ những đám mây bay trên trời"
+        },
+        {
+          "en": "The radio inside the car",
+          "vi": "Chiếc radio trong xe"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Signs and lights have colors and shapes. A camera can recognize those.",
+        "vi": "Biển báo và đèn có màu sắc, hình dạng. Camera nhận ra được những thứ đó."
+      }
+    },
+    {
+      "question": {
+        "en": "A car comes along with nobody at the wheel. What do you do?",
+        "vi": "Có xe chạy tới mà không ai ngồi sau tay lái. Bạn làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Run across quickly, it will surely stop",
+          "vi": "Chạy thật nhanh qua, xe chắc chắn sẽ dừng"
+        },
+        {
+          "en": "Wait and look, as with every car",
+          "vi": "Dừng lại và nhìn, như với mọi xe"
+        },
+        {
+          "en": "Wave until it honks",
+          "vi": "Vẫy tay đến khi xe bấm còi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The computer can make mistakes too. Cross only when it is really safe.",
+        "vi": "Máy tính cũng có thể nhầm. Chỉ qua đường khi thật sự an toàn."
+      }
+    }
+  ],
+  "related": [
+    "how-robots-sense",
+    "how-computers-learn",
+    "how-lasers-work",
+    "how-gps-finds-you"
+  ],
+  "sources": [
+    {
+      "title": "Insurance Institute for Highway Safety: Advanced driver assistance",
+      "url": "https://www.iihs.org/topics/advanced-driver-assistance"
+    },
+    {
+      "title": "NIST: Automated vehicles",
+      "url": "https://www.nist.gov/automated-vehicles"
+    },
+    {
+      "title": "Wikipedia: Self-driving car",
+      "url": "https://en.wikipedia.org/wiki/Self-driving_car"
+    },
+    {
+      "title": "Wikipedia: DARPA Grand Challenge",
+      "url": "https://en.wikipedia.org/wiki/DARPA_Grand_Challenge"
+    },
+    {
+      "title": "Wikipedia: Stanley (vehicle)",
+      "url": "https://en.wikipedia.org/wiki/Stanley_(vehicle)"
+    },
+    {
+      "title": "Wikipedia: Ernst Dickmanns",
+      "url": "https://en.wikipedia.org/wiki/Ernst_Dickmanns"
+    },
+    {
+      "title": "Wikipedia: Lidar",
+      "url": "https://en.wikipedia.org/wiki/Lidar"
+    },
+    {
+      "title": "Wikipedia: Radar",
+      "url": "https://en.wikipedia.org/wiki/Radar"
+    }
+  ]
+}

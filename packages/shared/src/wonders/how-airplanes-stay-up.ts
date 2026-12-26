@@ -52,9 +52,9 @@ export const howAirplanesStayUp = defineWonder({
   },
   story: [
     { icon: "👇", title: t("Push the air down", "Đẩy không khí xuống"), body: t("A moving wing turns the air downward. The air pushes back up on the wing. That upward push is called lift.", "Cánh máy bay lao đi và hướng không khí xuống dưới. Không khí đẩy ngược cánh lên trên. Lực đẩy lên đó gọi là lực nâng.") },
-    { icon: "💨", title: t("Speed is super strong", "Tốc độ mạnh lắm"), body: t("Go twice as fast and you get four times the lift. That's why a heavy plane races down the runway before it can leave the ground.", "Bay nhanh gấp đôi thì lực nâng gấp bốn. Vì vậy máy bay nặng phải chạy thật nhanh trên đường băng rồi mới rời mặt đất.") },
+    { icon: "💨", title: t("Speed is super strong", "Nhanh thì khỏe"), body: t("Go twice as fast and you get four times the lift. That's why a heavy plane races down the runway before it can leave the ground.", "Bay nhanh gấp đôi thì lực nâng gấp bốn. Vì vậy máy bay nặng phải chạy thật nhanh trên đường băng rồi mới rời mặt đất.") },
     { icon: "🛬", title: t("Slow needs more wing", "Bay chậm cần thêm cánh"), body: t("To land, a plane must slow down without dropping. Pilots tilt the nose up a little and slide out flaps, which give the wings more lift.", "Khi hạ cánh, máy bay phải bay chậm mà không rơi. Phi công hơi nâng mũi lên và mở cánh tà để đôi cánh có thêm lực nâng.") },
-    { icon: "⚠️", title: t("Too much tilt", "Nghiêng quá đà"), body: t("Our lab stops at 14 degrees. Tilt a real wing too far and the smooth air breaks away from it. Then the lift suddenly drops. Pilots call this a stall.", "Phòng thí nghiệm này dừng ở 14 độ. Nếu cánh thật nghiêng quá nhiều, luồng khí êm sẽ tách khỏi cánh và lực nâng giảm đột ngột. Phi công gọi đó là thất tốc.") },
+    { icon: "⚠️", title: t("Too much tilt", "Nghiêng quá đà"), body: t("Our lab stops at 14 degrees. Tilt a real wing too far and the smooth air breaks away from it. Then the lift suddenly drops. Pilots call this a stall.", "Phòng thí nghiệm này dừng ở 14 độ. Ngoài đời, nếu cánh nghiêng quá nhiều, luồng khí êm sẽ tách khỏi cánh và lực nâng giảm đột ngột. Phi công gọi đó là thất tốc.") },
   ],
   prove: [
     {

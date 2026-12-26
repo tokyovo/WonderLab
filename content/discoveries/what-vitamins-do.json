@@ -1,0 +1,208 @@
+{
+  "slug": "what-vitamins-do",
+  "category": "human_body",
+  "color": "forest",
+  "icon": "🥕",
+  "title": {
+    "en": "What Vitamins Do",
+    "vi": "Vitamin để làm gì?"
+  },
+  "hook": {
+    "en": "You need only a tiny bit of them, but your body can't work well without them.",
+    "vi": "Bạn chỉ cần một chút xíu thôi, nhưng thiếu chúng thì cơ thể không làm việc tốt được."
+  },
+  "search": {
+    "en": [
+      "vitamin C",
+      "carrot",
+      "healthy food",
+      "rice",
+      "chicken",
+      "beriberi"
+    ],
+    "vi": [
+      "cà rốt",
+      "vitamin C",
+      "gạo lứt",
+      "ăn uống đủ chất",
+      "bệnh tê phù"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Bunches of bright orange carrots with green leaves, tied together and piled up in the sun",
+      "vi": "Những bó cà rốt màu cam tươi còn nguyên lá xanh, buộc lại và xếp chồng dưới nắng"
+    },
+    "credit": "Robert Couse-Baker",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunches_of_carrots.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In a war, pilots found planes in the dark. What was their real secret?",
+      "vi": "Trong chiến tranh, có phi công tìm được máy bay địch giữa đêm tối. Bí mật thật sự là gì?"
+    },
+    "choices": [
+      {
+        "en": "Plates full of carrots",
+        "vi": "Những đĩa đầy cà rốt"
+      },
+      {
+        "en": "Cats sitting on board",
+        "vi": "Mèo ngồi trên máy bay"
+      },
+      {
+        "en": "A device called radar",
+        "vi": "Thiết bị tên là radar"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Radar was secret, so people were told that carrots gave the pilots cat's eyes.",
+      "vi": "Radar là bí mật, nên người ta kể rằng cà rốt cho phi công đôi mắt mèo."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Vitamins are tiny helpers in your food. You need only a little of them, but without them, your body can't work well.\n\nVitamin C helps cuts to heal. Vitamin A helps your eyes when the light is dim. Your body can make vitamin D by itself, with the help of sunshine!\n\nCarrots help your body to get vitamin A. But they don't give you cat's eyes. That was a trick! In a war, pilots found other planes with secret radar. To hide this, people said: “They eat lots of carrots!”",
+      "explorer": "You can't see them, and you need only tiny amounts of them. Still, nothing works without vitamins!\n\nThere are thirteen of them. Vitamin C helps wounds to heal, vitamin K makes blood clot, and vitamin A helps you see in dim light. Most people get everything they need from a colorful mix of foods. Vitamin D is special, because your skin makes it when the sun shines on it.\n\nDo carrots really sharpen your eyes at night? That's only true for people who are short of vitamin A. The tale of the super carrots comes from World War II. British pilots were hitting enemy planes at night, thanks to a new device: radar. It was supposed to stay secret, so newspapers wrote that the pilots ate lots of carrots.\n\nAnd who helped to discover vitamins? Chickens! They got sick from white rice and well again from brown rice.",
+      "adult": "The discovery of vitamins owes a lot to a stubborn cook.\n\nIn the 1890s, the Dutch doctor Christiaan Eijkman was looking for the cause of beriberi, a serious nerve disease, in what is now Indonesia. By chance, his laboratory chickens developed similar symptoms. For months, they had been fed leftover white rice from the military kitchen. Then a new cook refused to give army rice to birds. They were given unpolished rice instead, and within days, they recovered.\n\nSomething in the thin brown layer had to be vital. In 1912, Casimir Funk coined the word “vitamine” for such substances, and in 1929, Eijkman shared the Nobel Prize. Today we know the substance as vitamin B1.\n\nThirteen vitamins are recognized. Among other things, the body needs them in order to make use of the energy in food. According to the NHS, most people get enough from a varied diet, although some need extra. Vitamin D is an exception: in Britain's dark winter months, it advises everyone to consider a supplement. More isn't automatically better, because high doses from pills can do harm.\n\nThe carrot legend shows how persistent half-truths can be. Vitamin A is indeed needed for seeing in dim light. But anyone who already has enough won't see any better at night with more carrots.",
+      "deep_dive": "Before the chickens, there was an experiment on the high seas. In 1883, a Japanese training ship returned from a nine-month voyage with terrible news: of 376 men on board, 169 had fallen ill with beriberi, and 25 had died. The naval doctor Takaki Kanehiro noticed that officers were rarely affected. They ate meat and vegetables, while ordinary sailors lived almost entirely on white rice. In 1884, he had another ship sail the same route, but with barley, meat, milk, and vegetables on the menu. This time, 16 out of 333 fell ill.\n\nThe navy changed its food. The army, however, stuck to the idea that a germ was to blame. In the war of 1904 and 1905, about 27,000 of its soldiers died of the disease.\n\nEijkman, too, believed in a germ at first. In this he agreed with many medical scientists of his day, who took beriberi for an infectious disease. That people could fall ill because something was missing from their food first had to be shown. Others then searched for the missing substance. Umetaro Suzuki extracted it from rice bran in 1910, but in the German translation of his article, the hint that it was a new nutrient got lost.\n\nThe names also tell of a time of searching. The vitamins were given letters, but some turned out to be something else. Vitamin G became B2, H became B7, and F was dropped from the list, as it stood for fatty acids. That's one reason for the gap between E and K.\n\nWhat counts as a vitamin depends on who is eating, by the way. Most animals make their own vitamin C, so for them it isn't one. Humans still carry a damaged version of the gene for the last step, and for this reason we depend on fruit and vegetables. We share this fate with most bats and with some songbirds."
+    },
+    "vi": {
+      "kids": "Vitamin là những trợ thủ tí hon trong thức ăn. Bạn chỉ cần một chút thôi, nhưng thiếu chúng thì cơ thể không làm việc tốt được.\n\nVitamin C giúp vết thương mau lành. Vitamin A giúp mắt bạn khi trời nhá nhem. Vitamin D thì cơ thể tự làm được, nhờ có ánh nắng!\n\nCà rốt giúp cơ thể có vitamin A. Nhưng nó không cho bạn đôi mắt mèo đâu. Đó là một mẹo đánh lừa! Trong chiến tranh, phi công tìm máy bay khác bằng radar bí mật. Để giấu chuyện này, người ta bảo: “Họ ăn nhiều cà rốt lắm đấy!”",
+      "explorer": "Mắt thường không nhìn thấy chúng, và bạn chỉ cần một lượng bé xíu. Thế mà thiếu vitamin thì việc gì trong cơ thể cũng trục trặc!\n\nCó tất cả mười ba loại. Vitamin C giúp vết thương lành lại, vitamin K giúp máu đông, còn vitamin A giúp bạn nhìn được khi ánh sáng yếu. Phần lớn mọi người có đủ những gì mình cần nhờ ăn nhiều món khác nhau. Vitamin D thì đặc biệt, vì da bạn tự làm ra nó khi được nắng chiếu vào.\n\nCó thể bạn từng nghe rằng ăn cà rốt giúp nhìn trong bóng tối. Điều đó chỉ đúng với người bị thiếu vitamin A. Câu chuyện về cà rốt siêu phàm có từ Thế chiến thứ hai. Phi công Anh bắn trúng máy bay địch ngay giữa đêm, nhờ một thiết bị mới: radar. Radar phải được giữ bí mật, nên báo chí viết rằng các phi công ăn rất nhiều cà rốt.\n\nThế ai đã giúp khám phá ra vitamin? Đàn gà! Chúng bị bệnh vì ăn gạo trắng rồi khỏe lại nhờ gạo lứt.",
+      "adult": "Việc khám phá ra vitamin có công không nhỏ của một người đầu bếp cứng đầu.\n\nVào thập niên 1890, tại vùng đất nay là Indonesia, bác sĩ Hà Lan Christiaan Eijkman đi tìm nguyên nhân của beriberi, còn gọi là bệnh tê phù, một chứng bệnh thần kinh nặng. Tình cờ, đàn gà trong phòng thí nghiệm của ông cũng có triệu chứng tương tự. Suốt mấy tháng, chúng được cho ăn cơm gạo trắng thừa từ bếp quân đội. Rồi một đầu bếp mới đến, nhất định không chịu đem gạo của lính cho gà. Đàn gà được chuyển sang ăn gạo chưa xát trắng, và chỉ vài ngày sau chúng khỏe lại.\n\nHẳn phải có thứ gì đó thiết yếu trong lớp cám mỏng màu nâu. Năm 1912, Casimir Funk đặt ra từ “vitamine” cho những chất như thế, và năm 1929 Eijkman được chia giải Nobel. Ngày nay ta biết chất ấy là vitamin B1.\n\nCó mười ba vitamin được công nhận. Cơ thể cần chúng cho nhiều việc, trong đó có việc sử dụng năng lượng từ thức ăn. Theo NHS, phần lớn mọi người có đủ vitamin nhờ ăn uống đa dạng, dù một số người cần bổ sung. Vitamin D là ngoại lệ: vào những tháng mùa đông thiếu nắng ở Anh, cơ quan này khuyên mọi người cân nhắc uống bổ sung. Nhiều hơn chưa chắc đã tốt hơn, vì liều cao từ thuốc viên có thể gây hại.\n\nHuyền thoại cà rốt cho thấy những điều đúng một nửa sống dai đến thế nào. Vitamin A quả thật cần cho việc nhìn khi ánh sáng yếu. Nhưng ai đã có đủ thì ăn thêm cà rốt cũng không nhìn đêm rõ hơn.",
+      "deep_dive": "Trước chuyện đàn gà, đã có một thí nghiệm giữa đại dương. Năm 1883, một tàu huấn luyện của Nhật trở về sau chuyến đi chín tháng với tin dữ: trong 376 người trên tàu, 169 người mắc bệnh tê phù và 25 người đã chết. Bác sĩ hải quân Takaki Kanehiro để ý thấy sĩ quan hiếm khi mắc bệnh. Họ ăn thịt và rau, còn lính thường gần như chỉ sống bằng cơm trắng. Năm 1884, ông cho một con tàu khác đi đúng hải trình ấy, nhưng thực đơn có lúa mạch, thịt, sữa và rau. Lần này, 16 trong số 333 người mắc bệnh.\n\nHải quân thay đổi khẩu phần. Lục quân thì vẫn khăng khăng cho rằng thủ phạm là một loại mầm bệnh. Trong cuộc chiến năm 1904 và 1905, khoảng 27.000 binh sĩ của họ chết vì căn bệnh này.\n\nLúc đầu, chính Eijkman cũng tin là do mầm bệnh. Nhiều nhà y học thời ấy cũng nghĩ vậy và coi tê phù là một bệnh lây nhiễm. Việc con người có thể đổ bệnh vì thức ăn thiếu một chất nào đó còn phải được chứng minh. Về sau, những người khác đi tìm chất còn thiếu ấy. Năm 1910, Umetaro Suzuki chiết được nó từ cám gạo, nhưng trong bản dịch tiếng Đức bài báo của ông, chi tiết đây là một dưỡng chất mới đã bị bỏ sót.\n\nTên gọi của các vitamin cũng kể về một thời mò mẫm. Chúng được đặt theo chữ cái, nhưng có những chất hóa ra lại là thứ khác. Vitamin G trở thành B2, H trở thành B7, còn F bị loại khỏi danh sách vì đó là các acid béo. Đó là một lý do vì sao có khoảng trống giữa E và K.\n\nNhân tiện, chất nào được coi là vitamin còn tùy vào người ăn là ai. Hầu hết động vật tự tạo được vitamin C, nên với chúng, đó không phải là vitamin. Con người vẫn mang một phiên bản hỏng của gen phụ trách bước cuối cùng, vì vậy ta phải nhờ vào rau quả. Cùng chung số phận ấy với ta có hầu hết các loài dơi và một số loài chim thuộc bộ Sẻ."
+    }
+  },
+  "didYouKnow": {
+    "en": "Chickens helped to discover vitamins! They got sick from eating only white rice and well again from brown rice.",
+    "vi": "Đàn gà đã giúp khám phá ra vitamin! Chúng bị bệnh vì chỉ ăn gạo trắng rồi khỏe lại nhờ gạo lứt."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "vitamin",
+        "vi": "vitamin"
+      },
+      "meaning": {
+        "en": "Something in food that your body needs a little of.",
+        "vi": "Chất trong thức ăn mà cơ thể cần một chút."
+      }
+    },
+    {
+      "term": {
+        "en": "pilot",
+        "vi": "phi công"
+      },
+      "meaning": {
+        "en": "A person who flies a plane.",
+        "vi": "Người lái máy bay."
+      }
+    },
+    {
+      "term": {
+        "en": "radar",
+        "vi": "radar"
+      },
+      "meaning": {
+        "en": "A device that finds things far away, even at night.",
+        "vi": "Thiết bị tìm ra vật ở xa, kể cả ban đêm."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What helps your body to make vitamin D?",
+        "vi": "Điều gì giúp cơ thể bạn tự làm ra vitamin D?"
+      },
+      "choices": [
+        {
+          "en": "Sunshine",
+          "vi": "Ánh nắng"
+        },
+        {
+          "en": "Moonlight",
+          "vi": "Ánh trăng"
+        },
+        {
+          "en": "Thunder",
+          "vi": "Tiếng sấm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Your skin can make it when the sun shines on it.",
+        "vi": "Da bạn có thể làm ra nó khi được nắng chiếu vào."
+      }
+    },
+    {
+      "question": {
+        "en": "Which animals helped to discover vitamins?",
+        "vi": "Loài vật nào đã giúp khám phá ra vitamin?"
+      },
+      "choices": [
+        {
+          "en": "Elephants",
+          "vi": "Những chú voi"
+        },
+        {
+          "en": "Chickens",
+          "vi": "Đàn gà"
+        },
+        {
+          "en": "Goldfish",
+          "vi": "Cá vàng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They got well again when they were fed brown rice.",
+        "vi": "Chúng khỏe lại khi được cho ăn gạo lứt."
+      }
+    }
+  ],
+  "related": [
+    "how-scurvy-was-beaten",
+    "what-the-liver-does",
+    "how-cuts-heal",
+    "why-sugar-gives-energy"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Vitamins and minerals",
+      "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/"
+    },
+    {
+      "title": "NHS: Vitamin A",
+      "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-a/"
+    },
+    {
+      "title": "Nobel Prize: Christiaan Eijkman, facts",
+      "url": "https://www.nobelprize.org/prizes/medicine/1929/eijkman/facts/"
+    },
+    {
+      "title": "Wikipedia: Christiaan Eijkman",
+      "url": "https://en.wikipedia.org/wiki/Christiaan_Eijkman"
+    },
+    {
+      "title": "Wikipedia: Takaki Kanehiro",
+      "url": "https://en.wikipedia.org/wiki/Takaki_Kanehiro"
+    },
+    {
+      "title": "Wikipedia: Vitamin",
+      "url": "https://en.wikipedia.org/wiki/Vitamin"
+    },
+    {
+      "title": "Wikipedia: Vitamin C",
+      "url": "https://en.wikipedia.org/wiki/Vitamin_C"
+    },
+    {
+      "title": "Wikipedia: Carrot",
+      "url": "https://en.wikipedia.org/wiki/Carrot"
+    }
+  ]
+}

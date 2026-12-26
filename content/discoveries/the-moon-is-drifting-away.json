@@ -1,0 +1,203 @@
+{
+  "slug": "the-moon-is-drifting-away",
+  "category": "space",
+  "color": "night",
+  "icon": "📏",
+  "title": {
+    "en": "The Moon is making our days longer",
+    "vi": "Mặt Trăng làm ngày dài ra"
+  },
+  "hook": {
+    "en": "In the time of the last big dinosaurs, a year had 372 days.",
+    "vi": "Vào cuối thời khủng long, một năm có tới 372 ngày."
+  },
+  "search": {
+    "en": [
+      "moving away",
+      "tides",
+      "dinosaurs",
+      "length of a day",
+      "year",
+      "Earth's spin",
+      "distance"
+    ],
+    "vi": [
+      "đi xa",
+      "thủy triều",
+      "khủng long",
+      "độ dài ngày",
+      "năm",
+      "Trái Đất quay",
+      "khoảng cách"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Thin green laser beams point toward the bright Moon at night. These were aimed at a spacecraft flying around the Moon.",
+      "vi": "Những tia laser xanh mảnh chiếu về phía Mặt Trăng sáng rực trong đêm. Chúng nhắm tới một con tàu đang bay quanh Mặt Trăng."
+    },
+    "credit": "NASA/GSFC/Debbie McCallum",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001974"
+  },
+  "guess": {
+    "question": {
+      "en": "How far does the Moon move away each year?",
+      "vi": "Mỗi năm Mặt Trăng đi xa thêm bao nhiêu?"
+    },
+    "choices": [
+      {
+        "en": "As wide as two fingers",
+        "vi": "Chừng bề ngang hai ngón tay"
+      },
+      {
+        "en": "As long as a bus",
+        "vi": "Dài bằng một chiếc xe buýt"
+      },
+      {
+        "en": "As far as the nearest big city",
+        "vi": "Xa bằng thành phố lớn gần nhất"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "It is about 3.8 centimeters.",
+      "vi": "Khoảng 3,8 xentimét."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Moon is moving away from us! But it is very, very slow. Each year it goes only about as far as the width of two fingers.\n\nHow do we know? Astronauts left special mirrors on the Moon. We shine a strong light at them and wait for it to come back. Then we can work out how far away the Moon is.\n\nAs the Moon moves away, Earth spins a little slower. So our days grow longer. When big dinosaurs still lived, a day was half an hour shorter than now!",
+      "explorer": "The Moon pulls on Earth and makes the oceans bulge. Those bulges are the tides. But Earth spins faster than the Moon goes around, so it carries the bulge a little ahead of the Moon.\n\nThat small lead has two effects. The bulge tugs the Moon forward, which lifts it into a slightly wider path. In return the Moon holds the bulge back, and water rubbing against the sea floor acts like a brake on Earth.\n\nThe result: the Moon moves away by about 3.8 centimeters a year, and our days get longer.\n\nYou can find proof in old seashells. Some shellfish add a thin layer to their shell each day, a bit like tree rings. In 2020, scientists counted the layers in a shell that is 70 million years old. A year had 372 days then, so each day lasted only about 23 and a half hours.",
+      "adult": "The most careful tape measure in astronomy is a beam of light. Since 1969, observatories have fired laser pulses at reflectors left on the Moon by three Apollo crews and two Soviet rovers. India added another in 2023. By the time a pulse arrives, it has spread to a spot several kilometers wide. Out of hundreds of quadrillions of light particles, only a few come back to the telescope. Yet the distance can be worked out to within millimeters.\n\nThe answer is that the Moon recedes by 3.8 centimeters a year. The energy comes from Earth's spin, so our planet turns more slowly and the day grows by roughly two thousandths of a second per century. That sounds like nothing, but it adds up. According to a study from 2018, a day 1.4 billion years ago lasted only a little over 18 hours.\n\nOne loss lies ahead. Today the Moon looks just big enough to cover the Sun. As it moves off it will look smaller, and in more than 600 million years there will be no more total solar eclipses.\n\nIt will not leave us, though. The process would need many billions of years to finish, and long before that the Sun will have changed so much that the oceans, which do most of the braking, will be gone.",
+      "deep_dive": "There is a puzzle hidden in the number 3.8. Run the film backward at that speed, taking into account that the pull grows as the Moon gets closer, and the Moon would have been torn apart near Earth about 1.5 billion years ago. But rocks show that it is about 4.5 billion years old. So the present speed cannot be typical. The Moon must have drifted more slowly for most of the past.\n\nThe reason seems to lie in the oceans. How strongly tides brake Earth depends on the shape and depth of the seas. If a basin happens to swing in time with the tide, like a child on a swing pushed at the right moment, far more energy is lost. Today's wide Atlantic does just that. One estimate says that the Moon now recedes about three times faster than its long-term average, and has done so for roughly 10 million years. As continents moved, the seas changed, and so did the pace of the Moon.\n\nTo test it, scientists read natural calendars. Layers of sand and silt laid down by ancient tides about 620 million years ago point to days of about 21.9 hours. The 70 million year old shell gives about 23.5. For much older times, a team at the University of Wisconsin looked for the slow wobbles of Earth's axis in rocks 1.4 billion years old, because the rate of wobble depends on where the Moon was. Such counts carry error bars, and experts do not agree on every step.\n\nThe day itself is not a perfect clock either. Tides alone would lengthen it by about 2.4 thousandths of a second per century. The measured change is smaller, about 1.8 on average since ancient times, partly because land once pressed down by ice is still rising and makes Earth a little rounder. That speeds up the spin, as when a skater pulls in the arms."
+    },
+    "vi": {
+      "kids": "Mặt Trăng đang rời xa chúng ta! Nhưng nó đi rất, rất chậm. Mỗi năm nó chỉ xa thêm chừng bề ngang hai ngón tay.\n\nLàm sao ta biết? Các phi hành gia đã để lại những tấm gương đặc biệt trên Mặt Trăng. Ta chiếu một tia sáng mạnh vào gương rồi chờ nó quay về. Thế là tính được Mặt Trăng cách ta bao xa.\n\nMặt Trăng càng đi xa, Trái Đất càng quay chậm lại một chút. Vì thế ngày dài ra. Khi khủng long to lớn còn sống, một ngày ngắn hơn bây giờ nửa tiếng!",
+      "explorer": "Mặt Trăng kéo Trái Đất và làm nước biển phồng lên. Chỗ phồng ấy chính là thủy triều. Nhưng Trái Đất tự quay nhanh hơn Mặt Trăng đi vòng quanh, nên nó đưa chỗ phồng lên trước Mặt Trăng một chút.\n\nKhoảng vượt trước nhỏ ấy gây ra hai điều. Chỗ phồng kéo Mặt Trăng tới trước, đẩy nó lên một đường đi rộng hơn chút xíu. Ngược lại, Mặt Trăng níu chỗ phồng lại, và nước cọ vào đáy biển giống như chiếc phanh hãm Trái Đất.\n\nKết quả là mỗi năm Mặt Trăng xa thêm khoảng 3,8 xentimét, còn ngày của chúng ta dài ra.\n\nBằng chứng nằm trong những vỏ sò cổ. Có loài mỗi ngày đắp thêm một lớp mỏng vào vỏ, hơi giống vòng gỗ của cây. Năm 2020, các nhà khoa học đếm các lớp trong một chiếc vỏ 70 triệu năm tuổi. Khi ấy một năm có 372 ngày, tức là mỗi ngày chỉ dài khoảng 23 tiếng rưỡi.",
+      "adult": "Chiếc thước dây cẩn thận nhất của thiên văn học là một tia sáng. Từ năm 1969, các đài thiên văn bắn những xung laser vào các tấm phản xạ do ba phi hành đoàn Apollo và hai xe tự hành Liên Xô để lại trên Mặt Trăng. Năm 2023, Ấn Độ đặt thêm một tấm nữa. Khi đến nơi, chùm sáng đã xòe ra thành một vệt rộng vài kilômét. Trong hàng trăm triệu tỉ hạt ánh sáng, chỉ vài hạt quay về đến kính thiên văn. Vậy mà vẫn tính được khoảng cách chính xác đến milimét.\n\nCâu trả lời là mỗi năm Mặt Trăng xa thêm 3,8 xentimét. Năng lượng ấy lấy từ sự tự quay của Trái Đất, nên hành tinh của chúng ta quay chậm dần, và mỗi thế kỷ một ngày dài thêm chừng hai phần nghìn giây. Nghe thì chẳng đáng gì, nhưng tích lại thì nhiều. Theo một nghiên cứu năm 2018, cách đây 1,4 tỉ năm, một ngày chỉ dài hơn 18 tiếng một chút.\n\nSẽ có một điều mất đi. Hiện nay Mặt Trăng trông vừa đủ to để che kín Mặt Trời. Càng đi xa, nó trông càng nhỏ, và sau hơn 600 triệu năm nữa sẽ không còn nhật thực toàn phần.\n\nNhưng Mặt Trăng sẽ không bỏ ta mà đi. Quá trình này cần nhiều tỉ năm mới xong, mà từ lâu trước đó Mặt Trời đã thay đổi đến mức các đại dương, thứ hãm Trái Đất nhiều nhất, không còn nữa.",
+      "deep_dive": "Trong con số 3,8 có một câu đố. Hãy tua ngược cuốn phim với tốc độ ấy, và tính cả việc lực kéo mạnh lên khi Mặt Trăng ở gần, thì khoảng 1,5 tỉ năm trước Mặt Trăng đã bị xé nát bên cạnh Trái Đất. Nhưng đá lại cho thấy nó khoảng 4,5 tỉ năm tuổi. Vậy tốc độ hiện nay không thể là tốc độ thường thấy. Trong phần lớn quá khứ, Mặt Trăng hẳn đã đi xa chậm hơn.\n\nNguyên nhân có vẻ nằm ở đại dương. Thủy triều hãm Trái Đất mạnh hay yếu tùy vào hình dạng và độ sâu của biển. Nếu nước trong một lòng biển tình cờ dao động đúng nhịp với thủy triều, như đứa trẻ trên xích đu được đẩy đúng lúc, năng lượng mất đi nhiều hơn hẳn. Đại Tây Dương rộng lớn ngày nay chính là như vậy. Theo một ước tính, Mặt Trăng hiện đi xa nhanh gấp khoảng ba lần mức trung bình lâu dài, và đã như thế chừng 10 triệu năm nay. Khi các lục địa trôi đi, biển thay đổi, và nhịp đi của Mặt Trăng cũng đổi theo.\n\nĐể kiểm tra, các nhà khoa học đọc những cuốn lịch của tự nhiên. Các lớp cát và bùn do thủy triều cổ để lại khoảng 620 triệu năm trước cho thấy ngày dài khoảng 21,9 tiếng. Vỏ sò 70 triệu năm tuổi cho con số khoảng 23,5. Với thời xa hơn nữa, một nhóm ở Đại học Wisconsin tìm dấu vết những nhịp lắc chậm của trục Trái Đất trong đá 1,4 tỉ năm tuổi, vì nhịp lắc phụ thuộc vào việc Mặt Trăng ở đâu. Những phép đếm như vậy luôn có sai số, và các chuyên gia chưa đồng ý với nhau ở mọi bước.\n\nBản thân một ngày cũng không phải chiếc đồng hồ hoàn hảo. Nếu chỉ có thủy triều, mỗi thế kỷ ngày sẽ dài thêm khoảng 2,4 phần nghìn giây. Thay đổi đo được thì nhỏ hơn, trung bình khoảng 1,8 kể từ thời cổ đại, một phần vì những vùng đất từng bị băng đè nay vẫn đang nâng lên và làm Trái Đất tròn hơn chút ít. Điều đó khiến nó quay nhanh lên, như người trượt băng thu tay vào."
+    }
+  },
+  "didYouKnow": {
+    "en": "Seventy million years ago, a day had only 23 and a half hours. Scientists counted the thin daily layers in an old seashell to find out!",
+    "vi": "Bảy mươi triệu năm trước, một ngày chỉ có 23 tiếng rưỡi. Các nhà khoa học đã đếm những lớp mỏng mỗi ngày trong một vỏ sò cổ để biết điều đó!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "tide",
+        "vi": "thủy triều"
+      },
+      "meaning": {
+        "en": "The daily rise and fall of the sea.",
+        "vi": "Nước biển dâng lên và rút xuống mỗi ngày."
+      }
+    },
+    {
+      "term": {
+        "en": "laser",
+        "vi": "tia laser"
+      },
+      "meaning": {
+        "en": "A narrow, very strong beam of light.",
+        "vi": "Chùm sáng hẹp và rất mạnh."
+      }
+    },
+    {
+      "term": {
+        "en": "reflector",
+        "vi": "tấm phản xạ"
+      },
+      "meaning": {
+        "en": "Something that sends light back, like a mirror.",
+        "vi": "Vật hắt ánh sáng trở lại, như tấm gương."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How do we know that the Moon is moving away from us?",
+        "vi": "Làm sao ta biết Mặt Trăng đang đi xa dần?"
+      },
+      "choices": [
+        {
+          "en": "Its light is turning blue",
+          "vi": "Ánh sáng của nó xanh dần"
+        },
+        {
+          "en": "Birds fly there and take longer every year",
+          "vi": "Chim bay lên đó mỗi năm một lâu hơn"
+        },
+        {
+          "en": "We bounce light off mirrors there",
+          "vi": "Ta chiếu tia sáng vào gương đặt ở đó"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Astronauts left mirrors on the Moon. Laser light goes there and back in about 2.5 seconds.",
+        "vi": "Phi hành gia đã để gương trên Mặt Trăng. Tia laser đi rồi về mất khoảng 2,5 giây."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens to our days as the Moon moves away?",
+        "vi": "Mặt Trăng đi xa thì ngày của ta thế nào?"
+      },
+      "choices": [
+        {
+          "en": "They get warmer and brighter",
+          "vi": "Ấm và sáng hơn"
+        },
+        {
+          "en": "They get longer",
+          "vi": "Dài ra"
+        },
+        {
+          "en": "They stop",
+          "vi": "Dừng lại"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Earth spins a tiny bit slower, so each day takes a little more time.",
+        "vi": "Trái Đất quay chậm lại một chút xíu, nên mỗi ngày kéo dài hơn một ít."
+      }
+    }
+  ],
+  "related": [
+    "how-the-moon-was-made",
+    "mid-autumn-moon-tides",
+    "what-is-a-solar-eclipse",
+    "the-moon-keeps-one-face"
+  ],
+  "sources": [
+    {
+      "title": "AGU: Ancient shell shows days were half an hour shorter (2020)",
+      "url": "https://news.agu.org/press-release/ancient-shell-shows-days-were-half-hour-shorter-70-million-years-ago/"
+    },
+    {
+      "title": "University of Wisconsin-Madison: Thank the moon for Earth's lengthening day (2018)",
+      "url": "https://news.wisc.edu/thank-the-moon-for-earths-lengthening-day/"
+    },
+    {
+      "title": "NASA: Eclipses and the Moon",
+      "url": "https://science.nasa.gov/moon/eclipses/"
+    },
+    {
+      "title": "Eos: The end of the eclipse",
+      "url": "https://eos.org/features/the-end-of-the-eclipse"
+    },
+    {
+      "title": "Wikipedia: Lunar Laser Ranging experiments",
+      "url": "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiments"
+    },
+    {
+      "title": "Wikipedia: Tidal acceleration",
+      "url": "https://en.wikipedia.org/wiki/Tidal_acceleration"
+    }
+  ]
+}
