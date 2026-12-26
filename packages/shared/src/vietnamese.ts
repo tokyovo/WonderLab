@@ -12,6 +12,7 @@ const SPELLINGS: readonly Spelling[] = [
   // The salamander, a play, and the pupil of the eye.
   { write: "dông", not: ["giông"], except: ["kỳ giông", '"Giông tố"'] },
   { write: "hố đen", not: ["lỗ đen"], except: ["lỗ đen ở giữa mắt", "lỗ đen ở giữa, tức đồng tử"] },
+  { write: "virus", not: ["vi rút", "vi-rút"] },
   { write: "robot", not: ["rô-bốt", "rô bốt"] },
   { write: "hệ Mặt Trời", not: ["hệ mặt trời"] },
   { write: "chuột túi", not: ["kăng-gu-ru", "căng-gu-ru"] },
