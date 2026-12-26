@@ -1,0 +1,195 @@
+{
+  "slug": "how-nonstick-pans-work",
+  "category": "science",
+  "color": "ember",
+  "icon": "🍳",
+  "title": {
+    "en": "Why the Egg Slides in the Pan",
+    "vi": "Vì sao trứng trượt trong chảo?"
+  },
+  "hook": {
+    "en": "Nothing sticks to this pan. So how does its coating stick to the metal?",
+    "vi": "Chẳng gì dính được vào chảo này. Vậy lớp phủ dính vào kim loại kiểu gì?"
+  },
+  "search": {
+    "en": [
+      "Teflon",
+      "PTFE",
+      "coating",
+      "slippery",
+      "fluorine",
+      "frying",
+      "cookware"
+    ],
+    "vi": [
+      "Teflon",
+      "PTFE",
+      "chảo chống dính",
+      "lớp phủ",
+      "trơn",
+      "flo",
+      "chiên rán"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a fried egg sliding around in a dark frying pan, seen from above",
+      "vi": "Hình vẽ quả trứng ốp la trượt trong chiếc chảo màu sẫm, nhìn từ trên xuống"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "The slippery coating was found by accident in 1938. What was the chemist really looking for?",
+      "vi": "Chất phủ trơn này được tìm ra tình cờ năm 1938. Thật ra nhà hóa học đang tìm gì?"
+    },
+    "choices": [
+      {
+        "en": "A better cooking oil",
+        "vi": "Dầu ăn loại tốt hơn"
+      },
+      {
+        "en": "A strong new glue",
+        "vi": "Keo dán mới thật chắc"
+      },
+      {
+        "en": "A gas for refrigerators",
+        "vi": "Chất khí cho tủ lạnh"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Roy Plunkett worked on gases for cooling. One bottle seemed empty, but inside he found a white, slippery powder.",
+      "vi": "Roy Plunkett nghiên cứu khí làm lạnh. Một bình có vẻ đã rỗng, nhưng bên trong là thứ bột trắng, trơn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "An egg slides around in the pan like a skater on ice! Why doesn't it stick?\n\nThe pan has a very smooth, thin coat. Most things like to hold on to each other a little. But this coat doesn't want to hold on to anything. Egg, cheese, dough: everything slips off.\n\nA pan is still a pan, though. It gets very hot. Cooking with it is a job for a grown-up.\n\nAnd please use a wooden spoon! A sharp fork scratches the coat, and then the food sticks again.",
+      "explorer": "In 1938 the chemist Roy Plunkett wanted to use a bottle of gas. He opened the valve, but nothing came out. Strangely, the bottle was as heavy as a full one. So he and his helper sawed it open. Inside was a white, waxy powder!\n\nThe gas had turned into a new plastic. It is often called Teflon. Its long chains of carbon are wrapped in fluorine atoms. They hold on to the carbon so firmly that they leave nothing for other things to grab. Water, fat and egg find no hold.\n\nBut how do you fix such a coat to a pan? First the metal is made rough with fine sand. A sticky undercoat flows into all the little pits. On top come thin layers of the slippery plastic, which are baked on.\n\nThe pan idea came in 1954 from Colette Grégoire in France. Her husband used Teflon on his fishing gear.",
+      "adult": "On an April morning in 1938, a gas bottle in an American laboratory seemed to be empty, yet it weighed as much as a full one. The chemist Roy Plunkett, 27 years old and looking for a new refrigerant, had it cut open. Out came a white powder. The gas molecules had joined into long chains, and the result was a plastic with the unwieldy name polytetrafluoroethylene, PTFE for short. Its best-known brand is Teflon.\n\nEach chain is a row of carbon atoms covered in fluorine. The bond between the two is so strong that the plastic reacts with almost nothing. Proteins from egg or meat, which like to bond with bare metal, find no partner here.\n\nAt first it lined equipment for handling uranium. Pans came later: in 1954 Colette Grégoire suggested to her husband, who coated his fishing gear with Teflon, that he try it on cookware.\n\nTo make it hold, the metal is roughened. A primer grips the tiny pits, and several thin layers are baked on top.\n\nTwo rules matter in the kitchen. Never heat such a pan empty. Above about 260 degrees Celsius the coating begins to break down, and the fumes can cause flu-like symptoms. For pet birds they can be deadly. And use wood or plastic utensils, because metal scratches the coating.",
+      "deep_dive": "A nonstick pan is a contradiction that you can hold in your hand: a material that bonds with nothing has to stay on metal for years. Chemistry helps only a little, so manufacturers use mechanics. Blasting leaves the metal full of pits and scratches. The undercoat runs into them, hardens and is anchored there like roots in soil. It is mixed so that the next layer of PTFE can fuse with it when the pan is baked.\n\nEven so, food sometimes burns on in the middle. In 2021 two researchers at the Czech Academy of Sciences filmed why. The pan is hottest in the center. Hot oil has a lower surface tension than cooler oil, so the oil at the edge pulls the film outward. In the middle it gets thinner until it tears, and a dry spot appears. This happened on Teflon and on ceramic pans alike. More oil, medium heat, a thick base and frequent stirring help.\n\nThen there is the question of safety. PTFE itself hardly reacts with anything. The trouble lay in making it. For decades a helper chemical called PFOA was used, which hardly breaks down in nature and has been linked to health problems. It has since been dropped. But some of its replacements belong to the same large family, called PFAS, and are now under suspicion as well.\n\nThat is one reason why other coatings are on sale. Ceramic ones are based on silica, the main ingredient of glass and sand, and need no fluorine. And there is a very old method: rub a cast-iron pan with a little oil and heat it. The oil turns into a hard, dark film that lets go of food quite well. Cooks call this seasoning. Like all work with hot pans and oil, it belongs in adult hands."
+    },
+    "vi": {
+      "kids": "Quả trứng trượt vòng vòng trong chảo như người trượt băng! Sao nó không dính nhỉ?\n\nChiếc chảo có một lớp áo mỏng, rất trơn. Hầu hết mọi thứ đều thích bám vào nhau một chút. Nhưng lớp áo này chẳng muốn bám vào thứ gì. Trứng, phô mai hay bột, cái gì cũng tuột ra.\n\nNhưng chảo vẫn là chảo. Nó rất nóng. Nấu ăn bằng chảo là việc của người lớn.\n\nVà nhớ dùng thìa gỗ nhé! Nĩa nhọn làm xước lớp áo, thế là thức ăn lại dính.",
+      "explorer": "Năm 1938, nhà hóa học Roy Plunkett định dùng một bình khí. Ông mở van, nhưng chẳng có gì thoát ra. Lạ là chiếc bình vẫn nặng như khi còn đầy. Thế là ông và người phụ việc cưa nó ra. Bên trong là một thứ bột trắng như sáp!\n\nChất khí đã biến thành một loại nhựa mới. Người ta thường gọi nó là Teflon. Những chuỗi cacbon dài của nó được bọc trong các nguyên tử flo. Chúng giữ cacbon chặt đến mức chẳng còn chỗ cho thứ khác bám vào. Nước, mỡ hay trứng đều không tìm được chỗ bám.\n\nVậy làm sao gắn lớp áo ấy vào chảo? Trước hết, người ta làm nhám kim loại bằng cát mịn. Một lớp lót dính chảy vào mọi hốc nhỏ li ti. Bên trên là những lớp nhựa trơn mỏng, được nung cho bám chắc.\n\nÝ tưởng làm chảo đến vào năm 1954 từ bà Colette Grégoire ở Pháp. Chồng bà dùng Teflon cho đồ câu cá của mình.",
+      "adult": "Một buổi sáng tháng 4 năm 1938, một bình khí trong phòng thí nghiệm ở Mỹ có vẻ đã rỗng, vậy mà vẫn nặng như bình đầy. Nhà hóa học Roy Plunkett, 27 tuổi, đang tìm một chất làm lạnh mới, cho cắt nó ra. Bên trong là một thứ bột trắng. Các phân tử khí đã nối với nhau thành chuỗi dài, tạo ra một loại nhựa có cái tên khó đọc là polytetrafluoroethylene, viết tắt là PTFE. Nhãn hiệu nổi tiếng nhất của nó là Teflon.\n\nMỗi chuỗi là một hàng nguyên tử cacbon được flo bao kín. Liên kết giữa hai nguyên tố này bền đến mức loại nhựa ấy gần như không phản ứng với thứ gì. Chất đạm trong trứng hay thịt vốn dễ gắn vào kim loại trần, nhưng ở đây chúng không tìm được bạn.\n\nBan đầu, nó được dùng để lót các thiết bị chứa urani. Chảo thì đến sau: năm 1954, Colette Grégoire gợi ý cho chồng, người đang phủ Teflon lên đồ câu, thử làm với đồ nấu bếp.\n\nĐể lớp phủ bám được, người ta làm nhám kim loại. Lớp lót bám vào những hốc li ti, rồi nhiều lớp mỏng được nung lên trên.\n\nTrong bếp có hai điều cần nhớ. Đừng bao giờ đun chảo không. Trên khoảng 260 độ C, lớp phủ bắt đầu phân hủy, và khói của nó có thể gây triệu chứng giống cúm. Với chim nuôi trong nhà, khói ấy có thể gây chết. Và hãy dùng dụng cụ bằng gỗ hoặc nhựa, vì kim loại làm xước lớp phủ.",
+      "deep_dive": "Chảo chống dính là một nghịch lý cầm được trên tay: một vật liệu không gắn với thứ gì lại phải nằm yên trên kim loại suốt nhiều năm. Hóa học chỉ giúp được chút ít, nên nhà sản xuất nhờ đến cơ học. Việc phun hạt mài để lại trên kim loại đầy hốc và vết xước. Lớp lót chảy vào đó, cứng lại và bám giữ như rễ cây trong đất. Nó được pha sao cho lớp PTFE tiếp theo có thể hòa liền với nó khi chảo được nung.\n\nDù vậy, đôi khi thức ăn vẫn cháy dính ở giữa chảo. Năm 2021, hai nhà nghiên cứu ở Viện Hàn lâm Khoa học Séc đã quay phim để tìm nguyên nhân. Chảo nóng nhất ở giữa. Dầu nóng có sức căng bề mặt thấp hơn dầu nguội hơn, nên dầu ở rìa kéo lớp dầu ra ngoài. Ở giữa, lớp dầu mỏng dần rồi rách, để lại một chỗ khô. Điều này xảy ra ở cả chảo Teflon lẫn chảo phủ gốm. Thêm dầu, lửa vừa, đáy dày và đảo thường xuyên sẽ đỡ hơn.\n\nRồi còn câu hỏi về an toàn. Bản thân PTFE hầu như không phản ứng với gì. Rắc rối nằm ở khâu sản xuất. Suốt nhiều chục năm, người ta dùng một chất phụ trợ tên là PFOA, thứ gần như không phân hủy trong tự nhiên và bị cho là có liên quan đến các vấn đề sức khỏe. Nay nó đã bị loại bỏ. Nhưng một số chất thay thế cũng thuộc cùng một họ lớn gọi là PFAS và hiện cũng đang bị nghi ngờ.\n\nĐó là một lý do trên thị trường có những lớp phủ khác. Lớp phủ gốm làm từ silica, thành phần chính của thủy tinh và cát, và không cần flo. Còn có một cách rất xưa: thoa chút dầu lên chảo gang rồi đun nóng. Dầu biến thành một lớp màng cứng, sẫm màu, nhả thức ăn khá tốt. Dân nấu bếp gọi đó là tôi chảo. Như mọi việc với chảo nóng và dầu sôi, đây là việc của người lớn."
+    }
+  },
+  "didYouKnow": {
+    "en": "The idea of coating a pan with Teflon came from Colette Grégoire. Her husband used it to keep his fishing line from tangling!",
+    "vi": "Ý tưởng phủ Teflon lên chảo là của bà Colette Grégoire. Chồng bà dùng chất này để dây câu cá khỏi bị rối!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "coating",
+        "vi": "lớp phủ"
+      },
+      "meaning": {
+        "en": "a thin layer that covers something",
+        "vi": "lớp mỏng bao bên ngoài một vật"
+      }
+    },
+    {
+      "term": {
+        "en": "fluorine",
+        "vi": "flo"
+      },
+      "meaning": {
+        "en": "a chemical element that bonds very tightly with carbon",
+        "vi": "nguyên tố hóa học gắn rất chặt với cacbon"
+      }
+    },
+    {
+      "term": {
+        "en": "surface tension",
+        "vi": "sức căng bề mặt"
+      },
+      "meaning": {
+        "en": "the pull that makes the skin of a liquid hold together",
+        "vi": "lực kéo khiến lớp mặt của chất lỏng dính lại với nhau"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does the slippery coat stay on the metal?",
+        "vi": "Làm sao lớp phủ trơn nằm yên được trên kim loại?"
+      },
+      "choices": [
+        {
+          "en": "The rough metal gives it a hold",
+          "vi": "Kim loại nhám cho nó chỗ bám"
+        },
+        {
+          "en": "Small magnets pull it down",
+          "vi": "Nam châm nhỏ hút nó xuống"
+        },
+        {
+          "en": "It is sewn on at the edge",
+          "vi": "Nó được khâu vào ở mép chảo"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The metal is first made rough. A special undercoat flows into the pits and holds the slippery layers above it.",
+        "vi": "Kim loại được làm nhám trước. Một lớp lót đặc biệt chảy vào các hốc và giữ các lớp trơn bên trên."
+      }
+    },
+    {
+      "question": {
+        "en": "What should nobody do with such a pan?",
+        "vi": "Không nên làm gì với loại chảo này?"
+      },
+      "choices": [
+        {
+          "en": "Stir with a wooden spoon",
+          "vi": "Đảo bằng thìa gỗ"
+        },
+        {
+          "en": "Leave it empty on high heat",
+          "vi": "Để chảo không trên lửa lớn"
+        },
+        {
+          "en": "Cook with a little oil in it",
+          "vi": "Nấu với một ít dầu trong chảo"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "An empty pan gets far too hot. Then the coating breaks down and gives off harmful fumes.",
+        "vi": "Chảo không sẽ nóng quá mức. Khi đó lớp phủ phân hủy và tỏa ra khói có hại."
+      }
+    }
+  ],
+  "related": [
+    "why-geckos-inspired-tape",
+    "why-toast-turns-brown",
+    "how-soap-works"
+  ],
+  "sources": [
+    {
+      "title": "Teflon: 80 years of not sticking to things (Science Museum)",
+      "url": "https://blog.sciencemuseum.org.uk/teflon-80-years-of-not-sticking-to-things/"
+    },
+    {
+      "title": "Teflon: its history and how it works (Compound Interest)",
+      "url": "https://www.compoundchem.com/2016/02/04/teflon/"
+    },
+    {
+      "title": "Why food sticks to nonstick frying pans (Physics of Fluids, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/687432"
+    },
+    {
+      "title": "Non-stick surface (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Non-stick_surface"
+    },
+    {
+      "title": "Polytetrafluoroethylene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Polytetrafluoroethylene"
+    }
+  ]
+}
