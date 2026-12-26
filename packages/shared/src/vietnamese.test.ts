@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { vietnameseIssues } from "./vietnamese.ts";
+import { toOneSpelling, vietnameseIssues } from "./vietnamese.ts";
 
 describe("one spelling for each word", () => {
   it.each([
@@ -37,6 +37,19 @@ describe("one spelling for each word", () => {
 
   it("finds a letter and its accent written apart", () => {
     expect(vietnameseIssues("4 tỷ năm".normalize("NFD"))).toHaveLength(1);
+  });
+});
+
+describe("the names of substances", () => {
+  it.each([
+    ["Axit sunfuric và axit amin tan trong nước.", "Sulfuric acid và amino acid tan trong nước."],
+    ["Oxy già không phải là oxy.", "Oxy già không phải là oxygen."],
+    ["Sắt bị oxy hóa. Hiđrô nhẹ hơn heli.", "Sắt bị oxy hóa. Hydrogen nhẹ hơn helium."],
+    ["Cây nhả khí cacbonic, tức cacbon đioxit.", "Cây nhả khí carbonic, tức carbon dioxide."],
+    ["Than antraxit và ADN", "Than antraxit và DNA"],
+  ])("%s", (text, written) => {
+    expect(toOneSpelling(text)).toBe(written);
+    expect(vietnameseIssues(written)).toEqual([]);
   });
 });
 
