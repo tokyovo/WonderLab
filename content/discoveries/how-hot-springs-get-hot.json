@@ -1,0 +1,209 @@
+{
+  "slug": "how-hot-springs-get-hot",
+  "category": "nature",
+  "color": "ember",
+  "icon": "♨️",
+  "title": {
+    "en": "How do hot springs get hot?",
+    "vi": "Vì sao suối nước nóng lại nóng?"
+  },
+  "hook": {
+    "en": "Some of this bath water fell as rain before your great-great-grandparents were born.",
+    "vi": "Có dòng nước nóng từng là mưa rơi từ trước thời ông bà cụ kỵ của bạn."
+  },
+  "search": {
+    "en": [
+      "bath",
+      "Yellowstone",
+      "magma",
+      "rainwater",
+      "underground",
+      "Arkansas"
+    ],
+    "vi": [
+      "tắm nước nóng",
+      "Yellowstone",
+      "magma",
+      "nước mưa",
+      "lòng đất",
+      "vi sinh vật"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A deep blue hot spring with yellow and orange edges, and a forest behind it",
+      "vi": "Suối nước nóng xanh thẳm, viền vàng và cam, phía sau là rừng cây"
+    },
+    "credit": "NGP User Engagement Office, U.S. Geological Survey",
+    "license": "Public domain",
+    "sourceUrl": "https://www.usgs.gov/media/images/grand-prismatic-spring"
+  },
+  "guess": {
+    "question": {
+      "en": "In Hot Springs, Arkansas, rain sinks into the ground and comes back as hot water. How long does the trip take?",
+      "vi": "Ở Hot Springs, bang Arkansas của Mỹ, mưa ngấm xuống đất rồi trở lại thành nước nóng. Chuyến đi ấy mất bao lâu?"
+    },
+    "choices": [
+      {
+        "en": "About four days",
+        "vi": "Khoảng bốn ngày"
+      },
+      {
+        "en": "About 40 years",
+        "vi": "Khoảng 40 năm"
+      },
+      {
+        "en": "About 4,000 years",
+        "vi": "Khoảng 4.000 năm"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The rain creeps down through cracks for thousands of years. The hot rock deep below warms it.",
+      "vi": "Nước mưa len lỏi xuống các khe nứt suốt hàng nghìn năm. Đá nóng ở dưới sâu làm nước ấm lên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Some water comes out of the ground already hot. It makes a hot spring!\n\nWhere does the heat come from? From deep inside the Earth. The deeper you go, the hotter the rocks are.\n\nRain sinks into the ground through tiny cracks. The hot rocks warm it up. Then it finds a way back to the top. In one town in America, that trip takes about 4,000 years!\n\nSome springs are hot enough to burn you, so never touch one unless a grown-up says it is safe.",
+      "explorer": "A hot spring is rain that has been on a very long trip.\n\nIn the American town of Hot Springs, Arkansas, rain and snow seep into cracks in the hills. The water creeps down for thousands of years, to more than a kilometer below the ground. Rocks down there are much hotter than at the surface, so the water slowly warms. Then it meets a big crack and hurries back up. It comes out at about 62 °C, too hot for a bath until it cools. Scientists think most of it fell as rain about 4,000 years ago.\n\nOther springs have a stronger heater. Under Yellowstone, also in America, there is melted rock, called magma. Water there can get close to boiling.\n\nThe rainbow colors around some Yellowstone springs are alive! They are made by tiny microbes that love heat. Each kind has its favorite temperature, so they grow in colored rings.",
+      "adult": "It is easy to think that every hot spring sits on top of a volcano. Many do not. The Earth is hot inside, and in most places the rock gets about 25 to 30 °C warmer with every kilometer you go down. Rain only needs a deep enough crack to go and fetch that heat.\n\nHot Springs in Arkansas is a good example. Rainwater sinks through broken rock to a depth of about 1,400 to 2,300 meters. The way down takes thousands of years. The way up, along a fault, is quick, so the water has little time to cool. Around three million liters a day flow out, at about 62 °C.\n\nWhere magma lies close to the surface, things happen faster and hotter. In Yellowstone, water heated from below rises, cools at the top and sinks again. This steady turning spreads the heat, so the pool stays calm. If the pipe has a narrow place, pressure can build up instead, and the spring becomes a geyser.\n\nVietnam has well-known hot springs too, such as Kim Bôi in the north, Bang in the center and Bình Châu in the south.\n\nPeople are not the only visitors. In the snowy mountains of Japan, macaque monkeys sit in warm pools in winter, and researchers have linked these baths to lower stress.",
+      "deep_dive": "How can anyone know when a drop of water fell as rain? By its atoms. Water picks up a little carbon-14 from the air and the soil. This form of carbon decays at a steady rate, so the less is left, the longer the water has been underground. Another clue is tritium, a rare form of hydrogen that points to water that fell recently.\n\nThe US Geological Survey tested the springs in Arkansas this way. Most of the water was about 4,400 years old, mixed with a very small share less than 20 years old. The date is not beyond doubt. The water also takes up old carbon from the rocks it passes, which makes it look older than it is. In 2017, researchers who calculated this effect differently got about 3,600 years in a first test.\n\nAnd where does the heat of the rocks come from? Part of it is left over from the time when the Earth formed. The rest is made fresh every day, as elements such as uranium, thorium and potassium decay. Estimates of this share run from 45 to 90 percent.\n\nHot springs have also changed medicine. In the 1960s, many scientists believed that no bacteria could live above about 55 °C. Then Thomas Brock and the student Hudson Freeze found a microbe in a Yellowstone spring that was comfortable at higher temperatures. They described it in 1969 and named it Thermus aquaticus. Its proteins do not fall apart in the heat. One of them is now used to copy DNA in a machine that heats and cools the sample again and again. The method is called PCR, and laboratories use it to find viruses and to study genes."
+    },
+    "vi": {
+      "kids": "Có những dòng nước vừa trồi lên khỏi mặt đất đã nóng sẵn. Đó là suối nước nóng!\n\nHơi nóng ấy từ đâu ra? Từ sâu trong lòng Trái Đất. Càng xuống sâu, đá càng nóng.\n\nNước mưa ngấm xuống đất qua những khe nứt bé xíu. Nước xuống mãi, xuống mãi. Đá nóng làm nước ấm dần lên. Rồi nước tìm được đường trở lại mặt đất. Ở một thị trấn bên Mỹ, chuyến đi ấy mất khoảng 4.000 năm!\n\nCó suối nóng đến mức làm bỏng da, nên bạn đừng bao giờ chạm vào nếu người lớn chưa bảo là an toàn.",
+      "explorer": "Suối nước nóng chính là nước mưa vừa trải qua một chuyến đi rất dài.\n\nỞ Hot Springs, một thị trấn thuộc bang Arkansas của Mỹ, mưa và tuyết ngấm vào những khe nứt trên đồi. Nước len lỏi xuống dần suốt hàng nghìn năm, tới nơi sâu hơn một kilômét. Đá dưới đó nóng hơn trên mặt đất nhiều, nên nước từ từ ấm lên. Rồi nước gặp một vết nứt lớn và chạy vội lên trên. Khi trào ra, nó nóng khoảng 62 °C, phải để nguội bớt mới tắm được. Các nhà khoa học cho rằng phần lớn nước này là mưa rơi cách đây khoảng 4.000 năm.\n\nCó những suối được \"đun\" mạnh hơn. Bên dưới Yellowstone, cũng ở Mỹ, có đá nóng chảy gọi là mắc-ma. Nước ở đó có thể nóng gần sôi.\n\nNhững màu cầu vồng quanh vài con suối ở Yellowstone là vật sống đấy! Đó là các vi sinh vật tí hon ưa nóng. Mỗi loại thích một nhiệt độ riêng, nên chúng mọc thành từng vòng màu.",
+      "adult": "Nhiều người nghĩ suối nước nóng nào cũng nằm trên núi lửa. Không hẳn vậy. Bên trong Trái Đất rất nóng, và ở phần lớn các nơi, cứ xuống sâu thêm một kilômét thì đá nóng thêm khoảng 25 đến 30 °C. Nước mưa chỉ cần một khe nứt đủ sâu để xuống đó lấy nhiệt mang về.\n\nHot Springs ở bang Arkansas là một ví dụ hay. Nước mưa ngấm qua lớp đá nứt nẻ xuống độ sâu khoảng 1.400 đến 2.300 mét. Đường xuống mất hàng nghìn năm. Đường lên men theo một đứt gãy thì nhanh, nên nước không kịp nguội nhiều. Mỗi ngày có chừng ba triệu lít nước trào ra, nóng khoảng 62 °C.\n\nNơi nào có mắc-ma nằm gần mặt đất thì mọi chuyện diễn ra nhanh hơn và nóng hơn. Ở Yellowstone, nước được đun từ dưới dâng lên, nguội đi ở trên rồi lại chìm xuống. Vòng quay đều đặn ấy chia đều hơi nóng, nên mặt hồ vẫn yên. Còn nếu đường ống có chỗ bị thắt lại, áp suất có thể tăng dần, và suối trở thành mạch nước phun.\n\nViệt Nam cũng có nhiều suối nước nóng nổi tiếng, như Kim Bôi ở miền Bắc, Bang ở miền Trung và Bình Châu ở miền Nam.\n\nKhông chỉ con người mới thích ngâm mình. Ở vùng núi tuyết Nhật Bản, vào mùa đông, những chú khỉ ngồi thư thái trong hồ nước ấm. Các nhà nghiên cứu nhận thấy khỉ hay tắm thì ít căng thẳng hơn.",
+      "deep_dive": "Làm sao biết một giọt nước đã rơi xuống thành mưa từ bao giờ? Nhờ các nguyên tử trong nó. Nước mang theo một chút carbon-14 lấy từ không khí và đất. Loại carbon này phân rã với tốc độ đều đặn, nên càng còn ít thì nước đã nằm dưới đất càng lâu. Một manh mối khác là tritium, dạng hiếm của hydrogen, cho biết nước mới rơi gần đây.\n\nCục Khảo sát Địa chất Mỹ đã xét nghiệm các suối ở Arkansas theo cách này. Phần lớn nước có tuổi khoảng 4.400 năm, lẫn với một phần rất nhỏ chưa đến 20 năm. Con số ấy chưa phải là chắc chắn. Trên đường đi, nước còn lấy thêm carbon già từ đá, khiến nó trông già hơn tuổi thật. Năm 2017, một nhóm nghiên cứu tính ảnh hưởng này theo cách khác và trong lần thử đầu được khoảng 3.600 năm.\n\nVậy đá nóng lên nhờ đâu? Một phần là nhiệt còn sót lại từ lúc Trái Đất hình thành. Phần kia được sinh ra mới mỗi ngày, khi các nguyên tố như uranium, thorium và potassium (kali) phân rã. Người ta ước tính phần này chiếm từ 45 đến 90 phần trăm.\n\nSuối nước nóng còn làm thay đổi cả y học. Vào những năm 1960, nhiều nhà khoa học tin rằng không vi khuẩn nào sống nổi ở trên 55 °C. Rồi Thomas Brock và sinh viên Hudson Freeze tìm thấy trong một con suối ở Yellowstone một loài vi khuẩn sống khỏe ở nhiệt độ cao hơn thế. Họ mô tả nó năm 1969 và đặt tên là Thermus aquaticus. Các protein của nó không bị hỏng khi nóng. Một trong số đó nay được dùng để sao chép DNA trong chiếc máy cứ đun nóng rồi làm nguội mẫu nhiều lần. Phương pháp này gọi là PCR, giúp các phòng thí nghiệm tìm ra virus và nghiên cứu gen."
+    }
+  },
+  "didYouKnow": {
+    "en": "Monkeys called macaques in the snowy mountains of Japan warm up in hot springs in winter!",
+    "vi": "Vào mùa đông, khỉ ở vùng núi tuyết Nhật Bản xuống suối nước nóng ngâm mình cho ấm!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "magma",
+        "vi": "mắc-ma"
+      },
+      "meaning": {
+        "en": "Melted rock under the ground.",
+        "vi": "Đá nóng chảy nằm dưới lòng đất."
+      }
+    },
+    {
+      "term": {
+        "en": "microbe",
+        "vi": "vi sinh vật"
+      },
+      "meaning": {
+        "en": "A living thing too small to see without a microscope.",
+        "vi": "Sinh vật nhỏ đến mức phải dùng kính hiển vi mới thấy."
+      }
+    },
+    {
+      "term": {
+        "en": "fault",
+        "vi": "đứt gãy"
+      },
+      "meaning": {
+        "en": "A long crack where blocks of rock have moved.",
+        "vi": "Vết nứt dài, nơi các khối đá đã dịch chuyển."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What warms the water of a hot spring?",
+        "vi": "Cái gì làm nước suối nóng lên?"
+      },
+      "choices": [
+        {
+          "en": "Hot rocks deep below",
+          "vi": "Đá nóng ở dưới sâu"
+        },
+        {
+          "en": "Sunshine on the pool",
+          "vi": "Nắng chiếu xuống hồ"
+        },
+        {
+          "en": "Fish that swim fast",
+          "vi": "Đàn cá bơi thật nhanh"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The Earth is hot inside. The deeper the rocks, the hotter they are.",
+        "vi": "Bên trong Trái Đất rất nóng. Đá càng sâu thì càng nóng."
+      }
+    },
+    {
+      "question": {
+        "en": "Which animals warm up in hot springs in Japan?",
+        "vi": "Ở Nhật Bản, con vật nào ngâm mình trong suối nước nóng cho ấm?"
+      },
+      "choices": [
+        {
+          "en": "Penguins",
+          "vi": "Chim cánh cụt"
+        },
+        {
+          "en": "Monkeys",
+          "vi": "Khỉ"
+        },
+        {
+          "en": "Elephants",
+          "vi": "Voi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The macaques of Japan's snowy mountains bathe in winter.",
+        "vi": "Vào mùa đông, khỉ ở vùng núi tuyết Nhật Bản xuống suối tắm."
+      }
+    }
+  ],
+  "related": [
+    "how-geysers-erupt",
+    "how-volcanoes-erupt",
+    "how-supervolcanoes-work",
+    "what-is-inside-earth"
+  ],
+  "sources": [
+    {
+      "title": "US National Park Service: Hot Springs Geology",
+      "url": "https://www.nps.gov/hosp/learn/nature/hotsprings.htm"
+    },
+    {
+      "title": "US Geological Survey: Waters of Hot Springs National Park, Arkansas",
+      "url": "https://www.osti.gov/biblio/6718099"
+    },
+    {
+      "title": "US National Park Service: Yellowstone's hydrothermal features",
+      "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm"
+    },
+    {
+      "title": "Geological Society of America 2017: Calculating the age of the water in Hot Springs",
+      "url": "https://gsa.confex.com/gsa/2017AM/webprogram/Paper307063.html"
+    },
+    {
+      "title": "Wikipedia: Hot spring",
+      "url": "https://en.wikipedia.org/wiki/Hot_spring"
+    },
+    {
+      "title": "Wikipedia: Geothermal gradient",
+      "url": "https://en.wikipedia.org/wiki/Geothermal_gradient"
+    },
+    {
+      "title": "Wikipedia: Thermus aquaticus",
+      "url": "https://en.wikipedia.org/wiki/Thermus_aquaticus"
+    },
+    {
+      "title": "Wikipedia: Japanese macaque",
+      "url": "https://en.wikipedia.org/wiki/Japanese_macaque"
+    }
+  ]
+}

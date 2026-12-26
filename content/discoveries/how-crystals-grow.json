@@ -1,0 +1,209 @@
+{
+  "slug": "how-crystals-grow",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🔷",
+  "title": {
+    "en": "How do crystals grow?",
+    "vi": "Tinh thể lớn lên thế nào?"
+  },
+  "hook": {
+    "en": "Some are taller than a house, and nobody built them.",
+    "vi": "Có tinh thể cao hơn cả ngôi nhà mà chẳng ai xây nên."
+  },
+  "search": {
+    "en": [
+      "salt",
+      "snowflake",
+      "mineral",
+      "giant cave",
+      "Mexico",
+      "atoms"
+    ],
+    "vi": [
+      "muối",
+      "bông tuyết",
+      "khoáng vật",
+      "hang động",
+      "Mexico",
+      "nguyên tử"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Giant pale beams of crystal cross a cave. The person standing among them looks tiny",
+      "vi": "Những khối tinh thể khổng lồ màu nhạt đan chéo trong hang. Người đứng giữa trông bé xíu"
+    },
+    "credit": "Alexander Van Driessche",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristales_cueva_de_Naica.JPG"
+  },
+  "guess": {
+    "question": {
+      "en": "The giant crystals in a cave in Mexico grew in hot water. How long might one need to grow a single millimeter?",
+      "vi": "Tinh thể khổng lồ trong một hang ở Mexico lớn lên trong nước nóng. Để dài thêm một milimét, nó có thể cần bao lâu?"
+    },
+    "choices": [
+      {
+        "en": "About two days",
+        "vi": "Khoảng hai ngày"
+      },
+      {
+        "en": "About 2,000 years",
+        "vi": "Khoảng 2.000 năm"
+      },
+      {
+        "en": "About 20 months",
+        "vi": "Khoảng 20 tháng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Scientists measured it. At the slowest speed they found, one millimeter takes a little over 2,200 years!",
+      "vi": "Các nhà khoa học đã đo. Ở tốc độ chậm nhất họ thấy, một milimét mất hơn 2.200 năm!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look closely at table salt. Many grains are tiny cubes. They are crystals!\n\nA crystal is made of tiny parts that line up in a neat pattern, like tiles on a floor. More parts join the edge, always in the same pattern. That is how a crystal grows. It is not alive, but it gets bigger!\n\nIn a cave in Mexico, crystals grew in hot water for a very, very long time. Now the longest would be taller than a two-story house! Snowflakes are crystals too.",
+      "explorer": "Animals grow from the inside. Crystals grow from the outside, one tiny layer at a time.\n\nEverything is made of atoms. In a crystal they sit in a pattern that repeats again and again, like patterned wallpaper in three directions. When salty water dries up, the salt has to go somewhere. A few bits stick together and make a seed. More bits land on it, each fitting into the pattern. The shape you see comes from the pattern inside. That is why salt likes to make cubes and snowflakes have six sides.\n\nThe most amazing crystals lie 300 meters under Naica in Mexico. Miners found them in the year 2000. The longest is 11.4 meters. They grew in hot water full of dissolved minerals, and the water hardly changed for hundreds of thousands of years. Slow and steady made them huge.",
+      "adult": "When miners at Naica in Mexico broke into a cave in 2000, they found beams of clear gypsum up to about a meter thick. The longest measures 11.4 meters and weighs about 12 tonnes. Gypsum is no rare jewel. It is the soft mineral used in plaster and wallboard. What was rare was the patience.\n\nA cave full of hot mineral water had sat above a pool of magma, and it cooled extremely slowly. Between about 54 and 58 °C, a little gypsum could leave the water, but only a little. So few new crystals started, and the few that existed kept growing. In a pan drying in the sun the opposite happens. Thousands of seeds form at once, and all stay small.\n\nResearchers led from Spain later measured how fast the crystals grow in that water. At the slowest rate they found, one millimeter takes more than 2,200 years. It was the slowest crystal growth ever measured directly.\n\nPeople could only visit because the mine pumped the water out. The air was up to 58 °C and so damp that sweat could not cool the body. When the mine stopped pumping in 2015, the cave filled again. The crystals are back in the kind of water that made them.",
+      "deep_dive": "Starting a crystal is harder than feeding one. A few particles that meet by chance usually drift apart again. Only when a cluster passes a certain size does it survive as a seed. A speck of dust or a scratch in the glass can help, since it offers a surface to settle on. After that, growth is easier. New particles like to attach at corners and edges, where they touch more neighbors. A flaw in the pattern can even speed things up, because it keeps offering fresh edges.\n\nHow old are the giants of Naica? The answers do not agree yet. One dating gave 106,000 to 260,000 years, another up to about 500,000. The measured growth rate gives as much as a million years at 55 °C, but a slightly warmer cave would have needed much less time. The crystals also hold tiny pockets of old water. Researchers have found traces of microbes in some of them.\n\nMost crystals around you are too small to notice. A steel spoon, a stone and an ice cube are each a crowd of little crystals grown into one another. Glass is different. Its atoms are jumbled, so it is not a crystal at all, even when a shop calls it one.\n\nFor a long time, science insisted that a crystal's pattern must repeat exactly. In 1982 Dan Shechtman saw a metal alloy that was perfectly ordered yet never repeated. Colleagues doubted him, and publishing it took two years. In the end the definition of a crystal was changed, and in 2011 he received the Nobel Prize in Chemistry.\n\nToday industry grows crystals on purpose. Large single crystals of silicon are pulled slowly out of a melt and sliced for computer chips and solar cells."
+    },
+    "vi": {
+      "kids": "Bạn hãy nhìn thật kỹ muối ăn. Nhiều hạt là những khối vuông bé xíu. Đó là tinh thể đấy!\n\nTinh thể gồm những phần tử tí hon xếp ngay ngắn theo mẫu, giống như gạch lát nền. Các phần tử mới bám vào mép ngoài, lúc nào cũng theo đúng mẫu ấy. Thế là tinh thể lớn lên. Nó không phải vật sống, vậy mà vẫn to ra!\n\nTrong một hang động ở Mexico, tinh thể lớn lên trong nước nóng suốt một thời gian dài thật là dài. Giờ khối dài nhất mà dựng lên thì cao hơn cả ngôi nhà hai tầng! Bông tuyết cũng là tinh thể.",
+      "explorer": "Động vật lớn lên từ bên trong. Tinh thể thì lớn từ bên ngoài, từng lớp mỏng một.\n\nMọi vật đều được tạo nên từ nguyên tử. Trong tinh thể, chúng xếp theo một mẫu lặp đi lặp lại, giống hoa văn giấy dán tường nhưng trải ra cả ba chiều. Khi nước muối cạn dần, muối phải đi đâu đó. Vài phần tử dính lại với nhau thành một cái mầm. Những phần tử khác đáp xuống, cái nào cũng khớp vào mẫu. Hình dạng ta nhìn thấy là do mẫu bên trong quyết định. Vì thế muối hay tạo khối vuông, còn bông tuyết có sáu cạnh.\n\nNhững tinh thể kỳ diệu nhất nằm sâu 300 mét dưới lòng đất ở Naica, Mexico. Thợ mỏ tìm ra chúng năm 2000. Khối dài nhất đo được 11,4 mét. Chúng lớn lên trong nước nóng chứa nhiều khoáng chất hòa tan, và nước ấy hầu như không thay đổi suốt hàng trăm nghìn năm. Chậm mà đều đã khiến chúng trở thành khổng lồ.",
+      "adult": "Năm 2000, khi thợ mỏ ở Naica, Mexico, đào thông vào một cái hang, họ thấy những thanh thạch cao trong suốt dày tới khoảng một mét. Thanh dài nhất đo được 11,4 mét và nặng khoảng 12 tấn. Thạch cao không phải đá quý hiếm. Nó là khoáng vật mềm vẫn dùng làm vữa và tấm trần. Cái hiếm ở đây là sự kiên nhẫn.\n\nHang chứa đầy nước khoáng nóng, nằm phía trên một khối mắc-ma, và nguội đi cực kỳ chậm. Ở khoảng 54 đến 58 °C, thạch cao có thể tách ra khỏi nước, nhưng chỉ từng chút một. Vì vậy rất ít tinh thể mới xuất hiện, còn những tinh thể đã có thì cứ lớn mãi. Trong chảo nước muối phơi nắng thì ngược lại. Hàng nghìn mầm tinh thể hình thành cùng lúc, và tất cả đều nhỏ.\n\nVề sau, một nhóm nghiên cứu do các nhà khoa học ở Tây Ban Nha dẫn đầu đã đo xem tinh thể lớn nhanh đến đâu trong thứ nước ấy. Ở tốc độ chậm nhất họ ghi được, một milimét mất hơn 2.200 năm. Đó là tốc độ lớn chậm nhất của tinh thể từng được đo trực tiếp.\n\nCon người vào được hang chỉ vì mỏ đã bơm hết nước ra. Không khí trong đó nóng tới 58 °C và ẩm đến mức mồ hôi không làm mát được cơ thể. Năm 2015, khi mỏ ngừng bơm, nước lại ngập đầy hang. Các tinh thể đã trở về với thứ nước từng tạo ra chúng.",
+      "deep_dive": "Bắt đầu một tinh thể khó hơn nuôi nó lớn. Vài phần tử tình cờ gặp nhau thường lại tách ra ngay. Chỉ khi nhóm phần tử vượt qua một kích thước nhất định, nó mới tồn tại được như một cái mầm. Một hạt bụi hay vết xước trên thành cốc có thể giúp sức, vì đó là chỗ để bám vào. Sau đó, việc lớn lên dễ dàng hơn. Phần tử mới thích gắn vào các góc và mép, nơi chúng chạm được nhiều phần tử lân cận hơn. Một lỗi nhỏ trong mẫu thậm chí còn giúp tinh thể lớn nhanh hơn, vì nó luôn tạo ra những mép mới.\n\nNhững khối khổng lồ ở Naica bao nhiêu tuổi? Các câu trả lời vẫn chưa thống nhất. Một phép xác định niên đại cho kết quả từ 106.000 đến 260.000 năm, một phép khác cho tới khoảng 500.000 năm. Tính theo tốc độ lớn đo được thì ở 55 °C có thể mất đến một triệu năm, nhưng nếu hang ấm hơn một chút, thời gian sẽ ngắn hơn nhiều. Tinh thể còn giữ những túi nước cổ bé tí. Trong một số túi, các nhà nghiên cứu tìm thấy dấu vết của vi sinh vật.\n\nPhần lớn tinh thể quanh bạn nhỏ đến mức không nhận ra. Chiếc thìa thép, hòn đá, viên nước đá đều là cả một đám đông tinh thể nhỏ mọc xen vào nhau. Thủy tinh thì khác. Các nguyên tử của nó lộn xộn, nên nó hoàn toàn không phải tinh thể, dù cửa hàng có gọi là \"pha lê\" đi nữa.\n\nSuốt thời gian dài, giới khoa học tin chắc rằng mẫu của tinh thể phải lặp lại chính xác. Năm 1982, Dan Shechtman nhìn thấy một hợp kim có trật tự hoàn hảo mà không bao giờ lặp lại. Đồng nghiệp nghi ngờ ông, và phải mất hai năm kết quả mới được công bố. Cuối cùng, chính định nghĩa về tinh thể đã được sửa đổi, và năm 2011 ông nhận giải Nobel Hóa học.\n\nNgày nay, các nhà máy chủ động nuôi tinh thể. Những khối đơn tinh thể silicon lớn được kéo từ từ ra khỏi chất nóng chảy, rồi cắt lát để làm chip máy tính và pin mặt trời."
+    }
+  },
+  "didYouKnow": {
+    "en": "The longest crystal in the cave at Naica in Mexico measures 11.4 meters and weighs about as much as 12 small cars!",
+    "vi": "Tinh thể dài nhất trong hang Naica ở Mexico đo được 11,4 mét và nặng bằng khoảng 12 chiếc ô tô nhỏ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid whose tiny parts are arranged in a regular pattern.",
+        "vi": "Chất rắn có các phần tử tí hon xếp theo trật tự đều đặn."
+      }
+    },
+    {
+      "term": {
+        "en": "mineral",
+        "vi": "khoáng vật"
+      },
+      "meaning": {
+        "en": "A natural solid that rocks are made of.",
+        "vi": "Chất rắn tự nhiên tạo nên đá."
+      }
+    },
+    {
+      "term": {
+        "en": "dissolved",
+        "vi": "hòa tan"
+      },
+      "meaning": {
+        "en": "Spread so finely in water that you cannot see it.",
+        "vi": "Tan đều trong nước đến mức không nhìn thấy nữa."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does a crystal grow?",
+        "vi": "Tinh thể lớn lên bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "It eats and drinks",
+          "vi": "Nó ăn và uống"
+        },
+        {
+          "en": "Someone blows it up like a balloon",
+          "vi": "Có người thổi nó phồng lên như bóng bay"
+        },
+        {
+          "en": "New parts join its edge",
+          "vi": "Phần tử mới bám vào mép"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Each new part fits into the same neat pattern.",
+        "vi": "Mỗi phần tử mới đều khớp vào cùng một mẫu ngay ngắn."
+      }
+    },
+    {
+      "question": {
+        "en": "Which of these is a crystal?",
+        "vi": "Thứ nào sau đây là tinh thể?"
+      },
+      "choices": [
+        {
+          "en": "A snowflake",
+          "vi": "Bông tuyết"
+        },
+        {
+          "en": "A feather",
+          "vi": "Lông chim"
+        },
+        {
+          "en": "A cotton shirt",
+          "vi": "Chiếc áo vải"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "In a snowflake, the tiny parts of ice line up in a pattern. Grains of salt are crystals too.",
+        "vi": "Trong bông tuyết, các phần tử nước đá xếp ngay ngắn theo mẫu. Hạt muối cũng là tinh thể."
+      }
+    }
+  ],
+  "related": [
+    "how-geodes-form",
+    "how-diamonds-form",
+    "how-leds-make-light",
+    "how-caves-grow-stalactites"
+  ],
+  "sources": [
+    {
+      "title": "University of Granada: Giant crystals take eons to grow",
+      "url": "https://canal.ugr.es/prensa-y-comunicacion/medios-digitales/msnbc/bigger-than-a-house-crystals-take-eons-to-grow"
+    },
+    {
+      "title": "New Mexico Bureau of Geology: Giant crystals and tiny microbes of the Naica caves",
+      "url": "https://geoinfo.nmt.edu/museum/nmms/abstracts/view.cfm?aid=372"
+    },
+    {
+      "title": "US Geological Survey: What is the difference between a rock and a mineral?",
+      "url": "https://www.usgs.gov/faqs/what-difference-between-a-rock-and-a-mineral"
+    },
+    {
+      "title": "Live Science: Cave's giant crystals take eons to grow",
+      "url": "https://www.livescience.com/30772-giant-crystals-grow-slowly.html"
+    },
+    {
+      "title": "Wikipedia: Cave of the Crystals",
+      "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals"
+    },
+    {
+      "title": "Wikipedia: Crystal",
+      "url": "https://en.wikipedia.org/wiki/Crystal"
+    },
+    {
+      "title": "Wikipedia: Crystal growth",
+      "url": "https://en.wikipedia.org/wiki/Crystal_growth"
+    },
+    {
+      "title": "Wikipedia: Quasicrystal",
+      "url": "https://en.wikipedia.org/wiki/Quasicrystal"
+    }
+  ]
+}
