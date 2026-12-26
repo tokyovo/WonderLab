@@ -1,0 +1,204 @@
+{
+  "slug": "how-toy-bricks-click-together",
+  "category": "science",
+  "color": "berry",
+  "icon": "🧱",
+  "title": {
+    "en": "How do toy bricks click together?",
+    "vi": "Vì sao gạch đồ chơi dính vào nhau?"
+  },
+  "hook": {
+    "en": "The first plastic toy bricks had a problem: their towers wobbled.",
+    "vi": "Những viên gạch nhựa đầu tiên có một tật: tháp xếp lên cứ lung lay."
+  },
+  "search": {
+    "en": [
+      "plastic",
+      "build",
+      "friction",
+      "tower",
+      "invention"
+    ],
+    "vi": [
+      "nhựa",
+      "lắp ráp",
+      "ma sát",
+      "xây tháp",
+      "phát minh"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Picture pending",
+      "vi": "Đang chờ hình"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What did toymakers add to the bricks in 1958 to make them hold?",
+      "vi": "Năm 1958, thợ làm đồ chơi thêm gì để các viên gạch bám chắc?"
+    },
+    "choices": [
+      {
+        "en": "Tiny strong magnets",
+        "vi": "Nam châm tí hon"
+      },
+      {
+        "en": "Small hollow tubes",
+        "vi": "Mấy cái ống rỗng"
+      },
+      {
+        "en": "A drop of thick honey",
+        "vi": "Một giọt mật ong"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The tubes give the round bumps of the next brick more places to grip.",
+      "vi": "Nhờ mấy cái ống, các nút tròn của viên kia có thêm chỗ để bám."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look at a toy brick from above. You see round bumps called studs. Now turn it over. Inside are small tubes.\n\nPush two bricks together. Click! The studs squeeze in between the tubes and the walls. The plastic bends a tiny, tiny bit. Then it tries to go back, and so it holds on tight. No glue at all!\n\nIf you pull hard enough, the bricks let go again. Then you can build something new. Keep small pieces away from babies, please.",
+      "explorer": "A good toy brick has to do two opposite things. It must hold on tightly, so that your castle does not fall apart. And it must let go when you want it to.\n\nThe trick is a tight fit. The studs are just a little too big for the space they go into. When you press, the walls of the brick are pushed outward a tiny bit. They spring back and squeeze the studs. Now friction, the force that resists sliding, keeps everything in place.\n\nThat only works if every brick is almost exactly the same. The machines that shape them may be off by only about a hundredth of a millimeter. So a brick made long ago can still click onto a new one.\n\nEngineers have a name for this kind of joint: a press fit. They use it in real machines too.",
+      "adult": "The plastic building brick has several parents. In Britain, a toymaker named Hilary Fisher Page applied for a patent in 1939 on hollow plastic cubes with studs on top. After the war the toymaker's company sold \"self-locking\" bricks. In 1947 a carpenter's family firm in Denmark got samples of them, and two years later it brought out similar ones.\n\nThose early bricks were hollow underneath. The studs touched only the outer walls, so models slipped and wobbled. Customers were not convinced. The answer came in 1958, when the Danish company put hollow tubes inside. Each stud was now held from several sides at once, by the wall and by the tubes. The bricks held firmly and could also be joined in many more positions. In 1963 a tougher plastic called ABS replaced the older material, which was less stable.\n\nToday's bricks are still made with that shape and that plastic. How long does the grip last? One curious hobbyist built a machine that put two bricks together and pulled them apart, day and night. After ten days and 37,112 rounds, the grip was worn out. It was only one test with one pair, but it is hard to imagine a child who could beat it.",
+      "deep_dive": "The grip of a toy brick is a small lesson in how solid things really behave. We think of hard plastic as rigid. In fact it is elastic: push it slightly and it gives way slightly, then returns. Engineers use this in what they call an interference fit. One part is made a hair larger than the hole it belongs in. Pressed together, both are deformed, both push back, and friction at the contact surfaces does the holding. No glue and no screw is needed.\n\nThe size of the overlap is everything. Too little, and the tower collapses. Too much, and small hands cannot pull the bricks apart, or the plastic is damaged. That is why the molds are so exact. An error the width of a hair would be many times too large.\n\nThe same material can also be asked how much weight it bears. Engineers at the Open University in Britain put single bricks, two studs by two, into a testing machine. The bricks took an average of 4,240 newtons before they gave way, as much as a mass of 432 kilograms resting on them. They did not shatter. The plastic simply began to flow, like soft cheese. On paper, that would allow a tower of 375,000 bricks, about 3.5 kilometers high. The engineers added at once that no real tower could reach that height. It would bend and buckle long before the lowest brick gave up.\n\nThere is mathematics in the toy box too. Six bricks of the same size, with eight studs each, can be combined in 915,103,765 ways. Nobody counted them by hand, of course, and with a seventh brick the number grows enormously again.\n\nWhat the tubes of 1958 really added was freedom. A block that merely lies on another can only be stacked. A block that grips can hang over the edge, form an arch or turn a corner. The idea needed no motor and no electricity, just a better inside that most players never look at."
+    },
+    "vi": {
+      "kids": "Bạn nhìn viên gạch đồ chơi từ trên xuống nhé. Trên đó có những nút tròn nhô lên. Giờ lật ngược lại. Bên trong có mấy cái ống nhỏ.\n\nẤn hai viên vào nhau. Tách! Các nút tròn chen vào giữa ống và thành gạch. Nhựa cong đi một chút xíu xiu. Rồi nó muốn trở về như cũ, nên nó ôm thật chặt. Chẳng cần giọt keo nào!\n\nBạn kéo đủ mạnh thì hai viên lại rời ra. Thế là bạn xây được thứ khác. Nhớ để các mảnh nhỏ xa tầm tay em bé nhé.",
+      "explorer": "Một viên gạch đồ chơi tốt phải làm được hai việc trái ngược nhau. Nó phải bám thật chặt để lâu đài của bạn không rã ra. Và nó phải chịu buông khi bạn muốn.\n\nBí quyết là vừa khít. Nút tròn hơi to hơn khoảng trống dành cho nó một chút xíu. Khi bạn ấn, thành gạch bị đẩy ra ngoài một tí. Nó bật trở lại và kẹp lấy các nút. Lúc này ma sát, tức lực cản không cho vật trượt đi, giữ mọi thứ đứng yên.\n\nCách này chỉ được việc khi viên nào cũng gần như giống hệt viên nào. Máy tạo ra chúng chỉ được sai chừng một phần trăm milimét. Nhờ thế viên gạch làm từ lâu vẫn gắn được với viên mới.\n\nKỹ sư gọi kiểu ghép này là lắp có độ dôi. Họ dùng nó cả trong máy móc thật.",
+      "adult": "Viên gạch nhựa có nhiều \"cha mẹ\". Ở Anh, năm 1939, nhà làm đồ chơi Hilary Fisher Page xin cấp bằng sáng chế cho những khối nhựa rỗng có nút tròn phía trên. Sau chiến tranh, công ty của Page bán loại gạch \"tự khóa\". Năm 1947, xưởng của một gia đình thợ mộc ở Đan Mạch có được mẫu của chúng, và hai năm sau họ cho ra loại tương tự.\n\nNhững viên gạch đời đầu rỗng ở bên dưới. Nút tròn chỉ chạm vào thành ngoài, nên mô hình hay trượt và lung lay. Khách hàng không mặn mà. Lời giải đến vào năm 1958, khi công ty Đan Mạch đặt thêm ống rỗng vào bên trong. Giờ mỗi nút được giữ từ nhiều phía cùng lúc, bởi thành gạch và bởi các ống. Gạch bám chắc hơn và ghép được theo nhiều vị trí hơn hẳn. Năm 1963, loại nhựa dai hơn tên là ABS thay cho chất liệu cũ kém ổn định.\n\nGạch ngày nay vẫn giữ hình dáng ấy và loại nhựa ấy. Độ bám bền được bao lâu? Một người tò mò đã làm chiếc máy cứ lắp hai viên vào rồi lại tháo ra, suốt ngày đêm. Sau mười ngày và 37.112 lượt, gạch hết bám. Đó chỉ là một lần thử với một cặp gạch, nhưng khó mà hình dung có em nhỏ nào thắng được chiếc máy.",
+      "deep_dive": "Độ bám của viên gạch đồ chơi là bài học nhỏ về cách vật rắn thật sự cư xử. Ta nghĩ nhựa cứng thì không suy chuyển. Thật ra nó đàn hồi: đẩy nhẹ thì nó nhường một chút rồi trở lại. Kỹ sư dùng điều này trong kiểu ghép gọi là lắp có độ dôi. Một chi tiết được làm to hơn cái lỗ dành cho nó một tí xíu. Khi ép vào nhau, cả hai đều biến dạng, cả hai đều đẩy lại, và ma sát ở mặt tiếp xúc lo việc giữ chặt. Không cần keo, không cần ốc vít.\n\nPhần dôi ra ấy quyết định tất cả. Ít quá thì tháp đổ. Nhiều quá thì bàn tay nhỏ không gỡ nổi, hoặc nhựa bị hỏng. Vì vậy khuôn đúc phải cực kỳ chính xác. Sai một sợi tóc thôi đã là quá nhiều lần mức cho phép.\n\nCũng có thể hỏi chất liệu ấy chịu được bao nhiêu sức nặng. Kỹ sư của Đại học Mở ở Anh đặt từng viên gạch loại hai nhân hai nút vào máy thử. Trung bình, chúng chịu được 4.240 newton rồi mới chịu thua, ngang với một khối lượng 432 kilôgam đè lên. Gạch không vỡ tung. Nhựa chỉ bắt đầu chảy ra như phô mai mềm. Trên giấy, như vậy có thể xếp một cái tháp 375.000 viên, cao chừng 3,5 kilômét. Các kỹ sư nói thêm ngay rằng tháp thật không thể cao đến thế. Nó sẽ cong và oằn đi từ lâu trước khi viên dưới cùng chịu thua.\n\nTrong hộp đồ chơi còn có cả toán học. Sáu viên cùng cỡ, mỗi viên tám nút, có thể ghép theo 915.103.765 cách. Dĩ nhiên chẳng ai đếm bằng tay, và thêm viên thứ bảy thì con số lại tăng vọt.\n\nĐiều mà những chiếc ống năm 1958 thật sự mang lại là tự do. Khối gỗ chỉ nằm lên khối khác thì chỉ xếp chồng được thôi. Viên gạch biết bám thì có thể nhô ra ngoài mép, uốn thành vòm hay rẽ góc. Ý tưởng ấy chẳng cần động cơ, chẳng cần điện, chỉ cần một cái ruột tốt hơn mà phần lớn người chơi không bao giờ để ý."
+    }
+  },
+  "didYouKnow": {
+    "en": "Engineers once squeezed a tiny plastic brick in a machine. It could hold up 432 kilograms before it gave way!",
+    "vi": "Các kỹ sư từng ép một viên gạch nhựa bé xíu trong máy. Nó đỡ được tới 432 kilôgam rồi mới chịu thua!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "stud",
+        "vi": "nút tròn"
+      },
+      "meaning": {
+        "en": "One of the round bumps on top of a toy brick.",
+        "vi": "Chỗ tròn nhô lên trên mặt viên gạch đồ chơi."
+      }
+    },
+    {
+      "term": {
+        "en": "friction",
+        "vi": "ma sát"
+      },
+      "meaning": {
+        "en": "A force that slows or stops things sliding over each other.",
+        "vi": "Lực cản các vật trượt lên nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "elastic",
+        "vi": "đàn hồi"
+      },
+      "meaning": {
+        "en": "Able to bend and then go back to its old shape.",
+        "vi": "Cong đi rồi trở lại được hình cũ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the plastic do when you press two bricks together?",
+        "vi": "Khi bạn ấn hai viên vào nhau, nhựa làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It turns to dust",
+          "vi": "Nó biến thành bụi"
+        },
+        {
+          "en": "It becomes hot soup",
+          "vi": "Nó hóa thành xúp nóng"
+        },
+        {
+          "en": "It bends a tiny bit",
+          "vi": "Nó cong đi một chút"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Then it tries to go back and holds on tight.",
+        "vi": "Rồi nó muốn trở lại như cũ nên ôm thật chặt."
+      }
+    },
+    {
+      "question": {
+        "en": "How much could one small brick hold up in the test?",
+        "vi": "Trong lần thử, một viên gạch nhỏ đỡ được bao nhiêu?"
+      },
+      "choices": [
+        {
+          "en": "432 kilograms",
+          "vi": "432 kilôgam"
+        },
+        {
+          "en": "One feather",
+          "vi": "Một chiếc lông chim"
+        },
+        {
+          "en": "Two cups of tea",
+          "vi": "Hai tách trà"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Then the plastic slowly went soft like cheese.",
+        "vi": "Sau đó nhựa mới từ từ mềm ra như phô mai."
+      }
+    }
+  ],
+  "related": [
+    "how-glue-sticks",
+    "how-tape-sticks",
+    "how-gears-work",
+    "how-robots-learn-to-walk"
+  ],
+  "sources": [
+    {
+      "title": "The Strong National Museum of Play: Building bricks in the Toy Hall of Fame",
+      "url": "https://www.museumofplay.org/toys/lego/"
+    },
+    {
+      "title": "BBC News Magazine: How tall can a tower of toy bricks get?",
+      "url": "https://www.bbc.com/news/magazine-20578627"
+    },
+    {
+      "title": "TIME: The toy brick turns 50",
+      "url": "https://content.time.com/time/world/article/0,8599,1707379,00.html"
+    },
+    {
+      "title": "Arduino Blog: How many times can bricks be put together?",
+      "url": "https://blog.arduino.cc/?p=6899"
+    },
+    {
+      "title": "Wikipedia: History of Lego",
+      "url": "https://en.wikipedia.org/wiki/History_of_Lego"
+    },
+    {
+      "title": "Wikipedia: Lego",
+      "url": "https://en.wikipedia.org/wiki/Lego"
+    },
+    {
+      "title": "Wikipedia: Interference fit",
+      "url": "https://en.wikipedia.org/wiki/Interference_fit"
+    },
+    {
+      "title": "Brick Architect: Clutch power",
+      "url": "https://brickarchitect.com/cite/C2"
+    }
+  ]
+}
