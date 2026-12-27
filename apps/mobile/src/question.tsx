@@ -89,8 +89,7 @@ export function Question({
             testID={`${testID}-why`}
             accessibilityLiveRegion="polite"
             style={{
-              flexDirection: "row",
-              gap: SPACE.md,
+              gap: SPACE.sm,
               borderRadius: RADIUS.md,
               borderWidth: 2,
               borderColor: answer === question.correct ? palette.ok : palette.line,
@@ -98,13 +97,14 @@ export function Question({
               padding: SPACE.lg,
             }}
           >
-            <Buddy size={BUDDY} mood={answer === question.correct ? "glad" : "think"} />
-            <View style={{ flex: 1, gap: SPACE.xs }}>
-              <Title tone={answer === question.correct ? "ok" : "ink"}>
+            <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}>
+              <Buddy size={BUDDY} mood={answer === question.correct ? "glad" : "think"} />
+              <Title tone={answer === question.correct ? "ok" : "ink"} style={{ flex: 1 }}>
                 {answer === question.correct ? t.answerRight : t.answerWrong}
               </Title>
-              <Txt size="large">{question.why[locale]}</Txt>
             </View>
+            {/* Under the animal, not beside it: large words need the whole width. */}
+            <Txt size="large">{question.why[locale]}</Txt>
           </View>
         </PopIn>
       ) : missed !== null ? (

@@ -349,7 +349,7 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
     save: "Lưu",
     savedLabel: "Đã lưu",
     emptySaved: "Chưa lưu bài nào. Thích bài nào, bạn chạm ngôi sao ở đầu trang, bài sẽ chờ bạn ở đây.",
-    tryThese: "Thử một bài này nhé",
+    tryThese: "Thử mấy bài này nhé",
     lookAgain: "Nên xem lại",
     loading: "Đang tải…",
     notFound: "Không tìm thấy điều kỳ diệu này.",
