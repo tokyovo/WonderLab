@@ -161,7 +161,7 @@ export function PictureCard({ testID, face, art, title, note, mark, locked = fal
         <View style={[styles.words, row ? styles.rowWords : null]}>
           <Title>{title}</Title>
           {note ? (
-            <Txt size={15} tone="muted">
+            <Txt tone="muted">
               {note}
             </Txt>
           ) : null}
@@ -183,7 +183,7 @@ const styles = StyleSheet.create({
   row: { flexDirection: "row", minHeight: 96 },
   rowArt: { width: 124 },
   tileArt: { width: "100%", aspectRatio: 1.4 },
-  words: { flexGrow: 1, gap: 2, paddingHorizontal: SPACE.md, paddingTop: SPACE.xs, paddingBottom: SPACE.md },
+  words: { flexGrow: 1, gap: SPACE.xs, paddingHorizontal: SPACE.md, paddingTop: SPACE.xs, paddingBottom: SPACE.md },
   rowWords: { flex: 1, justifyContent: "center", paddingTop: SPACE.sm },
   mark: {
     position: "absolute",

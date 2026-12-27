@@ -170,7 +170,14 @@ export function createTheme(options: { highContrast: boolean; fontScale: FontSca
   };
 }
 
-export const SPACE = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24 } as const;
+// The five sizes of words, before the reader's own scale. `small` labels and
+// counts, `body` explains, `large` is what a child reads in play and the name of
+// a thing, `title` names a part of a screen, and `display` the screen itself.
+export const TEXT = { small: 14, body: 16, large: 18, title: 22, display: 32 } as const;
+export type TextSize = keyof typeof TEXT;
+
+// Steps of 4. Things that belong together are sm or md apart, and groups xl.
+export const SPACE = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 } as const;
 export const RADIUS = { sm: 14, md: 20, pill: 999 } as const;
 export const MIN_TOUCH = 48;
 // Wider than this, lines get too long to read, so the page stays in the middle.

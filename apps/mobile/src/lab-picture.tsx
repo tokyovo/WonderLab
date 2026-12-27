@@ -7,8 +7,8 @@ import { useApp } from "./app-provider.tsx";
 import { LabView } from "./labs/index.tsx";
 import { LabStillContext } from "./labs/room.ts";
 import { useReducedMotion } from "./motion.tsx";
-import { RADIUS } from "./theme.ts";
-import { Txt } from "./ui.tsx";
+import { RADIUS, SPACE } from "./theme.ts";
+import { Title } from "./ui.tsx";
 
 // Flatter or taller than this, a scene no longer fills its box.
 export const LAB_ASPECT = 1.45;
@@ -35,7 +35,7 @@ export function LabPicture({ lab, input, accent, moves = false }: { lab: Lab; in
 const STEP_MS = 3500;
 
 // A real lab for the grown-ups' page. With `tour` it steps through its story pictures.
-export function LabSample({ wonder, tour = false }: { wonder: Wonder; tour?: boolean }) {
+export function LabSample({ wonder, width, tour = false }: { wonder: Wonder; width: number; tour?: boolean }) {
   const { locale, theme } = useApp();
   const still = useReducedMotion();
   const shots = useMemo(() => (wonder.lab.shots ?? []).filter((shot) => shot !== null), [wonder]);
@@ -47,13 +47,11 @@ export function LabSample({ wonder, tour = false }: { wonder: Wonder; tour?: boo
     return () => clearInterval(timer);
   }, [steps, shots.length]);
   return (
-    <View testID={`lab-picture-${wonder.slug}`} style={{ width: "48%", gap: 6 }}>
+    <View testID={`lab-picture-${wonder.slug}`} style={{ width, gap: SPACE.xs }}>
       <View style={{ aspectRatio: LAB_ASPECT, borderRadius: RADIUS.md, overflow: "hidden", borderWidth: theme.highContrast ? 2 : 0, borderColor: theme.palette.ink, backgroundColor: theme.world(wonder.color).soft }}>
         <LabPicture lab={wonder.lab} input={shots[at] ?? shots[0]} accent={theme.world(wonder.color).deep} moves={steps} />
       </View>
-      <Txt size={14} bold style={{ textAlign: "center" }}>
-        {wonder.title[locale]}
-      </Txt>
+      <Title style={{ textAlign: "center" }}>{wonder.title[locale]}</Title>
     </View>
   );
 }

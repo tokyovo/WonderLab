@@ -5,14 +5,16 @@ import { router } from "expo-router";
 import { type ComponentRef, useCallback, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
 import { Animated, PanResponder, ScrollView, View, useWindowDimensions } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import Svg, { Path } from "react-native-svg";
 import { useApp } from "./app-provider.tsx";
+import { Says } from "./buddy.tsx";
 import { UI, fill } from "./copy.ts";
 import { showsPicture } from "./guess-picture.ts";
 import { GoldStar, StarRow } from "./icon.tsx";
 import { Medal } from "./medal.tsx";
 import { LabScreen } from "./lab-screen.tsx";
 import { useNarration } from "./listen-bar.tsx";
-import { Confetti, Land, PopIn, useReducedMotion } from "./motion.tsx";
+import { Confetti, Land, Lift, PopIn, useReducedMotion, useWaited } from "./motion.tsx";
 import { FooterBar, FooterButton, Header, useTapGuard } from "./play-parts.tsx";
 import { advance, guessResult, missedOn, missionsOf, starsFor, type Attempt, type Choice } from "./player.ts";
 import { openWonder, starsOf } from "./progress.ts";
@@ -20,7 +22,7 @@ import { proveQuestions } from "./prove.ts";
 import { Question } from "./question.tsx";
 import { PAGE_WIDTH, SPACE, type World } from "./theme.ts";
 import { StoryStage, useStageAspect } from "./story-stage.tsx";
-import { BigButton, Button, Card, Emoji, Heading, Illustration, Title, Txt } from "./ui.tsx";
+import { BigButton, Button, Emoji, Heading, Illustration, Title, Txt } from "./ui.tsx";
 import { useNextStep } from "./use-next-step.ts";
 import { WonderIcon, openArticle } from "./wonder-card.tsx";
 
@@ -366,44 +368,51 @@ function Reward({
   attempt: Extract<Attempt, { step: "reward" }>;
   onLab: () => void;
 }) {
-  const { state, locale } = useApp();
+  const { state, locale, theme } = useApp();
   const t = UI[locale];
   const result = guessResult(wonder.guess, attempt.guess);
   const stars = starsFor(attempt.missions);
   // Read once, before this win is saved: a second win is not a new badge.
   const [firstTime] = useState(() => starsOf(state.progress, wonder.slug) === 0);
+  const line = stars === 0 ? t.rewardNoneBody : result.right ? t.rewardGuessRight : fill(t.rewardGuessWrong, { guess: result.guessed[locale] });
   return (
-    <View testID="reward" style={{ gap: SPACE.lg, alignItems: "center" }}>
-      <Title size={22} role="header" style={{ color: world.deep, textAlign: "center" }}>
-        {stars === 0 ? t.rewardNone : firstTime ? t.rewardTitle : t.rewardAgain}
-      </Title>
-      <PopIn delay={100} from={0.3}>
-        <Medal slug={wonder.slug} size={184} won={stars > 0} />
-      </PopIn>
-      {stars === 0 ? null : (
-        <>
-          <Heading size={32} center>
-            {wonder.badge[locale]}
-          </Heading>
-          <LandingStars stars={stars} />
-        </>
-      )}
-      <View testID="reward-guess" style={{ gap: SPACE.xs }}>
-        <Txt style={{ textAlign: "center" }}>
-          {result.right ? t.rewardGuessRight : fill(t.rewardGuessWrong, { guess: result.guessed[locale] })}
-        </Txt>
-        {stars === 0 ? <Txt style={{ textAlign: "center" }}>{t.rewardNoneBody}</Txt> : null}
-      </View>
-      {stars === 1 || stars === 2 ? (
-        <Button testID="reward-lab" icon="star" label={t.rewardMore} onPress={onLab} />
-      ) : null}
-      <Card testID="reward-together" style={{ alignSelf: "stretch", flexDirection: "row" }}>
-        <Emoji size={36}>🤝</Emoji>
-        <View style={{ flex: 1, gap: SPACE.xs }}>
-          <Heading size={18}>{t.together}</Heading>
-          <Txt size={17}>{wonder.together[locale]}</Txt>
+    <View testID="reward" style={{ gap: SPACE.xl }}>
+      <View style={{ alignItems: "center", gap: SPACE.sm }}>
+        <Title size="title" role="header" style={{ color: world.deep, textAlign: "center" }}>
+          {stars === 0 ? t.rewardNone : firstTime ? t.rewardTitle : t.rewardAgain}
+        </Title>
+        <View style={{ alignItems: "center", justifyContent: "center", marginVertical: SPACE.lg }}>
+          {stars > 0 && !theme.highContrast ? <Rays color={world.bright} /> : null}
+          <Land delay={BADGE_MS}>
+            <Medal slug={wonder.slug} size={MEDAL} won={stars > 0} />
+          </Land>
         </View>
-      </Card>
+        {stars === 0 ? null : (
+          <>
+            <Heading size="display" center>
+              {wonder.badge[locale]}
+            </Heading>
+            <LandingStars stars={stars} />
+          </>
+        )}
+      </View>
+      <PopIn delay={stars === 0 ? BADGE_MS : gladAt(stars)} style={{ alignItems: "center" }}>
+        <Says testID="reward-guess" mood={stars === 0 ? "calm" : "glad"} delay={gladAt(stars) + 200}>
+          {line}
+        </Says>
+      </PopIn>
+      {stars === 1 || stars === 2 ? (
+        <Button testID="reward-lab" icon="star" label={t.rewardMore} onPress={onLab} style={{ alignSelf: "center" }} />
+      ) : null}
+      <View testID="reward-together" style={{ flexDirection: "row", gap: SPACE.md, paddingTop: SPACE.lg, borderTopWidth: 1, borderColor: theme.highContrast ? theme.palette.ink : `${world.deep}40` }}>
+        <Emoji size={24}>🤝</Emoji>
+        <View style={{ flex: 1, gap: SPACE.xs }}>
+          <Txt size="small" bold tone="muted" role="header">
+            {t.together}
+          </Txt>
+          <Txt size="large">{wonder.together[locale]}</Txt>
+        </View>
+      </View>
       <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "center", columnGap: SPACE.lg }}>
         {stars === 3 ? <Button testID="reward-lab" variant="quiet" icon="again" label={t.playAgain} onPress={onLab} /> : null}
         <Button
@@ -420,9 +429,34 @@ function Reward({
   );
 }
 
-const REWARD_STAR = 40;
-const FIRST_STAR_MS = 550;
-const NEXT_STAR_MS = 190;
+// The order of the big moment. Every word and button is there from the start or
+// can be scrolled to, so nobody has to wait for the end of it.
+const MEDAL = 184;
+const REWARD_STAR = 44;
+const BADGE_MS = 150;
+const FIRST_STAR_MS = 800;
+// Slow enough to count along.
+const NEXT_STAR_MS = 360;
+const gladAt = (stars: number) => FIRST_STAR_MS + stars * NEXT_STAR_MS;
+// The next step hops once, after the animal.
+const nextAt = (stars: number) => gladAt(stars) + 1700;
+
+const RAYS = 240;
+
+// Light behind the badge, in the wonder's own color.
+function Rays({ color }: { color: string }) {
+  return (
+    <View style={{ position: "absolute", pointerEvents: "none" }} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
+      <PopIn delay={BADGE_MS + 200} from={0.4}>
+        <Svg width={RAYS} height={RAYS} viewBox="0 0 288 288">
+          {Array.from({ length: 12 }, (_, i) => (
+            <Path key={i} d="M144 144L130 4Q144 -2 158 4Z" fill={color} opacity={0.28} transform={`rotate(${i * 30} 144 144)`} />
+          ))}
+        </Svg>
+      </PopIn>
+    </View>
+  );
+}
 
 // The empty places are there from the start, and the won stars land in them.
 function LandingStars({ stars }: { stars: number }) {
@@ -461,7 +495,7 @@ function Footer({ guard, wonder, attempt, questions, onNext, onLab }: { guard: (
       return starsFor(attempt.missions) === 0 ? (
         <FooterButton testID="reward-lab" icon="flask" label={t.backToLab} disabled={false} onPress={onLab} />
       ) : (
-        <NextWonder current={wonder.slug} guard={guard} />
+        <NextWonder current={wonder.slug} calls={nextAt(starsFor(attempt.missions))} guard={guard} />
       );
     default: {
       const exhaustive: never = attempt;
@@ -471,22 +505,33 @@ function Footer({ guard, wonder, attempt, questions, onNext, onLab }: { guard: (
 }
 
 // Straight on to another wonder while it is still fun. Nothing starts by itself.
-function NextWonder({ current, guard }: { current: string; guard: (act: () => void) => void }) {
-  const { locale } = useApp();
+function NextWonder({ current, calls, guard }: { current: string; calls: number; guard: (act: () => void) => void }) {
+  const { locale, theme } = useApp();
   const t = UI[locale];
   const next = useNextStep(current);
   const wonder = next.kind === "read" ? null : next.wonder;
+  const up = useWaited("next", calls);
   return (
     <FooterBar>
       {wonder ? (
-        <BigButton
-          testID="reward-next"
-          role="link"
-          icon="play"
-          label={wonder.title[locale]}
-          accessibilityLabel={`${t.nextWonder}: ${wonder.title[locale]}`}
-          onPress={() => guard(() => router.replace({ pathname: "/play/[slug]", params: { slug: wonder.slug } }))}
-        />
+        <Lift up={up} style={{ gap: SPACE.xs }}>
+          {/* Large words need the room, and the button already says it to a screen reader. */}
+          {theme.size(10) > 13 ? null : (
+            <View aria-hidden accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+              <Txt size="small" bold tone="muted" style={{ textAlign: "center" }}>
+                {t.nextWonder}
+              </Txt>
+            </View>
+          )}
+          <BigButton
+            testID="reward-next"
+            role="link"
+            icon="play"
+            label={wonder.title[locale]}
+            accessibilityLabel={`${t.nextWonder}: ${wonder.title[locale]}`}
+            onPress={() => guard(() => router.replace({ pathname: "/play/[slug]", params: { slug: wonder.slug } }))}
+          />
+        </Lift>
       ) : (
         <BigButton testID="reward-done" role="link" label={t.goHome} onPress={() => guard(goHome)} />
       )}

@@ -4,13 +4,14 @@ import { bonusLab, hintFor, isDeadEnd, missionWon, type Lab, type Text, type Won
 import { useCallback, useEffect, useMemo, useRef, useState, type ComponentRef, type ReactNode } from "react";
 import { AccessibilityInfo, Animated, Easing, Platform, Pressable, ScrollView, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
+import { Buddy } from "./buddy.tsx";
 import { UI, fill } from "./copy.ts";
 import { GoldStar, Icon } from "./icon.tsx";
 import { LabView } from "./labs/index.tsx";
 import { buzz, NATIVE } from "./labs/motion.ts";
 import type { LabRoom } from "./labs/room.ts";
 import type { Narration } from "./listen-bar.tsx";
-import { PopIn, useReducedMotion } from "./motion.tsx";
+import { PopIn, useReducedMotion, useWaited } from "./motion.tsx";
 import { Header, MainButton } from "./play-parts.tsx";
 import { starsFor, type Choice, type Missions } from "./player.ts";
 import { MIN_TOUCH, RADIUS, SPACE, type World } from "./theme.ts";
@@ -168,16 +169,6 @@ function useHint(lab: Lab, mission: Target | null): HintDesk {
   return { words, asked, mission, ask, close, onInput };
 }
 
-// True once `ms` have passed with the same `key`.
-function useWaited(key: string, ms: number): boolean {
-  const [passed, setPassed] = useState("");
-  useEffect(() => {
-    const timer = setTimeout(() => setPassed(key), ms);
-    return () => clearTimeout(timer);
-  }, [key, ms]);
-  return passed === key;
-}
-
 // ---- The bonus ----
 
 // One more question once the three stars are in. It earns nothing and is not
@@ -231,7 +222,7 @@ function StarSlots({ wonder, missions, moment }: { wonder: Wonder; missions: Mis
   const { locale, theme } = useApp();
   const t = UI[locale];
   return (
-    <View testID="missions" accessibilityLabel={t.missions} style={{ flexDirection: "row", gap: 6 }}>
+    <View testID="missions" accessibilityLabel={t.missions} style={{ flexDirection: "row", gap: SPACE.xs }}>
       {ALL.map((i) => {
         const done = missions[i];
         const gold = done && moment.landed[i];
@@ -244,7 +235,7 @@ function StarSlots({ wonder, missions, moment }: { wonder: Wonder; missions: Mis
             testID={done ? `mission-${i}-done` : `mission-${i}`}
             accessible
             accessibilityLabel={`${fill(t.missionNow, { n: i + 1 })}: ${text}${done ? `, ${t.missionDone}` : ""}`}
-            style={{ width: 30, height: 28, borderRadius: 14, alignItems: "center", justifyContent: "center", backgroundColor: moment.praised === i ? theme.palette.card : "transparent" }}
+            style={{ width: 32, height: 28, borderRadius: 14, alignItems: "center", justifyContent: "center", backgroundColor: moment.praised === i ? theme.palette.card : "transparent" }}
           >
             <PopIn key={gold ? "gold" : "open"}>
               <GoldStar won={gold} size={24} />
@@ -268,9 +259,9 @@ function MissionBar({ wonder, missions, current, praised, bonus, hint, onCloseHi
   const happy = praised !== null || cheer;
   // The largest text needs every bit of the width and the height.
   const large = theme.size(10) > 13;
-  const line = cheer ? t.bonusWon : asking ? extra : current === null ? t.missionsAll : happy ? t.starWon : (texts[current] ?? "");
+  const line = cheer ? t.bonusWon : asking ? extra : current === null ? t.missionsAll : happy ? (starsFor(missions) === 1 ? t.starOne : t.starTwo) : (texts[current] ?? "");
   return (
-    <View style={{ zIndex: 5, paddingHorizontal: SPACE.sm, paddingVertical: 6 }}>
+    <View style={{ zIndex: 5, paddingHorizontal: SPACE.sm, paddingVertical: SPACE.xs }}>
       <View
         style={{
           ...theme.surface,
@@ -285,9 +276,10 @@ function MissionBar({ wonder, missions, current, praised, bonus, hint, onCloseHi
           accessibilityHint={open ? t.missionsHide : t.missionsShow}
           accessibilityState={{ expanded: open }}
           onPress={() => setOpen(!open)}
-          style={{ minHeight: MIN_TOUCH, flexDirection: "row", alignItems: "center", gap: SPACE.sm, paddingHorizontal: 10, paddingVertical: 2 }}
+          style={{ minHeight: MIN_TOUCH, flexDirection: "row", alignItems: "center", gap: SPACE.sm, paddingHorizontal: SPACE.sm, paddingVertical: 2 }}
         >
-          {large ? null : <Emoji size={20}>{happy ? "🎉" : asking ? "🤔" : current === null ? "⭐" : "🎯"}</Emoji>}
+          {/* The player's animal reads the mission out, and is the first to be glad about a star. */}
+          {large && !happy ? null : <Buddy size={36} swell={0.45} mood={happy ? "glad" : asking ? "think" : "calm"} beat={cheer ? "bonus" : `star-${praised}`} />}
           <View style={{ flex: 1, justifyContent: "center" }}>
             {/* Room for the longest mission, so the lab stays put when the mission changes. */}
             <View aria-hidden importantForAccessibility="no-hide-descendants" style={{ flexDirection: "row", overflow: "hidden", opacity: 0 }}>
@@ -300,9 +292,9 @@ function MissionBar({ wonder, missions, current, praised, bonus, hint, onCloseHi
           <Icon name={open ? "up" : "down"} size={20} tone={happy ? "sunInk" : "muted"} />
         </Pressable>
         {hint ? (
-          <Pressable testID="hint" accessibilityRole="button" accessibilityLabel={hint} accessibilityHint={t.hintClose} accessibilityLiveRegion="polite" onPress={onCloseHint} style={{ minHeight: MIN_TOUCH, flexDirection: "row", alignItems: "center", gap: SPACE.sm, paddingHorizontal: 10, paddingVertical: 6, borderBottomLeftRadius: RADIUS.sm - 2, borderBottomRightRadius: RADIUS.sm - 2, backgroundColor: theme.highContrast ? palette.card : "#FFF1C2" }}>
+          <Pressable testID="hint" accessibilityRole="button" accessibilityLabel={hint} accessibilityHint={t.hintClose} accessibilityLiveRegion="polite" onPress={onCloseHint} style={{ minHeight: MIN_TOUCH, flexDirection: "row", alignItems: "center", gap: SPACE.sm, paddingHorizontal: SPACE.sm, paddingVertical: SPACE.xs, borderBottomLeftRadius: RADIUS.sm - 2, borderBottomRightRadius: RADIUS.sm - 2, backgroundColor: theme.highContrast ? palette.card : "#FFF1C2" }}>
             <Icon name="hint" size={22} />
-            <Txt size={15} bold style={{ flex: 1, lineHeight: theme.size(20) }}>{hint}</Txt>
+            <Txt bold style={{ flex: 1, lineHeight: theme.size(20) }}>{hint}</Txt>
             <Icon name="close" size={20} />
           </Pressable>
         ) : null}
@@ -317,15 +309,15 @@ function MissionBar({ wonder, missions, current, praised, bonus, hint, onCloseHi
           {ALL.map((i) => (
             <View key={i} accessible accessibilityLabel={missions[i] ? `${texts[i]}, ${t.missionDone}` : (texts[i] ?? "")} style={{ flexDirection: "row", alignItems: "center", gap: SPACE.sm }}>
               <GoldStar won={missions[i]} size={22} />
-              <Txt size={15} bold={i === current} tone={missions[i] ? "ok" : "ink"} style={{ flex: 1, lineHeight: theme.size(20) }}>{texts[i]}</Txt>
+              <Txt bold={i === current} tone={missions[i] ? "ok" : "ink"} style={{ flex: 1, lineHeight: theme.size(20) }}>{texts[i]}</Txt>
             </View>
           ))}
           {current === null && extra !== null ? (
             <View testID="bonus" accessible accessibilityLabel={`${t.bonus}: ${extra}${bonus.step === "open" ? "" : `, ${t.missionDone}`}`} style={{ flexDirection: "row", alignItems: "center", gap: SPACE.sm }}>
               <Emoji size={20}>{bonus.step === "open" ? "🤔" : "🎉"}</Emoji>
               <View style={{ flex: 1 }}>
-                <Txt size={14} tone="muted">{t.bonus}</Txt>
-                <Txt size={15} bold={asking} style={{ lineHeight: theme.size(20) }}>{extra}</Txt>
+                <Txt size="small" tone="muted">{t.bonus}</Txt>
+                <Txt bold={asking} style={{ lineHeight: theme.size(20) }}>{extra}</Txt>
               </View>
             </View>
           ) : null}
@@ -337,7 +329,7 @@ function MissionBar({ wonder, missions, current, praised, bonus, hint, onCloseHi
 
 function MissionText({ children, hidden = false }: { children: string; hidden?: boolean }) {
   const { theme } = useApp();
-  return <Txt size={16} bold style={{ lineHeight: theme.size(21), ...(hidden ? { width: "100%" as const, marginRight: "-100%" as const, flexShrink: 0 } : {}) }}>{children}</Txt>;
+  return <Txt bold style={{ lineHeight: theme.size(21), ...(hidden ? { width: "100%" as const, marginRight: "-100%" as const, flexShrink: 0 } : {}) }}>{children}</Txt>;
 }
 
 // ---- The way on ----
@@ -351,7 +343,7 @@ function LabFooter({ won, visiting, hint, onNext }: { won: 0 | 1 | 2 | 3; visiti
   const long = useWaited("lab", SKIP_MS);
   const stuck = helped || long;
   return (
-    <View style={{ flexDirection: "row", flexWrap: theme.size(10) > 13 ? "wrap" : "nowrap", alignItems: "center", gap: SPACE.sm, paddingHorizontal: SPACE.md, paddingBottom: SPACE.sm, paddingTop: 6 }}>
+    <View style={{ flexDirection: "row", flexWrap: theme.size(10) > 13 ? "wrap" : "nowrap", alignItems: "center", gap: SPACE.sm, paddingHorizontal: SPACE.md, paddingBottom: SPACE.sm, paddingTop: SPACE.xs }}>
       {hint.mission === null ? null : <HintButton label={hint.words ? t.hintMore : nudge ? t.hintNudge : t.hint} calling={nudge && !hint.words} bare={hint.mission === "bonus"} done={hint.words?.exact ?? false} onPress={hint.ask} />}
       <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: 150 }}>
         {visiting ? (
@@ -407,13 +399,13 @@ function HintButton({ label, calling, bare, done, onPress }: {
           onPress();
         }}
         style={({ pressed }) => ({
-          minHeight: 56, minWidth: 56, maxWidth: theme.size(10) > 13 ? "100%" : 132, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 6, paddingHorizontal: SPACE.md, borderRadius: RADIUS.md,
+          minHeight: 56, minWidth: 56, maxWidth: theme.size(10) > 13 ? "100%" : 132, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: SPACE.xs, paddingHorizontal: SPACE.md, borderRadius: RADIUS.md,
           borderWidth: 2, borderColor: calling || theme.highContrast ? palette.ink : palette.line,
           backgroundColor: calling ? "#FFF1C2" : palette.card, opacity: done ? 0.55 : pressed ? 0.7 : 1,
         })}
       >
         <Icon name="hint" />
-        {bare ? null : <Txt size={15} bold style={{ flexShrink: 1, lineHeight: theme.size(19) }}>{label}</Txt>}
+        {bare ? null : <Txt bold style={{ flexShrink: 1, lineHeight: theme.size(20) }}>{label}</Txt>}
       </Pressable>
     </Animated.View>
   );

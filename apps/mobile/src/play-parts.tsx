@@ -6,7 +6,7 @@ import { goBack } from "./back-button.tsx";
 import { UI, fill } from "./copy.ts";
 import type { IconName } from "./icon.tsx";
 import type { Narration } from "./listen-bar.tsx";
-import { PAGE_WIDTH, SPACE, type World } from "./theme.ts";
+import { PAGE_WIDTH, SPACE, TEXT, type World } from "./theme.ts";
 import { BigButton, RoundButton, Txt } from "./ui.tsx";
 
 // `children` takes the place of the step's name.
@@ -27,7 +27,7 @@ export function Header({ step, world, narration, children }: { step: number; wor
             accessibilityLabel={name ? `${fill(t.stepOf, { n: step + 1 })}: ${name}` : t.rewardTitle}
             style={{ alignSelf: "stretch", gap: SPACE.xs, alignItems: "center" }}
           >
-            <View style={{ flexDirection: "row", gap: 6, alignSelf: "stretch" }}>
+            <View style={{ flexDirection: "row", gap: SPACE.xs, alignSelf: "stretch" }}>
               {names.map((item, index) => (
                 <View
                   key={item}
@@ -43,7 +43,7 @@ export function Header({ step, world, narration, children }: { step: number; wor
               ))}
             </View>
             {name && !children ? (
-              <Txt size={14} bold>
+              <Txt size="small" bold>
                 {name}
               </Txt>
             ) : null}
@@ -62,7 +62,7 @@ export function Header({ step, world, narration, children }: { step: number; wor
         />
       </View>
       {asked && narration.voice.kind === "none" ? (
-        <Txt size={14} tone="muted">
+        <Txt size="small" tone="muted">
           {t.noVoice}
         </Txt>
       ) : null}
@@ -86,7 +86,7 @@ export function MainButton({ testID = "play-next", label, icon, spoken, disabled
       disabled
       style={{ minHeight: 60, alignItems: "center", justifyContent: "center", paddingHorizontal: SPACE.sm }}
     >
-      <Txt size={17} bold tone="muted" style={{ textAlign: "center", fontSize: Math.min(24, theme.size(17)), lineHeight: Math.min(30, theme.size(24)) }}>
+      <Txt size="large" bold tone="muted" style={{ textAlign: "center", fontSize: Math.min(24, theme.size(TEXT.large)), lineHeight: Math.min(30, theme.size(24)) }}>
         {label}
       </Txt>
     </Pressable>
