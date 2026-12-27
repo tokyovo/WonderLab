@@ -42,6 +42,11 @@ describe("normalizeForSearch", () => {
 });
 
 describe("applyDiscoverFilters search", () => {
+  it("treats a query of only punctuation like an empty query", () => {
+    expect(search("?!")).toEqual(search(""));
+    expect(search("...", { category: "space" })).toEqual(search("", { category: "space" }));
+  });
+
   it("matches Vietnamese titles without diacritics from either UI language", () => {
     expect(search("ha long")[0]).toBe("ha-long-bay-karst-towers");
     expect(search("ha long", { locale: "vi" }, VI)[0]).toBe("ha-long-bay-karst-towers");

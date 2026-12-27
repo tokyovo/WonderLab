@@ -177,7 +177,7 @@ function search<T extends { readonly slug: string; readonly category: Category }
   indexOf: (item: T) => SearchIndex,
 ): T[] {
   const inCategory = (item: T) => filters.category === "all" || item.category === filters.category;
-  if (normalizeForSearch(filters.query) === "") return items.filter(inCategory);
+  if (searchTokens(filters.query).length === 0) return items.filter(inCategory);
   for (const match of readings(filters.query)) {
     const found = items.flatMap((item) => {
       const rank = match(indexOf(item));
