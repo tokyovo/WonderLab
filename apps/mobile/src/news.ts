@@ -11,6 +11,25 @@ export type News = { readonly id: string } & Readonly<Record<Locale, Words>>;
 
 export const NEWS: readonly [News, ...News[]] = [
   {
+    id: "2026-12-28",
+    en: {
+      title: "Your animal comes along!",
+      lines: [
+        "It cheers when you win a star, and thinks along when a question is tricky.",
+        "Winning a badge is now a real celebration.",
+        "Nothing found, or a locked wonder? There is always something to try.",
+      ],
+    },
+    vi: {
+      title: "Bạn thú của bạn cùng chơi!",
+      lines: [
+        "Bạn ấy reo vui khi bạn được sao, và cùng nghĩ khi gặp câu khó.",
+        "Giành huy hiệu giờ vui như một bữa tiệc nhỏ.",
+        "Tìm chưa thấy, hay gặp bài còn khóa? Lúc nào cũng có thứ để thử.",
+      ],
+    },
+  },
+  {
     id: "2026-12-26",
     en: {
       title: "WonderLab now updates itself",
