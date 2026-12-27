@@ -51,10 +51,9 @@ tags:
 
 # Below it, how the facts are checked. "Report a mistake" is not in this build,
 # because CI sets no address for it.
+# Scroll to the title itself: the card counts as visible while only its top
+# edge shows.
 - scrollUntilVisible:
-    element:
-      id: "settings-facts"
+    element: "How we check facts"
     direction: DOWN
     timeout: 30000
-    visibilityPercentage: 50
-- assertVisible: "How we check facts"
