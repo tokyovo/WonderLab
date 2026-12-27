@@ -13,10 +13,10 @@ import { SPACE } from "./theme.ts";
 import { Title, Txt, styles as shared } from "./ui.tsx";
 import { useTextScale } from "./use-grid.ts";
 
-// Parts of the window: "tall" where the picture is the invitation, "low" where
-// words follow it, and "slim" where those words are many. "none" is for a window with
+// Parts of the window: "tall" where the picture is the invitation and still
+// leaves room for what is under it, "low" where words follow it, and "slim" where those words are many. "none" is for a window with
 // no room for one, and keeps only the controls.
-const HEADER = { tall: { wide: 0.88, high: 0.46 }, low: { wide: 0.7, high: 0.36 }, slim: { wide: 0.5, high: 0.25 }, none: { wide: 0, high: 0 } } as const;
+const HEADER = { tall: { wide: 0.62, high: 0.34 }, low: { wide: 0.7, high: 0.36 }, slim: { wide: 0.5, high: 0.25 }, none: { wide: 0, high: 0 } } as const;
 const HILL = 44;
 // The phone's clock and battery are white over a picture, so it is dark there.
 const SHADE_FADE = 28;

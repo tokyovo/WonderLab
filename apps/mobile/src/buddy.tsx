@@ -68,10 +68,10 @@ export function Buddy({ size, mood = "calm", beat = mood, delay = 0, swell = 0.1
 const TAIL = 12;
 
 // The animal and what it says, in a bubble of paper.
-export function Says({ size = 64, mood, delay, testID, words = "body", children }: { size?: number; mood?: Mood; delay?: number; testID?: string; words?: TextSize; children: string }) {
+export function Says({ size = 64, mood, beat, delay, testID, words = "body", children }: { size?: number; mood?: Mood; beat?: string; delay?: number; testID?: string; words?: TextSize; children: string }) {
   return (
     <View testID={testID} style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md, maxWidth: "100%" }}>
-      <Buddy size={size} {...(mood ? { mood } : {})} {...(delay ? { delay } : {})} />
+      <Buddy size={size} {...(mood ? { mood } : {})} {...(beat ? { beat } : {})} {...(delay ? { delay } : {})} />
       <Bubble>
         <Txt size={words} bold>
           {children}

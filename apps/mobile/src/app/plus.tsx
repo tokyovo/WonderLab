@@ -91,9 +91,9 @@ function Benefits() {
   const { cell } = useGrid(130, 2);
   const parts: readonly { readonly icon: IconName; readonly text: string }[] = [
     { icon: "flask", text: fill(t.plusLabs, { more: DEAL.more, missions: DEAL.missions }) },
-    { icon: "medal", text: fill(t.plusBadges, { more: DEAL.more }) },
-    { icon: "play", text: fill(t.plusStories, { more: DEAL.more }) },
-    { icon: "book", text: fill(t.plusArticles, { more: DEAL.more }) },
+    { icon: "medal", text: fill(t.plusBadges, { n: DEAL.badges }) },
+    { icon: "play", text: fill(t.plusStories, { n: DEAL.stories }) },
+    { icon: "book", text: fill(t.plusArticles, { n: DEAL.articles }) },
   ];
   return (
     <>

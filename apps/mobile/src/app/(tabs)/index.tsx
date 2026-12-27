@@ -1,6 +1,6 @@
 import { getTopicBySlug, topicAccess } from "@wonderlab/shared";
-import { router } from "expo-router";
-import type { ReactNode } from "react";
+import { router, useFocusEffect } from "expo-router";
+import { useCallback, useState, type ReactNode } from "react";
 import { Pressable, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
 import { Says } from "../../buddy.tsx";
@@ -25,7 +25,7 @@ import { READY_PATHS, getWonder } from "../../wonders.ts";
 const PATHS_SHOWN = 6;
 
 export default function HomeScreen() {
-  const { state, locale, day, dailySlug } = useApp();
+  const { state, locale, theme, day, dailySlug } = useApp();
   const t = UI[locale];
   const next = useNextStep();
   const due = rememberRound(state.progress.reviews, day, getWonder).length;
@@ -33,7 +33,7 @@ export default function HomeScreen() {
   const heroSlug = next.kind === "read" ? next.slug : next.wonder.slug;
   const today = dailySlug !== heroSlug ? dailySlug : null;
   return (
-    <PictureScreen testID="screen-home" size="tall" art={<Picture slug={heroSlug} />} controls={<TopBar />}>
+    <PictureScreen testID="screen-home" size={theme.size(10) > 13 ? "slim" : "tall"} art={<Picture slug={heroSlug} />} controls={<TopBar />}>
       <Hero next={next} />
 
       <NewsCard />
@@ -116,21 +116,40 @@ const HERO_LINE = { continue: "stepContinue", today: "stepToday", new: "stepNew"
 // How far the animal sits up over the edge of the hill.
 const OVER_HILL = 44;
 
+// What the animal hopped for last. It outlives the screen, so coming back to
+// Home does not repeat the hop.
+let hoppedFor = "";
+
+// Turns into `news` once Home is in front, unless the animal hopped for it before.
+function useNews(news: string): string {
+  const [beat, setBeat] = useState("");
+  useFocusEffect(
+    useCallback(() => {
+      if (hoppedFor === news) return;
+      hoppedFor = news;
+      setBeat(news);
+    }, [news]),
+  );
+  return beat;
+}
+
 // The one clear thing to do next, under its picture.
 function Hero({ next }: { next: NextStep }) {
-  const { state, locale } = useApp();
+  const { state, profile, locale, theme } = useApp();
   const freeToday = useFreeToday();
   const title = useTitle();
   const t = UI[locale];
   const { finished, unfinished } = state.progress;
   const line = next.kind === "new" && finished.length + unfinished.length === 0 ? "stepFirst" : HERO_LINE[next.kind];
+  const beat = useNews(`${profile.id} ${line} ${next.kind === "read" ? next.slug : next.wonder.slug}`);
   return (
     <View testID={`hero-${next.kind}`} style={{ gap: SPACE.md, marginTop: -OVER_HILL }}>
-      <Says size={72} mood="glad" delay={600}>
+      <Says size={72} mood={beat ? "glad" : "calm"} beat={beat} delay={600}>
         {t[line]}
       </Says>
       <View>
-        <Heading size="display">{next.kind === "read" ? title(next.slug) : next.wonder.title[locale]}</Heading>
+        {/* At the largest text a long name takes four lines, and Play would leave the screen. */}
+        <Heading size={theme.size(10) > 13 ? "title" : "display"}>{next.kind === "read" ? title(next.slug) : next.wonder.title[locale]}</Heading>
         {next.kind === "read" ? null : (
           <Txt size="large" tone="muted">
             {next.wonder.hook[locale]}
