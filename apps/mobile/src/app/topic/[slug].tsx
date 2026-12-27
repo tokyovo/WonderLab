@@ -23,6 +23,7 @@ import { articlePause } from "../../article-pause.ts";
 import { ReadingTools } from "../../controls.tsx";
 import { UI, fill } from "../../copy.ts";
 import { GrownUpCheck, giveGrownUpPass, hasGrownUpPass } from "../../grown-up-gate.tsx";
+import { Ideas } from "../../ideas.tsx";
 import { useNarration } from "../../listen-bar.tsx";
 import { LockedWonder } from "../../locked.tsx";
 import { speakingIndex } from "../../narration.ts";
@@ -55,6 +56,7 @@ function NotFound() {
   return (
     <PlainScreen testID="screen-reader-not-found">
       <Txt>{UI[locale].notFound}</Txt>
+      <Ideas reads />
     </PlainScreen>
   );
 }
@@ -104,6 +106,7 @@ function LockedTopic({ topic }: { topic: Topic }) {
       <Stack.Screen options={{ title: variant.title }} />
       <LockedWonder
         testID="screen-reader-locked"
+        wonder={getWonder(topic.slug)}
         art={<Art svg={topic.illustrationSvg} />}
         title={variant.title}
         dek={variant.dek}
@@ -273,7 +276,7 @@ function ParallelBody({
   }));
   return (
     <View testID="reader-body-parallel" style={{ gap: SPACE.lg }}>
-      <Heading size={22}>{topic.content.vi[level].title}</Heading>
+      <Heading>{topic.content.vi[level].title}</Heading>
       {rows.map((row, index) => (
         <Fragment key={index}>
           {middle?.after === index ? middle.card : null}
@@ -365,11 +368,11 @@ function MythCard({ topic, locale }: { topic: Topic; locale: Locale }) {
   const copy = topic.mythReality[locale];
   return (
     <Card testID="reader-myth">
-      <Txt size={13} tone={side === "myth" ? "bad" : "ok"} bold>
+      <Txt size="small" tone={side === "myth" ? "bad" : "ok"} bold>
         {side === "myth" ? t.myth : t.reality}
       </Txt>
       <View testID={`myth-side-${side}`} accessibilityLiveRegion="polite">
-        <Txt size={18}>{side === "myth" ? copy.myth : copy.reality}</Txt>
+        <Txt size="large">{side === "myth" ? copy.myth : copy.reality}</Txt>
       </View>
       <Button
         testID="myth-flip"
@@ -403,7 +406,7 @@ function TryAtHomeCard({ locale, value }: { locale: Locale; value: TryAtHome }) 
   return (
     <Card testID="reader-try-at-home">
       <View>
-        <Txt size={14} tone="accent" bold>
+        <Txt size="small" tone="accent" bold>
           {t.tryAtHome}
         </Txt>
         <Heading>{value.title}</Heading>
@@ -473,7 +476,7 @@ function QuizCard({ quiz }: { quiz: Quiz }) {
       ) : null}
       {quizState.step === "checked" ? (
         <View testID="quiz-result" accessibilityLiveRegion="polite" style={{ gap: SPACE.xs }}>
-          <Title size={18} tone={quizState.choice === quiz.correctIndex ? "ok" : "ink"}>
+          <Title tone={quizState.choice === quiz.correctIndex ? "ok" : "ink"}>
             {quizState.choice === quiz.correctIndex ? t.correct : t.incorrect}
           </Title>
           <Txt>{quiz.explanation}</Txt>
@@ -501,7 +504,7 @@ function Related({
   if (related.length === 0) return null;
   return (
     <View testID="related-wonders-section" style={{ gap: SPACE.md }}>
-      <Heading size={22}>{t.keepExploring}</Heading>
+      <Heading>{t.keepExploring}</Heading>
       {related.map((item) => {
         const copy = item.content[locale][state.prefs.level];
         const seen = explored.includes(item.slug);

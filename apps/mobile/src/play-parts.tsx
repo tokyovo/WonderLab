@@ -6,7 +6,7 @@ import { goBack } from "./back-button.tsx";
 import { UI, fill } from "./copy.ts";
 import type { IconName } from "./icon.tsx";
 import type { Narration } from "./listen-bar.tsx";
-import { PAGE_WIDTH, SPACE, TEXT, type World } from "./theme.ts";
+import { PAGE_WIDTH, SPACE, atMost, type World } from "./theme.ts";
 import { BigButton, RoundButton, Txt } from "./ui.tsx";
 
 // `children` takes the place of the step's name.
@@ -86,7 +86,7 @@ export function MainButton({ testID = "play-next", label, icon, spoken, disabled
       disabled
       style={{ minHeight: 60, alignItems: "center", justifyContent: "center", paddingHorizontal: SPACE.sm }}
     >
-      <Txt size="large" bold tone="muted" style={{ textAlign: "center", fontSize: Math.min(24, theme.size(TEXT.large)), lineHeight: Math.min(30, theme.size(24)) }}>
+      <Txt size={atMost(theme, "large", 24)} bold tone="muted" style={{ textAlign: "center", lineHeight: Math.min(30, theme.size(24)) }}>
         {label}
       </Txt>
     </Pressable>

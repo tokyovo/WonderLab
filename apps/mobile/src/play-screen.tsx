@@ -2,7 +2,7 @@
 // what each tap does. This file draws it.
 import { dayNumber, getTopicBySlug, labFor, type PlayQuestion, type Wonder } from "@wonderlab/shared";
 import { router } from "expo-router";
-import { type ComponentRef, useCallback, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
 import { Animated, PanResponder, ScrollView, View, useWindowDimensions } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import Svg, { Path } from "react-native-svg";
@@ -19,7 +19,7 @@ import { FooterBar, FooterButton, Header, useTapGuard } from "./play-parts.tsx";
 import { advance, guessResult, missedOn, missionsOf, starsFor, type Attempt, type Choice } from "./player.ts";
 import { openWonder, starsOf } from "./progress.ts";
 import { proveQuestions } from "./prove.ts";
-import { Question } from "./question.tsx";
+import { Question, useScrollToPick } from "./question.tsx";
 import { PAGE_WIDTH, SPACE, type World } from "./theme.ts";
 import { StoryStage, useStageAspect } from "./story-stage.tsx";
 import { BigButton, Button, Emoji, Heading, Illustration, Title, Txt } from "./ui.tsx";
@@ -151,19 +151,9 @@ function scriptFor(wonder: Wonder, attempt: Attempt, question: PlayQuestion, loc
   }
 }
 
-// With large text the words after a pick can land below the screen, so they
-// scroll into view. Coming back from the lab starts at the question again.
+// Coming back from the lab starts at the question again.
 function Body({ children, picks }: { children: ReactNode; picks: number }) {
-  const still = useReducedMotion();
-  const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
-  const seen = useRef(picks);
-  useEffect(() => {
-    const more = picks > seen.current;
-    seen.current = picks;
-    if (!more) return;
-    const timer = setTimeout(() => scroll.current?.scrollToEnd({ animated: !still }), 150);
-    return () => clearTimeout(timer);
-  }, [picks, still]);
+  const scroll = useScrollToPick(picks);
   return (
     <ScrollView
       ref={scroll}
@@ -178,18 +168,31 @@ function Body({ children, picks }: { children: ReactNode; picks: number }) {
 }
 
 function GuessStep({ wonder, world, guess, onPick }: { wonder: Wonder; world: World; guess: Choice | null; onPick: (choice: Choice) => void }) {
-  const { locale } = useApp();
+  const { locale, theme } = useApp();
+  // Large words fill the screen, and the answers matter more than the picture.
+  const large = theme.size(10) > 13;
+  const picture = large ? 72 : 104;
   return (
     <View style={{ gap: SPACE.lg }}>
       <View style={{ alignItems: "center", gap: SPACE.sm }}>
         <PopIn>
-          {showsPicture(wonder.slug) ? <Medal slug={wonder.slug} size={104} edge={world.bright} /> : <WonderIcon icon={wonder.icon} world={world} size={104} />}
+          {showsPicture(wonder.slug) ? <Medal slug={wonder.slug} size={picture} edge={world.bright} /> : <WonderIcon icon={wonder.icon} world={world} size={picture} />}
         </PopIn>
-        <Title size={18} style={{ color: world.deep, textAlign: "center" }}>
+        <Title style={{ color: world.deep, textAlign: "center" }}>
           {wonder.title[locale]}
         </Title>
       </View>
       <Question testID="guess" question={wonder.guess} answer={guess} onPick={onPick} reveal={false} world={world} />
+      {/* Under the answers, so nothing moves below a finger. With large words it would only be more to scroll. */}
+      {guess === null || large ? null : (
+        <PopIn>
+          <View testID="guess-says" accessibilityLiveRegion="polite">
+            <Says size={56} mood="glad">
+              {UI[locale].guessSays}
+            </Says>
+          </View>
+        </PopIn>
+      )}
     </View>
   );
 }
@@ -238,10 +241,10 @@ function StoryStep({
                 )}
               </StoryPicture>
               <CardText>
-                <Heading size={25} center>
+                <Heading center>
                   {story.title[locale]}
                 </Heading>
-                <Txt size={19} style={{ textAlign: "center" }}>
+                <Txt size="large" style={{ textAlign: "center" }}>
                   {story.body[locale]}
                 </Txt>
               </CardText>
@@ -254,7 +257,7 @@ function StoryStep({
       <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: SPACE.sm }}>
         <Button testID="story-back" variant="quiet" icon="back" label={card === 0 ? t.backToLab : t.back} onPress={onBack} />
         {last ? null : (
-          <Txt size={14} tone="muted">
+          <Txt size="small" tone="muted">
             {t.swipeHint}
           </Txt>
         )}
@@ -303,12 +306,12 @@ function GuessCard({ wonder, guess, world }: { wonder: Wonder; guess: Choice; wo
         <StoryStage icon={result.right ? "🎯" : "😮"} card={0} world={world} />
       </StoryPicture>
       <CardText>
-        <Heading size={25} center>
+        <Heading center>
           {result.right ? t.guessTitleRight : t.guessTitleWrong}
         </Heading>
         {result.right ? null : <Fact label={t.youGuessed} text={result.guessed[locale]} />}
         <Fact label={t.theAnswer} text={result.answer[locale]} strong />
-        <Txt size={19} style={{ textAlign: "center" }}>
+        <Txt size="large" style={{ textAlign: "center" }}>
           {wonder.guess.why[locale]}
         </Txt>
       </CardText>
@@ -319,10 +322,10 @@ function GuessCard({ wonder, guess, world }: { wonder: Wonder; guess: Choice; wo
 function Fact({ label, text, strong = false }: { label: string; text: string; strong?: boolean }) {
   return (
     <View accessible accessibilityLabel={`${label}: ${text}`} style={{ alignItems: "center" }}>
-      <Txt size={14} tone="muted" bold>
+      <Txt size="small" tone="muted" bold>
         {label}
       </Txt>
-      <Txt size={strong ? 22 : 18} bold={strong} tone={strong ? "ok" : "ink"} style={{ textAlign: "center" }}>
+      <Txt size={strong ? "title" : "large"} bold={strong} tone={strong ? "ok" : "ink"} style={{ textAlign: "center" }}>
         {text}
       </Txt>
     </View>

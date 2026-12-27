@@ -3,7 +3,7 @@ import { TextInput, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI } from "./copy.ts";
 import { isSumRight, makeSum } from "./grown-up.ts";
-import { MIN_TOUCH, RADIUS, SPACE } from "./theme.ts";
+import { MIN_TOUCH, RADIUS, SPACE, TEXT } from "./theme.ts";
 import { BigButton, Card, Emoji, Heading, Screen, Title, Txt } from "./ui.tsx";
 
 // One right answer opens every grown-up page for two minutes, so a parent
@@ -46,7 +46,7 @@ export function GrownUpCheck({ onPass }: { onPass: () => void }) {
   return (
     <Card testID="grown-up-check">
       <Emoji size={48}>🦉</Emoji>
-      <Heading size={22} center>{t.gateTitle}</Heading>
+      <Heading center>{t.gateTitle}</Heading>
       <Txt style={{ textAlign: "center" }}>{t.gateBody}</Txt>
       {wrong ? (
         <View accessibilityLiveRegion="polite" testID="grown-up-wrong">
@@ -54,7 +54,7 @@ export function GrownUpCheck({ onPass }: { onPass: () => void }) {
         </View>
       ) : null}
       <View testID="grown-up-sum" accessible accessibilityLabel={`${sum.a} × ${sum.b}`}>
-        <Title size={34} style={{ textAlign: "center" }}>
+        <Title size="display" style={{ textAlign: "center" }}>
           {`${sum.a} × ${sum.b} = ?`}
         </Title>
       </View>
@@ -76,7 +76,7 @@ export function GrownUpCheck({ onPass }: { onPass: () => void }) {
           color: palette.ink,
           backgroundColor: palette.card,
           ...theme.face("text"),
-          fontSize: theme.size(20),
+          fontSize: theme.size(TEXT.title),
           textAlign: "center",
           paddingHorizontal: SPACE.md,
         }}

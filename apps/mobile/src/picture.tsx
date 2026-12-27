@@ -24,12 +24,14 @@ const SHADE_FADE = 28;
 // A screen whose picture runs to the edges and ends in the paper hill. The hill
 // is the app's signature and belongs nowhere else. `controls` sit on the
 // picture, so each needs a surface of its own, as RoundButton has.
-export function PictureScreen({ testID, art, size, controls, children, scroll, onHeader }: {
+export function PictureScreen({ testID, art, size, controls, gap = SPACE.xl, children, scroll, onHeader }: {
   testID: string;
   // Anything that fills its box, such as Art.
   art: ReactNode;
   size: keyof typeof HEADER;
   controls: ReactNode;
+  // Between the parts under the picture.
+  gap?: number;
   children: ReactNode;
   scroll?: Ref<ComponentRef<typeof ScrollView>>;
   // How tall the picture is, for scrolling to something under it.
@@ -72,7 +74,7 @@ export function PictureScreen({ testID, art, size, controls, children, scroll, o
             </View>
           )}
         </View>
-        <View style={[shared.screen, { paddingTop: SPACE.xs }]}>{children}</View>
+        <View style={[shared.screen, { paddingTop: SPACE.xs, gap }]}>{children}</View>
       </ScrollView>
       {past ? <View style={[styles.top, { height: insets.top, backgroundColor: palette.paper }]} /> : null}
     </View>

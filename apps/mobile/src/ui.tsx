@@ -18,18 +18,18 @@ import { COVERS } from "./covers.ts";
 import type { Animal } from "./family.ts";
 import { Icon, StarRow, type IconName } from "./icon.tsx";
 import { Press } from "./motion.tsx";
-import { MIN_TOUCH, PAGE_WIDTH, RADIUS, SPACE, TEXT, type Face, type Palette, type TextSize } from "./theme.ts";
+import { LARGEST, MIN_TOUCH, PAGE_WIDTH, RADIUS, SPACE, TEXT, atMost, type Face, type Fitted, type Palette, type TextSize } from "./theme.ts";
 
 export type Tone = keyof Pick<Palette, "ink" | "muted" | "brand" | "accent" | "ok" | "bad" | "onBrand" | "sunInk">;
 
-// Screens still move over to the named sizes. After the last one, numbers go.
-type WordsSize = TextSize | number;
+// A raw number is no size, so words cannot leave the scale by accident.
+type WordsSize = TextSize | Fitted;
 const points = (size: WordsSize): number => (typeof size === "number" ? size : TEXT[size]);
 
 type WordsProps = {
   size?: WordsSize;
   tone?: Tone;
-  style?: StyleProp<TextStyle>;
+  style?: StyleProp<Omit<TextStyle, "fontSize">>;
   children: ReactNode;
   role?: "header";
 };
@@ -55,8 +55,10 @@ export function Title({ size = "large", ...words }: WordsProps) {
 
 // The name of a screen, from 26 up, or of one of its parts.
 export function Heading({ children, size = "title", center = false }: { children: ReactNode; size?: WordsSize; center?: boolean }) {
+  const { theme } = useApp();
+  const most = atMost(theme, "display", LARGEST.display);
   return (
-    <Words face={points(size) < 26 ? "title" : "display"} size={size} role="header" style={{ textAlign: center ? "center" : "auto" }}>
+    <Words face={points(size) < 26 ? "title" : "display"} size={points(size) > most ? most : size} role="header" style={{ textAlign: center ? "center" : "auto" }}>
       {children}
     </Words>
   );
@@ -185,7 +187,7 @@ export function BigButton({
       ]}
     >
       {icon ? <Icon name={icon} size={theme.size(24)} tone={disabled ? "ink" : "sunInk"} /> : null}
-      <Words face="display" size="title" tone={disabled ? "ink" : "sunInk"} style={styles.label}>
+      <Words face="display" size={atMost(theme, "title", LARGEST.button)} tone={disabled ? "ink" : "sunInk"} style={styles.label}>
         {label}
       </Words>
     </Press>
@@ -428,7 +430,8 @@ export function Screen({
   const { theme } = useApp();
   return (
     <SafeAreaView edges={edges} style={{ flex: 1, backgroundColor: theme.palette.paper }}>
-      <ScrollView ref={scroll} testID={testID} contentContainerStyle={styles.screen} keyboardShouldPersistTaps="handled">
+      {/* Another screen in the same place starts at its top. */}
+      <ScrollView key={testID} ref={scroll} testID={testID} contentContainerStyle={styles.screen} keyboardShouldPersistTaps="handled">
         {children}
       </ScrollView>
     </SafeAreaView>
@@ -473,6 +476,6 @@ export const styles = StyleSheet.create({
     alignSelf: "flex-start",
     borderRadius: RADIUS.pill,
     paddingHorizontal: SPACE.sm,
-    paddingVertical: 2,
+    paddingVertical: SPACE.xs,
   },
 });

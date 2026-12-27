@@ -11,7 +11,7 @@ import { Icon, type IconName } from "../icon.tsx";
 import { LabSample } from "../lab-picture.tsx";
 import type { ReadyPath } from "../paths.ts";
 import { PictureGrid } from "../picture.tsx";
-import type { RestoreResult } from "../plus.ts";
+import type { PlusState, RestoreResult } from "../plus.ts";
 import { RADIUS, SPACE } from "../theme.ts";
 import { BigButton, Button, Card, Cover, Heading, Screen, Title, Txt } from "../ui.tsx";
 import { useGrid, useShelf } from "../use-grid.ts";
@@ -32,19 +32,7 @@ function Plus() {
   return (
     <Screen testID="screen-plus" edges={["bottom"]}>
       {owned ? null : <Offer />}
-      <View style={{ gap: SPACE.sm }}>
-        <View testID={`plus-${plus.kind}`} accessibilityLiveRegion="polite">
-          <PlusStatus />
-        </View>
-        {owned ? null : (
-          <>
-            <Txt bold style={{ textAlign: "center" }}>
-              {t.plusOnce}
-            </Txt>
-            <Restore />
-          </>
-        )}
-      </View>
+      <Shop kind={plus.kind} />
       {owned ? null : <Benefits />}
       <Button
         testID="plus-privacy"
@@ -55,6 +43,38 @@ function Plus() {
         onPress={() => void Linking.openURL(PRIVACY_POLICY_URL).catch(() => undefined)}
       />
     </Screen>
+  );
+}
+
+// With a price the yellow button stands alone, and its terms are right under it.
+// Without one there is no button to stand under, so all of it shares a card.
+function Shop({ kind }: { kind: PlusState["kind"] }) {
+  const t = UI[useApp().locale];
+  const status = (
+    <View testID={`plus-${kind}`} accessibilityLiveRegion="polite">
+      <PlusStatus />
+    </View>
+  );
+  if (kind === "owned") return <Card>{status}</Card>;
+  const terms = (
+    <Txt bold style={{ textAlign: "center" }}>
+      {t.plusOnce}
+    </Txt>
+  );
+  if (kind === "offer")
+    return (
+      <View style={{ gap: SPACE.sm }}>
+        {status}
+        {terms}
+        <Restore />
+      </View>
+    );
+  return (
+    <Card>
+      {terms}
+      {status}
+      <Restore />
+    </Card>
   );
 }
 
@@ -167,29 +187,27 @@ function PlusStatus() {
   switch (plus.kind) {
     case "owned":
       return (
-        <Card>
+        <View style={{ gap: SPACE.md }}>
           <Heading>{t.plusOwnedTitle}</Heading>
           <Txt>{t.plusOwnedBody}</Txt>
-        </Card>
+        </View>
       );
     case "pending":
       return (
-        <Card>
-          <Txt>{t.plusPending}</Txt>
-        </Card>
+        <Txt>{t.plusPending}</Txt>
       );
     case "loading":
       return (
-        <Card>
-          <Txt tone="muted">{t.plusPriceLoading}</Txt>
-        </Card>
+        <Txt tone="muted" style={{ textAlign: "center" }}>
+          {t.plusPriceLoading}
+        </Txt>
       );
     case "unavailable":
       return (
-        <Card>
+        <View style={{ gap: SPACE.md }}>
           <Txt>{t.plusUnavailable}</Txt>
           <Button testID="plus-retry" icon="again" label={t.retry} onPress={() => void plusController.sync()} />
-        </Card>
+        </View>
       );
     case "offer":
       return (

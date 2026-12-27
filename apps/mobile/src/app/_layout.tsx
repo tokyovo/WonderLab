@@ -5,7 +5,7 @@ import { SafeAreaProvider } from "react-native-safe-area-context";
 import { AppProvider, useApp } from "../app-provider.tsx";
 import { BackButton } from "../back-button.tsx";
 import { UI } from "../copy.ts";
-import { SPACE } from "../theme.ts";
+import { SPACE, TEXT } from "../theme.ts";
 import { BigButton, Emoji, Heading, Screen, Txt } from "../ui.tsx";
 import { Welcome } from "../welcome.tsx";
 
@@ -29,7 +29,7 @@ function RootStack() {
             <BackButton />
           </View>
         ),
-        headerTitleStyle: { ...theme.face("title"), fontSize: Math.min(theme.size(20), LARGEST_TITLE / theme.phoneScale), color: palette.ink },
+        headerTitleStyle: { ...theme.face("title"), fontSize: Math.min(theme.size(TEXT.title), LARGEST_TITLE / theme.phoneScale), color: palette.ink },
         headerShadowVisible: false,
         contentStyle: { backgroundColor: palette.paper },
       }}
@@ -54,7 +54,7 @@ function CannotRead({ onRetry }: { onRetry: () => void }) {
   return (
     <Screen testID="screen-cannot-read" edges={["top", "bottom"]}>
       <Emoji size={80}>🦉</Emoji>
-      <Heading size={24} center>
+      <Heading center>
         {t.cannotRead}
       </Heading>
       <Txt style={{ textAlign: "center" }}>{t.cannotReadBody}</Txt>

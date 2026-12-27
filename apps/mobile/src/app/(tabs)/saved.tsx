@@ -4,6 +4,7 @@ import { View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
 import { UI, fill } from "../../copy.ts";
 import { GRID_GAP } from "../../grid.ts";
+import { Ideas } from "../../ideas.tsx";
 import { Icon, type IconName } from "../../icon.tsx";
 import { Medal } from "../../medal.tsx";
 import { Press } from "../../motion.tsx";
@@ -36,7 +37,7 @@ export default function CollectionScreen() {
   const bookmarks = state.savedSlugs.flatMap((slug) => getTopicBySlug(slug) ?? []);
   return (
     <Screen testID="screen-collection">
-      <Heading size={32}>{t.tabBadges}</Heading>
+      <Heading size="display">{t.tabBadges}</Heading>
       <SectionTabs
         value={section}
         onChange={setSection}
@@ -64,7 +65,7 @@ export default function CollectionScreen() {
 
           {toFind.length > 0 ? (
             <View testID="collection-to-find" style={{ gap: SPACE.lg }}>
-              <Heading size={22}>{t.badgesToFind}</Heading>
+              <Heading>{t.badgesToFind}</Heading>
               <Paged testID="to-find-pages" list={toFind} size={BADGES}>
                 {(wonders) => <Badges wonders={wonders} />}
               </Paged>
@@ -76,10 +77,11 @@ export default function CollectionScreen() {
       {section === "saved" ? (
         <>
           <View testID="saved-bookmarks" style={{ gap: SPACE.md }}>
-            <Heading size={22}>{t.bookmarks}</Heading>
+            <Heading>{t.bookmarks}</Heading>
             {bookmarks.length === 0 ? (
-              <View testID="saved-bookmarks-empty">
+              <View testID="saved-bookmarks-empty" style={{ gap: SPACE.xl }}>
                 <Empty icon="star" text={t.emptySaved} />
+                <Ideas reads />
               </View>
             ) : null}
             <Paged testID="bookmark-pages" list={bookmarks} size={LINES}>
@@ -108,7 +110,7 @@ function Stat({ id, value, one, many }: { id: string; value: number; one: string
   const label = value === 1 ? one : many;
   return (
     <View testID={`stat-${id}`} accessible accessibilityLabel={`${value} ${label}`} style={{ flexDirection: "row", alignItems: "baseline", gap: SPACE.xs }}>
-      <Title size={24}>{String(value)}</Title>
+      <Title size="title">{String(value)}</Title>
       <Txt tone="muted">{label}</Txt>
     </View>
   );
@@ -150,7 +152,7 @@ function Badge({ wonder, stars, width, row, drawn }: { wonder: Wonder; stars: nu
       <Medal slug={wonder.slug} size={Math.min(MEDAL, width)} won={earned} drawn={drawn} />
       <View style={row ? { flex: 1, alignItems: "flex-start" } : { alignItems: "center", gap: SPACE.xs }}>
         {earned ? <Stars stars={stars} size={16} /> : null}
-        <Title size={15} tone={earned ? "ink" : "muted"} style={{ textAlign: row ? "auto" : "center" }}>
+        <Title size="body" tone={earned ? "ink" : "muted"} style={{ textAlign: row ? "auto" : "center" }}>
           {name}
         </Title>
       </View>
@@ -189,8 +191,8 @@ function Words() {
   const t = UI[locale];
   return (
     <View testID="saved-words" style={{ gap: SPACE.md }}>
-      <Heading size={22}>{t.myWords}</Heading>
-      {state.savedWords.length === 0 ? <Empty icon="book" text={t.emptyWords} /> : null}
+      <Heading>{t.myWords}</Heading>
+      {state.savedWords.length === 0 ? <Empty icon="book" text={fill(t.emptyWords, { explore: t.sectionExplore })} /> : null}
       <Paged testID="word-pages" list={state.savedWords} size={LINES}>
         {(words) => words.map((word) => (
           <Card key={`${word.slug}:${word.id}`} testID={`saved-word-${word.slug}-${word.id}`} style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", paddingVertical: SPACE.sm }}>

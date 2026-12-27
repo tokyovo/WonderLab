@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { GRID_GAP, gridFor, headingFor, shelfFor } from "./grid.ts";
+import { TEXT } from "./theme.ts";
 
 describe("gridFor", () => {
   it("puts two cards beside each other on the narrowest phone", () => {
@@ -31,16 +32,16 @@ describe("shelfFor", () => {
 });
 
 describe("headingFor", () => {
-  const phone = { most: 30, room: 328 };
+  const phone = { most: "display", room: 328 } as const;
 
   it("keeps the size when every word fits", () => {
-    expect(headingFor("How do superconductors float?", { ...phone, scale: 1 })).toBe(30);
-    expect(headingFor("Why is the sky blue at noon?", { ...phone, scale: 1.75 })).toBe(30);
+    expect(headingFor("How do superconductors float?", { ...phone, scale: 1 })).toBe(TEXT.display);
+    expect(headingFor("Why is the sky blue at noon?", { ...phone, scale: 1.75 })).toBe(TEXT.display);
   });
 
   it("makes a heading smaller for a word that is wider than the line", () => {
     const size = headingFor("How do superconductors float?", { ...phone, scale: 1.75 });
-    expect(size).toBeLessThan(30);
+    expect(size).toBeLessThan(TEXT.display);
     // The word is 7.77 times as wide as its letters are high.
     expect(size * 1.75 * 7.77).toBeLessThanOrEqual(328);
   });

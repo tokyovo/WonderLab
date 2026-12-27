@@ -135,7 +135,7 @@ function useNews(news: string): string {
 
 // The one clear thing to do next, under its picture.
 function Hero({ next }: { next: NextStep }) {
-  const { state, profile, locale, theme } = useApp();
+  const { state, profile, locale } = useApp();
   const freeToday = useFreeToday();
   const title = useTitle();
   const t = UI[locale];
@@ -148,8 +148,7 @@ function Hero({ next }: { next: NextStep }) {
         {t[line]}
       </Says>
       <View>
-        {/* At the largest text a long name takes four lines, and Play would leave the screen. */}
-        <Heading size={theme.size(10) > 13 ? "title" : "display"}>{next.kind === "read" ? title(next.slug) : next.wonder.title[locale]}</Heading>
+        <Heading size="display">{next.kind === "read" ? title(next.slug) : next.wonder.title[locale]}</Heading>
         {next.kind === "read" ? null : (
           <Txt size="large" tone="muted">
             {next.wonder.hook[locale]}

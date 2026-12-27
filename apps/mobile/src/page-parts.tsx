@@ -58,7 +58,7 @@ export function SectionTabs<Id extends string>({ tabs, value, onChange }: {
               { opacity: pressed ? 0.7 : 1 },
             ]}
           >
-            <Title size={16} tone={inked ? "onBrand" : on ? "ink" : "muted"} style={{ textAlign: "center" }}>
+            <Title size="body" tone={inked ? "onBrand" : on ? "ink" : "muted"} style={{ textAlign: "center" }}>
               {label}
             </Title>
           </Pressable>

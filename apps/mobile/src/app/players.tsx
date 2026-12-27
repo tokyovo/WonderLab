@@ -30,7 +30,7 @@ export default function PlayersScreen() {
   }
   return (
     <Screen testID="screen-players" edges={["bottom"]}>
-      <Heading size={32}>{t.whoPlays}</Heading>
+      <Heading size="display">{t.whoPlays}</Heading>
       {family.profiles.map((profile) => {
         const name = profile.name || ANIMAL_COPY[profile.animal].name[locale];
         const active = profile.id === family.activeId;
@@ -58,7 +58,7 @@ export default function PlayersScreen() {
           >
             <Avatar animal={profile.animal} size={64} />
             <View style={{ flex: 1 }}>
-              <Title size={21}>{name}</Title>
+              <Title size="title">{name}</Title>
               <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.xs }}>
                 {active ? <Icon name="check" size={theme.size(18)} tone="brand" /> : <GoldStar won size={theme.size(18)} />}
                 <Txt tone="muted" style={{ flexShrink: 1 }}>

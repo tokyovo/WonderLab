@@ -13,14 +13,17 @@ import { MIN_TOUCH, PAGE_WIDTH, SPACE } from "./theme.ts";
 import { Heading, Screen, Txt } from "./ui.tsx";
 import { usePageRoom, useTextScale } from "./use-grid.ts";
 
+// One story from top to bottom, so its parts sit closer than on other screens.
+const GAP = SPACE.lg;
+
 // Lower than this is half a phone, or a phone on its side.
 const SHORT = 480;
 
 // Long words take room from the picture and from their own size, so the story
 // still starts on the first screen of a small phone.
-function fit(title: string, dek: string): { heading: number; picture: "low" | "slim" } {
+function fit(title: string, dek: string): { heading: "title" | "display"; picture: "low" | "slim" } {
   return {
-    heading: title.length <= 32 ? 30 : title.length <= 56 ? 26 : 22,
+    heading: title.length <= 32 ? "display" : "title",
     picture: title.length * 1.7 + dek.length > 190 ? "slim" : "low",
   };
 }
@@ -45,7 +48,7 @@ export function ReadingScreen({ testID, headerID, art, title, dek, credit, contr
   const { heading, picture } = fit(title, dek);
   // With so little height the story needs the picture's place.
   const short = height < SHORT && width > height;
-  const size = headingFor(title, { most: short ? 22 : heading, room: usePageRoom(), scale: useTextScale() });
+  const size = headingFor(title, { most: short ? "title" : heading, room: usePageRoom(), scale: useTextScale() });
   const name = <Heading size={size}>{title}</Heading>;
   return (
     <View style={{ flex: 1, backgroundColor: theme.palette.paper, paddingBottom: insets.bottom }}>
@@ -53,6 +56,7 @@ export function ReadingScreen({ testID, headerID, art, title, dek, credit, contr
         {...screen}
         testID={testID}
         size={short ? "none" : picture}
+        gap={GAP}
         art={art}
         controls={
           <>
@@ -65,11 +69,11 @@ export function ReadingScreen({ testID, headerID, art, title, dek, credit, contr
         {notice}
         <View testID={headerID} style={{ gap: SPACE.xs }}>
           {short ? null : name}
-          <Txt size={16} tone="muted">
+          <Txt tone="muted">
             {dek}
           </Txt>
           {credit ? (
-            <Txt size={13} tone="muted">
+            <Txt size="small" tone="muted">
               {credit}
             </Txt>
           ) : null}
@@ -134,7 +138,7 @@ export function useSections(stopVoice: () => void) {
             The margin takes back the page's gap. */}
         <View
           key={section}
-          style={{ marginBottom: -SPACE.lg }}
+          style={{ marginBottom: -GAP }}
           onLayout={({ nativeEvent }) => {
             if (!arriving.current) return;
             arriving.current = false;

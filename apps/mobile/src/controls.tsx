@@ -57,7 +57,7 @@ export function DepthSwitcher({ onDone }: { onDone?: () => void }) {
   const { state, dispatch, locale, theme } = useApp();
   return (
     <View style={{ gap: SPACE.xs }}>
-      <Txt size={13} tone="muted" bold>
+      <Txt size="small" tone="muted" bold>
         {UI[locale].depth}
       </Txt>
       <ChoiceGroup
@@ -81,7 +81,7 @@ export function ComfortPanel() {
   const t = UI[locale];
   return (
     <View testID="comfort-panel" style={{ gap: SPACE.sm }}>
-      <Txt size={13} tone="muted" bold>
+      <Txt size="small" tone="muted" bold>
         {t.fontSize}
       </Txt>
       <ChoiceGroup
@@ -186,7 +186,7 @@ function ListenTool({ narration, onOpen, onStop }: { narration: Narration; onOpe
       })}
     >
       <Icon name={playing ? "stop" : "headphones"} size={theme.size(20)} tone="onBrand" />
-      <Txt size={15} bold tone="onBrand">
+      <Txt bold tone="onBrand">
         {playing ? t.stop : t.listenShort}
       </Txt>
     </Pressable>
@@ -218,8 +218,8 @@ function ToolButton({ testID, label, icon, spoken, open, end = false, onPress }:
         alignItems: "center",
         justifyContent: "center",
         marginLeft: end ? "auto" : 0,
-        gap: 2,
-        paddingHorizontal: 6,
+        gap: SPACE.xs,
+        paddingHorizontal: SPACE.xs,
         borderRadius: RADIUS.pill,
         backgroundColor: open ? theme.palette.well : "transparent",
         borderWidth: 2,
@@ -228,7 +228,7 @@ function ToolButton({ testID, label, icon, spoken, open, end = false, onPress }:
       })}
     >
       {label ? (
-        <Txt size={15} bold>
+        <Txt bold>
           {label}
         </Txt>
       ) : null}

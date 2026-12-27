@@ -43,7 +43,7 @@ export function DiscoveryShelf({ shelf: { category, total, cards }, saved, seen,
   return (
     <View testID={`shelf-${category}`}>
       <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", columnGap: SPACE.sm }}>
-        <Heading size={22}>{name}</Heading>
+        <Heading>{name}</Heading>
         <Button ref={button} testID={`shelf-all-${category}`} variant="quiet" label={all} accessibilityLabel={`${all}, ${name}`} onPress={onAll} />
       </View>
       <ScrollView

@@ -4,7 +4,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
 import { UI } from "../../copy.ts";
 import { Icon, type IconName } from "../../icon.tsx";
-import { RADIUS, SPACE } from "../../theme.ts";
+import { RADIUS, SPACE, TEXT } from "../../theme.ts";
 
 const ICON_LINE = 32;
 const LABEL_GAP = 4;
@@ -24,7 +24,7 @@ export default function TabsLayout() {
   const { width } = useWindowDimensions();
   const longest = Math.max(...[t.tabHome, t.tabBrowse, t.tabBadges].map((name) => name.length));
   const widestSize = width / 3 / (longest * 0.62) / PixelRatio.getFontScale();
-  const labelSize = Math.min(theme.size(13), widestSize);
+  const labelSize = Math.min(theme.size(TEXT.small), widestSize);
   const labelLine = Math.ceil(labelSize * 1.46);
   const renderedLabelLine = Math.ceil(labelLine * PixelRatio.getFontScale());
   const paddingTop = SPACE.sm;

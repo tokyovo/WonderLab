@@ -40,31 +40,35 @@ export function quizRound(finished: readonly Finished[], find: FindWonder, rando
   return pool.slice(0, Math.min(QUIZ_LIMIT, pool.length));
 }
 
+// `right` has one entry for each question already played, so its length is the
+// number of the question that comes now.
 export type QuizTurn =
-  | { readonly phase: "pass"; readonly index: number; readonly score: QuizScore }
-  | { readonly phase: "ask"; readonly index: number; readonly score: QuizScore; readonly answer: Choice | null }
-  | { readonly phase: "done"; readonly score: QuizScore };
-export type QuizScore = Readonly<Record<QuizPlayer, number>>;
+  | { readonly phase: "pass"; readonly right: readonly boolean[] }
+  | { readonly phase: "ask"; readonly right: readonly boolean[]; readonly answer: Choice | null }
+  | { readonly phase: "done"; readonly right: readonly boolean[] };
 export type QuizMove =
   | { readonly type: "ready" }
   | { readonly type: "pick"; readonly choice: Choice }
   | { readonly type: "next" };
 
-export const QUIZ_START: QuizTurn = { phase: "pass", index: 0, score: { child: 0, grownUp: 0 } };
+export const QUIZ_START: QuizTurn = { phase: "pass", right: [] };
 
 export const quizPlayer = (index: number): QuizPlayer => (index % 2 === 0 ? "child" : "grownUp");
 
 export function advanceQuiz(turn: QuizTurn, move: QuizMove, round: readonly RoundQuestion[]): QuizTurn {
-  if (turn.phase === "pass" && move.type === "ready") return { ...turn, phase: "ask", answer: null };
+  if (turn.phase === "pass" && move.type === "ready") return { phase: "ask", right: turn.right, answer: null };
   if (turn.phase !== "ask") return turn;
-  if (move.type === "pick" && turn.answer === null) {
-    const player = quizPlayer(turn.index);
-    const right = round[turn.index]?.question.correct === move.choice;
-    return { ...turn, answer: move.choice, score: right ? { ...turn.score, [player]: turn.score[player] + 1 } : turn.score };
-  }
+  if (move.type === "pick" && turn.answer === null) return { ...turn, answer: move.choice };
   if (move.type === "next" && turn.answer !== null) {
-    const index = turn.index + 1;
-    return index < round.length ? { phase: "pass", index, score: turn.score } : { phase: "done", score: turn.score };
+    const right = [...turn.right, turn.answer === round[turn.right.length]?.question.correct];
+    return { phase: right.length < round.length ? "pass" : "done", right };
   }
   return turn;
+}
+
+export const quizScore = (right: readonly boolean[], player: QuizPlayer): number => right.filter((yes, index) => yes && quizPlayer(index) === player).length;
+
+// The wonders behind the questions that were missed, each once.
+export function missedWonders(right: readonly boolean[], round: readonly RoundQuestion[]): readonly Wonder[] {
+  return [...new Set(round.flatMap(({ wonder }, index) => (right[index] === false ? [wonder] : [])))];
 }
