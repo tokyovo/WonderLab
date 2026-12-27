@@ -69,6 +69,7 @@ export const mekongDeltaFloods = defineWonder({
   ],
   badge: t("Friend of the River", "Bạn của dòng sông"),
   together: t("With a grown-up, pour a cup of water into a tray. Do it again with a sponge in the tray. How much water is left running free?", "Cùng người lớn rót một cốc nước vào khay. Làm lại lần nữa với một miếng bọt biển đặt trong khay. Lần này nước chảy lênh láng ít hơn hay nhiều hơn?"),
+  togetherGrownUp: t("Pour a cup of water into a tray. Do it again with a sponge in the tray. How much water is left running free?", "Rót một cốc nước vào khay. Làm lại lần nữa với một miếng bọt biển đặt trong khay. Lần này nước chảy lênh láng ít hơn hay nhiều hơn?"),
   sources: [
     { title: "Hydrology and Earth System Sciences: flood dynamics in the Mekong Delta (manuscript)", url: "https://hess.copernicus.org/preprints/hess-2017-141/hess-2017-141-manuscript-version5.pdf" },
     { title: "VietNamNet: Farmers in the Mekong Delta adapt to low flood levels", url: "https://vietnamnet.vn/en/farmers-in-vietnams-mekong-delta-adapt-to-low-flood-levels-566437.html" },

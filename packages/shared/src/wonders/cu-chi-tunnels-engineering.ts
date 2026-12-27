@@ -69,6 +69,7 @@ export const cuChiTunnelsEngineering = defineWonder({
   ],
   badge: t("Underground Engineer", "Kỹ sư lòng đất"),
   together: t("Build a pillow fort with a blanket roof and sit inside with a grown-up. Is it getting warm? Open a gap low on one side and another high on the other. What changes?", "Dựng cái lều bằng gối và chăn rồi cùng người lớn chui vào ngồi. Có thấy nóng dần không? Mở một khe thấp ở bên này và một khe cao ở bên kia. Có gì thay đổi?"),
+  togetherGrownUp: t("Build a pillow fort with a blanket roof and sit inside together. Is it getting warm? Open a gap low on one side and another high on the other. What changes?", "Dựng cái lều bằng gối và chăn rồi cùng chui vào ngồi. Có thấy nóng dần không? Mở một khe thấp ở bên này và một khe cao ở bên kia. Có gì thay đổi?"),
   sources: [
     { title: "Open Journal of Soil Science: Why were the soil tunnels of Cu Chi so resilient?", url: "https://file.scirp.org/Html/2-1660400_74005.htm" },
     { title: "VnExpress: 'Mạng nhện' dưới lòng đất thép Củ Chi", url: "https://vnexpress.net/mang-nhen-duoi-long-dat-thep-cu-chi-2161369.html" },

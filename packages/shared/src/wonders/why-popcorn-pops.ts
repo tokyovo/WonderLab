@@ -64,6 +64,7 @@ export const whyPopcornPops = defineWonder({
   ],
   badge: t("Pop Master", "Bậc thầy bỏng ngô"),
   together: t("Ask a grown-up to make popcorn with the lid on. Listen together. When do the pops come fastest, and how many kernels never pop?", "Nhờ người lớn rang bỏng ngô và đậy nắp. Cùng lắng nghe. Lúc nào tiếng nổ dồn dập nhất? Bao nhiêu hạt không nổ?"),
+  togetherGrownUp: t("Make popcorn with the lid on and listen. When do the pops come fastest, and how many kernels never pop? Children: leave the stove to a grown-up.", "Rang bỏng ngô, đậy nắp và lắng nghe. Lúc nào tiếng nổ dồn dập nhất? Bao nhiêu hạt không nổ? Trẻ em hãy để người lớn dùng bếp."),
   sources: [
     { title: "Scientific American: Explore the Pop in Popcorn", url: "https://www.scientificamerican.com/article/explore-the-pop-in-popcorn/" },
     { title: "Physics Today: Popcorn Gymnastics", url: "https://physicstoday.aip.org/backscatter/popcorn-gymnastics" },

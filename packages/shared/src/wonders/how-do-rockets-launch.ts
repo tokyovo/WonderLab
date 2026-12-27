@@ -55,6 +55,7 @@ export const howDoRocketsLaunch = defineWonder({
   ],
   badge: t("Space Engineer", "Kỹ sư vũ trụ"),
   together: t("Ask a grown-up to blow up a balloon, then let it go. Which way does the air go, and which way does the balloon go?", "Nhờ người lớn thổi một quả bóng bay rồi bạn thả ra. Không khí bay về phía nào, còn quả bóng bay về phía nào?"),
+  togetherGrownUp: t("Blow up a balloon, then let it go. Which way does the air go, and which way does the balloon go? Keep balloons away from small children, who can choke on them.", "Thổi một quả bóng bay rồi thả ra. Không khí bay về phía nào, còn quả bóng bay về phía nào? Để bóng bay xa tầm tay trẻ nhỏ vì trẻ có thể bị hóc."),
   sources: [
     { title: "NASA Glenn: Rocket Principles", url: "https://www.grc.nasa.gov/www/k-12/rocket/TRCRocket/rocket_principles.html" },
     { title: "NASA Glenn: Ideal Rocket Equation", url: "https://www.grc.nasa.gov/www/k-12/rocket/rktpow.html" },

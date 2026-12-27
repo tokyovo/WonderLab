@@ -63,6 +63,7 @@ export const howFloatingMarketsWork = defineWonder({
   ],
   badge: t("River Trader", "Thương hồ nhí"),
   together: t("Make a ball and then a bowl from the same lump of clay or foil. Float both in a basin with a grown-up. How many coins can the bowl carry?", "Lấy cùng một miếng đất nặn hoặc giấy bạc, vo thành viên rồi nặn lại thành cái bát. Cùng người lớn thả vào chậu nước. Cái bát chở được mấy đồng xu?"),
+  togetherGrownUp: t("Make a ball and then a bowl from the same lump of clay or foil. Float both in a basin. How many coins can the bowl carry? Keep coins away from small children.", "Lấy cùng một miếng đất nặn hoặc giấy bạc, vo thành viên rồi nặn lại thành cái bát. Thả vào chậu nước. Cái bát chở được mấy đồng xu? Để đồng xu xa tầm tay trẻ nhỏ."),
   sources: [
     { title: "Al Jazeera: Vietnam's floating markets dwindle as economy soars", url: "https://www.aljazeera.com/features/2025/2/28/vietnams-floating-markets-face-uncertain-future-as-life-moves-onshore" },
     { title: "VnExpress: Mekong Delta at risk of losing largest floating market", url: "https://e.vnexpress.net/news/news/mekong-delta-at-risk-of-losing-largest-floating-market-4577978.html" },

@@ -75,6 +75,7 @@ export const auroraLights = defineWonder({
   ],
   badge: t("Aurora Artist", "Họa sĩ cực quang"),
   together: t("Look up photos of auroras with a grown-up. Find green, red and pink. Then draw your own curtain and put each color at its right height.", "Cùng người lớn tìm ảnh cực quang. Hãy tìm màu xanh lục, đỏ và hồng. Rồi vẽ tấm rèm của bạn, đặt mỗi màu đúng độ cao."),
+  togetherGrownUp: t("Look up photos of auroras. Find green, red and pink. Then draw your own curtain and put each color at its right height.", "Tìm ảnh cực quang và chỉ ra màu xanh lục, đỏ và hồng. Rồi vẽ một tấm rèm, đặt mỗi màu đúng độ cao."),
   sources: [
     { title: "NASA: Auroras", url: "https://science.nasa.gov/sun/auroras/" },
     { title: "NOAA Space Weather Prediction Center: Aurora Tutorial", url: "https://www.spaceweather.gov/content/aurora-tutorial" },

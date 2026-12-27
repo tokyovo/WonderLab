@@ -76,6 +76,7 @@ export const whyMarsIsRed = defineWonder({
   ],
   badge: t("Red Planet Painter", "Họa sĩ hành tinh đỏ"),
   together: t("With a grown-up, put one iron nail on a wet cloth and one on a dry cloth. Look again in three days. Which one is turning into Mars?", "Cùng người lớn đặt một chiếc đinh sắt trên khăn ướt và một chiếc trên khăn khô. Ba ngày sau xem lại. Chiếc nào đang hóa thành Sao Hỏa?"),
+  togetherGrownUp: t("Put one iron nail on a wet cloth and one on a dry cloth, out of reach of small children. Look again in three days. Which one is turning into Mars?", "Đặt một chiếc đinh sắt trên khăn ướt và một chiếc trên khăn khô, xa tầm tay trẻ nhỏ. Ba ngày sau xem lại. Chiếc nào đang hóa thành Sao Hỏa?"),
   sources: [
     { title: "NASA Space Place: All About Mars", url: "https://spaceplace.nasa.gov/all-about-mars/en/" },
     { title: "ESA: Have we been wrong about why Mars is red?", url: "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Have_we_been_wrong_about_why_Mars_is_red" },

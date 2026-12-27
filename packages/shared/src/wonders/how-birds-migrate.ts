@@ -67,6 +67,7 @@ export const howBirdsMigrate = defineWonder({
   ],
   badge: t("Flight Planner", "Người lập đường bay"),
   together: t("Go out on a clear night with a grown-up. Pick a bright star above a roof. Look again after an hour. Which way did it move?", "Tối trời quang, cùng người lớn ra ngoài. Chọn một ngôi sao sáng ngay trên mái nhà. Một giờ sau nhìn lại. Nó đã dời về phía nào?"),
+  togetherGrownUp: t("Go out on a clear night and pick a bright star above a roof. Look again after an hour. Which way did it move? Children: only with a grown-up.", "Tối trời quang, ra ngoài và chọn một ngôi sao sáng ngay trên mái nhà. Một giờ sau nhìn lại. Nó đã dời về phía nào? Trẻ em chỉ ra ngoài cùng người lớn."),
   sources: [
     { title: "University of Alaska: The bar-tailed godwit's nonstop to New Zealand", url: "https://www.gi.alaska.edu/alaska-science-forum/bar-tailed-godwits-nonstop-new-zealand" },
     { title: "USGS: Bar-tailed godwits preparing for trans-Pacific flights", url: "https://pubs.usgs.gov/publication/70221492" },

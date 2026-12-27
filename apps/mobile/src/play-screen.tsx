@@ -1,6 +1,6 @@
 // The player: Guess, Play, Discover, Prove, then a reward. player.ts decides
 // what each tap does. This file draws it.
-import { dayNumber, getTopicBySlug, labFor, type PlayQuestion, type Wonder } from "@wonderlab/shared";
+import { dayNumber, getTopicBySlug, labFor, togetherFor, type DepthLevel, type PlayQuestion, type Wonder } from "@wonderlab/shared";
 import { router } from "expo-router";
 import { useCallback, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
 import { Animated, PanResponder, ScrollView, View, useWindowDimensions } from "react-native";
@@ -64,7 +64,7 @@ export function Player({ wonder: original }: { wonder: Wonder }) {
 
   // The hint in the lab, when one is open.
   const [hint, setHint] = useState<string | null>(null);
-  const script = useMemo(() => scriptFor(wonder, attempt, question, locale, hint), [wonder, attempt, question, locale, hint]);
+  const script = useMemo(() => scriptFor(wonder, attempt, question, locale, state.prefs.level, hint), [wonder, attempt, question, locale, state.prefs.level, hint]);
   const narration = useNarration(script.join("|"), locale, script, state.prefs.narrationRate);
   const onMission = useCallback((index: Choice) => move({ type: "mission", index }), []);
   const toLab = () => move({ type: "lab" });
@@ -124,7 +124,7 @@ export function Player({ wonder: original }: { wonder: Wonder }) {
 }
 
 // What "Read to me" says on each step.
-function scriptFor(wonder: Wonder, attempt: Attempt, question: PlayQuestion, locale: "en" | "vi", hint: string | null): readonly string[] {
+function scriptFor(wonder: Wonder, attempt: Attempt, question: PlayQuestion, locale: "en" | "vi", level: DepthLevel, hint: string | null): readonly string[] {
   switch (attempt.step) {
     case "guess":
       return [wonder.guess.question[locale], ...wonder.guess.choices.map((choice) => choice[locale])];
@@ -143,7 +143,7 @@ function scriptFor(wonder: Wonder, attempt: Attempt, question: PlayQuestion, loc
       return [...(missed === null ? [] : [UI[locale].answerThink]), question.question[locale], ...left];
     }
     case "reward":
-      return [starsFor(attempt.missions) ? wonder.badge[locale] : UI[locale].rewardNoneBody, wonder.together[locale]];
+      return [starsFor(attempt.missions) ? wonder.badge[locale] : UI[locale].rewardNoneBody, togetherFor(wonder, level)[locale]];
     default: {
       const exhaustive: never = attempt;
       return exhaustive;
@@ -407,15 +407,6 @@ function Reward({
       {stars === 1 || stars === 2 ? (
         <Button testID="reward-lab" icon="star" label={t.rewardMore} onPress={onLab} style={{ alignSelf: "center" }} />
       ) : null}
-      <View testID="reward-together" style={{ flexDirection: "row", gap: SPACE.md, paddingTop: SPACE.lg, borderTopWidth: 1, borderColor: theme.highContrast ? theme.palette.ink : `${world.deep}40` }}>
-        <Emoji size={24}>🤝</Emoji>
-        <View style={{ flex: 1, gap: SPACE.xs }}>
-          <Txt size="small" bold tone="muted" role="header">
-            {t.together}
-          </Txt>
-          <Txt size="large">{wonder.together[locale]}</Txt>
-        </View>
-      </View>
       <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "center", columnGap: SPACE.lg }}>
         {stars === 3 ? <Button testID="reward-lab" variant="quiet" icon="again" label={t.playAgain} onPress={onLab} /> : null}
         <Button
@@ -427,6 +418,15 @@ function Reward({
           onPress={() => openArticle(wonder.slug)}
         />
         <Button testID="reward-home" variant="quiet" icon="home" role="link" label={t.goHome} onPress={goHome} />
+      </View>
+      <View testID="reward-together" style={{ flexDirection: "row", gap: SPACE.md, paddingTop: SPACE.lg, borderTopWidth: 1, borderColor: theme.highContrast ? theme.palette.ink : `${world.deep}40` }}>
+        <Emoji size={24}>🤝</Emoji>
+        <View style={{ flex: 1, gap: SPACE.xs }}>
+          <Txt size="small" bold tone="muted" role="header">
+            {t.together}
+          </Txt>
+          <Txt size="large">{togetherFor(wonder, state.prefs.level)[locale]}</Txt>
+        </View>
       </View>
     </View>
   );

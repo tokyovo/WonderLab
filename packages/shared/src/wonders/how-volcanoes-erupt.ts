@@ -68,6 +68,7 @@ export const howVolcanoesErupt = defineWonder({
   ],
   badge: t("Volcano Tamer", "Người hiểu núi lửa"),
   together: t("Put water in one cup and honey in another. With a grown-up, blow gently through a straw into each. Where do bubbles escape more easily? Use a fresh straw each, and don't sip.", "Rót nước vào một cốc, mật ong vào cốc kia. Cùng người lớn thổi nhẹ ống hút vào từng cốc. Ở đâu bọt thoát ra dễ hơn? Mỗi người một ống hút riêng và chỉ thổi, đừng hút nhé."),
+  togetherGrownUp: t("Put water in one cup and honey in another. Blow gently through a straw into each. Where do bubbles escape more easily? Use a fresh straw each, and don't sip.", "Rót nước vào một cốc, mật ong vào cốc kia. Thổi nhẹ ống hút vào từng cốc. Ở đâu bọt thoát ra dễ hơn? Mỗi người một ống hút riêng và chỉ thổi, đừng hút nhé."),
   sources: [
     { title: "USGS: The Nature of Volcanoes", url: "https://pubs.usgs.gov/gip/volc/nature.html" },
     { title: "USGS: Types of Volcanic Eruptions", url: "https://pubs.usgs.gov/gip/volc/eruptions.html" },

@@ -67,6 +67,7 @@ export const howRainbowsForm = defineWonder({
   ],
   badge: t("Rainbow Tuner", "Nghệ nhân cầu vồng"),
   together: t("On a sunny morning or late afternoon, stand with your backs to the Sun while a grown-up sprays a fine mist from a hose. Never look at the Sun. Who sees the colors first?", "Vào sáng sớm hoặc chiều muộn có nắng, cùng đứng quay lưng về phía Mặt Trời trong khi người lớn phun sương bằng vòi nước. Đừng nhìn vào Mặt Trời nhé. Ai thấy màu trước?"),
+  togetherGrownUp: t("On a sunny morning or late afternoon, stand with your backs to the Sun and spray a fine mist from a hose. Never look at the Sun. Who sees the colors first?", "Vào sáng sớm hoặc chiều muộn có nắng, cùng đứng quay lưng về phía Mặt Trời và phun sương bằng vòi nước. Đừng nhìn vào Mặt Trời nhé. Ai thấy màu trước?"),
   sources: [
     { title: "Met Office: Rainbows", url: "https://www.metoffice.gov.uk/weather/learn-about/weather/optical-effects/rainbows" },
     { title: "National Geographic Education: Rainbow", url: "https://education.nationalgeographic.org/resource/rainbow/" },

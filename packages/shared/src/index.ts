@@ -110,6 +110,7 @@ export {
   WONDER_COLORS,
   defineWonder,
   t,
+  togetherFor,
   wonderIssues,
   type PlayQuestion,
   type Source,

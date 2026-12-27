@@ -169,15 +169,13 @@ tags:
       id: "reward"
     timeout: 20000
 - assertVisible: "Space Engineer"
+# The ways on are there without scrolling.
+- assertVisible:
+    id: "reward-home"
 - takeScreenshot: "07-reward"
 - scrollUntilVisible:
     element:
       id: "reward-together"
-    direction: DOWN
-    timeout: 20000
-- scrollUntilVisible:
-    element:
-      id: "reward-home"
     direction: DOWN
     timeout: 20000
 - tapOn:

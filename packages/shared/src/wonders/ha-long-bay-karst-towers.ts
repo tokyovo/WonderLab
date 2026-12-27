@@ -67,6 +67,7 @@ export const haLongBayKarstTowers = defineWonder({
   ],
   badge: t("Island Maker", "Người tạo đảo"),
   together: t("Shape hills from play dough in a tray. Slowly pour in water with a grown-up. When does a hill become an island?", "Nặn vài ngọn núi bằng đất nặn trong khay. Cùng người lớn từ từ rót nước vào. Lúc nào thì núi thành đảo?"),
+  togetherGrownUp: t("Shape hills from play dough in a tray, then slowly pour in water. When does a hill become an island?", "Nặn vài ngọn núi bằng đất nặn trong khay, rồi từ từ rót nước vào. Lúc nào thì núi thành đảo?"),
   sources: [
     { title: "IUCN evaluation of Ha Long Bay for UNESCO", url: "https://whc.unesco.org/archive/advisory_body_evaluation/672bis.pdf" },
     { title: "Hạ Long Bay: geological and geomorphological value", url: "https://halongbay.com.vn/en/p/358-gia-tri-dia-chat-dia-mao-cua-vinh-ha-long" },

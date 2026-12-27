@@ -69,6 +69,7 @@ export const whyTheTitanicSank = defineWonder({
   ],
   badge: t("Ship Safety Engineer", "Kỹ sư an toàn tàu"),
   together: t("With a grown-up, float a plastic ice cube tray in a sink. Fill one corner cup, then the next. How does it tip?", "Cùng người lớn thả khay nhựa làm đá vào chậu nước. Rót đầy một ô ở góc, rồi ô kế bên. Khay nghiêng thế nào?"),
+  togetherGrownUp: t("Float a plastic ice cube tray in a sink. Fill one corner cup, then the next. How does it tip?", "Thả khay nhựa làm đá vào chậu nước. Rót đầy một ô ở góc, rồi ô kế bên. Khay nghiêng thế nào?"),
   sources: [
     { title: "NOAA: R.M.S. Titanic, History and Significance", url: "https://www.noaa.gov/office-of-general-counsel/gc-international-section/rms-titanic-history-and-significance" },
     { title: "Royal Museums Greenwich: RMS Titanic facts", url: "https://www.rmg.co.uk/stories/topics/rms-titanic-facts" },

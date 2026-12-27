@@ -65,6 +65,7 @@ export const whyBreadRises = defineWonder({
   ],
   badge: t("Dough Whisperer", "Bạn thân của men nở"),
   together: t("With a grown-up, stir a spoon of baker's yeast and a spoon of sugar into half a glass of lukewarm water. Wait 10 minutes. What grows on top?", "Cùng người lớn khuấy một thìa men nở và một thìa đường vào nửa cốc nước hơi âm ấm. Chờ 10 phút. Có gì mọc lên trên mặt nước?"),
+  togetherGrownUp: t("Stir a spoon of baker's yeast and a spoon of sugar into half a glass of lukewarm water. Wait 10 minutes. What grows on top?", "Khuấy một thìa men nở và một thìa đường vào nửa cốc nước hơi âm ấm. Chờ 10 phút. Có gì mọc lên trên mặt nước?"),
   sources: [
     { title: "Washington State University: Why does bread expand in the oven?", url: "https://askdruniverse.wsu.edu/2026/04/30/bread-expand-oven/" },
     { title: "Hamelman, Bread: Requirements of Yeast", url: "https://app.ckbk.com/section/brea32715c02s009ss001/requirements-of-yeast" },

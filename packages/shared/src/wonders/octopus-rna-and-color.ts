@@ -66,6 +66,7 @@ export const octopusRnaAndColor = defineWonder({
   ],
   badge: t("Master of Disguise", "Bậc thầy ngụy trang"),
   together: t("Draw a small dot on a balloon with a felt pen. Ask a grown-up to help you blow it up, then let the air out. What happens to the dot?", "Dùng bút dạ vẽ một chấm nhỏ lên quả bóng bay. Nhờ người lớn giúp thổi bóng lên rồi xả hơi ra. Cái chấm thay đổi thế nào?"),
+  togetherGrownUp: t("Draw a small dot on a balloon with a felt pen. Blow it up, then let the air out. What happens to the dot? Keep balloons away from small children, who can choke on them.", "Dùng bút dạ vẽ một chấm nhỏ lên quả bóng bay. Thổi bóng lên rồi xả hơi ra. Cái chấm thay đổi thế nào? Để bóng bay xa tầm tay trẻ nhỏ vì trẻ có thể bị hóc."),
   sources: [
     { title: "University of Texas Marine Science Institute: Communicating with Color", url: "https://utmsi.utexas.edu/science-and-the-sea/print-article/communicating-with-color/" },
     { title: "Ocean Conservancy: How Do Octopuses Change Color?", url: "https://oceanconservancy.org/blog/2019/10/07/octopuses-change-color/" },

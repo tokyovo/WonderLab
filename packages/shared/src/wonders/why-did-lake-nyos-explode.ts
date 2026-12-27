@@ -68,6 +68,7 @@ export const whyDidLakeNyosExplode = defineWonder({
   ],
   badge: t("Lake Guardian", "Người canh giữ hồ"),
   together: t("Look at a closed bottle of fizzy water. Ask a grown-up to open it slowly over the sink. When do the bubbles start?", "Quan sát một chai nước có ga còn đóng nắp. Nhờ người lớn mở thật chậm trên bồn rửa. Bọt bắt đầu xuất hiện lúc nào?"),
+  togetherGrownUp: t("Look at a closed bottle of fizzy water, then open it slowly over the sink. When do the bubbles start?", "Quan sát một chai nước có ga còn đóng nắp, rồi mở thật chậm trên bồn rửa. Bọt bắt đầu xuất hiện lúc nào?"),
   sources: [
     { title: "Frontiers in Earth Science: lakes Monoun and Nyos and their degassing pipes", url: "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.766791/full" },
     { title: "University of Bristol: The Causes of Lake Overturn", url: "https://www.chm.bris.ac.uk/~paulmay/webprojects2002/whitehouse/cont.htm" },

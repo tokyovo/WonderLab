@@ -69,6 +69,7 @@ export const howYourEyesSee = defineWonder({
   ],
   badge: t("Keeper of the Light", "Người gác ánh sáng"),
   together: t("Sit face to face in a dim room for a minute. Then a grown-up turns on the room light. Watch each other's pupils. Never look at the Sun or shine a light into anyone's eyes.", "Ngồi đối diện nhau trong phòng hơi tối một phút. Rồi người lớn bật đèn phòng lên. Quan sát đồng tử của nhau. Đừng bao giờ nhìn thẳng Mặt Trời hay chiếu đèn vào mắt ai."),
+  togetherGrownUp: t("Sit face to face in a dim room for a minute. Then turn on the room light and watch each other's pupils. Never look at the Sun or shine a light into anyone's eyes.", "Ngồi đối diện nhau trong phòng hơi tối một phút. Rồi bật đèn phòng lên và quan sát đồng tử của nhau. Đừng bao giờ nhìn thẳng Mặt Trời hay chiếu đèn vào mắt ai."),
   sources: [
     { title: "National Eye Institute (NIH): How the Eyes Work", url: "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work" },
     { title: "University of Southern Queensland: Do we see upside down?", url: "https://www.unisq.edu.au/news/2025/05/the-conversation-curious-kids" },

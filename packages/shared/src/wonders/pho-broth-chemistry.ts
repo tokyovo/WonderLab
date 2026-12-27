@@ -62,6 +62,7 @@ export const phoBrothChemistry = defineWonder({
   ],
   badge: t("Broth Scientist", "Nhà khoa học nồi phở"),
   together: t("Ask a grown-up to chill a bowl of rich, long-cooked bone broth overnight. Tip it gently in the morning. Does it wobble? A grown-up can warm it back into soup.", "Nhờ người lớn để một bát nước hầm xương thật đậm trong tủ lạnh qua đêm. Sáng ra, nghiêng nhẹ cái bát. Nó có rung rinh không? Người lớn có thể hâm nóng cho nó lỏng lại."),
+  togetherGrownUp: t("Chill a bowl of rich, long-cooked bone broth overnight. Tip it gently in the morning. Does it wobble? Warm it and it turns back into soup. Children: leave the stove to a grown-up.", "Để một bát nước hầm xương thật đậm trong tủ lạnh qua đêm. Sáng ra, nghiêng nhẹ cái bát. Nó có rung rinh không? Hâm nóng thì nó lỏng lại. Trẻ em hãy để người lớn dùng bếp."),
   sources: [
     { title: "America's Test Kitchen: Three Routes to Clear Broth", url: "https://www.americastestkitchen.com/how-tos/13814-three-routes-to-clear-broth" },
     { title: "Kvalifood: Gelatin Gels", url: "https://kvalifood.com/wiki/gelatin-gels/" },

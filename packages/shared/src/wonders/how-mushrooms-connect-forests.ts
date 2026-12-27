@@ -67,6 +67,7 @@ export const howMushroomsConnectForests = defineWonder({
   ],
   badge: t("Forest Trader", "Nhà buôn rừng xanh"),
   together: t("In a park with a grown-up, use a stick to gently lift a damp old leaf or a rotting twig. Can you see fine white threads? Look but don't taste, put it back, and wash your hands.", "Cùng người lớn ra công viên, lấy que nhẹ nhàng lật một chiếc lá mục ẩm hay cành cây mục. Bạn có thấy sợi trắng li ti không? Chỉ nhìn, đừng nếm, đặt lại chỗ cũ rồi rửa tay nhé."),
+  togetherGrownUp: t("In a park, use a stick to gently lift a damp old leaf or a rotting twig. Can you see fine white threads? Look but don't taste, put it back, and wash your hands. Children: only with a grown-up.", "Ra công viên, lấy que nhẹ nhàng lật một chiếc lá mục ẩm hay cành cây mục. Bạn có thấy sợi trắng li ti không? Chỉ nhìn, đừng nếm, đặt lại chỗ cũ rồi rửa tay nhé. Trẻ em chỉ làm cùng người lớn."),
   sources: [
     { title: "University of Alberta: Do trees really 'talk' through fungal networks?", url: "https://www.ualberta.ca/en/folio/2023/02/do-trees-really-talk-to-each-other-through-underground-fungal-networks.html" },
     { title: "Nature Ecology & Evolution: Positive citation bias and common mycorrhizal networks", url: "https://www.nature.com/articles/s41559-023-01986-1" },

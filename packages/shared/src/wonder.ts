@@ -1,4 +1,4 @@
-import type { Localized, TopicSlug } from "./domain.ts";
+import type { DepthLevel, Localized, TopicSlug } from "./domain.ts";
 import { parseTopicSlug } from "./domain.ts";
 import { labIssues, type Lab, type Text, type Triple } from "./labs/index.ts";
 
@@ -29,6 +29,9 @@ export type Wonder = {
   readonly badge: Text;
   // Something a child and a grown-up can do away from the screen.
   readonly together: Text;
+  // The same for a reader at a grown-up level, where the one above sends the reader
+  // to a grown-up. A child can choose that level too, so it still warns of dangers.
+  readonly togetherGrownUp?: Text;
   // Where the facts here and in the article were checked.
   readonly sources: readonly [Source, Source, ...Source[]];
 };
@@ -39,6 +42,11 @@ export const t = (en: string, vi: string): Text => ({ en, vi });
 // every setting of every lab would slow its start.
 export function defineWonder(input: Omit<Wonder, "slug"> & { readonly slug: string }): Wonder {
   return { ...input, slug: parseTopicSlug(input.slug) };
+}
+
+export function togetherFor(wonder: Wonder, level: DepthLevel): Text {
+  const grownUp = level === "adult" || level === "deep_dive";
+  return (grownUp && wonder.togetherGrownUp) || wonder.together;
 }
 
 const LIMITS = { title: 32, hook: 90, story: 260, choice: 80 } as const;

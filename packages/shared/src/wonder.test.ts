@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { getTopicBySlug } from "./catalog.ts";
 import { ENGINES, labIssues, launchEngine, type Engine, type Lab } from "./labs/index.ts";
 import { answerReview, dueReviews, parseReviews, startReview } from "./review.ts";
-import { t, wonderIssues } from "./wonder.ts";
+import { t, togetherFor, wonderIssues } from "./wonder.ts";
 import { WONDERS } from "./wonders/index.ts";
 
 const mission = <G>(goal: G) => ({ text: t("a", "b"), goal });
@@ -11,6 +11,22 @@ describe("every wonder", () => {
   it.each(WONDERS.map((wonder) => [wonder.slug, wonder] as const))("%s can be played and won", (_, wonder) => {
     expect(wonderIssues(wonder)).toEqual([]);
     expect(getTopicBySlug(wonder.slug)).toBeDefined();
+  });
+});
+
+describe("what to try together", () => {
+  // The line for children at the end may still name a grown-up.
+  const asks = /(with|ask) a grown-up|(cùng|nhờ) người lớn/i;
+  const withoutChildrenLine = (text: string) => text.replace(/(Children:|Trẻ em )[^.]*\.$/, "");
+
+  it.each(WONDERS.map((wonder) => [wonder.slug, wonder] as const))("%s never sends a grown-up to a grown-up", (_, wonder) => {
+    for (const level of ["adult", "deep_dive"] as const)
+      for (const text of Object.values(togetherFor(wonder, level))) expect(withoutChildrenLine(text)).not.toMatch(asks);
+  });
+
+  it("keeps the grown-up in for children", () => {
+    const rocket = WONDERS.find((wonder) => wonder.slug === "how-do-rockets-launch")!;
+    for (const level of ["kids", "explorer"] as const) expect(togetherFor(rocket, level).en).toMatch(asks);
   });
 });
 
