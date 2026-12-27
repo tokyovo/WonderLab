@@ -13,3 +13,7 @@ Nunito, version 3.602, https://github.com/googlefonts/nunito
 - Kept only the Latin and Vietnamese letters, and removed the hinting.
 - Baloo 2: made the space and the no-break space 30 percent wider, from 200 to
   260 units, so that short Vietnamese words do not run together.
+
+2026-12-28
+- Merged the overlapping pieces of each letter into one outline, because phones
+  drew a seam where two pieces meet. Shapes, widths and spacing are the same.

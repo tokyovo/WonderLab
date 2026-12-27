@@ -1,6 +1,6 @@
 """Cuts the app's four static fonts from the two variable ones on Google Fonts.
 
-    pip install fonttools
+    pip install fonttools skia-pathops
     python cut-fonts.py FOLDER_WITH_baloo.ttf_AND_nunito.ttf ../assets/fonts
 
 One file per weight, Latin and Vietnamese only, with a wider space in Baloo 2.
@@ -9,7 +9,7 @@ in thousandths of the text size, at which no accent leaves the line.
 """
 import sys
 from fontTools.ttLib import TTFont
-from fontTools.varLib.instancer import instantiateVariableFont
+from fontTools.varLib.instancer import OverlapMode, instantiateVariableFont
 from fontTools.subset import Subsetter, Options
 SOURCE, OUT = sys.argv[1:]
 RANGES = [
@@ -29,7 +29,8 @@ CUTS = [
 WIDER_SPACE = {"baloo": 1.3}
 
 for source, weight, family, style in CUTS:
-    font = instantiateVariableFont(TTFont(f"{SOURCE}/{source}.ttf", recalcTimestamp=False), {"wght": weight})
+    # Letters come as pieces that overlap, and phones draw a seam where two meet.
+    font = instantiateVariableFont(TTFont(f"{SOURCE}/{source}.ttf", recalcTimestamp=False), {"wght": weight}, overlap=OverlapMode.REMOVE)
     options = Options()
     options.hinting = False
     options.layout_features = ["kern", "mark", "mkmk", "ccmp", "locl", "liga"]
