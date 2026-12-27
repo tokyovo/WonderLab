@@ -5,6 +5,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
 import { UI, fill } from "../../copy.ts";
 import { GRID_GAP } from "../../grid.ts";
+import { Ideas } from "../../ideas.tsx";
 import type { ReadyPath } from "../../paths.ts";
 import { starsOf } from "../../progress.ts";
 import { RADIUS, SPACE } from "../../theme.ts";
@@ -24,6 +25,7 @@ export default function PathScreen() {
     return (
       <Screen testID="screen-path-not-found" edges={["bottom"]}>
         <Txt>{UI[locale].notFound}</Txt>
+        <Ideas />
       </Screen>
     );
   }
@@ -60,11 +62,11 @@ function PathHeader({ path }: { path: ReadyPath }) {
         <Emoji size={48}>{path.icon}</Emoji>
       </View>
       <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: theme.size(180), gap: SPACE.xs }}>
-        <Heading size={30}>{path.name[locale]}</Heading>
+        <Heading size="display">{path.name[locale]}</Heading>
         <View style={{ height: 10, borderRadius: RADIUS.pill, overflow: "hidden", backgroundColor: palette.well, borderWidth: highContrast ? 1 : 0, borderColor: palette.ink }}>
           <View style={{ height: 10, width: `${(found / path.wonders.length) * 100}%`, backgroundColor: world.deep }} />
         </View>
-        <Txt size={15} tone="muted">
+        <Txt tone="muted">
           {fill(UI[locale].pathProgress, { n: found, total: path.wonders.length })}
         </Txt>
       </View>

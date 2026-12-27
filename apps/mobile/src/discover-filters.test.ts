@@ -1,5 +1,6 @@
 import { TOPICS, summarizeTopic, type Locale, type TopicSummary } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
+import { UI } from "./copy.ts";
 import {
   applyDiscoverFilters,
   countResults,
@@ -217,4 +218,11 @@ describe("surprisePool", () => {
   it("offers a locked topic only when nothing is open", () => {
     expect(surprisePool(["plus-a"], ["plus-a", "plus-b"], isOpen)).toEqual(["plus-a", "plus-b"]);
   });
+});
+
+// The search box names a few words to try before anything is typed.
+it.each(["en", "vi"] as const)("finds something for each word the box suggests in %s", (locale) => {
+  const words = UI[locale].searchIdeas.replace(/^.*: |…$/g, "").split(", ");
+  expect(words).toHaveLength(3);
+  for (const query of words) expect(search(query, { locale }, locale === "en" ? EN : VI).length, query).toBeGreaterThan(0);
 });

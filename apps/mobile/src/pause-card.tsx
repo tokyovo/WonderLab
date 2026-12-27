@@ -24,7 +24,7 @@ export function PauseCard({ pause, wonder, locales }: { pause: ArticlePause; won
   const inAll = (text: Text, between: string) => locales.map((each) => text[each]).join(between);
   return (
     <Card testID="reader-pause" style={theme.highContrast ? null : { backgroundColor: world.soft, borderColor: world.soft }}>
-      <Heading size={20}>{t.pauseTitle}</Heading>
+      <Heading>{t.pauseTitle}</Heading>
       {picture === null ? null : (
         <View
           testID="reader-pause-picture"
@@ -66,7 +66,7 @@ export function PauseCard({ pause, wonder, locales }: { pause: ArticlePause; won
       </View>
       {told ? (
         <View testID="reader-pause-why" accessibilityLiveRegion="polite" style={{ gap: SPACE.xs }}>
-          <Title size={18} tone={right ? "ok" : "ink"}>
+          <Title tone={right ? "ok" : "ink"}>
             {right ? t.answerRight : t.answerWrong}
           </Title>
           <InEach locales={locales} text={question.why} />

@@ -2,7 +2,7 @@ import { WONDERS } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
 import { isSumRight, makeSum } from "./grown-up.ts";
 import { NO_TRIES, pickAnswer } from "./player.ts";
-import { QUIZ_START, advanceQuiz, firstAnswer, quizRound, rememberRound, type QuizMove } from "./rounds.ts";
+import { QUIZ_START, advanceQuiz, firstAnswer, missedWonders, quizRound, quizScore, rememberRound, type QuizMove } from "./rounds.ts";
 import { getWonder } from "./wonders.ts";
 
 const finished = WONDERS.slice(0, 3).map((wonder) => ({ slug: wonder.slug, guess: 0, missions: [true, false, false] }) as const);
@@ -56,10 +56,16 @@ describe("family quiz", () => {
       { type: "pick", choice: wrong },
       { type: "next" },
     ];
-    expect(moves.reduce((turn, move) => advanceQuiz(turn, move, round), QUIZ_START)).toEqual({
-      phase: "done",
-      score: { child: 1, grownUp: 0 },
-    });
+    const end = moves.reduce((turn, move) => advanceQuiz(turn, move, round), QUIZ_START);
+    expect(end).toEqual({ phase: "done", right: [true, false] });
+    expect([quizScore(end.right, "child"), quizScore(end.right, "grownUp")]).toEqual([1, 0]);
+    expect(missedWonders(end.right, round)).toEqual([round[1]?.wonder]);
+  });
+
+  it("names a missed wonder once", () => {
+    const round = quizRound(finished.slice(0, 1), getWonder, () => 0.9);
+    expect(missedWonders([false, false], round)).toHaveLength(1);
+    expect(missedWonders([true, true], round)).toEqual([]);
   });
 });
 

@@ -11,7 +11,7 @@ export function NewsCard() {
   const { title, lines } = news[locale];
   return (
     <Card testID="news">
-      <Txt size={15} bold tone="accent">
+      <Txt bold tone="accent">
         {t.news}
       </Txt>
       <Heading>{title}</Heading>

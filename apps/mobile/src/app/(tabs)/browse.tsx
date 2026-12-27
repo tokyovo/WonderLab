@@ -13,6 +13,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore
 import { BackHandler, FlatList, Platform, Pressable, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
+import { Buddy } from "../../buddy.tsx";
 import { UI, discoveryCount, fill, wonderCount } from "../../copy.ts";
 import {
   applyDiscoverFilters,
@@ -31,6 +32,7 @@ import { DiscoveryShelf, shelfKey } from "../../discovery-shelf.tsx";
 import { focusOn } from "../../focus.ts";
 import { GRID_GAP } from "../../grid.ts";
 import { Icon } from "../../icon.tsx";
+import { Ideas } from "../../ideas.tsx";
 import { createAwaited, createOnScreen, type Awaited, type OnScreen } from "../../on-screen.ts";
 import { Pager, SectionTabs, ShowMore, WordTabs } from "../../page-parts.tsx";
 import { pageOf, rowsOf, upTo } from "../../pages.ts";
@@ -38,8 +40,8 @@ import { PictureCard, PictureGrid } from "../../picture.tsx";
 import { starsWon } from "../../progress.ts";
 import { shelvesFor, type Shelf } from "../../shelves.ts";
 import { fullPassport } from "../../state.ts";
-import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Button, Card, Cover, Emoji, Heading, Mark, Stars, Title, Txt, styles } from "../../ui.tsx";
+import { MIN_TOUCH, RADIUS, SPACE, TEXT } from "../../theme.ts";
+import { Button, Card, Cover, Heading, Mark, Stars, Title, Txt, styles } from "../../ui.tsx";
 import { refreshDiscoveries, useDiscoveryLibrary } from "../../use-discoveries.ts";
 import { useGrid } from "../../use-grid.ts";
 import { useOpened } from "../../use-opened.ts";
@@ -238,7 +240,7 @@ export default function BrowseScreen() {
         ListHeaderComponent={
           <View style={{ gap: SPACE.md }} onLayout={(event) => (headerHeight.current = event.nativeEvent.layout.height)}>
             <View testID="browse-header">
-              <Heading size={32}>{t.browse}</Heading>
+              <Heading size="display">{t.browse}</Heading>
             </View>
             <SectionTabs
               value={section}
@@ -253,7 +255,7 @@ export default function BrowseScreen() {
               <>
                 {/* No gaps: the rows under the search box are 48 high for fingers, which is space enough. */}
                 <View>
-                  <SearchBox label={section === "play" ? t.search : t.discoverySearch} value={query} onChange={(next) => look({ query: next })} />
+                  <SearchBox label={section === "play" ? t.search : t.discoverySearch} ideas={section === "play" ? t.searchIdeas : null} value={query} onChange={(next) => look({ query: next })} />
                   <Categories value={category} counts={counts} spoken={count} onChange={(next) => look({ category: next })} />
                   <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: SPACE.sm }}>
                     <View testID="discover-result-count" accessibilityLiveRegion="polite" style={{ flexShrink: 1 }}>
@@ -274,7 +276,7 @@ export default function BrowseScreen() {
                 </View>
                 {today ? (
                   <View testID="discovery-today" style={{ gap: SPACE.sm }}>
-                    <Heading size={22}>{t.discoveryToday}</Heading>
+                    <Heading>{t.discoveryToday}</Heading>
                     <DiscoveryCard testID="discovery-today-card" card={today} saved={saved.has(today.slug)} onScreen />
                   </View>
                 ) : null}
@@ -291,15 +293,45 @@ export default function BrowseScreen() {
         }
         ListEmptyComponent={
           opened && !empty && total === 0 ? (
-            <Card testID="topic-list-empty" style={{ alignItems: "center" }}>
-              <Emoji size={48}>🦉</Emoji>
-              <Title style={{ textAlign: "center" }}>{section === "play" ? t.noMatch : t.discoveryNoMatch}</Title>
-              <Button testID="discover-clear-filters" icon="close" label={t.clearFilters} onPress={() => look(EVERYTHING)} />
-            </Card>
+            <NothingFound
+              text={section === "play" ? t.noMatch : t.discoveryNoMatch}
+              elsewhere={category === "all" ? 0 : (section === "play" ? applyDiscoverFilters(all, { query, category: "all", locale }) : filterDiscoveries(cards, { query, category: "all" })).length}
+              onElsewhere={() => look({ category: "all" })}
+              other={section === "play" ? t.searchDiscoveries : t.searchPlay}
+              onOther={() => {
+                const other = section === "play" ? "discoveries" : "play";
+                setLooking({ ...looking, [other]: { ...EVERYTHING, query } });
+                setSection(other);
+              }}
+              onClear={() => look(EVERYTHING)}
+            />
           ) : undefined
         }
       />
     </SafeAreaView>
+  );
+}
+
+// Says what to try, and gives something to tap. The other list comes with the
+// same words, because Discoveries has far more topics than Play.
+function NothingFound({ text, elsewhere, onElsewhere, other, onOther, onClear }: { text: string; elsewhere: number; onElsewhere: () => void; other: string; onOther: () => void; onClear: () => void }) {
+  const t = UI[useApp().locale];
+  return (
+    <View style={{ gap: SPACE.xl }}>
+      <Card testID="topic-list-empty">
+        <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}>
+          <Buddy size={56} mood="think" />
+          <View style={{ flex: 1 }}>
+            <Title>{text}</Title>
+            <Txt tone="muted">{t.searchTip}</Txt>
+          </View>
+        </View>
+        {elsewhere > 0 ? <Button testID="discover-all-categories" icon="search" label={fill(t.searchAll, { n: elsewhere })} onPress={onElsewhere} /> : null}
+        <Button testID="discover-other-list" icon="search" label={other} onPress={onOther} />
+        <Button testID="discover-clear-filters" variant="quiet" icon="close" label={t.clearFilters} onPress={onClear} />
+      </Card>
+      <Ideas />
+    </View>
   );
 }
 
@@ -352,7 +384,7 @@ function openTopic(slug: string) {
   else openArticle(slug);
 }
 
-function SearchBox({ label, value, onChange }: { label: string; value: string; onChange: (value: string) => void }) {
+function SearchBox({ label, ideas, value, onChange }: { label: string; ideas: string | null; value: string; onChange: (value: string) => void }) {
   const { locale, theme } = useApp();
   const { palette } = theme;
   const t = UI[locale];
@@ -366,7 +398,8 @@ function SearchBox({ label, value, onChange }: { label: string; value: string; o
         testID="discover-search-input"
         value={value}
         onChangeText={onChange}
-        placeholder={label}
+        // A few words to try, when they fit.
+        placeholder={ideas && theme.size(10) === 10 ? ideas : label}
         placeholderTextColor={palette.muted}
         accessibilityLabel={label}
         returnKeyType="search"
@@ -380,7 +413,7 @@ function SearchBox({ label, value, onChange }: { label: string; value: string; o
           paddingLeft: SPACE.sm,
           paddingRight: value ? 0 : SPACE.lg,
           ...theme.face("text"),
-          fontSize: theme.size(16),
+          fontSize: theme.size(TEXT.body),
         }}
       />
       {value ? (

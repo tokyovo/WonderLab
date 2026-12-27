@@ -170,7 +170,25 @@ export function createTheme(options: { highContrast: boolean; fontScale: FontSca
   };
 }
 
-export const SPACE = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24 } as const;
+// The five sizes of words, before the reader's own scale. `small` labels and
+// counts, `body` explains, `large` is what a child reads in play and the name of
+// a thing, `title` names a part of a screen, and `display` the screen itself.
+export const TEXT = { small: 14, body: 16, large: 19, title: 22, display: 32 } as const;
+export type TextSize = keyof typeof TEXT;
+
+// A size made smaller to fit its place, which only the two functions that
+// measure a place can give: headingFor and atMost.
+export type Fitted = number & { readonly __fitted: true };
+
+// The two largest sizes need less help from A++ than reading text does. Past
+// these, a name takes four lines and a button two.
+export const LARGEST = { display: 40, button: 35 } as const;
+
+// A named size that stops growing at `points` on the screen.
+export const atMost = (theme: Theme, size: TextSize, points: number) => Math.min(TEXT[size], (points * TEXT[size]) / theme.size(TEXT[size])) as Fitted;
+
+// Steps of 4. Things that belong together are sm or md apart, and groups xl.
+export const SPACE = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 } as const;
 export const RADIUS = { sm: 14, md: 20, pill: 999 } as const;
 export const MIN_TOUCH = 48;
 // Wider than this, lines get too long to read, so the page stays in the middle.

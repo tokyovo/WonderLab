@@ -7,6 +7,7 @@ import { useApp } from "../../app-provider.tsx";
 import { ReadingTools } from "../../controls.tsx";
 import { UI, fill } from "../../copy.ts";
 import { DiscoveryCard, Unreachable } from "../../discovery-parts.tsx";
+import { Ideas } from "../../ideas.tsx";
 import { useNarration } from "../../listen-bar.tsx";
 import { speakingIndex } from "../../narration.ts";
 import { NO_TRIES, pickAnswer, type Choice } from "../../player.ts";
@@ -30,6 +31,7 @@ function NotFound() {
   return (
     <PlainScreen testID="screen-discovery-not-found">
       <Txt>{UI[locale].discoveryNotFound}</Txt>
+      <Ideas />
     </PlainScreen>
   );
 }
@@ -101,7 +103,7 @@ function Page({ discovery, picture }: { discovery: Discovery; picture: string | 
       {/* Both stay mounted once seen, so an answer given on one is still there after a look at the other. */}
       <View style={{ gap: SPACE.lg, display: section === "read" ? "flex" : "none" }}>
         <Card testID="discovery-guess">
-          <Txt size={14} bold tone="accent">
+          <Txt size="small" bold tone="accent">
             {t.pickFirst}
           </Txt>
           <Question testID="guess" question={discovery.guess} answer={guess} onPick={setGuess} reveal world={world} />
@@ -160,7 +162,7 @@ function Quiz({ questions, world }: { questions: Discovery["quiz"]; world: World
   return (
     <Card testID="discovery-quiz">
       <Heading>{t.quiz}</Heading>
-      <Txt size={13} bold tone="muted">
+      <Txt size="small" bold tone="muted">
         {fill(t.questionOf, { n: second ? 2 : 1, total: questions.length })}
       </Txt>
       <Question
@@ -194,7 +196,7 @@ function Related({ discovery }: { discovery: Discovery }) {
   if (cards.length === 0) return null;
   return (
     <View testID="discovery-related" style={{ gap: SPACE.sm }}>
-      <Heading size={22}>{UI[locale].keepExploring}</Heading>
+      <Heading>{UI[locale].keepExploring}</Heading>
       {cards}
     </View>
   );

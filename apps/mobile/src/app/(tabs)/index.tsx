@@ -1,9 +1,11 @@
 import { getTopicBySlug, topicAccess } from "@wonderlab/shared";
-import { router } from "expo-router";
-import type { ReactNode } from "react";
+import { router, useFocusEffect } from "expo-router";
+import { useCallback, useState, type ReactNode } from "react";
 import { Pressable, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
+import { Says } from "../../buddy.tsx";
 import { ANIMAL_COPY, UI, fill, type UiKey } from "../../copy.ts";
+import { Icon } from "../../icon.tsx";
 import { NewsCard } from "../../news-card.tsx";
 import type { NextStep } from "../../next-step.ts";
 import { Paged } from "../../page-parts.tsx";
@@ -12,7 +14,7 @@ import { PictureCard, PictureGrid, PictureScreen } from "../../picture.tsx";
 import { hasStarted, starsOf, starsWon } from "../../progress.ts";
 import { rememberRound } from "../../rounds.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Art, Avatar, BigButton, Button, Card, Cover, Emoji, Heading, RoundButton, Stars, Title, Txt } from "../../ui.tsx";
+import { Art, BigButton, Button, Card, Cover, Emoji, Heading, RoundButton, Stars, Title, Txt } from "../../ui.tsx";
 import { useGrid } from "../../use-grid.ts";
 import { useNextStep } from "../../use-next-step.ts";
 import { useOpened } from "../../use-opened.ts";
@@ -23,7 +25,7 @@ import { READY_PATHS, getWonder } from "../../wonders.ts";
 const PATHS_SHOWN = 6;
 
 export default function HomeScreen() {
-  const { state, locale, day, dailySlug } = useApp();
+  const { state, locale, theme, day, dailySlug } = useApp();
   const t = UI[locale];
   const next = useNextStep();
   const due = rememberRound(state.progress.reviews, day, getWonder).length;
@@ -31,7 +33,7 @@ export default function HomeScreen() {
   const heroSlug = next.kind === "read" ? next.slug : next.wonder.slug;
   const today = dailySlug !== heroSlug ? dailySlug : null;
   return (
-    <PictureScreen testID="screen-home" size="tall" art={<Picture slug={heroSlug} />} controls={<TopBar />}>
+    <PictureScreen testID="screen-home" size={theme.size(10) > 13 ? "slim" : "tall"} art={<Picture slug={heroSlug} />} controls={<TopBar />}>
       <Hero next={next} />
 
       <NewsCard />
@@ -81,16 +83,15 @@ function TopBar() {
             maxWidth: "100%",
             flexDirection: "row",
             alignItems: "center",
-            gap: SPACE.sm,
-            paddingLeft: SPACE.xs,
-            paddingRight: SPACE.lg,
+            gap: SPACE.xs,
+            paddingLeft: SPACE.lg,
+            paddingRight: SPACE.md,
             opacity: pressed ? 0.7 : 1,
           })}
         >
-          <Avatar animal={profile.animal} size={40} />
-          <Title size={18} style={{ flexShrink: 1 }}>
-            {hello}
-          </Title>
+          {/* Without the animal: it sits large on the hill below. */}
+          <Title style={{ flexShrink: 1 }}>{hello}</Title>
+          <Icon name="down" size={20} tone="muted" />
         </Pressable>
       </View>
       <RoundButton testID="lang-switch" label={t.switchLanguage} icon="globe" onPress={() => dispatch({ type: "setReadingMode", mode: other })} />
@@ -109,23 +110,47 @@ function Picture({ slug }: { slug: string }) {
   return svg ? <Art svg={svg} /> : null;
 }
 
-const HERO_LABEL = { continue: "stepContinue", today: "stepToday", new: "stepNew", stars: "stepStars", read: "stepRead" } as const satisfies Record<NextStep["kind"], UiKey>;
+// What the player's animal says about it.
+const HERO_LINE = { continue: "stepContinue", today: "stepToday", new: "stepNew", stars: "stepStars", read: "stepRead" } as const satisfies Record<NextStep["kind"], UiKey>;
+
+// How far the animal sits up over the edge of the hill.
+const OVER_HILL = 44;
+
+// What the animal hopped for last. It outlives the screen, so coming back to
+// Home does not repeat the hop.
+let hoppedFor = "";
+
+// Turns into `news` once Home is in front, unless the animal hopped for it before.
+function useNews(news: string): string {
+  const [beat, setBeat] = useState("");
+  useFocusEffect(
+    useCallback(() => {
+      if (hoppedFor === news) return;
+      hoppedFor = news;
+      setBeat(news);
+    }, [news]),
+  );
+  return beat;
+}
 
 // The one clear thing to do next, under its picture.
 function Hero({ next }: { next: NextStep }) {
-  const { state, locale } = useApp();
+  const { state, profile, locale } = useApp();
   const freeToday = useFreeToday();
   const title = useTitle();
   const t = UI[locale];
+  const { finished, unfinished } = state.progress;
+  const line = next.kind === "new" && finished.length + unfinished.length === 0 ? "stepFirst" : HERO_LINE[next.kind];
+  const beat = useNews(`${profile.id} ${line} ${next.kind === "read" ? next.slug : next.wonder.slug}`);
   return (
-    <View testID={`hero-${next.kind}`} style={{ gap: SPACE.md }}>
+    <View testID={`hero-${next.kind}`} style={{ gap: SPACE.md, marginTop: -OVER_HILL }}>
+      <Says size={72} mood={beat ? "glad" : "calm"} beat={beat} delay={600}>
+        {t[line]}
+      </Says>
       <View>
-        <Txt size={15} bold tone="accent">
-          {t[HERO_LABEL[next.kind]]}
-        </Txt>
-        <Heading size={32}>{next.kind === "read" ? title(next.slug) : next.wonder.title[locale]}</Heading>
+        <Heading size="display">{next.kind === "read" ? title(next.slug) : next.wonder.title[locale]}</Heading>
         {next.kind === "read" ? null : (
-          <Txt size={17} tone="muted">
+          <Txt size="large" tone="muted">
             {next.wonder.hook[locale]}
           </Txt>
         )}
@@ -144,7 +169,7 @@ function Hero({ next }: { next: NextStep }) {
         />
       )}
       {next.kind === "today" && freeToday ? (
-        <Txt size={15} bold style={{ textAlign: "center" }}>
+        <Txt bold style={{ textAlign: "center" }}>
           {t.freeTodayKeep}
         </Txt>
       ) : null}
@@ -176,8 +201,8 @@ function Today({ slug }: { slug: string }) {
   const name = wonder ? wonder.title[locale] : title(slug);
   const note = wonder ? wonder.hook[locale] : t.freeToday;
   return (
-    <View testID="today" style={{ gap: SPACE.sm }}>
-      <Heading size={22}>{t.today}</Heading>
+    <View testID="today" style={{ gap: SPACE.md }}>
+      <Heading>{t.today}</Heading>
       {wonder && freeToday ? <Txt tone="muted">{t.freeTodayKeep}</Txt> : null}
       <PictureCard
         testID="today-card"
@@ -200,7 +225,7 @@ function Paths({ shown }: { shown: readonly string[] }) {
   const opened = useOpened();
   return (
     <View testID="paths" style={{ gap: SPACE.md }}>
-      <Heading size={22}>{t.paths}</Heading>
+      <Heading>{t.paths}</Heading>
       <Paged testID="path-pages" list={READY_PATHS} size={PATHS_SHOWN}>
         {(paths) => (
           <PictureGrid>
@@ -232,7 +257,7 @@ function PathCard({ path, width, art }: { path: ReadyPath; width: number; art: R
         <View style={{ height: 8, borderRadius: RADIUS.pill, backgroundColor: palette.well, borderWidth: theme.highContrast ? 1 : 0, borderColor: palette.ink, overflow: "hidden" }}>
           <View style={{ height: 8, width: `${(found / path.wonders.length) * 100}%`, backgroundColor: theme.world(path.color).deep }} />
         </View>
-        <Txt size={14} tone="muted">
+        <Txt size="small" tone="muted">
           {progress}
         </Txt>
       </View>
@@ -247,7 +272,7 @@ function Invitation({ testID, icon, title, body, go, onPress }: { testID: "remem
       <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}>
         <Emoji size={40}>{icon}</Emoji>
         <View style={{ flex: 1 }}>
-          <Title size={18}>{title}</Title>
+          <Title>{title}</Title>
           <Txt tone="muted">{body}</Txt>
         </View>
       </View>
@@ -261,7 +286,7 @@ function GrownUps() {
   const t = UI[locale];
   return (
     <View testID="grown-ups">
-      <Txt size={14} bold tone="muted">
+      <Txt size="small" bold tone="muted">
         {t.grownUps}
       </Txt>
       <View style={{ flexDirection: "row", flexWrap: "wrap", columnGap: SPACE.xl }}>

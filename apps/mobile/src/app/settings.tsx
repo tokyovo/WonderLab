@@ -44,7 +44,7 @@ function Settings() {
         {family.profiles.map((item) => (
           <PlayerRow key={item.id} profile={item} removable={family.profiles.length > 1} />
         ))}
-        <Txt size={14} tone="muted">
+        <Txt size="small" tone="muted">
           {t.privacyNote}
         </Txt>
       </Card>
@@ -103,7 +103,7 @@ function PlayerRow({ profile, removable }: { profile: Profile; removable: boolea
     <View testID={`settings-${profile.id}`} style={{ gap: SPACE.md }}>
       <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", gap: SPACE.md }}>
         <Avatar animal={profile.animal} size={48} />
-        <Title size={18} style={{ flex: 1 }}>
+        <Title style={{ flex: 1 }}>
           {name}
         </Title>
         <Button

@@ -114,7 +114,7 @@ export function ListenBar({ narration }: { narration: Narration }) {
         accessibilityLabel={t.speed}
         style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm, alignItems: "center" }}
       >
-        <Txt size={13} tone="muted" bold>
+        <Txt size="small" tone="muted" bold>
           {t.speed}
         </Txt>
         {NARRATION_RATES.map((rate) => (
@@ -131,14 +131,14 @@ export function ListenBar({ narration }: { narration: Narration }) {
       </View>
       {playing ? (
         <View testID="listen-status" accessibilityLiveRegion="polite">
-          <Txt size={14} tone="brand">
+          <Txt size="small" tone="brand">
             {t.listening} {narration.state.index + 1}
           </Txt>
         </View>
       ) : null}
       {narration.voice.kind === "none" ? (
         <View testID="listen-no-voice">
-          <Txt size={14} tone="muted">
+          <Txt size="small" tone="muted">
             {t.noVoice}
           </Txt>
         </View>

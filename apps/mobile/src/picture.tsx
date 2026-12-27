@@ -13,10 +13,10 @@ import { SPACE } from "./theme.ts";
 import { Title, Txt, styles as shared } from "./ui.tsx";
 import { useTextScale } from "./use-grid.ts";
 
-// Parts of the window: "tall" where the picture is the invitation, "low" where
-// words follow it, and "slim" where those words are many. "none" is for a window with
+// Parts of the window: "tall" where the picture is the invitation and still
+// leaves room for what is under it, "low" where words follow it, and "slim" where those words are many. "none" is for a window with
 // no room for one, and keeps only the controls.
-const HEADER = { tall: { wide: 0.88, high: 0.46 }, low: { wide: 0.7, high: 0.36 }, slim: { wide: 0.5, high: 0.25 }, none: { wide: 0, high: 0 } } as const;
+const HEADER = { tall: { wide: 0.62, high: 0.34 }, low: { wide: 0.7, high: 0.36 }, slim: { wide: 0.5, high: 0.25 }, none: { wide: 0, high: 0 } } as const;
 const HILL = 44;
 // The phone's clock and battery are white over a picture, so it is dark there.
 const SHADE_FADE = 28;
@@ -24,12 +24,14 @@ const SHADE_FADE = 28;
 // A screen whose picture runs to the edges and ends in the paper hill. The hill
 // is the app's signature and belongs nowhere else. `controls` sit on the
 // picture, so each needs a surface of its own, as RoundButton has.
-export function PictureScreen({ testID, art, size, controls, children, scroll, onHeader }: {
+export function PictureScreen({ testID, art, size, controls, gap = SPACE.xl, children, scroll, onHeader }: {
   testID: string;
   // Anything that fills its box, such as Art.
   art: ReactNode;
   size: keyof typeof HEADER;
   controls: ReactNode;
+  // Between the parts under the picture.
+  gap?: number;
   children: ReactNode;
   scroll?: Ref<ComponentRef<typeof ScrollView>>;
   // How tall the picture is, for scrolling to something under it.
@@ -72,7 +74,7 @@ export function PictureScreen({ testID, art, size, controls, children, scroll, o
             </View>
           )}
         </View>
-        <View style={[shared.screen, { paddingTop: SPACE.xs }]}>{children}</View>
+        <View style={[shared.screen, { paddingTop: SPACE.xs, gap }]}>{children}</View>
       </ScrollView>
       {past ? <View style={[styles.top, { height: insets.top, backgroundColor: palette.paper }]} /> : null}
     </View>
@@ -161,7 +163,7 @@ export function PictureCard({ testID, face, art, title, note, mark, locked = fal
         <View style={[styles.words, row ? styles.rowWords : null]}>
           <Title>{title}</Title>
           {note ? (
-            <Txt size={15} tone="muted">
+            <Txt tone="muted">
               {note}
             </Txt>
           ) : null}
@@ -183,7 +185,7 @@ const styles = StyleSheet.create({
   row: { flexDirection: "row", minHeight: 96 },
   rowArt: { width: 124 },
   tileArt: { width: "100%", aspectRatio: 1.4 },
-  words: { flexGrow: 1, gap: 2, paddingHorizontal: SPACE.md, paddingTop: SPACE.xs, paddingBottom: SPACE.md },
+  words: { flexGrow: 1, gap: SPACE.xs, paddingHorizontal: SPACE.md, paddingTop: SPACE.xs, paddingBottom: SPACE.md },
   rowWords: { flex: 1, justifyContent: "center", paddingTop: SPACE.sm },
   mark: {
     position: "absolute",

@@ -1,12 +1,33 @@
 import type { PlayQuestion } from "@wonderlab/shared";
-import { View } from "react-native";
+import { useEffect, useRef, type ComponentRef, type RefObject } from "react";
+import { View, type ScrollView } from "react-native";
 import { useApp } from "./app-provider.tsx";
+import { Buddy } from "./buddy.tsx";
 import { UI } from "./copy.ts";
 import { Icon } from "./icon.tsx";
-import { Lift, PopIn, Press } from "./motion.tsx";
+import { Lift, PopIn, Press, useReducedMotion } from "./motion.tsx";
 import { isChoice, type Choice } from "./player.ts";
 import { RADIUS, SPACE, type World } from "./theme.ts";
-import { Button, Emoji, Heading, Title, Txt } from "./ui.tsx";
+import { Button, Heading, Title, Txt } from "./ui.tsx";
+
+// With large text the words after a pick can land below the screen, so they
+// scroll into view. For the ref of the page's ScrollView.
+export function useScrollToPick(picks: number): RefObject<ComponentRef<typeof ScrollView> | null> {
+  const still = useReducedMotion();
+  const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
+  const seen = useRef(picks);
+  useEffect(() => {
+    const more = picks > seen.current;
+    seen.current = picks;
+    if (!more) return;
+    const timer = setTimeout(() => scroll.current?.scrollToEnd({ animated: !still }), 150);
+    return () => clearTimeout(timer);
+  }, [picks, still]);
+  return scroll;
+}
+
+// The player's animal beside what it says about a pick.
+const BUDDY = 44;
 
 // One question with three big answers. With reveal, a pick is final and the
 // reason appears. Without it, this is a guess the child can change. A first pick
@@ -37,7 +58,7 @@ export function Question({
   const told = reveal && answer !== null;
   return (
     <View style={{ gap: SPACE.md }}>
-      <Heading size={22}>{question.question[locale]}</Heading>
+      <Heading>{question.question[locale]}</Heading>
       <View accessibilityRole="radiogroup" accessibilityLabel={question.question[locale]} style={{ gap: SPACE.sm }}>
         {question.choices.map((choice, index) => {
           const chosen = answer === index;
@@ -68,8 +89,7 @@ export function Question({
             testID={`${testID}-why`}
             accessibilityLiveRegion="polite"
             style={{
-              flexDirection: "row",
-              gap: SPACE.md,
+              gap: SPACE.sm,
               borderRadius: RADIUS.md,
               borderWidth: 2,
               borderColor: answer === question.correct ? palette.ok : palette.line,
@@ -77,13 +97,14 @@ export function Question({
               padding: SPACE.lg,
             }}
           >
-            <Emoji size={34}>{answer === question.correct ? "🎉" : "💡"}</Emoji>
-            <View style={{ flex: 1, gap: SPACE.xs }}>
-              <Title size={18} tone={answer === question.correct ? "ok" : "ink"}>
+            <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}>
+              <Buddy size={BUDDY} mood={answer === question.correct ? "glad" : "think"} />
+              <Title tone={answer === question.correct ? "ok" : "ink"} style={{ flex: 1 }}>
                 {answer === question.correct ? t.answerRight : t.answerWrong}
               </Title>
-              <Txt size={17}>{question.why[locale]}</Txt>
             </View>
+            {/* Under the animal, not beside it: large words need the whole width. */}
+            <Txt size="large">{question.why[locale]}</Txt>
           </View>
         </PopIn>
       ) : missed !== null ? (
@@ -93,8 +114,8 @@ export function Question({
             style={{ gap: SPACE.sm, borderRadius: RADIUS.md, borderWidth: 2, borderColor: palette.line, backgroundColor: palette.card, padding: SPACE.md }}
           >
             <View accessibilityLiveRegion="polite" style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}>
-              <Emoji size={34}>🤔</Emoji>
-              <Txt size={17} bold style={{ flex: 1 }}>
+              <Buddy size={BUDDY} mood="think" />
+              <Txt size="large" bold style={{ flex: 1 }}>
                 {t.answerThink}
               </Txt>
             </View>
@@ -163,7 +184,7 @@ export function AnswerRow({ testID, label, spoken = label, mark, checked, disabl
         >
           {mark === "right" || mark === "wrong" ? <Icon name={mark === "right" ? "check" : "close"} size={18} tone="onBrand" /> : null}
         </View>
-        <Txt size={17} bold style={{ flex: 1 }}>
+        <Txt size="large" bold style={{ flex: 1 }}>
           {label}
         </Txt>
       </Press>

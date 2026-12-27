@@ -18,22 +18,26 @@ import { COVERS } from "./covers.ts";
 import type { Animal } from "./family.ts";
 import { Icon, StarRow, type IconName } from "./icon.tsx";
 import { Press } from "./motion.tsx";
-import { MIN_TOUCH, PAGE_WIDTH, RADIUS, SPACE, type Face, type Palette } from "./theme.ts";
+import { LARGEST, MIN_TOUCH, PAGE_WIDTH, RADIUS, SPACE, TEXT, atMost, type Face, type Fitted, type Palette, type TextSize } from "./theme.ts";
 
 export type Tone = keyof Pick<Palette, "ink" | "muted" | "brand" | "accent" | "ok" | "bad" | "onBrand" | "sunInk">;
 
+// A raw number is no size, so words cannot leave the scale by accident.
+type WordsSize = TextSize | Fitted;
+const points = (size: WordsSize): number => (typeof size === "number" ? size : TEXT[size]);
+
 type WordsProps = {
-  size?: number;
+  size?: WordsSize;
   tone?: Tone;
-  style?: StyleProp<TextStyle>;
+  style?: StyleProp<Omit<TextStyle, "fontSize">>;
   children: ReactNode;
   role?: "header";
 };
 
-function Words({ face, size = 16, tone = "ink", style, children, role }: WordsProps & { face: Face }) {
+function Words({ face, size = "body", tone = "ink", style, children, role }: WordsProps & { face: Face }) {
   const { theme } = useApp();
   return (
-    <Text accessibilityRole={role} style={[theme.type(face, size), { color: theme.palette[tone] }, style]}>
+    <Text accessibilityRole={role} style={[theme.type(face, points(size)), { color: theme.palette[tone] }, style]}>
       {children}
     </Text>
   );
@@ -45,14 +49,16 @@ export function Txt({ bold = false, ...words }: WordsProps & { bold?: boolean })
 }
 
 // The name of a thing, such as a wonder on its card.
-export function Title({ size = 17, ...words }: WordsProps) {
+export function Title({ size = "large", ...words }: WordsProps) {
   return <Words face="title" size={size} {...words} />;
 }
 
 // The name of a screen, from 26 up, or of one of its parts.
-export function Heading({ children, size = 20, center = false }: { children: ReactNode; size?: number; center?: boolean }) {
+export function Heading({ children, size = "title", center = false }: { children: ReactNode; size?: WordsSize; center?: boolean }) {
+  const { theme } = useApp();
+  const most = atMost(theme, "display", LARGEST.display);
   return (
-    <Words face={size < 26 ? "title" : "display"} size={size} role="header" style={{ textAlign: center ? "center" : "auto" }}>
+    <Words face={points(size) < 26 ? "title" : "display"} size={points(size) > most ? most : size} role="header" style={{ textAlign: center ? "center" : "auto" }}>
       {children}
     </Words>
   );
@@ -125,7 +131,7 @@ export function Button({
       ]}
     >
       {icon ? <Icon name={icon} size={theme.size(20)} tone={filled ? "onBrand" : "ink"} /> : null}
-      <Title size={16} tone={filled ? "onBrand" : "ink"} style={styles.label}>
+      <Title size="body" tone={filled ? "onBrand" : "ink"} style={styles.label}>
         {label}
       </Title>
     </Pressable>
@@ -181,7 +187,7 @@ export function BigButton({
       ]}
     >
       {icon ? <Icon name={icon} size={theme.size(24)} tone={disabled ? "ink" : "sunInk"} /> : null}
-      <Words face="display" size={21} tone={disabled ? "ink" : "sunInk"} style={styles.label}>
+      <Words face="display" size={atMost(theme, "title", LARGEST.button)} tone={disabled ? "ink" : "sunInk"} style={styles.label}>
         {label}
       </Words>
     </Press>
@@ -284,7 +290,7 @@ export function Mark({ icon, filled = false, label }: { icon: IconName; filled?:
   return (
     <View style={styles.mark}>
       <Icon name={icon} size={theme.size(16)} tone="ok" filled={filled} />
-      <Txt size={13} tone="ok" bold style={styles.markLabel}>
+      <Txt size="small" tone="ok" bold style={styles.markLabel}>
         {label}
       </Txt>
     </View>
@@ -403,7 +409,7 @@ export function PlusBadge({ testID }: { testID?: string }) {
       testID={testID}
       style={[styles.badge, { borderColor: theme.palette.brand, borderWidth: theme.highContrast ? 2 : 1 }]}
     >
-      <Txt size={12} tone="brand" bold>
+      <Txt size="small" tone="brand" bold>
         {UI[locale].plusBadge}
       </Txt>
     </View>
@@ -424,7 +430,8 @@ export function Screen({
   const { theme } = useApp();
   return (
     <SafeAreaView edges={edges} style={{ flex: 1, backgroundColor: theme.palette.paper }}>
-      <ScrollView ref={scroll} testID={testID} contentContainerStyle={styles.screen} keyboardShouldPersistTaps="handled">
+      {/* Another screen in the same place starts at its top. */}
+      <ScrollView key={testID} ref={scroll} testID={testID} contentContainerStyle={styles.screen} keyboardShouldPersistTaps="handled">
         {children}
       </ScrollView>
     </SafeAreaView>
@@ -432,7 +439,7 @@ export function Screen({
 }
 
 export const styles = StyleSheet.create({
-  screen: { width: "100%", maxWidth: PAGE_WIDTH, alignSelf: "center", padding: SPACE.lg, gap: SPACE.lg, paddingBottom: SPACE.xl * 2 },
+  screen: { width: "100%", maxWidth: PAGE_WIDTH, alignSelf: "center", padding: SPACE.lg, gap: SPACE.xl, paddingBottom: SPACE.xl * 2 },
   row: { flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm },
   button: {
     flexDirection: "row",
@@ -469,6 +476,6 @@ export const styles = StyleSheet.create({
     alignSelf: "flex-start",
     borderRadius: RADIUS.pill,
     paddingHorizontal: SPACE.sm,
-    paddingVertical: 2,
+    paddingVertical: SPACE.xs,
   },
 });

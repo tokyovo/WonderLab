@@ -17,7 +17,7 @@ export function VersionLine() {
   const made = createdAt ? ` (${createdAt.toLocaleDateString(locale === "vi" ? "vi-VN" : "en-GB")})` : "";
   return (
     <View testID="settings-version" style={{ gap: SPACE.sm }}>
-      <Txt size={14} tone="muted" style={{ textAlign: "center" }}>
+      <Txt size="small" tone="muted" style={{ textAlign: "center" }}>
         {`${t.brand} · ${t.version} ${Constants.expoConfig?.version ?? ""}${made}`}
       </Txt>
       {isUpdatePending ? (

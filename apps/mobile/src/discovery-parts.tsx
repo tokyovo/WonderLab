@@ -63,7 +63,7 @@ export function Unreachable({ testID, title, body, asking = false, onRetry }: { 
         <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}>
           <Emoji size={34}>🦉</Emoji>
           <View style={{ flex: 1 }}>
-            <Heading size={18}>{title}</Heading>
+            <Heading size="large">{title}</Heading>
           </View>
         </View>
         {body ? <Txt>{body}</Txt> : null}

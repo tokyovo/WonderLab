@@ -41,8 +41,8 @@ export function Welcome() {
             ))}
           </View>
         </PopIn>
-        <Heading size={32} center>{t.welcome}</Heading>
-        <Txt size={18} tone="muted" style={{ textAlign: "center" }}>
+        <Heading size="display" center>{t.welcome}</Heading>
+        <Txt size="large" tone="muted" style={{ textAlign: "center" }}>
           {t.tagline}
         </Txt>
       </View>
@@ -63,7 +63,7 @@ export function Welcome() {
         );
       })}
       <View testID="welcome-deal">
-        <Txt size={14} tone="muted" style={{ textAlign: "center" }}>
+        <Txt size="small" tone="muted" style={{ textAlign: "center" }}>
           {fill(t.welcomeDeal, { free: DEAL.free, more: DEAL.more })}
         </Txt>
       </View>
@@ -83,8 +83,8 @@ export function NewPlayerForm({ onDone }: { onDone: (player: NewPlayer) => void 
     return (
       <View testID="new-player-animal" style={{ gap: SPACE.xl }}>
         <View>
-          <Heading size={32}>{t.whoPlays}</Heading>
-          <Txt size={17} tone="muted">
+          <Heading size="display">{t.whoPlays}</Heading>
+          <Txt size="large" tone="muted">
             {t.welcomeWho}
           </Txt>
         </View>
@@ -97,7 +97,7 @@ export function NewPlayerForm({ onDone }: { onDone: (player: NewPlayer) => void 
   return (
     <PopIn>
       <View testID="new-player-age" style={{ gap: SPACE.xl }}>
-        <Heading size={32}>{t.welcomeAge}</Heading>
+        <Heading size="display">{t.welcomeAge}</Heading>
         <AgePicker onPick={(level) => onDone({ animal, name, locale, level })} />
         <View style={{ flexDirection: "row" }}>
           <Button testID="new-player-back" variant="quiet" icon="back" label={t.back} onPress={() => setStep("animal")} />

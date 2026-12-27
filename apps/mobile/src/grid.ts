@@ -1,4 +1,4 @@
-import { SPACE } from "./theme.ts";
+import { SPACE, TEXT, type Fitted, type TextSize } from "./theme.ts";
 
 export type Grid = { readonly columns: number; readonly cell: number };
 
@@ -31,7 +31,7 @@ const WIDE_LETTER = 0.62;
 
 // The largest size, up to `most`, at which no word of a heading is wider than
 // its line. A phone breaks such a word in the middle.
-export function headingFor(text: string, { most, room, scale }: { most: number; room: number; scale: number }): number {
+export function headingFor(text: string, { most, room, scale }: { most: TextSize; room: number; scale: number }): Fitted {
   const longest = Math.max(1, ...text.split(/\s+/).map((word) => word.length));
-  return Math.min(most, Math.floor(room / (longest * WIDE_LETTER * scale)));
+  return Math.min(TEXT[most], Math.floor(room / (longest * WIDE_LETTER * scale))) as Fitted;
 }

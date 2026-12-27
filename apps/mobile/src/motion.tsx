@@ -22,6 +22,16 @@ export function useReducedMotion(): boolean {
   return useSyncExternalStore(watch, isReduced, isReduced);
 }
 
+// True once `ms` have passed with the same `key`.
+export function useWaited(key: string, ms: number): boolean {
+  const [passed, setPassed] = useState("");
+  useEffect(() => {
+    const timer = setTimeout(() => setPassed(key), ms);
+    return () => clearTimeout(timer);
+  }, [key, ms]);
+  return passed === key;
+}
+
 // Everything below runs once, off the JS thread on a phone, and never holds up
 // a tap. With reduced motion things are simply there.
 

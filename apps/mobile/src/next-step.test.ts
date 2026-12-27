@@ -1,6 +1,6 @@
 import { WONDERS, parseTopicSlug } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
-import { nextStep } from "./next-step.ts";
+import { nextStep, pickIdeas } from "./next-step.ts";
 import { EMPTY_PROGRESS, finishWonder, saveAttempt } from "./progress.ts";
 
 const rocket = parseTopicSlug("how-do-rockets-launch");
@@ -54,5 +54,23 @@ describe("next step", () => {
         { slug: ice, guess: 0, missions: [true, true, false] },
       ] };
     expect(nextStep({ progress, read: [], dailySlug: ice, wonders, isOpen: anyOpen })).toMatchObject({ kind: "stars", wonder: { slug: moon } });
+  });
+});
+
+describe("ideas for an empty screen", () => {
+  const base = { wonders: [tet, ...wonders], isOpen: anyOpen, count: 2 };
+  const slugs = (progress: typeof EMPTY_PROGRESS, day: number, isOpen: (slug: string) => boolean = anyOpen) => pickIdeas({ ...base, progress, day, isOpen }).map((wonder) => wonder.slug);
+
+  it("offers open wonders without a star, and other ones the next day", () => {
+    expect(slugs(EMPTY_PROGRESS, 0)).toEqual([tet.slug, rocket]);
+    expect(slugs(EMPTY_PROGRESS, 1)).toEqual([moon, ice]);
+    expect(slugs(finishWonder(EMPTY_PROGRESS, rocket, won, 1), 0)).toEqual([tet.slug, moon]);
+    expect(slugs(EMPTY_PROGRESS, 0, without(rocket))).toEqual([tet.slug, moon]);
+  });
+
+  it("offers won ones again when too few are new, and nothing when none is open", () => {
+    const progress = [rocket, moon, tet.slug].reduce((all, slug) => finishWonder(all, slug, won, 1), EMPTY_PROGRESS);
+    expect(slugs(progress, 0)).toEqual([tet.slug, rocket]);
+    expect(slugs(EMPTY_PROGRESS, 3, () => false)).toEqual([]);
   });
 });

@@ -32,7 +32,7 @@ function ReportMistake({ email }: { email: string }) {
   return (
     <View style={{ gap: SPACE.sm }}>
       <Button testID="settings-report" icon="mail" label={t.reportMistake} accessibilityHint={t.reportHint} onPress={open} />
-      <Txt size={14} tone="muted">
+      <Txt size="small" tone="muted">
         {t.reportHint}
       </Txt>
       {failed ? (

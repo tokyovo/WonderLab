@@ -36,7 +36,7 @@ export function Paragraph({
         borderRadius: speaking ? RADIUS.sm : 0,
       }}
     >
-      <Txt size={18} tone={tone} bold={speaking && theme.highContrast} style={{ lineHeight: theme.size(29) }}>
+      <Txt size="large" tone={tone} bold={speaking && theme.highContrast} style={{ lineHeight: theme.size(29) }}>
         {text}
       </Txt>
     </View>
@@ -65,6 +65,7 @@ export function Points({ items, icon }: { items: readonly string[]; icon: IconNa
   const { theme } = useApp();
   return items.map((item) => (
     <View key={item} style={{ flexDirection: "row", gap: SPACE.sm }}>
+      {/* Level with the middle of the first line, which is taller than the icon. */}
       <View style={{ paddingTop: 2 }}>
         <Icon name={icon} size={theme.size(20)} tone="accent" />
       </View>
@@ -77,7 +78,7 @@ export function Points({ items, icon }: { items: readonly string[]; icon: IconNa
 export function Word({ term, meaning }: { term: { readonly en: string; readonly vi: string }; meaning: string }) {
   return (
     <View>
-      <Title size={18}>{`${term.en} · ${term.vi}`}</Title>
+      <Title>{`${term.en} · ${term.vi}`}</Title>
       <Txt>{meaning}</Txt>
     </View>
   );
@@ -94,7 +95,7 @@ export function Sources({ sources }: { sources: readonly Source[] }) {
     <Card testID="reader-sources" style={{ gap: 0 }}>
       <View style={{ paddingBottom: SPACE.md }}>
         <Heading>{t.sources}</Heading>
-        <Txt size={14} tone="muted">
+        <Txt size="small" tone="muted">
           {t.sourcesHint}
         </Txt>
       </View>

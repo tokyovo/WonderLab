@@ -26,17 +26,17 @@ export function Passport() {
     <View testID="passport-card" style={{ gap: SPACE.xl }}>
       <View style={{ gap: SPACE.md }}>
         <View>
-          <Heading size={22}>{t.passport}</Heading>
+          <Heading>{t.passport}</Heading>
           <Txt tone="muted">{t.passportIntro}</Txt>
         </View>
         <PictureGrid>
           {stats.map(({ id, label, value }) => (
             <View key={id} testID={`passport-stat-${id}`} accessible accessibilityLabel={`${label}: ${value}`} style={{ flexGrow: 1, flexBasis: stat.cell }}>
               <Card style={{ flexGrow: 1, alignItems: "center", gap: 0, paddingHorizontal: SPACE.xs, paddingVertical: SPACE.sm }}>
-                <Title size={26} tone="accent">
+                <Title size="title" tone="accent">
                   {String(value)}
                 </Title>
-                <Txt size={14} tone="muted" style={{ textAlign: "center" }}>
+                <Txt size="small" tone="muted" style={{ textAlign: "center" }}>
                   {label}
                 </Txt>
               </Card>
@@ -82,15 +82,15 @@ function Stamps({ stamps }: { stamps: readonly Stamp[] }) {
                 }}
               >
                 <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.xs }}>
-                  <Title size={16} tone={stamp.earned ? "ok" : "ink"} style={{ flexShrink: 1 }}>
+                  <Title size="body" tone={stamp.earned ? "ok" : "ink"} style={{ flexShrink: 1 }}>
                     {name}
                   </Title>
                   {stamp.earned ? <Icon name="check" size={theme.size(20)} tone="ok" /> : null}
                 </View>
-                <Txt size={14} tone="muted">
+                <Txt size="small" tone="muted">
                   {status}
                 </Txt>
-                <Txt size={14} tone="muted">
+                <Txt size="small" tone="muted">
                   {`${stamp.explored}/${stamp.total}`}
                 </Txt>
               </View>
@@ -118,8 +118,8 @@ function Milestones({ earned }: { earned: ReturnType<typeof milestones> }) {
           >
             <GoldStar won={milestone.earned} size={theme.size(28)} />
             <View style={{ flex: 1 }}>
-              <Title size={16}>{name}</Title>
-              <Txt size={15} tone="muted">
+              <Title size="body">{name}</Title>
+              <Txt tone="muted">
                 {hint}
               </Txt>
             </View>
@@ -157,10 +157,10 @@ function CuriosityMap({ stamps }: { stamps: readonly Stamp[] }) {
             >
               {/* The name takes the free width and wraps at A++. The count never shrinks. */}
               <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "baseline", gap: SPACE.sm }}>
-                <Title size={16} style={{ flex: 1 }}>
+                <Title size="body" style={{ flex: 1 }}>
                   {name}
                 </Title>
-                <Txt size={14} tone="muted" style={{ flexShrink: 0 }}>
+                <Txt size="small" tone="muted" style={{ flexShrink: 0 }}>
                   {`${stamp.explored}/${stamp.total}`}
                 </Txt>
               </View>

@@ -4,8 +4,8 @@ import { useApp } from "./app-provider.tsx";
 import { ANIMAL_COPY, UI } from "./copy.ts";
 import { ANIMALS, NAME_LIMIT, type Animal } from "./family.ts";
 import { Icon } from "./icon.tsx";
-import { Press } from "./motion.tsx";
-import { MIN_TOUCH, RADIUS, SPACE } from "./theme.ts";
+import { Lift, Press } from "./motion.tsx";
+import { MIN_TOUCH, RADIUS, SPACE, TEXT } from "./theme.ts";
 import { Emoji, Title, Txt } from "./ui.tsx";
 
 export function AnimalPicker({ value, onChange }: { value: Animal; onChange: (animal: Animal) => void }) {
@@ -20,30 +20,31 @@ export function AnimalPicker({ value, onChange }: { value: Animal; onChange: (an
       {ANIMALS.map((animal) => {
         const chosen = animal === value;
         return (
-          <Press
-            key={animal}
-            testID={`animal-${animal}`}
-            accessibilityRole="radio"
-            accessibilityLabel={ANIMAL_COPY[animal].name[locale]}
-            accessibilityState={{ checked: chosen }}
-            onPress={() => {
-              play("tap");
-              onChange(animal);
-            }}
-            style={{
-              // Four fit in a row, also inside a card with its high contrast border.
-              width: 66,
-              height: 66,
-              borderRadius: 33,
-              alignItems: "center",
-              justifyContent: "center",
-              borderWidth: chosen ? 4 : 2,
-              borderColor: chosen ? palette.brand : palette.line,
-              backgroundColor: chosen ? palette.sun : palette.card,
-            }}
-          >
-            <Emoji size={36}>{ANIMAL_COPY[animal].icon}</Emoji>
-          </Press>
+          <Lift key={animal} up={chosen}>
+            <Press
+              testID={`animal-${animal}`}
+              accessibilityRole="radio"
+              accessibilityLabel={ANIMAL_COPY[animal].name[locale]}
+              accessibilityState={{ checked: chosen }}
+              onPress={() => {
+                play("tap");
+                onChange(animal);
+              }}
+              style={{
+                // Four fit in a row, also inside a card with its high contrast border.
+                width: 66,
+                height: 66,
+                borderRadius: 33,
+                alignItems: "center",
+                justifyContent: "center",
+                borderWidth: chosen ? 4 : 2,
+                borderColor: chosen ? palette.brand : palette.line,
+                backgroundColor: chosen ? palette.sun : palette.card,
+              }}
+            >
+              <Emoji size={36}>{ANIMAL_COPY[animal].icon}</Emoji>
+            </Press>
+          </Lift>
         );
       })}
     </View>
@@ -75,11 +76,11 @@ export function NameField({ value, onChange }: { value: string; onChange: (name:
           backgroundColor: palette.card,
           color: palette.ink,
           ...theme.face("text"),
-          fontSize: theme.size(18),
+          fontSize: theme.size(TEXT.large),
           paddingHorizontal: SPACE.lg,
         }}
       />
-      <Txt size={14} tone="muted">
+      <Txt size="small" tone="muted">
         {t.welcomeNamePrivate}
       </Txt>
     </View>
@@ -118,7 +119,7 @@ export function AgePicker({ onPick }: { onPick: (level: DepthLevel) => void }) {
           }}
         >
           <Emoji size={36}>{icon}</Emoji>
-          <Title size={21} style={{ flex: 1 }}>
+          <Title size="title" style={{ flex: 1 }}>
             {UI[locale][key]}
           </Title>
           <Icon name="next" tone="muted" />
