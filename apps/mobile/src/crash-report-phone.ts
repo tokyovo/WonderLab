@@ -58,7 +58,9 @@ async function start(): Promise<void> {
     // more. These four catch errors and make their stack traces readable.
     defaultIntegrations: false,
     integrations: [
-      Sentry.reactNativeErrorHandlersIntegration(),
+      // Errors come from crash-guard.ts, which decides what the player sees. This
+      // one is for promises only.
+      Sentry.reactNativeErrorHandlersIntegration({ onerror: false }),
       Sentry.dedupeIntegration(),
       Sentry.createReactNativeRewriteFrames(),
       Sentry.debugMetaIntegration(),
@@ -93,13 +95,19 @@ export function setCrashReports(on: boolean): void {
   requestIdleCallback(() => void apply(), { timeout: 3000 });
 }
 
-// An error in the first moments, before Sentry is there, starts it at once and
-// is then handed to it. Sentry passes every error on to this handler, which
-// passes it on to the one that was there before.
-if (canReportCrashes) {
-  const before = ErrorUtils.getGlobalHandler();
-  ErrorUtils.setGlobalHandler((error: unknown, isFatal?: boolean) => {
-    if (!wanted || running) return before(error, isFatal);
-    void apply().then(() => (running ? ErrorUtils.getGlobalHandler() : before)(error, isFatal));
-  });
+// An error in the first moments, before Sentry is there, starts it at once.
+export function reportProblem(error: unknown, isFatal: boolean): void {
+  if (!wanted) return;
+  void apply()
+    .then(async () => {
+      if (!running) return;
+      const Sentry = await import("@sentry/react-native");
+      Sentry.captureException(error, {
+        captureContext: { level: isFatal ? "fatal" : "error" },
+        // With its own type "onerror", Sentry would expect the app to close, and
+        // keep the report on the phone until the next start.
+        mechanism: { type: "crash_guard", handled: !isFatal },
+      });
+    })
+    .catch(() => undefined);
 }

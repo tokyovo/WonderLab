@@ -106,6 +106,12 @@ privacy page too when you add one.
 Dev servers, builds that ask a server on this computer, and the end-to-end tests
 (`EXPO_PUBLIC_E2E`) send nothing.
 
+After such an error the player sees a page with a "Start again" button
+(`src/crash-page.tsx`), and the report leaves at once. Without that page the phone
+would show an empty white one. An error before the app is on the screen still goes to
+the phone, because `expo-updates` then takes a broken update back
+(`src/crash-guard.ts`).
+
 `metro.config.js` gives each bundle and its source map the same number, so Sentry can
 show our own code in a report. `pnpm app-update` sends the map to Sentry, for which
 the `sentry` command line tool must be logged in. Maps are never in an APK or an

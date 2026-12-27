@@ -5,6 +5,7 @@ import { SafeAreaProvider } from "react-native-safe-area-context";
 import { AppProvider, useApp } from "../app-provider.tsx";
 import { BackButton } from "../back-button.tsx";
 import { UI } from "../copy.ts";
+import { CrashGuard, usePageLook } from "../crash-page.tsx";
 import { SPACE, TEXT } from "../theme.ts";
 import { BigButton, Emoji, Heading, Screen, Txt } from "../ui.tsx";
 import { Welcome } from "../welcome.tsx";
@@ -16,6 +17,7 @@ const LARGEST_TITLE = 26;
 function RootStack() {
   const { family, theme, locale, retryLoad } = useApp();
   const { palette } = theme;
+  usePageLook(locale, theme);
   if (retryLoad) return <CannotRead onRetry={retryLoad} />;
   if (!family.welcomed) return <Welcome />;
   return (
@@ -67,9 +69,11 @@ export default function RootLayout() {
   return (
     <SafeAreaProvider>
       <StatusBar style="dark" />
-      <AppProvider>
-        <RootStack />
-      </AppProvider>
+      <CrashGuard>
+        <AppProvider>
+          <RootStack />
+        </AppProvider>
+      </CrashGuard>
     </SafeAreaProvider>
   );
 }

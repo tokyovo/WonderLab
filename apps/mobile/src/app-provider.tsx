@@ -45,7 +45,7 @@ const todaysSlug = (): string => pickDailyTopic(TOPICS, new Date()).slug;
 // Today's Wonder, reviews and curiosity days all follow the player's own calendar.
 const localDay = () => dayNumber(new Date());
 
-const deviceLocale: Locale = Intl.DateTimeFormat().resolvedOptions().locale.startsWith("vi") ? "vi" : "en";
+export const deviceLocale: Locale = Intl.DateTimeFormat().resolvedOptions().locale.startsWith("vi") ? "vi" : "en";
 
 const familyStore = createFamilyStore(store, deviceLocale);
 
