@@ -154,7 +154,9 @@ function readings(query: string): readonly Match[] {
   const words = searchTokens(query);
   const typed = accentedText(query);
   const typedWords = typed.trim().split(" ");
-  const loose: Match = (index) => bestRank(index, (text) => rankText(text.folded, words, true));
+  // Most articles do not have the longest word, which spares them the rest.
+  const longest = words.reduce((a, b) => (b.length > a.length ? b : a));
+  const loose: Match = (index) => bestRank(index, (text) => (text.folded.full.includes(` ${longest}`) ? rankText(text.folded, words, true) : null));
   // Without accents a Vietnamese syllable looks like many others, so in an
   // article the syllables must stand together. English words may be apart.
   const plain: Match = (index) =>
@@ -175,7 +177,7 @@ function search<T extends { readonly slug: string; readonly category: Category }
   indexOf: (item: T) => SearchIndex,
 ): T[] {
   const inCategory = (item: T) => filters.category === "all" || item.category === filters.category;
-  if (searchTokens(filters.query).length === 0) return items.filter(inCategory);
+  if (normalizeForSearch(filters.query) === "") return items.filter(inCategory);
   for (const match of readings(filters.query)) {
     const found = items.flatMap((item) => {
       const rank = match(indexOf(item));
